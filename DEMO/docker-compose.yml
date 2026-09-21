@@ -1,0 +1,32 @@
+# Local Neo4j: the graph's source of truth. Aura is only a showcase copy restored from it.
+#
+#   docker compose up -d        start (first run downloads the image)
+#   docker compose stop         stop; data is kept
+#   docker compose down         remove the container; data is still kept (named volume)
+#   docker compose down -v      remove the container AND the data
+#
+# Browser UI at http://localhost:7474, Bolt at bolt://localhost:7687 (user: neo4j).
+# The password comes from NEO4J_LOCAL_PASSWORD in DEMO/.env, which compose reads itself.
+
+services:
+  neo4j:
+    # 5.x LTS, Community Edition: free, and has the native vector indexes the aligner uses.
+    image: neo4j:5-community
+    container_name: memoria-neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_LOCAL_PASSWORD:?set NEO4J_LOCAL_PASSWORD in DEMO/.env}
+      # Sized for a laptop; the graph for a handful of articles is tiny.
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512m
+    volumes:
+      - neo4j-data:/data
+      - neo4j-logs:/logs
+
+volumes:
+  neo4j-data:
+  neo4j-logs:
