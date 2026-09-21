@@ -1,9 +1,9 @@
-"""Langfuse tracing. Method-agnostic, so every extraction method traces identically.
+"""Langfuse tracing, shared by the extraction methods and the graph pipeline.
 
 Why this file exists separately from any one method: the point of tracing here is to
-*compare* methods. That only works if they all emit the same trace shape — one trace per
-document, one generation per model call, the same metadata keys — so the grouping lives
-here rather than being re-invented per method.
+*compare* methods and to audit the graph. That only works if everything emits the same trace
+shape — one trace per document, one generation per model call, the same metadata keys — so
+the grouping lives here rather than being re-invented per caller.
 
 Tracing degrades gracefully. With no Langfuse keys, or without the package installed, this
 returns a plain OpenAI client and no-op spans, so `--segment-only`, offline work and a
@@ -106,6 +106,34 @@ def document_trace(
             session_id=session_id, tags=tags or [], metadata=metadata or {}, trace_name=name
         ):
             yield _Trace(span, client.get_current_trace_id())
+
+
+@contextmanager
+def observation(
+    name: str,
+    traced: bool,
+    as_type: str = "span",
+    input: Any = None,
+    metadata: Optional[Dict[str, Any]] = None,
+) -> Iterator[Any]:
+    """One step nested under the current trace: an alignment decision, a pass.
+
+    Unlike `document_trace` it starts no trace and propagates nothing, so it is cheap to use
+    per item. It is for work that is not itself a model call -- a decision reached by exact
+    lookup or by similarity never calls a model, yet belongs in the record. Model calls made
+    inside it are captured by the wrapped client and nest under it.
+    """
+    if not traced:
+        yield _NoTrace()
+        return
+
+    from langfuse import get_client  # type: ignore
+
+    client = get_client()
+    with client.start_as_current_observation(
+        as_type=as_type, name=name, input=input, metadata=metadata
+    ) as obs:
+        yield _Trace(obs, client.get_current_trace_id())
 
 
 def call_kwargs(traced: bool, name: str, **metadata: Any) -> Dict[str, Any]:

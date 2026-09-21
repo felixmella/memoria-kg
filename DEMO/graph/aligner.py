@@ -33,6 +33,8 @@ from openai import OpenAI
 from pydantic import BaseModel, Field
 from langgraph.graph import END, START, StateGraph
 
+from extraction.tracing import call_kwargs, observation
+
 
 def _norm_key(name: str) -> str:
     return " ".join(name.split()).casefold()
@@ -71,6 +73,23 @@ def _add_usage(tokens: dict, comp) -> None:
     det = getattr(u, "prompt_tokens_details", None)
     if det is not None:
         tokens["cached"] += getattr(det, "cached_tokens", 0) or 0
+
+
+def _summary(out: dict, key_field: str) -> dict:
+    """What a trace should show about one alignment decision: how it was reached, where it
+    landed, why (when a judge was asked), and the nearest candidates it was weighed against.
+    """
+    d = out["decision"]
+    summary = {"route": d["route"], "key": out[key_field]}
+    for field in ("reason", "invalid_key"):
+        if field in d:
+            summary[field] = d[field]
+    summary["candidates"] = [
+        {"key": c["key"], "name": c.get("name") or c.get("label"),
+         "type": c.get("type"), "score": round(c["score"], 3)}
+        for c in (out.get("candidates") or [])[:3]
+    ]
+    return summary
 
 
 def _judge_decision(answer, cands: list) -> dict:
@@ -120,10 +139,11 @@ distinguir homónimos (personas, lugares o instituciones distintas con nombre pa
 
 class EntityAligner:
     def __init__(self, conn, client: OpenAI, judge_model: str,
-                 high: float = 0.93, low: float = 0.50, k: int = 5):
+                 high: float = 0.93, low: float = 0.50, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
         self.judge_model = judge_model
+        self.traced = traced
         self.high, self.low, self.k = high, low, k
         self.keys: List[str] = []
         self._keyset: set = set()
@@ -279,6 +299,8 @@ class EntityAligner:
         # model applies its own when it is absent.
         comp = self.client.chat.completions.parse(
             model=self.judge_model, messages=messages, response_format=JudgeDecision,
+            **call_kwargs(self.traced, "entity-judge", incoming=state["name"],
+                          type=state["etype"], top_score=round(cands[0]["score"], 3)),
         )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
@@ -341,10 +363,14 @@ class EntityAligner:
 
     def align(self, name: str, etype: str, surface: str, vec,
               sentence: str = "", notes: Optional[str] = None) -> str:
-        out = self.graph.invoke(
-            {"name": name, "etype": etype, "surface": surface, "vec": vec,
-             "sentence": sentence, "notes": notes or ""}
-        )
+        with observation("align-entity", self.traced,
+                         input={"name": name, "type": etype, "surface": surface or None,
+                                "sentence": sentence}) as obs:
+            out = self.graph.invoke(
+                {"name": name, "etype": etype, "surface": surface, "vec": vec,
+                 "sentence": sentence, "notes": notes or ""}
+            )
+            obs.update(output=_summary(out, "entity_key"))
         return out["entity_key"]
 
 
@@ -393,10 +419,11 @@ definición breve de la relación."""
 
 class PredicateAligner:
     def __init__(self, conn, client: OpenAI, judge_model: str, embed_model: str,
-                 high: float = 0.90, low: float = 0.55, k: int = 5):
+                 high: float = 0.90, low: float = 0.55, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
         self.judge_model = judge_model
+        self.traced = traced
         self.embed_model = embed_model
         self.high, self.low, self.k = high, low, k
         self.keys: List[str] = []
@@ -486,6 +513,8 @@ class PredicateAligner:
         # model applies its own when it is absent.
         comp = self.client.chat.completions.parse(
             model=self.judge_model, messages=messages, response_format=PredJudgeDecision,
+            **call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
+                          top_score=round(cands[0]["score"], 3)),
         )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
@@ -537,7 +566,10 @@ class PredicateAligner:
         return b.compile()
 
     def align(self, raw: str, vec) -> str:
-        return self.graph.invoke({"raw": raw, "vec": vec})["pred_key"]
+        with observation("align-predicate", self.traced, input={"raw": raw}) as obs:
+            out = self.graph.invoke({"raw": raw, "vec": vec})
+            obs.update(output=_summary(out, "pred_key"))
+        return out["pred_key"]
 
     def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
         """End-of-load: recompute a canonical's label/definition from its WHOLE member set
@@ -570,6 +602,8 @@ class PredicateAligner:
             # model applies its own when it is absent.
             comp = self.client.chat.completions.parse(
                 model=self.judge_model, messages=messages, response_format=CanonicalDef,
+                **call_kwargs(self.traced, "predicate-redefine", key=r["key"],
+                              n_members=len(r["members"])),
             )
             _add_usage(self.tokens, comp)
             d = comp.choices[0].message.parsed
@@ -578,7 +612,9 @@ class PredicateAligner:
         if not new:
             return []
         keys = list(new)
-        vecs = embed_texts(self.client, [new[k][0] for k in keys], model=self.embed_model)
+        vecs = embed_texts(self.client, [new[k][0] for k in keys], model=self.embed_model,
+                           extra=call_kwargs(self.traced, "embed-redefined-labels",
+                                             n=len(keys)))
         for k, vec in zip(keys, vecs):
             label, definition = new[k]
             self.conn.run(

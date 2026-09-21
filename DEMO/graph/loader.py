@@ -12,6 +12,7 @@ import hashlib
 from typing import List, Optional
 
 from extraction.schema import DocumentExtraction, RawTriple, temporal_interval
+from extraction.tracing import call_kwargs
 
 # Suffixes that mark a file as one part of a larger article (narrative vs chronology), so
 # both resolve to the same logical Source.
@@ -211,7 +212,7 @@ FOREACH (_ IN CASE WHEN obj IS NOT NULL THEN [1] ELSE [] END |
 
 def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
                           aligner, pred_aligner, client, embed_model: str,
-                          load_trace_id: Optional[str] = None) -> int:
+                          load_trace_id: Optional[str] = None, traced: bool = False) -> int:
     """Resolve subjects/objects (entity aligner) AND predicates (predicate aligner)
     inductively, then write statements pointing at the resolved canonical nodes.
     Intransitive assertions (object is None) produce a SUBJECT-only Statement."""
@@ -220,8 +221,12 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
     names = sorted({t.subject.canonical_guess for t in doc.triples}
                    | {t.object.canonical_guess for t in doc.triples if t.object is not None})
     preds = sorted({t.predicate_raw for t in doc.triples})
-    vmap = dict(zip(names, embed_texts(client, names, model=embed_model)))
-    pmap = dict(zip(preds, embed_texts(client, preds, model=embed_model)))
+    vmap = dict(zip(names, embed_texts(
+        client, names, model=embed_model,
+        extra=call_kwargs(traced, "embed-entity-names", n=len(names)))))
+    pmap = dict(zip(preds, embed_texts(
+        client, preds, model=embed_model,
+        extra=call_kwargs(traced, "embed-predicates", n=len(preds)))))
 
     src = doc.source
     rows: List[dict] = []

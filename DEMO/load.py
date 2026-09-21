@@ -1,12 +1,14 @@
-"""CLI for Step 2a: load Step-1 JSON output into Neo4j (Aura).
+"""CLI: load extraction outputs into Neo4j as a reified graph.
 
 Examples:
-    # Load both parts of the Pedro Aguirre Cerda article:
-    python load.py data/output/Pedro_Aguirre_Cerda_Memoria_Chilena.json \
-                    data/output/Pedro_Aguirre_Cerda_Chronology.json
+    # Aligned load of one article (narrative + chronology), traced in Langfuse under the same
+    # session as its extraction, so the whole build reads as one record:
+    python load.py --align --session build-01 \
+        "data/output/Pedro Aguirre Cerda (1879-1941).json" \
+        "data/output/Pedro Aguirre Cerda (1879-1941)_Chronology.json"
 
     # Wipe the graph first, then load:
-    python load.py --reset data/output/*.json
+    python load.py --reset --align data/output/*.json
 
     # Just print current graph stats:
     python load.py
@@ -21,6 +23,7 @@ import sys
 from pathlib import Path
 
 from extraction.schema import DocumentExtraction
+from extraction.tracing import document_trace, flush
 from graph.connection import Neo4jConnection
 from graph.loader import derive_article_id, load_document, load_document_aligned
 from graph.model import ensure_constraints, ensure_vector_indexes
@@ -67,6 +70,39 @@ def assert_uniform_mode(conn: Neo4jConnection, aligned: bool) -> None:
             "would create a second, disconnected copy of every entity. "
             "Re-run with --align, use --reset, or point NEO4J_DATABASE at a fresh database."
         )
+
+
+def _delta(before: dict, after: dict) -> dict:
+    return {k: after[k] - before.get(k, 0) for k in after if after[k] != before.get(k, 0)}
+
+
+def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_model,
+                judge_model, traced, session_id) -> int:
+    """Aligned load of one document as one trace.
+
+    The trace holds the embedding calls, every alignment decision -- with the judge's
+    generation nested inside it when a judge was needed -- and ends with how many decisions
+    went down each route. Its id is written onto every Statement as `load_trace_id`, next to
+    the `extraction_trace_id` of the call that extracted it.
+    """
+    before_e, before_p = dict(aligner.stats), dict(pred_aligner.stats)
+    with document_trace(
+        name=f"graph-load:{doc.source.doc_id}",
+        traced=traced,
+        input={"doc_id": doc.source.doc_id, "article_id": article_id,
+               "n_triples": len(doc.triples), "extraction_method": doc.run.method,
+               "extraction_model": doc.run.model,
+               "extraction_trace_id": doc.run.trace_id},
+        metadata={"judge_model": judge_model, "embed_model": embed_model},
+        tags=["graph-load", judge_model],
+        session_id=session_id,
+    ) as trace:
+        n = load_document_aligned(conn, doc, article_id, aligner, pred_aligner, client,
+                                  embed_model, load_trace_id=trace.id, traced=traced)
+        trace.update(output={"statements": n,
+                             "entities": _delta(before_e, aligner.stats),
+                             "predicates": _delta(before_p, pred_aligner.stats)})
+    return n
 
 
 def print_stats(conn: Neo4jConnection) -> None:
@@ -128,9 +164,28 @@ def main() -> None:
     parser.add_argument("--align", action="store_true",
                         help="Step 2b: resolve entities with the semantic aligner "
                              "(embeddings + LLM judge) instead of exact-string dedup")
+    parser.add_argument("--judge-model", default=None,
+                        help="Model for the alignment judges; otherwise JUDGE_MODEL from .env")
+    parser.add_argument("--session", default=None, metavar="ID",
+                        help="Langfuse session. Reuse the extraction run's session id to see "
+                             "a whole build, extraction through graph, in one place.")
     args = parser.parse_args()
 
     load_env()
+    judge_model = embed_model = None
+    if args.align:
+        from graph.embeddings import DEFAULT_EMBED_MODEL
+        if not os.environ.get("OPENAI_API_KEY"):
+            sys.exit("OPENAI_API_KEY must be set for --align (embeddings + judge).")
+        # Its own setting, not OPENAI_MODEL (that one is the extraction model), and with no
+        # hardcoded fallback: a silently substituted judge changes every merge in the graph.
+        judge_model = args.judge_model or os.environ.get("JUDGE_MODEL")
+        if not judge_model:
+            sys.exit("No judge model set. Pass --judge-model, or set JUDGE_MODEL in .env.")
+        # This one keeps a default on purpose: it must match the dimension of the vector
+        # indexes and of every embedding already stored, so it is not a free choice per run.
+        embed_model = os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
+
     try:
         conn = Neo4jConnection()
         conn.verify()
@@ -147,21 +202,19 @@ def main() -> None:
     if args.inputs:
         assert_uniform_mode(conn, aligned=args.align)
 
-    aligner = pred_aligner = None
+    aligner = pred_aligner = client = None
+    traced = False
     if args.align:
-        from openai import OpenAI
+        from extraction.tracing import build_client, tracing_available
         from graph.aligner import EntityAligner, PredicateAligner
-        from graph.embeddings import DEFAULT_EMBED_MODEL
-        if not os.environ.get("OPENAI_API_KEY"):
-            sys.exit("OPENAI_API_KEY must be set for --align (embeddings + judge).")
         ensure_vector_indexes(conn)
-        client = OpenAI()
-        embed_model = os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
-        # Deliberately NOT OPENAI_MODEL: that is the extraction model, and reusing it here
-        # silently bills every alignment judge call at flagship extraction rates.
-        judge_model = os.environ.get("JUDGE_MODEL") or "gpt-5.4-nano"
-        aligner = EntityAligner(conn, client, judge_model)
-        pred_aligner = PredicateAligner(conn, client, judge_model, embed_model)
+        client, traced = build_client()
+        if traced:
+            print(f"Langfuse tracing: ON (session {args.session or '-'})")
+        else:
+            print(f"Langfuse tracing: OFF ({tracing_available()[1]})")
+        aligner = EntityAligner(conn, client, judge_model, traced=traced)
+        pred_aligner = PredicateAligner(conn, client, judge_model, embed_model, traced=traced)
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}")
 
     for inp in args.inputs:
@@ -172,15 +225,23 @@ def main() -> None:
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
         if aligner is not None:
-            n = load_document_aligned(conn, doc, article_id, aligner, pred_aligner,
-                                      client, embed_model)
+            n = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
+                            embed_model, judge_model, traced, args.session)
         else:
             n = load_document(conn, doc, article_id)
         print(f"Loaded {n} triple(s) from {path.name} -> article '{article_id}'")
 
     if aligner is not None:
         print("Normalizing predicates (redefinition pass)...")
-        pred_aligner.redefine()
+        with document_trace(
+            name="graph-redefine",
+            traced=traced and bool(pred_aligner.dirty),
+            input={"predicates_changed": len(pred_aligner.dirty)},
+            tags=["graph-redefine", judge_model],
+            session_id=args.session,
+        ) as trace:
+            redefined = pred_aligner.redefine()
+            trace.update(output={"redefined": len(redefined)})
         # Denormalized display cache: copy the canonical label onto each Statement so the
         # reified view can caption the middle node with the canonical predicate. Source of
         # truth stays the Predicate node (HAS_PREDICATE). Scoped to the predicates this
@@ -194,6 +255,7 @@ def main() -> None:
         print(f"  judge tokens:    {aligner.tokens}")
         print(f"Predicate aligner: {pred_aligner.stats}")
         print(f"  judge tokens:    {pred_aligner.tokens}")
+        flush(traced)
 
     print_stats(conn)
     conn.close()
