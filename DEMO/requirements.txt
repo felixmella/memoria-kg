@@ -1,5 +1,9 @@
-openai>=1.40
-pydantic>=2.7
-neo4j>=5.20
-numpy>=1.26
-langgraph>=0.2
+# Pinned to the versions this pipeline was developed and validated against.
+# Note these are well past the previous floors (neo4j>=5.20, langgraph>=0.2) — both had
+# major releases since, so the floors were no longer describing what actually runs.
+openai==2.42.0
+pydantic==2.13.4
+neo4j==6.2.0
+numpy==2.4.6
+langgraph==1.2.6
+langfuse>=4,<5

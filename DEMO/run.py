@@ -6,12 +6,13 @@ Examples:
 
     # Full extraction -> JSON in data/output/:
     python run.py data/input/sample_synthetic.txt
-    python run.py data/input/sample_synthetic.txt --model gpt-4.1
+    python run.py data/input/sample_synthetic.txt --model gpt-5.6-luna
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -22,7 +23,21 @@ from extraction.segment import split_sentences
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_OUTPUT_DIR = ROOT / "data" / "output"
-DEFAULT_MODEL = "gpt-4.1"
+
+# Input files are named for the Memoria Chilena article they hold, verbatim -- "Pedro Aguirre
+# Cerda (1879-1941).txt", "Ferrocarril Caldera-Copiapó.txt" -- with the chronology tab of the
+# same minisite carrying a suffix. The stem is therefore the article title, which is also the
+# topic every extraction method wants: it names what the article is about, so an elided subject
+# resolves without having to be discovered first.
+PART_SUFFIXES = ("_Chronology", "_Memoria_Chilena")
+
+
+def title_from_stem(stem: str) -> str:
+    """The article title (and topic) a filename encodes."""
+    for suffix in PART_SUFFIXES:
+        if stem.lower().endswith(suffix.lower()):
+            return stem[: -len(suffix)]
+    return stem
 
 
 def load_env() -> None:
@@ -53,7 +68,14 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
             "    OPENAI_API_KEY=sk-..."
         )
 
-    model = args.model or os.environ.get("OPENAI_MODEL") or DEFAULT_MODEL
+    # One source of truth: --model for a one-off, otherwise OPENAI_MODEL from .env. No
+    # hardcoded fallback -- a stale default silently running the wrong model is worse than
+    # a clear failure, and the model is recorded on every run for comparison.
+    model = args.model or os.environ.get("OPENAI_MODEL")
+    if not model:
+        sys.exit(
+            "No model set. Pass --model, or set OPENAI_MODEL in .env (see .env.example)."
+        )
 
     # Chronology mode: process the input as blank-line-separated blocks (each entry keeps
     # its date with its event) and send the given narrative file as context for every block.
@@ -67,17 +89,31 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
         block_units = True
 
     # Imported lazily so --segment-only works without the openai package installed.
-    from openai import OpenAI
     from extraction.extract import extract_document
+    from extraction.sequential import extract_document_sequential
+    from extraction.tracing import build_client, tracing_available
 
-    client = OpenAI()
+    from extraction.whole import extract_document_whole
+
+    client, traced = build_client()
+    if traced:
+        print(f"Langfuse tracing: ON (session {args.session or '-'})")
+    else:
+        _, why = tracing_available()
+        print(f"Langfuse tracing: OFF ({why})")
+    # The title doubles as the topic handed to the model; both default to what the filename
+    # says rather than being left null as they were before.
+    title = args.title or title_from_stem(doc_id)
     source = SourceMeta(
         doc_id=doc_id,
-        title=args.title,
+        article_id=args.article_id or title,
+        part=args.part,
+        title=title,
         author=args.author,
         url=args.url,
         license=args.license,
         n_chars=len(text),
+        text_sha1=hashlib.sha1(text.encode("utf-8")).hexdigest(),
     )
 
     totals = {"prompt": 0, "completion": 0, "total": 0, "cached": 0,
@@ -97,18 +133,85 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
         n = len(result.triples)
         print(f"  [{sent.index:>3}] {mark} {n} triple(s)  {sent.text[:70]}")
 
+    def progress_pass(units_, result, usage):
+        n_assert = sum(1 for u in result.units if u.is_assertion)
+        totals["sentences"] = len(units_)
+        totals["assertions"] = max(totals["assertions"], n_assert)
+        if usage is not None:
+            totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
+            totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
+            totals["total"] += getattr(usage, "total_tokens", 0) or 0
+            details = getattr(usage, "prompt_tokens_details", None)
+            if details is not None:
+                totals["cached"] += getattr(details, "cached_tokens", 0) or 0
+        n = sum(len(u.triples) for u in result.units)
+        print(f"  pass: answered {len(result.units)}/{len(units_)} unit(s), "
+              f"{n_assert} asserting, {n} triple(s)")
+
+    def progress_chunk(chunk, result, usage):
+        totals["sentences"] += len(chunk)
+        n_assert = sum(1 for u in result.units if u.is_assertion)
+        totals["assertions"] += n_assert
+        if usage is not None:
+            totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
+            totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
+            totals["total"] += getattr(usage, "total_tokens", 0) or 0
+            details = getattr(usage, "prompt_tokens_details", None)
+            if details is not None:
+                totals["cached"] += getattr(details, "cached_tokens", 0) or 0
+        n = sum(len(u.triples) for u in result.units)
+        print(f"  [{chunk[0].index:>3}-{chunk[-1].index:<3}] {n_assert}/{len(chunk)} "
+              f"asserting, {n} triple(s)  {chunk[0].text[:52]}")
+
     ctx_note = f" [chronology mode, context from {args.chronology_context}]" if block_units else ""
-    print(f"Extracting from {doc_id!r} with model {model}{ctx_note} ...")
-    doc = extract_document(
-        text=text,
-        source=source,
-        client=client,
-        model=model,
-        max_context_chars=args.max_context_chars,
-        context_text=context_text,
-        block_units=block_units,
-        progress=progress,
-    )
+    print(f"Extracting from {doc_id!r} with model {model} "
+          f"[method {args.method}]{ctx_note} ...")
+
+    if args.method == "whole-article":
+        if context_text is not None:
+            sys.exit("--chronology-context is a unit-context option; whole-article already "
+                     "sends the entire text in one call.")
+        doc = extract_document_whole(
+            text=text,
+            source=source,
+            client=client,
+            model=model,
+            gleanings=args.gleanings,
+            block_units=block_units,
+            progress=progress_pass,
+            traced=traced,
+            session_id=args.session,
+        )
+    elif args.method == "sequential-state":
+        if context_text is not None:
+            sys.exit("--chronology-context is a unit-context option; sequential-state "
+                     "carries its own state instead of a sibling document.")
+        doc = extract_document_sequential(
+            text=text,
+            source=source,
+            client=client,
+            model=model,
+            chunk_chars=args.chunk_chars,
+            max_state_entities=args.max_state_entities,
+            block_units=block_units,
+            progress=progress_chunk,
+            traced=traced,
+            session_id=args.session,
+        )
+    else:
+        doc = extract_document(
+            text=text,
+            source=source,
+            client=client,
+            model=model,
+            max_context_chars=args.max_context_chars,
+            context_text=context_text,
+            context_doc_id=Path(args.chronology_context).stem if args.chronology_context else None,
+            block_units=block_units,
+            progress=progress,
+            traced=traced,
+            session_id=args.session,
+        )
 
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -118,8 +221,18 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     )
     print(
         f"\n{len(doc.triples)} triple(s) from {totals['assertions']}/{totals['sentences']}"
-        f" asserting sentences -> {out_path}"
+        f" asserting unit(s) -> {out_path}"
     )
+    if doc.anomaly_count:
+        from collections import Counter
+        kinds = Counter(a.split(";")[0].split(":")[0]
+                        for t in doc.triples for a in t.anomalies)
+        flagged = sum(1 for t in doc.triples if t.anomalies)
+        print(f"Contract anomalies: {doc.anomaly_count} across {flagged} triple(s)")
+        for k, n in kinds.most_common():
+            print(f"  {n:>3}  {k}")
+    if doc.run.trace_id:
+        print(f"Langfuse trace: {doc.run.trace_id}")
     cached = totals["cached"]
     prompt = totals["prompt"]
     pct = f" ({100 * cached // prompt}% of prompt)" if prompt else ""
@@ -135,12 +248,34 @@ def main() -> None:
     parser.add_argument("--segment-only", action="store_true",
                         help="Print sentence segmentation and exit (no API calls)")
     parser.add_argument("--model", default=None,
-                        help="Override model; otherwise OPENAI_MODEL from .env, else default")
-    parser.add_argument("--max-context-chars", type=int, default=12000)
+                        help="Override the model for this run; otherwise OPENAI_MODEL from .env")
+    parser.add_argument("--method", default="unit-context",
+                        choices=["unit-context", "sequential-state", "whole-article"],
+                        help="unit-context: one call per unit with the document as context "
+                             "(O(n^2) input, needs the document to fit). sequential-state: "
+                             "one call per chunk carrying bounded state (O(n), no whole-text "
+                             "step). whole-article: the entire article in a single call.")
+    parser.add_argument("--gleanings", type=int, default=0, metavar="N",
+                        help="whole-article only: N extra passes asking only for what the "
+                             "previous pass missed. Counters the recall loss of putting a lot "
+                             "of text in one call; costs one more pass of input each.")
+    parser.add_argument("--max-context-chars", type=int, default=12000,
+                        help="unit-context only")
+    parser.add_argument("--chunk-chars", type=int, default=2000,
+                        help="sequential-state only: characters of units per call")
+    parser.add_argument("--max-state-entities", type=int, default=40,
+                        help="sequential-state only: cap on the carried entity registry")
     parser.add_argument("--chronology-context", default=None, metavar="NARRATIVE.txt",
                         help="Chronology mode: treat the input as blank-line-separated "
                              "entries and use this file (the narrative biography) as context.")
     parser.add_argument("--output-dir", default=str(DEFAULT_OUTPUT_DIR))
+    parser.add_argument("--session", default=None, metavar="ID",
+                        help="Langfuse session grouping several runs into one experiment, "
+                             "so different methods over the same article stay comparable.")
+    parser.add_argument("--article-id", default=None,
+                        help="Minisite this document belongs to (narrative and chronology "
+                             "share one); otherwise derived from the filename at load time.")
+    parser.add_argument("--part", default=None, metavar="presentacion|cronologia")
     parser.add_argument("--title", default=None)
     parser.add_argument("--author", default=None)
     parser.add_argument("--url", default=None)

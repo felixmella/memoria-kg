@@ -22,7 +22,13 @@ _ABBREV = {
     "sr", "sra", "srta", "dr", "dra", "prof", "gral", "cnel", "tte", "cap", "sgto",
     "av", "avda", "fr", "fray", "sto", "sta", "san", "núm", "nro", "no", "vol", "ed",
     "etc", "ej", "ca", "pp", "p", "vs", "ss", "a.c", "d.c", "ee.uu", "ud", "uds",
+    # Company forms: in this corpus these are almost always mid-sentence ("Compañía de
+    # Aceros del Pacífico S.A. (CAP)"), and splitting there cuts a clause in half.
+    "s.a", "ltda", "cía", "cia", "aa.vv", "ibíd", "ibid", "op", "cit",
 }
+
+# A blank line ends a unit even without terminal punctuation.
+_BLANK_LINE = re.compile(r"\n[ \t]*\n[ \t\n]*")
 
 
 class Sentence(NamedTuple):
@@ -59,8 +65,37 @@ def split_sentences(text: str) -> List[Sentence]:
         if e > s:
             spans.append(Sentence(len(spans), text[s:e], s, e))
 
+    depth = 0  # open parentheses
     while i < n:
-        if text[i] in _TERMINATORS:
+        ch = text[i]
+
+        # Paragraph break. Headers ("Presentación"), epigraphs and chronology entries often
+        # carry no terminal punctuation; without this they glue onto the paragraph that
+        # follows, sending the model one unit that spans unrelated material.
+        if ch == "\n":
+            m = _BLANK_LINE.match(text, i)
+            if m:
+                emit(i)
+                seg_start = m.end()
+                i = m.end()
+                depth = 0
+                continue
+
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth = max(0, depth - 1)
+
+        # Never split inside parentheses: Memoria Chilena embeds bibliographic citations
+        # inline, and each internal period would otherwise shatter one citation into
+        # several separate "sentences", each costing a full call.
+        if ch in _TERMINATORS and depth == 0:
+            # A period directly between two letters is internal to an abbreviation
+            # (EE.UU., S.A.). No dictionary entry can catch it: at that period the token
+            # seen so far is only "EE".
+            if ch == "." and 0 < i < n - 1 and text[i - 1].isalpha() and text[i + 1].isalpha():
+                i += 1
+                continue
             # Consume runs of terminators and trailing closing quotes/brackets.
             j = i + 1
             while j < n and (text[j] in _TERMINATORS or text[j] in _CLOSERS):
@@ -109,16 +144,26 @@ def split_blocks(text: str) -> List[Sentence]:
     return blocks
 
 
-def build_context(text: str, start: int, end: int, max_chars: int) -> str:
-    """Context window the LLM sees for a target sentence.
+def build_context(text: str, start: int, end: int, max_chars: int) -> tuple[str, int, int]:
+    """Context window for a target unit, as `(context, ctx_start, ctx_end)`.
 
-    Short documents (Memoria Chilena biographies, etc.) are passed whole. For longer
-    sources we window around the target sentence so implicit time/entities can still be
-    resolved without blowing up the prompt.
+    Short documents (Memoria Chilena articles, etc.) are passed whole, so every unit in the
+    document sees a byte-identical context.
+
+    Longer documents are cut on a FIXED GRID rather than by a window centred on the target.
+    A centred window slides with each unit, so the prompt prefix differs on every call and
+    provider-side prompt caching never hits -- which made the context roughly ten times more
+    expensive per token exactly when the document was large enough to need windowing. On a
+    fixed grid, all units inside one segment share the same context string and the prefix
+    stays cacheable. Only a unit straddling a segment edge widens its own context, so those
+    few pay full price.
     """
-    if len(text) <= max_chars:
-        return text
-    half = max_chars // 2
-    s = max(0, start - half)
-    e = min(len(text), end + half)
-    return text[s:e]
+    n = len(text)
+    if n <= max_chars:
+        return text, 0, n
+    segments = -(-n // max_chars)          # ceil
+    size = -(-n // segments)
+    idx = min(start // size, segments - 1)
+    s_start, s_end = idx * size, min(n, (idx + 1) * size)
+    s_start, s_end = min(s_start, start), max(s_end, end)
+    return text[s_start:s_end], s_start, s_end

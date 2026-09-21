@@ -1,10 +1,14 @@
-"""Step 1: raw text -> structured triples.
+"""Extraction method `unit-context`: raw text -> structured triples.
 
-For every sentence we make one structured LLM call. The call receives the *target
-sentence* plus the *broader document context*, and returns whether the sentence asserts
-something and, if so, the Subject-Predicate-Object triples it asserts. The model resolves
-implicit subjects/objects/dates against the context but only reports facts asserted by the
-target sentence. Provenance offsets are attached by us afterward.
+One structured LLM call per unit. The call receives the *target unit* plus the *broader
+document context*, and returns whether the unit asserts something and, if so, the
+Subject-Predicate-Object triples it asserts. The model resolves implicit
+subjects/objects/dates against the context but only reports facts asserted by the target
+unit. Provenance offsets are attached by us afterward, never by the model.
+
+This is the method carried over from the first-stage work, ported to the shared output
+contract in `schema.py` so its results are directly comparable with other methods. The
+prompt and the call structure are unchanged.
 """
 
 from __future__ import annotations
@@ -15,60 +19,32 @@ from typing import List, Optional
 from openai import OpenAI
 
 from .schema import (
+    ContextKind,
+    ContextRef,
     DocumentExtraction,
-    RawTriple,
-    SentenceExtraction,
+    ExtractionRun,
+    Provenance,
     SourceMeta,
+    UnitExtraction,
+    RawTriple,
+    UnitKind,
+    build_raw_triple,
+    digest_of,
+)
+from .prompts import (
+    CONTEXT_UNIT_CONTEXT,
+    INTRO_UNIT_CONTEXT,
+    RULES_CORE,
+    RULES_TEMPORAL,
 )
 from .segment import build_context, split_blocks, split_sentences
+from .tracing import call_kwargs, document_trace, flush
 
-SYSTEM_PROMPT = """\
-Eres un extractor de información histórica desde textos para construir un grafo de conocimiento. 
-A partir de UNA oración objetivo —usando el resto del documento solo como contexto para resolver lo
-implícito— extraes los hechos que ESA oración afirma como tripletas Sujeto–Predicado–Objeto.
-
-QUÉ EXTRAER
-- is_assertion=true solo si la oración afirma al menos un hecho CONCRETO y relacional. Las
-  oraciones narrativas, retóricas, figurativas o valorativas, sin un hecho concreto =>
-  is_assertion=false y triples=[].
-- Una afirmación = una tripleta. No dupliques una relación invirtiendo sujeto y objeto;
-  elige la dirección natural.
-- Sé fiel: no inventes nada que el texto no respalde; ante la duda, baja confidence o
-  descarta. IGNORA las referencias bibliográficas (autor–título–editorial–año–página) y no
-  uses sus años como fechas.
-
-ENTIDADES (sujeto y objeto)
-- surface: la mención MÍNIMA tal como aparece (un nombre, o un pronombre/frase corta: "él",
-  "Se", "su gestión"). Nunca la cláusula completa, el verbo ni otras entidades.
-- canonical_guess: la forma más completa y precisa inferible del contexto (nombre completo,
-  lugar completo, sigla expandida).
-- Las FECHAS y las CANTIDADES nunca son entidades: una fecha va en temporal; una cifra sola
-  ("629.082 matriculados") es un valor, no un nodo.
-- object es OPCIONAL: si el verbo es intransitivo y no hay objeto real ("X falleció",
-  "X nació"), object=null. No inventes un objeto, ni repitas el sujeto, ni uses la fecha o
-  un título/aposición del sujeto ("el Ministro X") como objeto. Si hay complementos reales
-  (causa, lugar), añádelos como tripletas binarias ("X" — "morir de/en" — "Y").
-
-PREDICADO
-- predicate_raw: SOLO la relación (verbo o frase relacional), tal como aparece, sin tokens
-  del sujeto ni del objeto, concisa y SIN normalizar. Si la relación se expresa por
-  convención y no por un verbo ("(Lugar, año - Lugar, año)", aposiciones, "Hijo de X"), usa
-  un infinitivo breve ("nacer en", "morir en", "ser hijo de"); no copies puntuación.
-
-CONTEXTO
-- Resuelve correferencias y sujetos/objetos implícitos con el contexto ("él", "lo", "Se",
-  "ese cargo" => la entidad concreta) e indica en notes qué resolviste.
-
-TEMPORALIDAD
-- Ancla el hecho en el tiempo siempre que puedas, incluso parentesco o matrimonio si admiten
-  una fecha o un inicio.
-- explicit=true si la fecha está en la oración objetivo; explicit=false si la infieres del
-  contexto (fecha heredada, o rango acotado por el lapso vital o eventos cercanos). No
-  inventes una fecha precisa: si solo puedes acotar, usa un rango (kind="period",
-  value="1900/1904").
-- kind="unknown" si el hecho ocurre en el tiempo pero no puedes acotarlo; kind="atemporal"
-  solo si la relación no tiene ubicación temporal alguna. En ambos, value=null.
-"""
+# Composed from the shared fragments so every method enforces identical extraction
+# rules; only the framing differs. Asserted byte-identical to the validated prompt.
+SYSTEM_PROMPT = (
+    INTRO_UNIT_CONTEXT + RULES_CORE + CONTEXT_UNIT_CONTEXT + RULES_TEMPORAL
+)
 
 # The document context is placed FIRST and identically on every call so it forms a stable
 # prefix that OpenAI prompt caching can reuse across all sentences of a document; only the
@@ -82,20 +58,31 @@ ORACIÓN OBJETIVO (extrae SOLO las tripletas que esta oración afirma):
 \"\"\"{sentence}\"\"\""""
 
 
-def _parse(client: OpenAI, model: str, messages: list, with_temperature: bool):
-    kwargs = dict(model=model, messages=messages, response_format=SentenceExtraction)
-    if with_temperature:
-        kwargs["temperature"] = 0
-    return client.chat.completions.parse(**kwargs)
+METHOD = "unit-context"
 
 
-def extract_sentence(
-    client: OpenAI,
+def _parse(client, model: str, messages: list, extra: dict):
+    """One structured call.
+
+    `temperature` is deliberately not sent. The 5.x tiers reject any value but their
+    default, and every model applies its own default when the parameter is absent -- so
+    passing it bought nothing and cost a rejected request per unit, each of which also
+    showed up in the trace as a failed generation.
+    """
+    return client.chat.completions.parse(
+        model=model, messages=messages, response_format=UnitExtraction, **extra
+    )
+
+
+def extract_unit(
+    client,
     model: str,
     sentence: str,
     context: str,
+    extra: Optional[dict] = None,
 ):
-    """Returns (SentenceExtraction, usage). `usage` may be None."""
+    """Returns (UnitExtraction, usage). `usage` may be None."""
+    extra = extra or {}
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
         {
@@ -103,71 +90,110 @@ def extract_sentence(
             "content": USER_TEMPLATE.format(sentence=sentence, context=context),
         },
     ]
-    try:
-        completion = _parse(client, model, messages, with_temperature=True)
-    except Exception as exc:  # some models only support their default temperature
-        if "temperature" in str(exc).lower():
-            completion = _parse(client, model, messages, with_temperature=False)
-        else:
-            raise
+    completion = _parse(client, model, messages, extra)
 
     usage = completion.usage
     parsed = completion.choices[0].message.parsed
     if parsed is None:  # refusal or unparsable
-        return SentenceExtraction(is_assertion=False, triples=[]), usage
+        return UnitExtraction(is_assertion=False, triples=[]), usage
     return parsed, usage
 
 
 def extract_document(
     text: str,
     source: SourceMeta,
-    client: OpenAI,
+    client,
     model: str,
     max_context_chars: int = 12000,
     context_text: Optional[str] = None,
+    context_doc_id: Optional[str] = None,
     block_units: bool = False,
     progress: Optional[callable] = None,
+    traced: bool = False,
+    session_id: Optional[str] = None,
 ) -> DocumentExtraction:
     """Extract triples from `text`, one unit at a time.
 
-    Normal mode: units are sentences, and the context is a window of `text` around each one.
-    Chronology mode (`block_units=True` + `context_text` set): units are blank-line-separated
-    blocks (each keeps its date glued to its event), and `context_text` (e.g. the narrative
-    biography) is sent verbatim as context for every block.
+    Normal mode: units are sentences, and the context is the document (or, for a document
+    longer than `max_context_chars`, its fixed-grid segment; see `build_context`).
+    Chronology mode (`block_units=True` + `context_text`): units are blank-line-separated
+    blocks, each keeping its date glued to its event, and `context_text` -- the narrative
+    article -- is sent verbatim as context for every block.
+
+    With `traced`, the whole document is one Langfuse trace and every call a nested
+    generation, tagged so runs of different methods over the same article are comparable.
     """
     units = split_blocks(text) if block_units else split_sentences(text)
+    unit_kind = UnitKind.BLOCK if block_units else UnitKind.SENTENCE
     triples: List[RawTriple] = []
-    extracted_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
-
-    for unit in units:
-        if context_text is not None:
-            context = context_text
-        else:
-            context = build_context(text, unit.start, unit.end, max_context_chars)
-        result, usage = extract_sentence(client, model, unit.text, context)
-        if progress:
-            progress(unit, result, usage)
-        if not result.is_assertion:
-            continue
-        for t in result.triples:
-            triples.append(
-                RawTriple(
-                    subject=t.subject,
-                    predicate_raw=t.predicate_raw,
-                    object=t.object,
-                    temporal=t.temporal,
-                    confidence=t.confidence,
-                    notes=t.notes,
-                    sentence_index=unit.index,
-                    char_start=unit.start,
-                    char_end=unit.end,
-                    sentence=unit.text,
-                )
-            )
-
-    return DocumentExtraction(
-        source=source,
-        extraction_model=model,
-        extracted_at=extracted_at,
-        triples=triples,
+    params = {
+        "unit_kind": unit_kind.value,
+        "max_context_chars": max_context_chars,
+        "context_doc": context_doc_id,
+        "n_units": len(units),
+    }
+    run = ExtractionRun(
+        method=METHOD,
+        model=model,
+        started_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        params=params,
     )
+
+    with document_trace(
+        name=f"{METHOD}:{source.doc_id}",
+        traced=traced,
+        input={"doc_id": source.doc_id, "n_chars": len(text), "n_units": len(units)},
+        metadata={"method": METHOD, "model": model, **params},
+        tags=[METHOD, model, unit_kind.value],
+        session_id=session_id,
+    ) as trace:
+        run.trace_id = trace.id
+
+        for unit in units:
+            if context_text is not None:
+                context = context_text
+                ctx = ContextRef(
+                    kind=ContextKind.SIBLING_DOC, doc_id=context_doc_id,
+                    n_chars=len(context), digest=digest_of(context),
+                )
+            else:
+                context, c_start, c_end = build_context(
+                    text, unit.start, unit.end, max_context_chars
+                )
+                whole = c_start == 0 and c_end == len(text)
+                ctx = ContextRef(
+                    kind=ContextKind.DOCUMENT if whole else ContextKind.WINDOW,
+                    doc_id=source.doc_id, char_start=c_start, char_end=c_end,
+                    n_chars=len(context), digest=digest_of(context),
+                )
+
+            result, usage = extract_unit(
+                client, model, unit.text, context,
+                extra=call_kwargs(
+                    traced, f"unit-{unit.index}",
+                    doc_id=source.doc_id, unit_index=unit.index,
+                    unit_kind=unit_kind.value, char_start=unit.start, char_end=unit.end,
+                    context_kind=ctx.kind.value, context_digest=ctx.digest,
+                ),
+            )
+            if progress:
+                progress(unit, result, usage)
+            if not result.is_assertion:
+                continue
+
+            provenance = Provenance(
+                unit_index=unit.index, unit_kind=unit_kind,
+                char_start=unit.start, char_end=unit.end, text=unit.text,
+            )
+            for t in result.triples:
+                triples.append(build_raw_triple(t, provenance, ctx))
+
+        doc = DocumentExtraction(source=source, run=run, triples=triples)
+        trace.update(output={
+            "n_triples": len(doc.triples),
+            "n_anomalies": doc.anomaly_count,
+            "distinct_contexts": len({t.context.digest for t in doc.triples}),
+        })
+
+    flush(traced)
+    return doc
