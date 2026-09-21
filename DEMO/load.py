@@ -159,6 +159,9 @@ def main() -> None:
     parser.add_argument("inputs", nargs="*", help="Step-1 JSON files to load")
     parser.add_argument("--article-id", default=None,
                         help="Override the article id (otherwise derived from each filename)")
+    parser.add_argument("--target", choices=["local", "aura"], default="local",
+                        help="Database to load into: local (source of truth, default) or aura "
+                             "(showcase copy; normally restored from a local snapshot instead)")
     parser.add_argument("--reset", action="store_true",
                         help="DELETE all nodes before loading (dev convenience)")
     parser.add_argument("--align", action="store_true",
@@ -187,11 +190,11 @@ def main() -> None:
         embed_model = os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
 
     try:
-        conn = Neo4jConnection()
+        conn = Neo4jConnection(target=args.target)
         conn.verify()
     except Exception as exc:
-        sys.exit(f"Could not connect to Neo4j: {exc}")
-    print(f"Connected to Neo4j (database '{conn.database}').")
+        sys.exit(f"Could not connect to Neo4j ({args.target}): {exc}")
+    print(f"Connected to Neo4j {args.target} (database '{conn.database}').")
 
     ensure_constraints(conn)
 

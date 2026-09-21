@@ -165,12 +165,17 @@ class EntityAligner:
         rows = self.conn.run(
             "MATCH (e:Entity) WHERE e.embedding IS NOT NULL "
             "RETURN e.key AS key, e.canonical_name AS name, e.type AS type, "
-            "e.embedding AS emb, e.aliases AS aliases"
+            "e.embedding AS emb, e.aliases AS aliases, e.typed_aliases AS typed"
         )
         for r in rows:
             self._add_memory(r["key"], r["name"], r["type"], r["emb"])
-            for alias in r["aliases"] or []:
-                self._register_alias(alias, r["type"], r["key"])
+            if r.get("typed"):
+                for entry in r["typed"]:
+                    etype, _, alias = entry.partition("|")
+                    self._register_alias(alias, etype, r["key"])
+            else:  # a graph written before typed aliases existed
+                for alias in r["aliases"] or []:
+                    self._register_alias(alias, r["type"], r["key"])
 
     def _add_memory(self, key: str, name: str, etype: str, emb) -> None:
         v = _unit(emb).reshape(1, -1)
@@ -314,19 +319,28 @@ class EntityAligner:
         if dec["action"] == "match":
             key = dec["key"]
             if dec["route"] != "exact":  # an exact hit is already an alias of `key`
+                # `aliases` is the plain list for display; `typed_aliases` is what lets a later
+                # run remember this decision. A mention can be merged into an entity of
+                # another type (an ORG mention into an EVENT); stored without its type, it
+                # would be reloaded under the entity's type, miss the lookup, and go back to
+                # the judge -- which can answer differently, splitting a re-run's statements.
                 self.conn.run(
-                    "MATCH (e:Entity {key:$key}) SET e.aliases = "
-                    "CASE WHEN $name IN e.aliases THEN e.aliases ELSE e.aliases + $name END",
-                    key=key, name=state["name"],
+                    "MATCH (e:Entity {key:$key}) SET "
+                    "e.aliases = CASE WHEN $name IN e.aliases THEN e.aliases "
+                    "ELSE e.aliases + $name END, "
+                    "e.typed_aliases = CASE WHEN $typed IN coalesce(e.typed_aliases, []) "
+                    "THEN e.typed_aliases ELSE coalesce(e.typed_aliases, []) + $typed END",
+                    key=key, name=state["name"], typed=f"{state['etype']}|{state['name']}",
                 )
                 self._register_alias(state["name"], state["etype"], key)
             return {"entity_key": key}
         key = self._fresh_key(state["name"], state["etype"])
         self.conn.run(
             "MERGE (e:Entity {key:$key}) ON CREATE SET e.id=$key, e.canonical_name=$name, "
-            "e.type=$etype, e.aliases=[$name], e.embedding=$emb, e.created_at=$now",
+            "e.type=$etype, e.aliases=[$name], e.typed_aliases=[$typed], "
+            "e.embedding=$emb, e.created_at=$now",
             key=key, name=state["name"], etype=state["etype"],
-            emb=list(state["vec"]), now=_now(),
+            typed=f"{state['etype']}|{state['name']}", emb=list(state["vec"]), now=_now(),
         )
         self._add_memory(key, state["name"], state["etype"], state["vec"])
         self.stats["created"] += 1

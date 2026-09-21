@@ -1,8 +1,12 @@
-"""Thin Neo4j (Aura) connection wrapper.
+"""Thin Neo4j connection wrapper, for either of the two databases the project uses.
 
-Reads NEO4J_URI / NEO4J_USERNAME / NEO4J_PASSWORD / NEO4J_DATABASE from the environment
-(loaded from .env by the CLI). Works against Aura's `neo4j+s://` encrypted scheme out of
-the box.
+    local  the source of truth: Neo4j in Docker (DEMO/docker-compose.yml)
+           NEO4J_LOCAL_URI / NEO4J_LOCAL_USERNAME / NEO4J_LOCAL_PASSWORD [/ NEO4J_LOCAL_DATABASE]
+    aura   the showcase copy, restored from local
+           NEO4J_URI / NEO4J_USERNAME / NEO4J_PASSWORD [/ NEO4J_DATABASE]
+
+Settings are read from the environment (the CLIs load DEMO/.env first). Explicit arguments
+override them.
 """
 
 from __future__ import annotations
@@ -12,6 +16,12 @@ from typing import List, Optional
 
 from neo4j import GraphDatabase
 
+TARGETS = {
+    "local": ("NEO4J_LOCAL_URI", "NEO4J_LOCAL_USERNAME", "NEO4J_LOCAL_PASSWORD",
+              "NEO4J_LOCAL_DATABASE"),
+    "aura": ("NEO4J_URI", "NEO4J_USERNAME", "NEO4J_PASSWORD", "NEO4J_DATABASE"),
+}
+
 
 class Neo4jConnection:
     def __init__(
@@ -20,16 +30,27 @@ class Neo4jConnection:
         user: Optional[str] = None,
         password: Optional[str] = None,
         database: Optional[str] = None,
+        *,
+        target: str = "local",
     ):
-        uri = uri or os.environ.get("NEO4J_URI")
-        user = user or os.environ.get("NEO4J_USERNAME")
-        password = password or os.environ.get("NEO4J_PASSWORD")
-        self.database = database or os.environ.get("NEO4J_DATABASE") or "neo4j"
+        if target not in TARGETS:
+            raise ValueError(f"unknown target {target!r}; expected one of {sorted(TARGETS)}")
+        uri_var, user_var, password_var, database_var = TARGETS[target]
+        self.target = target
+        uri = uri or os.environ.get(uri_var)
+        user = user or os.environ.get(user_var)
+        password = password or os.environ.get(password_var)
+        self.database = database or os.environ.get(database_var) or "neo4j"
         if not (uri and user and password):
             raise RuntimeError(
-                "NEO4J_URI / NEO4J_USERNAME / NEO4J_PASSWORD must be set (see .env)."
+                f"{uri_var} / {user_var} / {password_var} must be set for target "
+                f"'{target}' (see .env.example)."
             )
-        self._driver = GraphDatabase.driver(uri, auth=(user, password))
+        # Server notifications off: on an empty or partly built graph every query that names
+        # a relationship type or property not written yet ("OBJECT does not exist") produces a
+        # warning, which buries real output. They carry no information for fixed queries.
+        self._driver = GraphDatabase.driver(uri, auth=(user, password),
+                                            notifications_min_severity="OFF")
 
     def verify(self) -> None:
         self._driver.verify_connectivity()
