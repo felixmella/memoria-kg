@@ -22,8 +22,17 @@ CONSTRAINTS = [
 ]
 
 
+# Range indexes for the filters queries apply to Statements: the time interval and the
+# document. Without them every date or source filter scans all statements.
+INDEXES = [
+    "CREATE INDEX statement_time_start IF NOT EXISTS FOR (s:Statement) ON (s.time_start)",
+    "CREATE INDEX statement_time_end IF NOT EXISTS FOR (s:Statement) ON (s.time_end)",
+    "CREATE INDEX statement_doc IF NOT EXISTS FOR (s:Statement) ON (s.doc_id)",
+]
+
+
 def ensure_constraints(conn) -> None:
-    for c in CONSTRAINTS:
+    for c in CONSTRAINTS + INDEXES:
         conn.run(c)
 
 

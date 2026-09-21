@@ -31,10 +31,12 @@ Losing a paid-for extraction to a failed assertion would destroy the measurement
 
 from __future__ import annotations
 
+import calendar
 import hashlib
 import re
+from datetime import date
 from enum import Enum
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, NamedTuple, Optional, Tuple
 
 from pydantic import BaseModel, Field
 
@@ -361,6 +363,86 @@ def normalize_temporal(t: TemporalInfo) -> Tuple[TemporalInfo, List[str]]:
         anomalies.append(f"value {value!r} does not match the {kind.value} format")
 
     return t.model_copy(update={"value": value}), anomalies
+
+
+# How a century maps to years. "popular": siglo XIX = 1800-1899, which is how the corpus
+# uses it ("a fines del siglo XIX" means the 1880s-90s). "strict": XIX = 1801-1900, the
+# formal count. One constant, so the choice is made once and stated rather than implied.
+CENTURY_CONVENTION = "popular"
+
+_ROMAN_VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+_ENDPOINT = re.compile(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?")
+_ROMAN = re.compile(r"[IVXLCDM]+", re.IGNORECASE)
+
+
+class TemporalInterval(NamedTuple):
+    """The calendar span a temporal value covers. A None end is open-ended."""
+
+    start: Optional[date]
+    end: Optional[date]
+    precision: str  # day | month | year | century | range
+
+
+def _roman(numeral: str) -> int:
+    values = [_ROMAN_VALUES[c] for c in numeral.upper()]
+    return sum(-v if i + 1 < len(values) and values[i + 1] > v else v
+               for i, v in enumerate(values))
+
+
+def _endpoint(token: str, side: str) -> Optional[date]:
+    """One end of an interval: '1833', '1833-09', '1833-09-11', a century 'XIX', or '..'."""
+    if token == "..":
+        return None
+    if _ROMAN.fullmatch(token):
+        n = _roman(token)
+        first = (n - 1) * 100 + (1 if CENTURY_CONVENTION == "strict" else 0)
+        year = max(1, first if side == "start" else first + 99)
+        return date(year, 1, 1) if side == "start" else date(year, 12, 31)
+    m = _ENDPOINT.fullmatch(token)
+    if not m:
+        raise ValueError(token)
+    year, month, day = int(m[1]), m[2] and int(m[2]), m[3] and int(m[3])
+    if side == "start":
+        return date(year, month or 1, day or 1)
+    month = month or 12
+    return date(year, month, day or calendar.monthrange(year, month)[1])
+
+
+def _precision(value: str) -> str:
+    if _ROMAN.fullmatch(value):
+        return "century"
+    return {10: "day", 7: "month"}.get(len(value), "year")
+
+
+def temporal_interval(t: TemporalInfo) -> Optional[TemporalInterval]:
+    """The interval a temporal value covers, or None when the fact has no placement.
+
+    Deterministic. The model did the interpretation during extraction -- resolving "a los
+    ocho años" into '1887/1888' -- and this only converts its normalized value into dates,
+    so date queries compare intervals instead of parsing strings. The value's shape decides
+    the parse, not `kind`, since the value is the more specific of the two when they
+    disagree. Unknown and atemporal facts, and values that break the format (already
+    recorded as anomalies at extraction time), have no interval.
+    """
+    if t.kind in (TemporalKind.ATEMPORAL, TemporalKind.UNKNOWN):
+        return None
+    value = (t.value or "").strip()
+    if not value:
+        return None
+    try:
+        if "/" in value:
+            a, b = (part.strip() or ".." for part in value.split("/", 1))
+            start, end, precision = _endpoint(a, "start"), _endpoint(b, "end"), "range"
+        else:
+            start, end = _endpoint(value, "start"), _endpoint(value, "end")
+            precision = _precision(value)
+    except ValueError:
+        return None
+    if start is None and end is None:
+        return None
+    if start is not None and end is not None and start > end:
+        return None
+    return TemporalInterval(start, end, precision)
 
 
 # --------------------------------------------------------------------------------------

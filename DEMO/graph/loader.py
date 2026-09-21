@@ -1,17 +1,17 @@
-"""Step 2a loader: a Step-1 DocumentExtraction JSON -> reified graph in Neo4j.
+"""Graph loader: an extraction output (DocumentExtraction) -> reified graph in Neo4j.
 
-This is the NAIVE load: entities and predicates are deduplicated by *exact normalized
-string* only (no embeddings, no LLM). Semantic entity alignment is Step 2b; predicate
-normalization is Step 2c. Everything here is idempotent (MERGE on deterministic keys/ids),
-so re-running never duplicates.
+Two paths share one Statement shape. The NAIVE load deduplicates entities and predicates by
+exact normalized string only (no embeddings, no LLM) and is kept as a baseline. The ALIGNED
+load resolves them with the semantic aligners. Everything is idempotent (MERGE on
+deterministic keys/ids), so re-loading the same extraction never duplicates.
 """
 
 from __future__ import annotations
 
 import hashlib
-from typing import List
+from typing import List, Optional
 
-from extraction.schema import DocumentExtraction
+from extraction.schema import DocumentExtraction, RawTriple, temporal_interval
 
 # Suffixes that mark a file as one part of a larger article (narrative vs chronology), so
 # both resolve to the same logical Source.
@@ -45,6 +45,57 @@ def _ekey(name: str) -> str:
     return _hid("e_", _norm(name))
 
 
+def statement_props(doc: DocumentExtraction, t: RawTriple,
+                    load_trace_id: Optional[str] = None) -> dict:
+    """Every property of one Statement node, for both load paths.
+
+    Grouped by what a query needs: the assertion; its time, both as the model wrote it and
+    as a queryable interval; where it sits in the source; and how it was produced -- which
+    extraction run and trace, and which load trace aligned its entities. Together the last
+    two make a statement auditable end to end: source span -> extraction call ->
+    alignment decision -> node.
+
+    `sentence_index` keeps its old name for continuity, but holds the unit index, which is a
+    block for chronologies and a sentence otherwise (see `unit_kind`).
+    """
+    interval = temporal_interval(t.temporal)
+    return {
+        # the assertion
+        "predicate_raw": t.predicate_raw,
+        "confidence": t.confidence,
+        "notes": t.notes,
+        "subject_surface": t.subject.surface,
+        "object_surface": t.object.surface if t.object is not None else None,
+        # time, as extracted and as an interval (None ends are open; None start+end: no time)
+        "time_value": t.temporal.value,
+        "time_kind": t.temporal.kind.value,
+        "time_explicit": t.temporal.explicit,
+        "time_start": interval.start if interval else None,
+        "time_end": interval.end if interval else None,
+        "time_precision": interval.precision if interval else None,
+        # where in the source
+        "doc_id": doc.source.doc_id,
+        "doc_part": doc.source.part,
+        "sentence": t.provenance.text,
+        "sentence_index": t.provenance.unit_index,
+        "unit_kind": t.provenance.unit_kind.value,
+        "char_start": t.provenance.char_start,
+        "char_end": t.provenance.char_end,
+        # how it was produced
+        "extraction_method": doc.run.method,
+        "extraction_model": doc.run.model,
+        "extracted_at": doc.run.started_at,
+        "extraction_trace_id": doc.run.trace_id,
+        "pass_index": t.pass_index,
+        "context_kind": t.context.kind.value,
+        "context_digest": t.context.digest,
+        # None rather than []: an empty list property is removed on write, and queries
+        # read it back with coalesce(st.anomalies, []) either way.
+        "anomalies": t.anomalies or None,
+        "load_trace_id": load_trace_id,
+    }
+
+
 LOAD_QUERY = """
 UNWIND $rows AS row
 MERGE (src:Source {article_id: row.article_id})
@@ -69,14 +120,7 @@ MERGE (pred:Predicate {key: row.pred_key})
     CASE WHEN row.predicate_raw IN pred.members THEN pred.members
          ELSE pred.members + row.predicate_raw END
 MERGE (st:Statement {id: row.stmt_id})
-  ON CREATE SET st.predicate_raw = row.predicate_raw,
-                st.time_value = row.time_value, st.time_kind = row.time_kind,
-                st.time_explicit = row.time_explicit, st.confidence = row.confidence,
-                st.notes = row.notes, st.sentence = row.sentence,
-                st.sentence_index = row.sentence_index, st.char_start = row.char_start,
-                st.char_end = row.char_end, st.doc_id = row.doc_id,
-                st.subject_surface = row.subj_surface, st.object_surface = row.obj_surface,
-                st.extraction_model = row.extraction_model, st.extracted_at = row.extracted_at
+  ON CREATE SET st += row.st
 MERGE (st)-[:SUBJECT]->(subj)
 MERGE (st)-[:HAS_PREDICATE]->(pred)
 MERGE (st)-[:FROM]->(src)
@@ -126,14 +170,7 @@ def build_rows(doc: DocumentExtraction, article_id: str) -> List[dict]:
             "pred_key": pred_key,
             "pred_label": t.predicate_raw, "predicate_raw": t.predicate_raw,
             "stmt_id": _hid("s_", stmt_basis),
-            "time_value": t.temporal.value, "time_kind": t.temporal.kind.value,
-            "time_explicit": t.temporal.explicit,
-            "confidence": t.confidence, "notes": t.notes,
-            "sentence": t.provenance.text,
-            "sentence_index": t.provenance.unit_index,
-            "char_start": t.provenance.char_start,
-            "char_end": t.provenance.char_end,
-            "extraction_model": doc.run.model, "extracted_at": doc.run.started_at,
+            "st": statement_props(doc, t),
         })
     return rows
 
@@ -162,14 +199,7 @@ MERGE (src:Source {article_id: row.article_id})
                src.url = coalesce(row.src_url, src.url),
                src.license = coalesce(row.src_license, src.license)
 MERGE (st:Statement {id: row.stmt_id})
-  ON CREATE SET st.predicate_raw = row.predicate_raw,
-                st.time_value = row.time_value, st.time_kind = row.time_kind,
-                st.time_explicit = row.time_explicit, st.confidence = row.confidence,
-                st.notes = row.notes, st.sentence = row.sentence,
-                st.sentence_index = row.sentence_index, st.char_start = row.char_start,
-                st.char_end = row.char_end, st.doc_id = row.doc_id,
-                st.subject_surface = row.subj_surface, st.object_surface = row.obj_surface,
-                st.extraction_model = row.extraction_model, st.extracted_at = row.extracted_at
+  ON CREATE SET st += row.st
 MERGE (st)-[:SUBJECT]->(subj)
 MERGE (st)-[:HAS_PREDICATE]->(pred)
 MERGE (st)-[:FROM]->(src)
@@ -180,7 +210,8 @@ FOREACH (_ IN CASE WHEN obj IS NOT NULL THEN [1] ELSE [] END |
 
 
 def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
-                          aligner, pred_aligner, client, embed_model: str) -> int:
+                          aligner, pred_aligner, client, embed_model: str,
+                          load_trace_id: Optional[str] = None) -> int:
     """Resolve subjects/objects (entity aligner) AND predicates (predicate aligner)
     inductively, then write statements pointing at the resolved canonical nodes.
     Intransitive assertions (object is None) produce a SUBJECT-only Statement."""
@@ -217,18 +248,9 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
             "src_url": src.url, "src_license": src.license,
             "doc_id": src.doc_id,
             "subj_key": subj_key, "obj_key": obj_key,
-            "subj_surface": t.subject.surface,
-            "obj_surface": t.object.surface if has_object else None,
-            "pred_key": pred_key, "predicate_raw": t.predicate_raw,
+            "pred_key": pred_key,
             "stmt_id": _hid("s_", stmt_basis),
-            "time_value": t.temporal.value, "time_kind": t.temporal.kind.value,
-            "time_explicit": t.temporal.explicit,
-            "confidence": t.confidence, "notes": t.notes,
-            "sentence": t.provenance.text,
-            "sentence_index": t.provenance.unit_index,
-            "char_start": t.provenance.char_start,
-            "char_end": t.provenance.char_end,
-            "extraction_model": doc.run.model, "extracted_at": doc.run.started_at,
+            "st": statement_props(doc, t, load_trace_id),
         })
     if rows:
         conn.write(ALIGNED_STMT_QUERY, rows=rows)
