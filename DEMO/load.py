@@ -40,6 +40,35 @@ def load_env() -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
+def assert_uniform_mode(conn: Neo4jConnection, aligned: bool) -> None:
+    """Refuse to mix naive and aligned loads in one database.
+
+    The two paths key entities differently, and only the aligned path stores embeddings --
+    which is also how the aligner decides what already exists. Mixing them therefore splits
+    every shared entity into two unconnected nodes, silently and irreversibly. Nothing in
+    the graph records which loader wrote it, so detect it from the embeddings instead.
+    """
+    row = conn.run(
+        "MATCH (e:Entity) RETURN "
+        "count(CASE WHEN e.embedding IS NULL THEN 1 END) AS naive, "
+        "count(CASE WHEN e.embedding IS NOT NULL THEN 1 END) AS aligned"
+    )[0]
+    if aligned and row["naive"]:
+        sys.exit(
+            f"Refusing to run an aligned load: the graph already holds {row['naive']} "
+            "entity/entities from a naive load, which the aligner cannot see (no "
+            "embeddings) and would duplicate. "
+            "Use --reset, or point NEO4J_DATABASE at a fresh database."
+        )
+    if not aligned and row["aligned"]:
+        sys.exit(
+            f"Refusing to run a naive load: the graph already holds {row['aligned']} "
+            "aligned entity/entities, which use a different key scheme; loading naively "
+            "would create a second, disconnected copy of every entity. "
+            "Re-run with --align, use --reset, or point NEO4J_DATABASE at a fresh database."
+        )
+
+
 def print_stats(conn: Neo4jConnection) -> None:
     print("\n=== Graph stats ===")
     counts = conn.run(
@@ -115,6 +144,9 @@ def main() -> None:
         conn.run("MATCH (n) DETACH DELETE n")
         print("Graph wiped (--reset).")
 
+    if args.inputs:
+        assert_uniform_mode(conn, aligned=args.align)
+
     aligner = pred_aligner = None
     if args.align:
         from openai import OpenAI
@@ -125,7 +157,9 @@ def main() -> None:
         ensure_vector_indexes(conn)
         client = OpenAI()
         embed_model = os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
-        judge_model = os.environ.get("OPENAI_MODEL") or "gpt-5.4-nano"
+        # Deliberately NOT OPENAI_MODEL: that is the extraction model, and reusing it here
+        # silently bills every alignment judge call at flagship extraction rates.
+        judge_model = os.environ.get("JUDGE_MODEL") or "gpt-5.4-nano"
         aligner = EntityAligner(conn, client, judge_model)
         pred_aligner = PredicateAligner(conn, client, judge_model, embed_model)
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}")
@@ -135,7 +169,8 @@ def main() -> None:
         if not path.exists():
             sys.exit(f"Input not found: {path}")
         doc = DocumentExtraction.model_validate(json.loads(path.read_text(encoding="utf-8")))
-        article_id = args.article_id or derive_article_id(doc.source.doc_id)
+        article_id = (args.article_id or doc.source.article_id
+                      or derive_article_id(doc.source.doc_id))
         if aligner is not None:
             n = load_document_aligned(conn, doc, article_id, aligner, pred_aligner,
                                       client, embed_model)
@@ -145,12 +180,16 @@ def main() -> None:
 
     if aligner is not None:
         print("Normalizing predicates (redefinition pass)...")
-        pred_aligner.redefine_all()
+        pred_aligner.redefine()
         # Denormalized display cache: copy the canonical label onto each Statement so the
         # reified view can caption the middle node with the canonical predicate. Source of
-        # truth stays the Predicate node (HAS_PREDICATE); refreshed on every aligned load.
-        conn.run("MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate) "
-                 "SET st.predicate_canonical = p.label")
+        # truth stays the Predicate node (HAS_PREDICATE). Scoped to the predicates this
+        # load touched -- that covers both the new statements and the older ones whose
+        # canonical label was just redefined, without rewriting the whole graph each time.
+        if pred_aligner.touched:
+            conn.run("MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate) "
+                     "WHERE p.key IN $keys SET st.predicate_canonical = p.label",
+                     keys=list(pred_aligner.touched))
         print(f"\nEntity aligner:    {aligner.stats}")
         print(f"  judge tokens:    {aligner.tokens}")
         print(f"Predicate aligner: {pred_aligner.stats}")

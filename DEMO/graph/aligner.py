@@ -13,8 +13,9 @@ stored on the nodes and a native Neo4j vector index is created for ad-hoc querie
 from __future__ import annotations
 
 import hashlib
+import re
 from datetime import datetime, timezone
-from typing import List, Optional, TypedDict
+from typing import Iterable, List, Optional, TypedDict
 
 import numpy as np
 from openai import OpenAI
@@ -30,8 +31,14 @@ def _key(prefix: str, text: str) -> str:
     return prefix + hashlib.sha1(_norm_key(text).encode("utf-8")).hexdigest()[:12]
 
 
-def _new_key(name: str) -> str:
-    return _key("e_", name)
+def _numbers(text: str) -> frozenset:
+    """Digit groups appearing in a name.
+
+    Names that differ only by a number are near-identical to an embedding but are usually
+    distinct entities ("elecciones de 1927" vs "elecciones de 1952"), so a mismatch here
+    disqualifies the similarity shortcut and defers to the judge.
+    """
+    return frozenset(re.findall(r"\d+", text))
 
 
 def _unit(v) -> np.ndarray:
@@ -92,6 +99,7 @@ class EntityAligner:
         self.judge_model = judge_model
         self.high, self.low, self.k = high, low, k
         self.keys: List[str] = []
+        self._keyset: set = set()
         self.names: List[str] = []
         self.types: List[str] = []
         self.mat: Optional[np.ndarray] = None  # N x dim, unit-normalized
@@ -113,6 +121,7 @@ class EntityAligner:
         v = _unit(emb).reshape(1, -1)
         self.mat = v if self.mat is None else np.vstack([self.mat, v])
         self.keys.append(key)
+        self._keyset.add(key)
         self.names.append(name)
         self.types.append(etype)
 
@@ -131,23 +140,43 @@ class EntityAligner:
         if not keys:
             return {}
         rows = self.conn.run(
+            # OPTIONAL on the object: a mandatory MATCH would drop every intransitive
+            # statement, hiding exactly the birth/death facts that identify a person.
             "MATCH (e:Entity)<-[:SUBJECT|OBJECT]-(st:Statement) WHERE e.key IN $keys "
-            "MATCH (st)-[:SUBJECT]->(s2), (st)-[:OBJECT]->(o2) "
-            "RETURN e.key AS key, "
-            "collect(DISTINCT (s2.canonical_name+' — '+st.predicate_raw+' — '+o2.canonical_name))[..3] AS ex",
+            "MATCH (st)-[:SUBJECT]->(s2) "
+            "OPTIONAL MATCH (st)-[:OBJECT]->(o2) "
+            "RETURN e.key AS key, collect(DISTINCT (s2.canonical_name+' — '+st.predicate_raw+"
+            "CASE WHEN o2 IS NULL THEN '' ELSE ' — '+o2.canonical_name END))[..3] AS ex",
             keys=keys,
         )
         return {r["key"]: r["ex"] for r in rows}
 
     # ---- graph nodes ----
+    def _auto_match(self, state: AlignState, cands: list) -> Optional[str]:
+        """The best candidate safe to accept without spending a judge call, or None.
+
+        Scans every candidate above `high` rather than only the top one, so a same-type
+        match is not lost to an equally-scoring different-type neighbour. Names whose
+        digits differ are never auto-matched: see `_numbers`.
+        """
+        want = _numbers(state["name"])
+        for c in cands:
+            if c["score"] < self.high:
+                break
+            if c["type"] == state["etype"] and _numbers(c["name"]) == want:
+                return c["key"]
+        return None
+
     def _retrieve(self, state: AlignState) -> dict:
         cands = self._candidates(state["vec"])
         decision = None
         if not cands or cands[0]["score"] < self.low:
             decision = {"action": "create"}
-        elif cands[0]["score"] >= self.high and cands[0]["type"] == state["etype"]:
-            decision = {"action": "match", "key": cands[0]["key"]}
-            self.stats["auto_matched"] += 1
+        else:
+            key = self._auto_match(state, cands)
+            if key is not None:
+                decision = {"action": "match", "key": key}
+                self.stats["auto_matched"] += 1
         return {"candidates": cands, "decision": decision}
 
     def _route(self, state: AlignState) -> str:
@@ -167,27 +196,22 @@ class EntityAligner:
             ctx += f"\n  oración: «{state['sentence']}»"
         if state.get("notes"):
             ctx += f"\n  notas: {state['notes']}"
+        mention = state.get("surface") or "(implícita: recuperada del contexto)"
         user = (
+            # Explicit about an elided mention rather than showing the judge a blank.
             f"ENTIDAD ENTRANTE:\n  name: {state['name']}\n  type: {state['etype']}\n"
-            f"  mención: {state['surface']}{ctx}\n\nCANDIDATOS:\n" + "\n".join(lines)
+            f"  mención: {mention}{ctx}\n\nCANDIDATOS:\n" + "\n".join(lines)
             + "\n\n¿Con cuál candidato corresponde (match_key), si alguno?"
         )
         messages = [
             {"role": "system", "content": JUDGE_SYSTEM},
             {"role": "user", "content": user},
         ]
-        try:
-            comp = self.client.chat.completions.parse(
-                model=self.judge_model, temperature=0, messages=messages,
-                response_format=JudgeDecision,
-            )
-        except Exception as exc:
-            if "temperature" in str(exc).lower():
-                comp = self.client.chat.completions.parse(
-                    model=self.judge_model, messages=messages, response_format=JudgeDecision,
-                )
-            else:
-                raise
+        # No temperature: the 5.x tiers reject any value but their default, and every
+        # model applies its own when it is absent.
+        comp = self.client.chat.completions.parse(
+            model=self.judge_model, messages=messages, response_format=JudgeDecision,
+        )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
         dec = comp.choices[0].message.parsed
@@ -207,7 +231,7 @@ class EntityAligner:
                 key=key, name=state["name"],
             )
             return {"entity_key": key}
-        key = _new_key(state["name"])
+        key = self._fresh_key(state["name"], state["etype"])
         self.conn.run(
             "MERGE (e:Entity {key:$key}) ON CREATE SET e.id=$key, e.canonical_name=$name, "
             "e.type=$etype, e.aliases=[$name], e.embedding=$emb, e.created_at=$now",
@@ -217,6 +241,23 @@ class EntityAligner:
         self._add_memory(key, state["name"], state["etype"], state["vec"])
         self.stats["created"] += 1
         return {"entity_key": key}
+
+    def _fresh_key(self, name: str, etype: str) -> str:
+        """A key no existing entity holds.
+
+        Seeded from name+type so the same entity met again in a later load lands on the
+        same key. Hashing the name alone meant that when the judge ruled an incoming
+        mention a *different* real-world entity, `MERGE` silently found the existing node
+        and `ON CREATE SET` never fired -- collapsing the two and discarding the verdict.
+        The discriminator keeps genuine homonyms apart.
+        """
+        base = f"{name}|{etype}"
+        key = _key("e_", base)
+        n = 1
+        while key in self._keyset:
+            n += 1
+            key = _key("e_", f"{base}#{n}")
+        return key
 
     def _build_graph(self):
         b = StateGraph(AlignState)
@@ -291,9 +332,13 @@ class PredicateAligner:
         self.embed_model = embed_model
         self.high, self.low, self.k = high, low, k
         self.keys: List[str] = []
+        self.index: dict = {}          # key -> row in keys/labels/members
         self.labels: List[str] = []
         self.members: List[list] = []
         self.mat: Optional[np.ndarray] = None
+        # Referenced by this load, and (subset) those whose member set actually changed.
+        self.touched: set = set()
+        self.dirty: set = set()
         self.stats = {"created": 0, "auto_matched": 0, "judged": 0,
                       "judge_matched": 0, "redefined": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
@@ -311,6 +356,7 @@ class PredicateAligner:
     def _add_memory(self, key: str, label: str, members: list, emb) -> None:
         v = _unit(emb).reshape(1, -1)
         self.mat = v if self.mat is None else np.vstack([self.mat, v])
+        self.index[key] = len(self.keys)
         self.keys.append(key)
         self.labels.append(label)
         self.members.append(list(members))
@@ -355,19 +401,11 @@ class PredicateAligner:
             {"role": "system", "content": PRED_JUDGE_SYSTEM},
             {"role": "user", "content": user},
         ]
-        try:
-            comp = self.client.chat.completions.parse(
-                model=self.judge_model, temperature=0, messages=messages,
-                response_format=PredJudgeDecision,
-            )
-        except Exception as exc:
-            if "temperature" in str(exc).lower():
-                comp = self.client.chat.completions.parse(
-                    model=self.judge_model, messages=messages,
-                    response_format=PredJudgeDecision,
-                )
-            else:
-                raise
+        # No temperature: the 5.x tiers reject any value but their default, and every
+        # model applies its own when it is absent.
+        comp = self.client.chat.completions.parse(
+            model=self.judge_model, messages=messages, response_format=PredJudgeDecision,
+        )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
         dec = comp.choices[0].message.parsed
@@ -381,14 +419,16 @@ class PredicateAligner:
         dec, raw = state["decision"], state["raw"]
         if dec["action"] == "match":
             key = dec["key"]
-            self.conn.run(
-                "MATCH (p:Predicate {key:$key}) SET p.members = "
-                "CASE WHEN $raw IN p.members THEN p.members ELSE p.members + $raw END",
-                key=key, raw=raw,
-            )
-            i = self.keys.index(key)
-            if raw not in self.members[i]:
-                self.members[i].append(raw)
+            self.touched.add(key)
+            members = self.members[self.index[key]]
+            if raw not in members:
+                members.append(raw)
+                self.dirty.add(key)
+                self.conn.run(
+                    "MATCH (p:Predicate {key:$key}) SET p.members = "
+                    "CASE WHEN $raw IN p.members THEN p.members ELSE p.members + $raw END",
+                    key=key, raw=raw,
+                )
             return {"pred_key": key}
         key = _key("p_", raw)
         self.conn.run(
@@ -397,6 +437,7 @@ class PredicateAligner:
             key=key, raw=raw, emb=list(state["vec"]), now=_now(),
         )
         self._add_memory(key, raw, [raw], state["vec"])
+        self.touched.add(key)
         self.stats["created"] += 1
         return {"pred_key": key}
 
@@ -415,14 +456,25 @@ class PredicateAligner:
     def align(self, raw: str, vec) -> str:
         return self.graph.invoke({"raw": raw, "vec": vec})["pred_key"]
 
-    def redefine_all(self) -> None:
-        """End-of-load: recompute each multi-member canonical's label/definition from its
-        WHOLE member set (bias-minimizing), then re-embed the new label."""
+    def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
+        """End-of-load: recompute a canonical's label/definition from its WHOLE member set
+        (bias-minimizing), then re-embed the new label. Returns the keys redefined.
+
+        Scoped by default to predicates whose member set actually changed during this load
+        (`self.dirty`). Redefining the entire vocabulary on every load costs one LLM call
+        plus one embedding per multi-member canonical *per load*, so ingesting a corpus
+        article-by-article would spend far more on re-deriving unchanged labels than on the
+        extraction itself. Pass `keys=self.keys` to force a full pass.
+        """
         from .embeddings import embed_texts
 
+        targets = list(self.dirty if keys is None else keys)
+        if not targets:
+            return []
         rows = self.conn.run(
-            "MATCH (p:Predicate) WHERE size(p.members) > 1 "
-            "RETURN p.key AS key, p.members AS members"
+            "MATCH (p:Predicate) WHERE p.key IN $keys AND size(p.members) > 1 "
+            "RETURN p.key AS key, p.members AS members",
+            keys=targets,
         )
         new: dict = {}
         for r in rows:
@@ -431,25 +483,17 @@ class PredicateAligner:
                 {"role": "system", "content": REDEFINE_SYSTEM},
                 {"role": "user", "content": user},
             ]
-            try:
-                comp = self.client.chat.completions.parse(
-                    model=self.judge_model, temperature=0, messages=messages,
-                    response_format=CanonicalDef,
-                )
-            except Exception as exc:
-                if "temperature" in str(exc).lower():
-                    comp = self.client.chat.completions.parse(
-                        model=self.judge_model, messages=messages,
-                        response_format=CanonicalDef,
-                    )
-                else:
-                    raise
+            # No temperature: the 5.x tiers reject any value but their default, and every
+            # model applies its own when it is absent.
+            comp = self.client.chat.completions.parse(
+                model=self.judge_model, messages=messages, response_format=CanonicalDef,
+            )
             _add_usage(self.tokens, comp)
             d = comp.choices[0].message.parsed
             new[r["key"]] = (d.label, d.definition)
 
         if not new:
-            return
+            return []
         keys = list(new)
         vecs = embed_texts(self.client, [new[k][0] for k in keys], model=self.embed_model)
         for k, vec in zip(keys, vecs):
@@ -459,4 +503,12 @@ class PredicateAligner:
                 "SET p.label=$label, p.definition=$definition, p.embedding=$emb",
                 key=k, label=label, definition=definition, emb=list(vec),
             )
+            # Keep the in-memory working set consistent with what was just written, so a
+            # later mention in this same load matches against the new label's embedding.
+            # (A caller-supplied key need not be in the working set; the DB is still updated.)
+            i = self.index.get(k)
+            if i is not None:
+                self.labels[i] = label
+                self.mat[i] = _unit(vec)
             self.stats["redefined"] += 1
+        return keys
