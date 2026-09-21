@@ -1,9 +1,20 @@
 """Step 2b: inductive entity alignment as a LangGraph state machine.
 
-For each incoming entity mention the flow is: retrieve nearest existing entities (cosine
-over an in-memory working set) -> route by similarity thresholds -> for the ambiguous middle
-band, an LLM judge decides match-vs-new (seeing candidate sample statements to separate
-homonyms) -> commit (reuse an existing entity or create a new one).
+For each incoming entity mention the flow is: an exact lookup of names already resolved ->
+otherwise retrieve nearest existing entities (cosine over an in-memory working set) -> route
+by similarity thresholds -> for the ambiguous middle band, an LLM judge decides match-vs-new
+(seeing candidate sample statements to separate homonyms) -> commit (reuse an existing
+entity or create a new one).
+
+Every decision carries a `route` saying how it was reached -- exact, auto, judge:match,
+judge:new, judge:invalid-key, new:below-threshold, new:empty-graph -- so any merge in the
+graph can be explained after the fact.
+
+Known limitation, by design: an identical full name with the same type is taken to be the
+same entity without asking the judge (exact route; before the exact lookup existed the same
+case auto-matched at cosine 1.0). Homonyms that share their complete canonical name are
+therefore merged. The judge arbitrates non-identical names and type conflicts only; sending
+every repeated name to it would cost a call per mention of an article's own subject.
 
 The working set is loaded from Neo4j at construction and grown as new entities are created,
 so matching is correct and online within a load (no vector-index lag). Embeddings are still
@@ -62,6 +73,22 @@ def _add_usage(tokens: dict, comp) -> None:
         tokens["cached"] += getattr(det, "cached_tokens", 0) or 0
 
 
+def _judge_decision(answer, cands: list) -> dict:
+    """Turn a judge's answer into a decision, keeping its reason.
+
+    A key the judge invents (not among the candidates it was shown) is not trusted as a
+    match; it is recorded as its own route rather than silently read as "new".
+    """
+    reason = answer.reason if answer is not None else "(no parsable answer)"
+    if answer is not None and answer.match_key is not None:
+        if answer.match_key in {c["key"] for c in cands}:
+            return {"action": "match", "key": answer.match_key,
+                    "route": "judge:match", "reason": reason}
+        return {"action": "create", "route": "judge:invalid-key", "reason": reason,
+                "invalid_key": answer.match_key}
+    return {"action": "create", "route": "judge:new", "reason": reason}
+
+
 class JudgeDecision(BaseModel):
     match_key: Optional[str] = Field(
         description="Key of the candidate that is the SAME real-world entity as the incoming "
@@ -103,7 +130,12 @@ class EntityAligner:
         self.names: List[str] = []
         self.types: List[str] = []
         self.mat: Optional[np.ndarray] = None  # N x dim, unit-normalized
-        self.stats = {"created": 0, "auto_matched": 0, "judged": 0, "judge_matched": 0}
+        # Names already resolved, as (normalized name, type) -> key. A name two entities
+        # share is a known homonym: it leaves the map and goes to the judge from then on.
+        self._alias: dict = {}
+        self._ambiguous: set = set()
+        self.stats = {"exact": 0, "created": 0, "auto_matched": 0, "judged": 0,
+                      "judge_matched": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -112,10 +144,13 @@ class EntityAligner:
     def _load_existing(self) -> None:
         rows = self.conn.run(
             "MATCH (e:Entity) WHERE e.embedding IS NOT NULL "
-            "RETURN e.key AS key, e.canonical_name AS name, e.type AS type, e.embedding AS emb"
+            "RETURN e.key AS key, e.canonical_name AS name, e.type AS type, "
+            "e.embedding AS emb, e.aliases AS aliases"
         )
         for r in rows:
             self._add_memory(r["key"], r["name"], r["type"], r["emb"])
+            for alias in r["aliases"] or []:
+                self._register_alias(alias, r["type"], r["key"])
 
     def _add_memory(self, key: str, name: str, etype: str, emb) -> None:
         v = _unit(emb).reshape(1, -1)
@@ -124,6 +159,28 @@ class EntityAligner:
         self._keyset.add(key)
         self.names.append(name)
         self.types.append(etype)
+        self._register_alias(name, etype, key)
+
+    def _register_alias(self, name: str, etype: str, key: str) -> None:
+        """Remember that `name`, as `etype`, resolved to `key`.
+
+        Without this a merged name is compared by embedding against the entity's *original*
+        name on every later mention -- "CORFO" against "Corporación de Fomento a la
+        Producción" scores around 0.6 and goes back to the judge, which costs a call and can
+        decide differently the second time.
+        """
+        # A name can only come to be held by two entities through data written outside this
+        # aligner (an older graph, a manual edit); alignment itself resolves an identical
+        # name to the first holder. Such a name is set aside and sent to the judge.
+        k = (_norm_key(name), etype)
+        if k in self._ambiguous:
+            return
+        held = self._alias.get(k)
+        if held is None:
+            self._alias[k] = key
+        elif held != key:
+            del self._alias[k]
+            self._ambiguous.add(k)
 
     def _candidates(self, vec) -> list:
         if self.mat is None or not self.keys:
@@ -159,6 +216,10 @@ class EntityAligner:
         match is not lost to an equally-scoring different-type neighbour. Names whose
         digits differ are never auto-matched: see `_numbers`.
         """
+        if (_norm_key(state["name"]), state["etype"]) in self._ambiguous:
+            # A name held by more than one entity: identical strings are exactly the case
+            # the similarity shortcut cannot separate.
+            return None
         want = _numbers(state["name"])
         for c in cands:
             if c["score"] < self.high:
@@ -168,14 +229,21 @@ class EntityAligner:
         return None
 
     def _retrieve(self, state: AlignState) -> dict:
+        known = self._alias.get((_norm_key(state["name"]), state["etype"]))
+        if known is not None:
+            self.stats["exact"] += 1
+            return {"candidates": [],
+                    "decision": {"action": "match", "key": known, "route": "exact"}}
         cands = self._candidates(state["vec"])
         decision = None
-        if not cands or cands[0]["score"] < self.low:
-            decision = {"action": "create"}
+        if not cands:
+            decision = {"action": "create", "route": "new:empty-graph"}
+        elif cands[0]["score"] < self.low:
+            decision = {"action": "create", "route": "new:below-threshold"}
         else:
             key = self._auto_match(state, cands)
             if key is not None:
-                decision = {"action": "match", "key": key}
+                decision = {"action": "match", "key": key, "route": "auto"}
                 self.stats["auto_matched"] += 1
         return {"candidates": cands, "decision": decision}
 
@@ -214,22 +282,22 @@ class EntityAligner:
         )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
-        dec = comp.choices[0].message.parsed
-        valid = {c["key"] for c in cands}
-        if dec and dec.match_key in valid:
+        decision = _judge_decision(comp.choices[0].message.parsed, cands)
+        if decision["route"] == "judge:match":
             self.stats["judge_matched"] += 1
-            return {"decision": {"action": "match", "key": dec.match_key}}
-        return {"decision": {"action": "create"}}
+        return {"decision": decision}
 
     def _commit(self, state: AlignState) -> dict:
         dec = state["decision"]
         if dec["action"] == "match":
             key = dec["key"]
-            self.conn.run(
-                "MATCH (e:Entity {key:$key}) SET e.aliases = "
-                "CASE WHEN $name IN e.aliases THEN e.aliases ELSE e.aliases + $name END",
-                key=key, name=state["name"],
-            )
+            if dec["route"] != "exact":  # an exact hit is already an alias of `key`
+                self.conn.run(
+                    "MATCH (e:Entity {key:$key}) SET e.aliases = "
+                    "CASE WHEN $name IN e.aliases THEN e.aliases ELSE e.aliases + $name END",
+                    key=key, name=state["name"],
+                )
+                self._register_alias(state["name"], state["etype"], key)
             return {"entity_key": key}
         key = self._fresh_key(state["name"], state["etype"])
         self.conn.run(
@@ -339,7 +407,11 @@ class PredicateAligner:
         # Referenced by this load, and (subset) those whose member set actually changed.
         self.touched: set = set()
         self.dirty: set = set()
-        self.stats = {"created": 0, "auto_matched": 0, "judged": 0,
+        # Raw forms already resolved: normalized raw -> key. Needed because redefinition
+        # replaces a predicate's embedding with its new label's, after which a raw form merged
+        # into it earlier can score below the threshold and be split off on a later load.
+        self._member: dict = {}
+        self.stats = {"exact": 0, "created": 0, "auto_matched": 0, "judged": 0,
                       "judge_matched": 0, "redefined": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
@@ -360,6 +432,8 @@ class PredicateAligner:
         self.keys.append(key)
         self.labels.append(label)
         self.members.append(list(members))
+        for m in members:
+            self._member.setdefault(_norm_key(m), key)
 
     def _candidates(self, vec) -> list:
         if self.mat is None or not self.keys:
@@ -373,12 +447,19 @@ class PredicateAligner:
         ]
 
     def _retrieve(self, state: PredAlignState) -> dict:
+        known = self._member.get(_norm_key(state["raw"]))
+        if known is not None:
+            self.stats["exact"] += 1
+            return {"candidates": [],
+                    "decision": {"action": "match", "key": known, "route": "exact"}}
         cands = self._candidates(state["vec"])
         decision = None
-        if not cands or cands[0]["score"] < self.low:
-            decision = {"action": "create"}
+        if not cands:
+            decision = {"action": "create", "route": "new:empty-graph"}
+        elif cands[0]["score"] < self.low:
+            decision = {"action": "create", "route": "new:below-threshold"}
         elif cands[0]["score"] >= self.high:
-            decision = {"action": "match", "key": cands[0]["key"]}
+            decision = {"action": "match", "key": cands[0]["key"], "route": "auto"}
             self.stats["auto_matched"] += 1
         return {"candidates": cands, "decision": decision}
 
@@ -408,12 +489,10 @@ class PredicateAligner:
         )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
-        dec = comp.choices[0].message.parsed
-        valid = {c["key"] for c in cands}
-        if dec and dec.match_key in valid:
+        decision = _judge_decision(comp.choices[0].message.parsed, cands)
+        if decision["route"] == "judge:match":
             self.stats["judge_matched"] += 1
-            return {"decision": {"action": "match", "key": dec.match_key}}
-        return {"decision": {"action": "create"}}
+        return {"decision": decision}
 
     def _commit(self, state: PredAlignState) -> dict:
         dec, raw = state["decision"], state["raw"]
@@ -423,7 +502,11 @@ class PredicateAligner:
             members = self.members[self.index[key]]
             if raw not in members:
                 members.append(raw)
-                self.dirty.add(key)
+                # Only a genuinely new form changes what the label must cover; a case or
+                # spacing variant of a known member does not warrant a redefinition call.
+                if _norm_key(raw) not in self._member:
+                    self.dirty.add(key)
+                self._member.setdefault(_norm_key(raw), key)
                 self.conn.run(
                     "MATCH (p:Predicate {key:$key}) SET p.members = "
                     "CASE WHEN $raw IN p.members THEN p.members ELSE p.members + $raw END",
@@ -511,4 +594,5 @@ class PredicateAligner:
                 self.labels[i] = label
                 self.mat[i] = _unit(vec)
             self.stats["redefined"] += 1
+        self.dirty.difference_update(keys)
         return keys
