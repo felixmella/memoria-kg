@@ -35,7 +35,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from typing import List, Optional
 
-from .prompts import RULES_CORE, RULES_TEMPORAL
+from .prompts import PROMPT_VERSION, system_prompt
 from .schema import (
     ContextKind,
     ContextRef,
@@ -54,39 +54,30 @@ from .tracing import call_kwargs, document_trace, flush
 
 METHOD = "whole-article"
 
-INTRO_WHOLE = """\
-Eres un extractor de información histórica desde textos para construir un grafo de conocimiento.
-Recibes el ARTÍCULO COMPLETO con sus oraciones numeradas, y el TEMA del artículo. Para CADA
-oración numerada decides si afirma algo y devuelves las tripletas Sujeto–Predicado–Objeto que
-ESA oración afirma, citando su índice.
+ENTRADA_WHOLE = """\
+ENTRADA
+Recibes el ARTÍCULO COMPLETO con sus oraciones numeradas y su TEMA. Respondes por CADA
+oración, citando su índice, incluso las que no afirman nada (is_assertion=false).
 
 """
 
-CONTEXT_WHOLE = """\
+CONTEXTO_WHOLE = """\
 CONTEXTO
-- Tienes el artículo ENTERO. Resuelve correferencias, sujetos elididos y siglas usando cualquier
-  parte del texto —hacia atrás o hacia adelante— y el TEMA del artículo ("él", "lo", "Se", "ese
-  cargo" => la entidad concreta) e indica en notes qué resolviste.
-- Recorre TODAS las oraciones numeradas, sin saltarte ninguna, y responde por cada una con su
-  índice. Si una oración no afirma nada, devuélvela igualmente con is_assertion=false y
-  triples=[].
-- Cada tripleta pertenece a la oración cuyo índice citas: no le atribuyas a una oración hechos
-  que afirma otra, aunque los hayas resuelto con ella.
-
+- Resuelve lo implícito con cualquier parte del artículo, hacia atrás o hacia adelante, y con
+  el TEMA; indica en notes qué resolviste.
+- Cada tripleta pertenece a la oración cuyo índice citas, aunque la hayas resuelto con otra.
 """
 
-SYSTEM_PROMPT = INTRO_WHOLE + RULES_CORE + CONTEXT_WHOLE + RULES_TEMPORAL
-
-GLEANING_SYSTEM = INTRO_WHOLE + RULES_CORE + """\
+CONTEXTO_GLEANING = """\
 CONTEXTO
-- Tienes el artículo ENTERO y una lista de lo YA EXTRAÍDO en una pasada anterior.
-- Devuelve SOLO las afirmaciones que FALTAN. No repitas ninguna de las ya extraídas, ni sus
-  equivalentes con otra redacción.
-- Si no falta nada en una oración, devuélvela con is_assertion=false y triples=[]. Es correcto
-  y esperable que la mayoría no tenga nada nuevo: no inventes para rellenar.
-- Resuelve lo implícito con cualquier parte del texto y con el TEMA del artículo.
+- Recibes además lo YA EXTRAÍDO en una pasada anterior. Devuelve SOLO lo que falta, sin
+  repetir nada ni reformularlo. Es esperable que la mayoría de las oraciones no tengan nada
+  nuevo: no inventes para rellenar.
+- Resuelve lo implícito con cualquier parte del artículo y con el TEMA.
+"""
 
-""" + RULES_TEMPORAL
+SYSTEM_PROMPT = system_prompt(ENTRADA_WHOLE, CONTEXTO_WHOLE)
+GLEANING_SYSTEM = system_prompt(ENTRADA_WHOLE, CONTEXTO_GLEANING)
 
 USER_TEMPLATE = """\
 TEMA DEL ARTÍCULO: {topic}
@@ -166,6 +157,7 @@ def extract_document_whole(
 
     params = {
         "unit_kind": unit_kind.value,
+        "prompt_version": PROMPT_VERSION,
         "n_units": len(units),
         "gleanings": gleanings,
         "topic": topic,

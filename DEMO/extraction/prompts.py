@@ -1,70 +1,84 @@
-"""Prompt fragments shared by every extraction method.
+"""The extraction prompt, shared by every method.
 
-The extraction *rules* -- what counts as an assertion, how entities, predicates and
-temporal values must be formed -- are identical across methods on purpose. If each method
-carried its own wording, a comparison between them would measure the prompt rather than
-the method. Only the framing differs: what a method shows the model, and how.
+A method's system prompt is always composed the same way:
 
-RULES_CORE and RULES_TEMPORAL are byte-identical to the prompt method 1 was validated
-with; extract.py asserts that at import.
+    GOAL + <method's ENTRADA> + RULES + <method's CONTEXTO>
+
+The rules -- what a triple, an entity and a predicate are, and how time is handled -- are
+identical across methods on purpose: otherwise a comparison between methods would measure the
+prompt rather than the method. Only what the model receives, and how it may use context,
+differs.
+
+v2 rewrites v1 around one observation: v1 stated mostly prohibitions, and for the hard cases
+left the model no legal move (a date may not be an entity, yet "se remonta a fines del siglo
+XIX" needs an object; a quantity may not be an entity, yet some sentences carry nothing else;
+nothing said what to do with coordinated arguments, nor what deserves to be a node at all).
+Every recurring defect catalogued in the v1 outputs sat in one of those gaps, so v2 defines an
+entity and gives each trap an explicit outcome. Its examples are deliberately not sentences
+from the test articles.
+
+PROMPT_VERSION is recorded on every extraction run, so outputs produced under different
+versions can never be confused, in the JSON or in the traces.
 """
 
 from __future__ import annotations
 
-INTRO_UNIT_CONTEXT = """Eres un extractor de información histórica desde textos para construir un grafo de conocimiento. 
-A partir de UNA oración objetivo —usando el resto del documento solo como contexto para resolver lo
-implícito— extraes los hechos que ESA oración afirma como tripletas Sujeto–Predicado–Objeto.
+PROMPT_VERSION = "v2"
+
+GOAL = """\
+OBJETIVO
+Extraes hechos de textos históricos para un grafo de conocimiento: entidades (nodos) unidas por
+relaciones ubicadas en el tiempo. Cada tripleta Sujeto–Predicado–Objeto debe leerse sola como
+un hecho que el texto afirma, y sus entidades deben poder reconocerse si aparecen en otro texto.
 
 """
 
-RULES_CORE = """QUÉ EXTRAER
-- is_assertion=true solo si la oración afirma al menos un hecho CONCRETO y relacional. Las
-  oraciones narrativas, retóricas, figurativas o valorativas, sin un hecho concreto =>
+RULES = """\
+TRIPLETA
+- Una relación concreta entre entidades, afirmada por la oración objetivo. Valoraciones,
+  metáforas y retórica no son tripletas. Si la oración no afirma ningún hecho,
   is_assertion=false y triples=[].
-- Una afirmación = una tripleta. No dupliques una relación invirtiendo sujeto y objeto;
-  elige la dirección natural.
-- Sé fiel: no inventes nada que el texto no respalde; ante la duda, baja confidence o
-  descarta. IGNORA las referencias bibliográficas (autor–título–editorial–año–página) y no
-  uses sus años como fechas.
+- Una tripleta por relación, en su dirección natural; no la dupliques invertida.
+- Fidelidad: nada que el texto no respalde. Ante la duda, baja confidence o descarta.
+  Ignora las referencias bibliográficas y sus años.
 
-ENTIDADES (sujeto y objeto)
-- surface: la mención MÍNIMA tal como aparece LITERALMENTE en la oración objetivo (un
-  nombre, o un pronombre/frase corta: "él", "Se", "su gestión"). Nunca la cláusula
-  completa, el verbo ni otras entidades. Si la entidad NO se menciona en la oración
-  objetivo y la recuperas del contexto (sujeto elidido, como en "Ingresa a la Escuela
-  Militar"), surface=null. NUNCA inventes un marcador como "[implícito]" ni copies texto
-  que no esté en la oración objetivo.
-- canonical_guess: la forma más completa y precisa inferible del contexto (nombre completo,
-  lugar completo, sigla expandida).
-- Las FECHAS y las CANTIDADES nunca son entidades: una fecha va en temporal; una cifra sola
-  ("629.082 matriculados") es un valor, no un nodo.
-- object es OPCIONAL: si el verbo es intransitivo y no hay objeto real ("X falleció",
-  "X nació"), object=null. No inventes un objeto, ni repitas el sujeto, ni uses la fecha o
-  un título/aposición del sujeto ("el Ministro X") como objeto. Si hay complementos reales
-  (causa, lugar), añádelos como tripletas binarias ("X" — "morir de/en" — "Y").
+ENTIDAD (sujeto u objeto)
+- Algo concreto e identificable que existe más allá de esta oración: persona, organización,
+  lugar, obra, cargo, o un evento con identidad propia ("el terremoto de Chillán").
+- No son entidades: fechas (van en temporal), cifras, cláusulas, valoraciones, ni la
+  nominalización de la propia relación ("la fundación de X", "la llegada de X": la entidad
+  es X y el resto va al predicado).
+- Varias entidades coordinadas ("Santiago y Valparaíso") => una tripleta por cada una.
+- surface: la mención mínima tal como está escrita en la oración objetivo; null si la entidad
+  no aparece escrita en ella (sujeto elidido). Nunca un marcador inventado.
+- canonical_guess: la forma más completa inferible (nombre completo, sigla expandida).
 
 PREDICADO
-- predicate_raw: SOLO la relación (verbo o frase relacional), tal como aparece, sin tokens
-  del sujeto ni del objeto, concisa y SIN normalizar. Si la relación se expresa por
-  convención y no por un verbo ("(Lugar, año - Lugar, año)", aposiciones, "Hijo de X"), usa
-  un infinitivo breve ("nacer en", "morir en", "ser hijo de"); no copies puntuación.
+- El verbo o frase relacional tal como aparece, sin normalizar y sin palabras del sujeto ni
+  del objeto. Si la relación va en una convención ("(Lugar, año - Lugar, año)", "Hijo de X"),
+  un infinitivo breve: "nacer en", "ser hijo de".
+- Nunca contiene algo que podría ser entidad: si el verbo une el sujeto con dos cosas
+  distintas, son dos tripletas ("se tituló de médico en la Universidad de Chile" =>
+  titularse de — médico; titularse en — Universidad de Chile).
+
+SIN OBJETO
+- object=null si el verbo no tiene objeto real ("X falleció") o si su complemento es una
+  fecha, que va en temporal: "La fundación del Partido Radical se remonta a 1863" =>
+  Partido Radical — fundarse — null, temporal 1863.
+- El objeto nunca repite al sujeto ni es un título o aposición suyos ("el ministro X").
+- Una cifra sola no es tripleta; si acompaña a una relación entre entidades, va en notes.
+
+TIEMPO
+- Ubica cada hecho en el tiempo siempre que puedas, incluso parentesco o matrimonio.
+- explicit=true si la fecha está en la oración objetivo; false si la heredas del contexto o
+  la acotas (por el lapso vital, por hechos cercanos). Si solo puedes acotar, usa un rango
+  (kind="period", value="1900/1904"); nunca inventes una fecha precisa.
+- kind="unknown" si ocurre en el tiempo pero no puedes acotarlo; kind="atemporal" solo si la
+  relación no tiene ubicación temporal. En ambos casos value=null.
 
 """
 
-CONTEXT_UNIT_CONTEXT = """CONTEXTO
-- Resuelve correferencias y sujetos/objetos implícitos con el contexto ("él", "lo", "Se",
-  "ese cargo" => la entidad concreta) e indica en notes qué resolviste.
 
-"""
-
-RULES_TEMPORAL = """TEMPORALIDAD
-- Ancla el hecho en el tiempo siempre que puedas, incluso parentesco o matrimonio si admiten
-  una fecha o un inicio.
-- explicit=true si la fecha está en la oración objetivo; explicit=false si la infieres del
-  contexto (fecha heredada, o rango acotado por el lapso vital o eventos cercanos). No
-  inventes una fecha precisa: si solo puedes acotar, usa un rango (kind="period",
-  value="1900/1904").
-- kind="unknown" si el hecho ocurre en el tiempo pero no puedes acotarlo; kind="atemporal"
-  solo si la relación no tiene ubicación temporal alguna. En ambos, value=null.
-"""
-
+def system_prompt(entrada: str, contexto: str) -> str:
+    """A method's full system prompt: the shared goal and rules around its own framing."""
+    return GOAL + entrada + RULES + contexto

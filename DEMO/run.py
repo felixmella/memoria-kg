@@ -107,7 +107,8 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     source = SourceMeta(
         doc_id=doc_id,
         article_id=args.article_id or title,
-        part=args.part,
+        # Memoria Chilena tabs: the chronology file carries the suffix, the narrative does not.
+        part=args.part or ("cronologia" if doc_id.endswith("_Chronology") else "presentacion"),
         title=title,
         author=args.author,
         url=args.url,

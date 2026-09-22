@@ -36,7 +36,7 @@ from collections import OrderedDict
 from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
-from .prompts import RULES_CORE, RULES_TEMPORAL
+from .prompts import PROMPT_VERSION, system_prompt
 from .schema import (
     ContextKind,
     ContextRef,
@@ -55,26 +55,23 @@ from .tracing import call_kwargs, document_trace, flush
 
 METHOD = "sequential-state"
 
-INTRO_SEQUENTIAL = """\
-Eres un extractor de información histórica desde textos para construir un grafo de conocimiento.
-Recorres un documento largo POR PARTES y EN ORDEN. Nunca ves el documento completo: recibes un
-BLOQUE de oraciones numeradas y un ESTADO con lo ya leído. Para CADA oración del bloque decides
-si afirma algo y devuelves sus tripletas Sujeto–Predicado–Objeto, citando su índice.
+ENTRADA_SEQUENTIAL = """\
+ENTRADA
+Recorres un documento por partes y en orden, sin verlo nunca completo: recibes un BLOQUE de
+oraciones numeradas y un ESTADO con lo ya leído. Respondes por cada oración del bloque,
+citando su índice.
 
 """
 
-CONTEXT_SEQUENTIAL = """\
+CONTEXTO_SEQUENTIAL = """\
 CONTEXTO
-- No dispones del documento completo, sólo del ESTADO. Resuelve con él las correferencias, los
-  sujetos elididos y las siglas ("él", "lo", "Se", "ese cargo" => la entidad concreta) e indica
-  en notes qué resolviste. Si el estado no basta para resolver algo, NO lo inventes: deja la
-  mención como aparece o baja confidence.
-- Responde SÓLO sobre las oraciones del bloque, cada una con su índice tal como se te entrega.
-  No extraigas hechos que pertenezcan al estado o a oraciones que ya pasaron.
-
+- Resuelve lo implícito (correferencias, sujetos elididos, siglas) con el ESTADO y el propio
+  bloque, e indica en notes qué resolviste. Si no alcanza, no inventes: deja la mención como
+  está o baja confidence.
+- No extraigas hechos del ESTADO ni de oraciones ya pasadas.
 """
 
-SYSTEM_PROMPT = INTRO_SEQUENTIAL + RULES_CORE + CONTEXT_SEQUENTIAL + RULES_TEMPORAL
+SYSTEM_PROMPT = system_prompt(ENTRADA_SEQUENTIAL, CONTEXTO_SEQUENTIAL)
 
 USER_TEMPLATE = """\
 ESTADO ACUMULADO (lo ya leído del documento; úsalo sólo para resolver lo implícito):
@@ -222,6 +219,7 @@ def extract_document_sequential(
 
     params = {
         "unit_kind": unit_kind.value,
+        "prompt_version": PROMPT_VERSION,
         "chunk_chars": chunk_chars,
         "max_state_entities": max_state_entities,
         "tail_chars": tail_chars,

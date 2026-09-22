@@ -31,20 +31,25 @@ from .schema import (
     build_raw_triple,
     digest_of,
 )
-from .prompts import (
-    CONTEXT_UNIT_CONTEXT,
-    INTRO_UNIT_CONTEXT,
-    RULES_CORE,
-    RULES_TEMPORAL,
-)
+from .prompts import PROMPT_VERSION, system_prompt
 from .segment import build_context, split_blocks, split_sentences
 from .tracing import call_kwargs, document_trace, flush
 
-# Composed from the shared fragments so every method enforces identical extraction
-# rules; only the framing differs. Asserted byte-identical to the validated prompt.
-SYSTEM_PROMPT = (
-    INTRO_UNIT_CONTEXT + RULES_CORE + CONTEXT_UNIT_CONTEXT + RULES_TEMPORAL
-)
+ENTRADA_UNIT = """\
+ENTRADA
+Recibes una ORACIÓN OBJETIVO y, como contexto, su documento (en una cronología, el artículo
+narrativo del mismo tema). Extraes solo lo que afirma la oración objetivo.
+
+"""
+
+CONTEXTO_UNIT = """\
+CONTEXTO
+- Úsalo solo para resolver lo implícito de la oración objetivo: correferencias ("él", "Se",
+  "ese cargo"), sujetos elididos, siglas, fechas heredadas. Indica en notes qué resolviste.
+- No extraigas hechos que pertenezcan a otras oraciones del contexto.
+"""
+
+SYSTEM_PROMPT = system_prompt(ENTRADA_UNIT, CONTEXTO_UNIT)
 
 # The document context is placed FIRST and identically on every call so it forms a stable
 # prefix that OpenAI prompt caching can reuse across all sentences of a document; only the
@@ -128,6 +133,7 @@ def extract_document(
     triples: List[RawTriple] = []
     params = {
         "unit_kind": unit_kind.value,
+        "prompt_version": PROMPT_VERSION,
         "max_context_chars": max_context_chars,
         "context_doc": context_doc_id,
         "n_units": len(units),
