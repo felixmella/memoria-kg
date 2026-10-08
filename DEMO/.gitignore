@@ -2,4 +2,7 @@
 .venv/
 __pycache__/
 *.pyc
-data/output/
+.pytest_cache/
+# Ad hoc runs land directly in data/output/ and stay local. Named runs
+# (--output-dir data/output/<name>/) are experiment records and are committed.
+data/output/*.json
