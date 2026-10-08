@@ -536,6 +536,26 @@ def build_raw_triple(
     )
 
 
+class UnitFailure(BaseModel):
+    """A model call that returned nothing usable.
+
+    Recorded, not raised, for the same reason as anomalies: one failed call used to take the
+    whole document down with it, losing every call already paid for. The rest of the
+    document is still extracted, and the units listed here can be re-run on their own.
+    """
+
+    units: List[int] = Field(description="Indices of the units the failed call covered.")
+    pass_index: int = Field(default=0, ge=0)
+    error: str = Field(
+        description="length | content_filter | refusal | invalid_output | api_error"
+    )
+    detail: Optional[str] = Field(
+        default=None,
+        description="The error message, and whatever the model did return (a truncated "
+                    "answer, a refusal), so the failure can be inspected without re-running.",
+    )
+
+
 class ExtractionRun(BaseModel):
     """How this document was extracted. The unit of comparison between methods."""
 
@@ -555,6 +575,10 @@ class ExtractionRun(BaseModel):
     )
     trace_id: Optional[str] = Field(
         default=None, description="Trace identifier for the call-level log of this run."
+    )
+    failures: List[UnitFailure] = Field(
+        default_factory=list,
+        description="Calls that returned nothing usable; their units have no triples.",
     )
 
 

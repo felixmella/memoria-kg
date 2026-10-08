@@ -7,17 +7,16 @@ subjects/objects/dates against the context but only reports facts asserted by th
 unit. Provenance offsets are attached by us afterward, never by the model.
 
 This is the method carried over from the first-stage work, ported to the shared output
-contract in `schema.py` so its results are directly comparable with other methods. The
-prompt and the call structure are unchanged.
+contract in `schema.py` so its results are directly comparable with other methods. Its
+extraction rules are the ones every method shares (`prompts.py`).
 """
 
 from __future__ import annotations
 
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import Callable, List, Optional
 
-from openai import OpenAI
-
+from .calls import structured_call
 from .schema import (
     ContextKind,
     ContextRef,
@@ -66,28 +65,15 @@ ORACIÓN OBJETIVO (extrae SOLO las tripletas que esta oración afirma):
 METHOD = "unit-context"
 
 
-def _parse(client, model: str, messages: list, extra: dict):
-    """One structured call.
-
-    `temperature` is deliberately not sent. The 5.x tiers reject any value but their
-    default, and every model applies its own default when the parameter is absent -- so
-    passing it bought nothing and cost a rejected request per unit, each of which also
-    showed up in the trace as a failed generation.
-    """
-    return client.chat.completions.parse(
-        model=model, messages=messages, response_format=UnitExtraction, **extra
-    )
-
-
 def extract_unit(
     client,
     model: str,
     sentence: str,
     context: str,
+    unit_index: int = 0,
     extra: Optional[dict] = None,
 ):
-    """Returns (UnitExtraction, usage). `usage` may be None."""
-    extra = extra or {}
+    """Returns `(UnitExtraction | None, usage, UnitFailure | None)`; see `structured_call`."""
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
         {
@@ -95,13 +81,8 @@ def extract_unit(
             "content": USER_TEMPLATE.format(sentence=sentence, context=context),
         },
     ]
-    completion = _parse(client, model, messages, extra)
-
-    usage = completion.usage
-    parsed = completion.choices[0].message.parsed
-    if parsed is None:  # refusal or unparsable
-        return UnitExtraction(is_assertion=False, triples=[]), usage
-    return parsed, usage
+    return structured_call(client, model, messages, UnitExtraction, units=[unit_index],
+                           extra=extra)
 
 
 def extract_document(
@@ -113,7 +94,7 @@ def extract_document(
     context_text: Optional[str] = None,
     context_doc_id: Optional[str] = None,
     block_units: bool = False,
-    progress: Optional[callable] = None,
+    progress: Optional[Callable] = None,
     traced: bool = False,
     session_id: Optional[str] = None,
 ) -> DocumentExtraction:
@@ -124,6 +105,9 @@ def extract_document(
     Chronology mode (`block_units=True` + `context_text`): units are blank-line-separated
     blocks, each keeping its date glued to its event, and `context_text` -- the narrative
     article -- is sent verbatim as context for every block.
+
+    `progress(unit, result, usage)` is called once per unit; `result` is None when the call
+    failed, and the failure is recorded in `run.failures`.
 
     With `traced`, the whole document is one Langfuse trace and every call a nested
     generation, tagged so runs of different methods over the same article are comparable.
@@ -173,8 +157,8 @@ def extract_document(
                     n_chars=len(context), digest=digest_of(context),
                 )
 
-            result, usage = extract_unit(
-                client, model, unit.text, context,
+            result, usage, failure = extract_unit(
+                client, model, unit.text, context, unit_index=unit.index,
                 extra=call_kwargs(
                     traced, f"unit-{unit.index}",
                     doc_id=source.doc_id, unit_index=unit.index,
@@ -184,6 +168,9 @@ def extract_document(
             )
             if progress:
                 progress(unit, result, usage)
+            if failure is not None:
+                run.failures.append(failure)
+                continue
             if not result.is_assertion:
                 continue
 
@@ -198,6 +185,7 @@ def extract_document(
         trace.update(output={
             "n_triples": len(doc.triples),
             "n_anomalies": doc.anomaly_count,
+            "n_failed_calls": len(run.failures),
             "distinct_contexts": len({t.context.digest for t in doc.triples}),
         })
 

@@ -25,9 +25,13 @@ def _seeded(text: str) -> np.ndarray:
     return v / np.linalg.norm(v)
 
 
+class Refusal(str):
+    """What a test's `answer` returns to make the fake model refuse, with this text."""
+
+
 class FakeClient:
-    """`answer(response_format, messages)` returns the parsed object for a structured call, or
-    an exception for the call to raise. Every call is kept in `calls`."""
+    """`answer(response_format, messages)` returns the parsed object for a structured call, a
+    `Refusal`, or an exception for the call to raise. Every call is kept in `calls`."""
 
     def __init__(self, answer: Optional[Callable] = None):
         self.answer = answer or (lambda response_format, messages: None)
@@ -57,10 +61,13 @@ class FakeClient:
         parsed = self.answer(response_format, messages)
         if isinstance(parsed, BaseException):
             raise parsed
-        message = SimpleNamespace(
-            parsed=parsed, refusal=None,
-            content=None if parsed is None else parsed.model_dump_json(),
-        )
+        if isinstance(parsed, Refusal):
+            message = SimpleNamespace(parsed=None, refusal=str(parsed), content=None)
+        else:
+            message = SimpleNamespace(
+                parsed=parsed, refusal=None,
+                content=None if parsed is None else parsed.model_dump_json(),
+            )
         usage = SimpleNamespace(prompt_tokens=100, completion_tokens=20, total_tokens=120,
                                 prompt_tokens_details=None)
         return SimpleNamespace(choices=[SimpleNamespace(message=message, finish_reason="stop")],

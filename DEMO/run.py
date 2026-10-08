@@ -120,46 +120,49 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     totals = {"prompt": 0, "completion": 0, "total": 0, "cached": 0,
               "sentences": 0, "assertions": 0}
 
+    def count_usage(usage):
+        if usage is None:
+            return
+        totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
+        totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
+        totals["total"] += getattr(usage, "total_tokens", 0) or 0
+        details = getattr(usage, "prompt_tokens_details", None)
+        if details is not None:
+            totals["cached"] += getattr(details, "cached_tokens", 0) or 0
+
+    # Each method calls back once per model call; `result` is None when the call failed.
     def progress(sent, result, usage):
         totals["sentences"] += 1
+        count_usage(usage)
+        if result is None:
+            print(f"  [{sent.index:>3}] ! call failed  {sent.text[:70]}")
+            return
         totals["assertions"] += int(result.is_assertion)
-        if usage is not None:
-            totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
-            totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
-            totals["total"] += getattr(usage, "total_tokens", 0) or 0
-            details = getattr(usage, "prompt_tokens_details", None)
-            if details is not None:
-                totals["cached"] += getattr(details, "cached_tokens", 0) or 0
         mark = "+" if result.is_assertion else "."
         n = len(result.triples)
         print(f"  [{sent.index:>3}] {mark} {n} triple(s)  {sent.text[:70]}")
 
     def progress_pass(units_, result, usage):
-        n_assert = sum(1 for u in result.units if u.is_assertion)
         totals["sentences"] = len(units_)
+        count_usage(usage)
+        if result is None:
+            print("  pass: ! call failed")
+            return
+        n_assert = sum(1 for u in result.units if u.is_assertion)
         totals["assertions"] = max(totals["assertions"], n_assert)
-        if usage is not None:
-            totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
-            totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
-            totals["total"] += getattr(usage, "total_tokens", 0) or 0
-            details = getattr(usage, "prompt_tokens_details", None)
-            if details is not None:
-                totals["cached"] += getattr(details, "cached_tokens", 0) or 0
         n = sum(len(u.triples) for u in result.units)
         print(f"  pass: answered {len(result.units)}/{len(units_)} unit(s), "
               f"{n_assert} asserting, {n} triple(s)")
 
     def progress_chunk(chunk, result, usage):
         totals["sentences"] += len(chunk)
+        count_usage(usage)
+        if result is None:
+            print(f"  [{chunk[0].index:>3}-{chunk[-1].index:<3}] ! call failed  "
+                  f"{chunk[0].text[:52]}")
+            return
         n_assert = sum(1 for u in result.units if u.is_assertion)
         totals["assertions"] += n_assert
-        if usage is not None:
-            totals["prompt"] += getattr(usage, "prompt_tokens", 0) or 0
-            totals["completion"] += getattr(usage, "completion_tokens", 0) or 0
-            totals["total"] += getattr(usage, "total_tokens", 0) or 0
-            details = getattr(usage, "prompt_tokens_details", None)
-            if details is not None:
-                totals["cached"] += getattr(details, "cached_tokens", 0) or 0
         n = sum(len(u.triples) for u in result.units)
         print(f"  [{chunk[0].index:>3}-{chunk[-1].index:<3}] {n_assert}/{len(chunk)} "
               f"asserting, {n} triple(s)  {chunk[0].text[:52]}")
@@ -217,6 +220,14 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{doc_id}.json"
+    failures = doc.run.failures
+    if failures and not doc.triples:
+        # Typically a systemic problem (key, quota, model name). Writing would replace an
+        # earlier good extraction of this document with an empty one.
+        first = failures[0]
+        sys.exit(f"\nNo triples, and {len(failures)} call(s) failed; nothing written, "
+                 f"{out_path} left as it was.\n  first failure: {first.error}: "
+                 f"{(first.detail or '')[:300]}")
     out_path.write_text(
         json.dumps(doc.model_dump(), ensure_ascii=False, indent=2), encoding="utf-8"
     )
@@ -224,6 +235,11 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
         f"\n{len(doc.triples)} triple(s) from {totals['assertions']}/{totals['sentences']}"
         f" asserting unit(s) -> {out_path}"
     )
+    if failures:
+        print(f"FAILED calls: {len(failures)}; their units have no triples "
+              f"(recorded in run.failures):")
+        for f in failures:
+            print(f"  units {f.units}: {f.error}  {(f.detail or '')[:90]!r}")
     if doc.anomaly_count:
         from collections import Counter
         kinds = Counter(a.split(";")[0].split(":")[0]
