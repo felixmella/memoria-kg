@@ -120,7 +120,7 @@ def print_stats(conn: Neo4jConnection) -> None:
     for r in top:
         print(f"  [{r['deg']:>2}] ({r['type']}) {r['name']}")
 
-    print("\nEntities appearing across multiple files (naive exact-string merges):")
+    print("\nEntities appearing across multiple files:")
     cross = conn.run(
         """
         MATCH (e:Entity)<-[:SUBJECT|OBJECT]-(s:Statement)
@@ -157,8 +157,8 @@ def main() -> None:
     parser.add_argument("--reset", action="store_true",
                         help="DELETE all nodes before loading (dev convenience)")
     parser.add_argument("--align", action="store_true",
-                        help="Step 2b: resolve entities with the semantic aligner "
-                             "(embeddings + LLM judge) instead of exact-string dedup")
+                        help="Step 2b: resolve entities and predicates with the semantic "
+                             "aligners (embeddings + LLM judge) instead of exact-string dedup")
     parser.add_argument("--judge-model", default=None,
                         help="Model for the alignment judges; otherwise JUDGE_MODEL from .env")
     parser.add_argument("--session", default=None, metavar="ID",

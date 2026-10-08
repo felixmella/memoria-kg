@@ -287,8 +287,10 @@ def main() -> None:
                              "so different methods over the same article stay comparable.")
     parser.add_argument("--article-id", default=None,
                         help="Minisite this document belongs to (narrative and chronology "
-                             "share one); otherwise derived from the filename at load time.")
-    parser.add_argument("--part", default=None, metavar="presentacion|cronologia")
+                             "share one); otherwise the article title in the filename.")
+    parser.add_argument("--part", default=None, metavar="presentacion|cronologia",
+                        help="Which tab of the minisite; otherwise cronologia for a "
+                             "_Chronology file and presentacion for the rest.")
     parser.add_argument("--title", default=None)
     parser.add_argument("--author", default=None)
     parser.add_argument("--url", default=None)
