@@ -1,20 +1,25 @@
 """Step 2b: inductive entity alignment as a LangGraph state machine.
 
 For each incoming entity mention the flow is: an exact lookup of names already resolved ->
-otherwise retrieve nearest existing entities (cosine over an in-memory working set) -> route
-by similarity thresholds -> for the ambiguous middle band, an LLM judge decides match-vs-new
-(seeing candidate sample statements to separate homonyms) -> commit (reuse an existing
-entity or create a new one).
+otherwise retrieve nearest existing entities (cosine over an in-memory working set) -> if the
+nearest is below the `low` threshold, create a new entity; otherwise an LLM judge decides
+match-vs-new (seeing candidate sample statements to separate homonyms) -> commit (reuse an
+existing entity or create a new one).
 
-Every decision carries a `route` saying how it was reached -- exact, auto, judge:match,
-judge:new, judge:invalid-key, new:below-threshold, new:empty-graph -- so any merge in the
-graph can be explained after the fact.
+Similarity alone never merges. An automatic match above a high threshold was tried and
+removed: embeddings barely register the one token that tells two names apart ("medalla de
+bronce" vs "medalla de plata", 0.95; "nombra" vs "es nombrado", 0.91), and in build-01 that
+shortcut saved 17 judge calls out of ~350 while producing two of its contradictions.
+
+Every decision carries a `route` saying how it was reached -- exact, judge:match,
+judge:new, judge:inverse (predicates), judge:invalid-key, new:below-threshold,
+new:empty-graph -- so any merge in the graph can be explained after the fact.
 
 Known limitation, by design: an identical full name with the same type is taken to be the
-same entity without asking the judge (exact route; before the exact lookup existed the same
-case auto-matched at cosine 1.0). Homonyms that share their complete canonical name are
-therefore merged. The judge arbitrates non-identical names and type conflicts only; sending
-every repeated name to it would cost a call per mention of an article's own subject.
+same entity without asking the judge (exact route). Homonyms that share their complete
+canonical name are therefore merged. The judge arbitrates non-identical names and type
+conflicts only; sending every repeated name to it would cost a call per mention of an
+article's own subject.
 
 The working set is loaded from Neo4j at construction and grown as new entities are created,
 so matching is correct and online within a load (no vector-index lag). Embeddings are still
@@ -24,7 +29,6 @@ stored on the nodes and a native Neo4j vector index is created for ad-hoc querie
 from __future__ import annotations
 
 import hashlib
-import re
 from datetime import datetime, timezone
 from typing import Iterable, List, Optional, TypedDict
 
@@ -42,16 +46,6 @@ def _norm_key(name: str) -> str:
 
 def _key(prefix: str, text: str) -> str:
     return prefix + hashlib.sha1(_norm_key(text).encode("utf-8")).hexdigest()[:12]
-
-
-def _numbers(text: str) -> frozenset:
-    """Digit groups appearing in a name.
-
-    Names that differ only by a number are near-identical to an embedding but are usually
-    distinct entities ("elecciones de 1927" vs "elecciones de 1952"), so a mismatch here
-    disqualifies the similarity shortcut and defers to the judge.
-    """
-    return frozenset(re.findall(r"\d+", text))
 
 
 def _unit(v) -> np.ndarray:
@@ -139,12 +133,12 @@ distinguir homónimos (personas, lugares o instituciones distintas con nombre pa
 
 class EntityAligner:
     def __init__(self, conn, client: OpenAI, judge_model: str,
-                 high: float = 0.93, low: float = 0.50, k: int = 5, traced: bool = False):
+                 low: float = 0.50, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
         self.judge_model = judge_model
         self.traced = traced
-        self.high, self.low, self.k = high, low, k
+        self.low, self.k = low, k
         self.keys: List[str] = []
         self._keyset: set = set()
         self.names: List[str] = []
@@ -154,8 +148,7 @@ class EntityAligner:
         # share is a known homonym: it leaves the map and goes to the judge from then on.
         self._alias: dict = {}
         self._ambiguous: set = set()
-        self.stats = {"exact": 0, "created": 0, "auto_matched": 0, "judged": 0,
-                      "judge_matched": 0}
+        self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -234,25 +227,6 @@ class EntityAligner:
         return {r["key"]: r["ex"] for r in rows}
 
     # ---- graph nodes ----
-    def _auto_match(self, state: AlignState, cands: list) -> Optional[str]:
-        """The best candidate safe to accept without spending a judge call, or None.
-
-        Scans every candidate above `high` rather than only the top one, so a same-type
-        match is not lost to an equally-scoring different-type neighbour. Names whose
-        digits differ are never auto-matched: see `_numbers`.
-        """
-        if (_norm_key(state["name"]), state["etype"]) in self._ambiguous:
-            # A name held by more than one entity: identical strings are exactly the case
-            # the similarity shortcut cannot separate.
-            return None
-        want = _numbers(state["name"])
-        for c in cands:
-            if c["score"] < self.high:
-                break
-            if c["type"] == state["etype"] and _numbers(c["name"]) == want:
-                return c["key"]
-        return None
-
     def _retrieve(self, state: AlignState) -> dict:
         known = self._alias.get((_norm_key(state["name"]), state["etype"]))
         if known is not None:
@@ -265,11 +239,6 @@ class EntityAligner:
             decision = {"action": "create", "route": "new:empty-graph"}
         elif cands[0]["score"] < self.low:
             decision = {"action": "create", "route": "new:below-threshold"}
-        else:
-            key = self._auto_match(state, cands)
-            if key is not None:
-                decision = {"action": "match", "key": key, "route": "auto"}
-                self.stats["auto_matched"] += 1
         return {"candidates": cands, "decision": decision}
 
     def _route(self, state: AlignState) -> str:
@@ -433,13 +402,13 @@ definición breve de la relación."""
 
 class PredicateAligner:
     def __init__(self, conn, client: OpenAI, judge_model: str, embed_model: str,
-                 high: float = 0.90, low: float = 0.55, k: int = 5, traced: bool = False):
+                 low: float = 0.55, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
         self.judge_model = judge_model
         self.traced = traced
         self.embed_model = embed_model
-        self.high, self.low, self.k = high, low, k
+        self.low, self.k = low, k
         self.keys: List[str] = []
         self.index: dict = {}          # key -> row in keys/labels/members
         self.labels: List[str] = []
@@ -452,8 +421,8 @@ class PredicateAligner:
         # replaces a predicate's embedding with its new label's, after which a raw form merged
         # into it earlier can score below the threshold and be split off on a later load.
         self._member: dict = {}
-        self.stats = {"exact": 0, "created": 0, "auto_matched": 0, "judged": 0,
-                      "judge_matched": 0, "redefined": 0}
+        self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0,
+                      "redefined": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -499,9 +468,6 @@ class PredicateAligner:
             decision = {"action": "create", "route": "new:empty-graph"}
         elif cands[0]["score"] < self.low:
             decision = {"action": "create", "route": "new:below-threshold"}
-        elif cands[0]["score"] >= self.high:
-            decision = {"action": "match", "key": cands[0]["key"], "route": "auto"}
-            self.stats["auto_matched"] += 1
         return {"candidates": cands, "decision": decision}
 
     def _route(self, state: PredAlignState) -> str:
