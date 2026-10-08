@@ -167,9 +167,9 @@ def main() -> None:
     args = parser.parse_args()
 
     load_env()
-    judge_model = embed_model = None
+    judge_model = embed_model = embed_dim = None
     if args.align:
-        from graph.embeddings import DEFAULT_EMBED_MODEL
+        from graph.embeddings import DEFAULT_EMBED_MODEL, EMBED_DIMS
         if not os.environ.get("OPENAI_API_KEY"):
             sys.exit("OPENAI_API_KEY must be set for --align (embeddings + judge).")
         # Its own setting, not OPENAI_MODEL (that one is the extraction model), and with no
@@ -180,6 +180,10 @@ def main() -> None:
         # This one keeps a default on purpose: it must match the dimension of the vector
         # indexes and of every embedding already stored, so it is not a free choice per run.
         embed_model = os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
+        embed_dim = EMBED_DIMS.get(embed_model)
+        if embed_dim is None:
+            sys.exit(f"Unknown dimension for EMBED_MODEL={embed_model}; add it to "
+                     "graph/embeddings.py:EMBED_DIMS.")
 
     try:
         conn = Neo4jConnection(target=args.target)
@@ -202,7 +206,7 @@ def main() -> None:
     if args.align:
         from extraction.tracing import build_client, tracing_available
         from graph.aligner import EntityAligner, PredicateAligner
-        ensure_vector_indexes(conn)
+        ensure_vector_indexes(conn, dim=embed_dim)
         client, traced = build_client()
         if traced:
             print(f"Langfuse tracing: ON (session {args.session or '-'})")

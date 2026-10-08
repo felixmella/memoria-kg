@@ -18,7 +18,7 @@ from graph.connection import Neo4jConnection
 from graph.loader import load_document_aligned
 from graph.model import ensure_constraints, ensure_vector_indexes
 
-from tests.support import FakeClient, document, merge_into_top
+from tests.support import DIM, FakeClient, document, merge_into_top
 
 URI = os.environ.get("NEO4J_TEST_URI", "bolt://localhost:7688")
 PASSWORD = os.environ.get("NEO4J_TEST_PASSWORD", "testpassword")
@@ -45,7 +45,7 @@ def conn():
 def graph(conn):
     conn.run("MATCH (n) DETACH DELETE n")
     ensure_constraints(conn)
-    ensure_vector_indexes(conn)
+    ensure_vector_indexes(conn, dim=DIM)
     return conn
 
 

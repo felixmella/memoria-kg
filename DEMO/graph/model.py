@@ -36,8 +36,11 @@ def ensure_constraints(conn) -> None:
         conn.run(c)
 
 
-def ensure_vector_indexes(conn, dim: int = 1536) -> None:
+def ensure_vector_indexes(conn, dim: int) -> None:
     """Native Neo4j vector index on entity embeddings (Step 2b).
+
+    `dim` is the embedding model's dimension (`graph.embeddings.EMBED_DIMS`). An index that
+    already exists keeps the dimension it was created with.
 
     Persisted for ad-hoc similarity queries and scale; the batch aligner additionally keeps
     an in-memory working set during a load to avoid vector-index eventual-consistency lag.

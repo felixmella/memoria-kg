@@ -6,8 +6,15 @@ from typing import List, Optional
 
 from openai import OpenAI
 
-DEFAULT_EMBED_MODEL = "text-embedding-3-small"  # 1536 dims
-EMBED_DIM = 1536
+DEFAULT_EMBED_MODEL = "text-embedding-3-small"
+# The vector indexes are created with the model's dimension, so a model missing here cannot
+# be used until its dimension is added.
+EMBED_DIMS = {
+    "text-embedding-3-small": 1536,
+    "text-embedding-3-large": 3072,
+    "text-embedding-ada-002": 1536,
+}
+EMBED_DIM = EMBED_DIMS[DEFAULT_EMBED_MODEL]
 
 
 def embed_texts(client: OpenAI, texts: List[str], model: str = DEFAULT_EMBED_MODEL,
