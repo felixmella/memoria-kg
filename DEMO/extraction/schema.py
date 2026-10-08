@@ -284,6 +284,11 @@ def _drop_article(flat_text: str) -> str:
     return flat_text
 
 
+def _contains(needle: str, haystack: str) -> bool:
+    """`needle` occurs in `haystack` as whole words: "Chile" is not in "chilena"."""
+    return bool(needle) and re.search(rf"(?<!\w){re.escape(needle)}(?!\w)", haystack) is not None
+
+
 def appears_in(surface: Optional[str], unit_text: str) -> bool:
     """Whether an explicit mention really occurs in the unit it is attributed to.
 
@@ -291,21 +296,21 @@ def appears_in(surface: Optional[str], unit_text: str) -> bool:
     for every non-null surface. It is the deterministic guard on unit attribution: methods
     that answer about several units in one call have the model cite a unit index, and a
     mis-cited index almost always lands the mention in a unit that does not contain it.
-    Tolerant of whitespace and case only — a different sentence will not match either way.
+    Tolerant of whitespace, case and typography only, and matched as whole words: a
+    fragment of a longer word ("Chile" in "chilena") is not the mention.
     """
     if surface is None:
         return True
-    if _flat(surface) in _flat(unit_text):
+    if _contains(_flat(surface), _flat(unit_text)):
         return True
     # The mention is quoted in the source but returned bare, or carries an article the
     # source contracts away ("el giro" where the source writes "al giro"). Neither
     # difference can make a mention from a *different* sentence match, so folding them
     # removes false alarms without weakening the guard.
     bare_unit = _flat(_strip_quotes(unit_text))
-    if _flat(_strip_quotes(surface)) in bare_unit:
+    if _contains(_flat(_strip_quotes(surface)), bare_unit):
         return True
-    trimmed = _drop_article(_flat(_strip_quotes(surface)))
-    return bool(trimmed) and trimmed in bare_unit
+    return _contains(_drop_article(_flat(_strip_quotes(surface))), bare_unit)
 
 
 # --------------------------------------------------------------------------------------
@@ -318,12 +323,15 @@ def appears_in(surface: Optional[str], unit_text: str) -> bool:
 
 _DATE = r"\d{4}(?:-\d{2}(?:-\d{2})?)?"
 _OPEN = r"\.\."
+_CENTURY = r"[IVXLCDM]+"
+# A range end is a date, a century ("siglos XIX y XX" is XIX/XX) or open.
+_END = rf"(?:{_DATE}|{_CENTURY}|{_OPEN})"
 
 TEMPORAL_PATTERNS = {
     TemporalKind.YEAR: re.compile(r"^\d{4}$"),
     TemporalKind.DATE: re.compile(rf"^{_DATE}$"),
-    TemporalKind.CENTURY: re.compile(r"^[IVXLCDM]+$", re.IGNORECASE),
-    TemporalKind.PERIOD: re.compile(rf"^(?:{_DATE}|{_OPEN})/(?:{_DATE}|{_OPEN})$"),
+    TemporalKind.CENTURY: re.compile(rf"^{_CENTURY}$", re.IGNORECASE),
+    TemporalKind.PERIOD: re.compile(rf"^{_END}/{_END}$", re.IGNORECASE),
 }
 
 _KIND_NAMES = {k.value for k in TemporalKind}
@@ -358,11 +366,16 @@ def normalize_temporal(t: TemporalInfo) -> Tuple[TemporalInfo, List[str]]:
         if len(halves) == 2 and halves[0] == halves[1] and halves[0] != "..":
             anomalies.append(f"degenerate range {value!r}: both ends equal, not a period")
 
+    normalized = t.model_copy(update={"value": value})
     pattern = TEMPORAL_PATTERNS.get(kind)
     if pattern is not None and not pattern.match(value):
         anomalies.append(f"value {value!r} does not match the {kind.value} format")
+    elif temporal_interval(normalized) is None:
+        # Well-formed but no real span: 1833-02-30, a range that ends before it starts, or
+        # one open at both ends. Without this it would silently get no queryable interval.
+        anomalies.append(f"value {value!r} does not denote a calendar interval")
 
-    return t.model_copy(update={"value": value}), anomalies
+    return normalized, anomalies
 
 
 # How a century maps to years. "popular": siglo XIX = 1800-1899, which is how the corpus

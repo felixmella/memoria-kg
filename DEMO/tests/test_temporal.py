@@ -50,3 +50,17 @@ def test_kind_name_as_value_is_dropped_and_recorded():
 def test_unplaced_kinds_lose_their_value():
     t, anomalies = normalize_temporal(info("1900", "atemporal"))
     assert t.value is None and anomalies
+
+
+@pytest.mark.parametrize("value,kind", [
+    ("1833-02-30", "date"), ("1833-13", "date"), ("1900/1850", "period"), ("../..", "period"),
+])
+def test_a_well_formed_value_with_no_real_span_is_recorded(value, kind):
+    _, anomalies = normalize_temporal(info(value, kind))
+    assert anomalies == [f"value {value!r} does not denote a calendar interval"]
+
+
+def test_a_range_of_centuries_is_a_valid_period():
+    t, anomalies = normalize_temporal(info("XIX/XX", "period"))
+    assert anomalies == []
+    assert temporal_interval(t) == (date(1800, 1, 1), date(1999, 12, 31), "range")
