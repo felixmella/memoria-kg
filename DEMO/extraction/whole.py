@@ -33,8 +33,9 @@ bill -- but it is off by default so that `whole-article` means the single call i
 from __future__ import annotations
 
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import Callable, List, Optional
 
+from .calls import structured_call
 from .prompts import PROMPT_VERSION, system_prompt
 from .schema import (
     ContextKind,
@@ -115,19 +116,15 @@ def _render_found(triples: List[RawTriple]) -> str:
     return "\n".join(lines)
 
 
-def extract_pass(client, model: str, system: str, user: str, extra: Optional[dict] = None):
-    """One structured call covering the whole article. Returns (MultiUnitExtraction, usage)."""
-    completion = client.chat.completions.parse(
-        model=model,
-        messages=[{"role": "system", "content": system},
-                  {"role": "user", "content": user}],
-        response_format=MultiUnitExtraction,
-        **(extra or {}),
-    )
-    parsed = completion.choices[0].message.parsed
-    if parsed is None:  # refusal or unparsable
-        return MultiUnitExtraction(units=[]), completion.usage
-    return parsed, completion.usage
+def extract_pass(client, model: str, system: str, user: str, units: List[int],
+                 pass_index: int = 0, extra: Optional[dict] = None):
+    """One structured call covering the whole article.
+
+    Returns `(MultiUnitExtraction | None, usage, UnitFailure | None)`; see `structured_call`.
+    """
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    return structured_call(client, model, messages, MultiUnitExtraction, units=units,
+                           pass_index=pass_index, extra=extra)
 
 
 def extract_document_whole(
@@ -137,13 +134,14 @@ def extract_document_whole(
     model: str,
     gleanings: int = 0,
     block_units: bool = False,
-    progress: Optional[callable] = None,
+    progress: Optional[Callable] = None,
     traced: bool = False,
     session_id: Optional[str] = None,
 ) -> DocumentExtraction:
     """Extract the whole article in one call, plus `gleanings` follow-up passes.
 
-    `progress(units, result, usage)` is called once per pass.
+    `progress(units, result, usage)` is called once per pass; `result` is None when the
+    call failed, and the failure is recorded in `run.failures`.
     """
     units = split_blocks(text) if block_units else split_sentences(text)
     unit_kind = UnitKind.BLOCK if block_units else UnitKind.SENTENCE
@@ -154,6 +152,7 @@ def extract_document_whole(
     triples: List[RawTriple] = []
     answered: set = set()
     bad_index = 0
+    repeated = 0
 
     params = {
         "unit_kind": unit_kind.value,
@@ -194,8 +193,8 @@ def extract_document_whole(
                 user = GLEANING_TEMPLATE.format(
                     topic=topic, block=block, already=_render_found(triples)
                 )
-            result, usage = extract_pass(
-                client, model, system, user,
+            result, usage, failure = extract_pass(
+                client, model, system, user, units=list(by_index), pass_index=pass_index,
                 extra=call_kwargs(
                     traced, f"pass-{pass_index}",
                     doc_id=source.doc_id, pass_index=pass_index,
@@ -205,13 +204,22 @@ def extract_document_whole(
             )
             if progress:
                 progress(units, result, usage)
+            if failure is not None:
+                run.failures.append(failure)
+                continue
 
+            in_pass: set = set()
             for unit_result in result.units:
                 unit = by_index.get(unit_result.unit_index)
                 if unit is None:
                     # Cited a unit that does not exist; there is no honest span to attach.
                     bad_index += 1
                     continue
+                if unit.index in in_pass:
+                    # A second answer for the same unit in one pass would double its triples.
+                    repeated += 1
+                    continue
+                in_pass.add(unit.index)
                 answered.add(unit.index)
                 if not unit_result.is_assertion:
                     continue
@@ -229,6 +237,8 @@ def extract_document_whole(
             "units_answered": len(answered),
             "units_skipped": len(units) - len(answered),
             "out_of_range_unit_indices": bad_index,
+            "repeated_unit_answers": repeated,
+            "n_failed_calls": len(run.failures),
             "gleaned": sum(1 for t in doc.triples if t.pass_index > 0),
         })
 
@@ -237,5 +247,6 @@ def extract_document_whole(
         "units_answered": len(answered),
         "units_skipped": len(units) - len(answered),
         "out_of_range_unit_indices": bad_index,
+        "repeated_unit_answers": repeated,
     })
     return doc

@@ -34,8 +34,9 @@ from __future__ import annotations
 
 from collections import OrderedDict
 from datetime import datetime, timezone
-from typing import Dict, List, Optional, Tuple
+from typing import Callable, Dict, List, Optional, Tuple
 
+from .calls import structured_call
 from .prompts import PROMPT_VERSION, system_prompt
 from .schema import (
     ContextKind,
@@ -175,19 +176,19 @@ def _render_block(chunk: List[Sentence]) -> str:
     return "\n".join(f"[{u.index}] {u.text}" for u in chunk)
 
 
-def extract_chunk(client, model: str, state: str, block: str, extra: Optional[dict] = None):
-    """One structured call covering a whole chunk. Returns (MultiUnitExtraction, usage)."""
+def extract_chunk(client, model: str, state: str, chunk: List[Sentence],
+                  extra: Optional[dict] = None):
+    """One structured call covering a whole chunk.
+
+    Returns `(MultiUnitExtraction | None, usage, UnitFailure | None)`; see `structured_call`.
+    """
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": USER_TEMPLATE.format(state=state, block=block)},
+        {"role": "user",
+         "content": USER_TEMPLATE.format(state=state, block=_render_block(chunk))},
     ]
-    completion = client.chat.completions.parse(
-        model=model, messages=messages, response_format=MultiUnitExtraction, **(extra or {})
-    )
-    parsed = completion.choices[0].message.parsed
-    if parsed is None:  # refusal or unparsable
-        return MultiUnitExtraction(units=[]), completion.usage
-    return parsed, completion.usage
+    return structured_call(client, model, messages, MultiUnitExtraction,
+                           units=[u.index for u in chunk], extra=extra)
 
 
 def extract_document_sequential(
@@ -199,13 +200,14 @@ def extract_document_sequential(
     max_state_entities: int = 40,
     tail_chars: int = 320,
     block_units: bool = False,
-    progress: Optional[callable] = None,
+    progress: Optional[Callable] = None,
     traced: bool = False,
     session_id: Optional[str] = None,
 ) -> DocumentExtraction:
     """Walk `text` once in chunks, carrying bounded state forward.
 
-    `progress(chunk, result, usage)` is called once per chunk rather than once per unit.
+    `progress(chunk, result, usage)` is called once per chunk rather than once per unit;
+    `result` is None when the call failed, and the failure is recorded in `run.failures`.
     """
     units = split_blocks(text) if block_units else split_sentences(text)
     unit_kind = UnitKind.BLOCK if block_units else UnitKind.SENTENCE
@@ -215,6 +217,7 @@ def extract_document_sequential(
                          topic=source.title)
     triples: List[RawTriple] = []
     bad_index = 0
+    repeated = 0
     peak_state = 0
 
     params = {
@@ -246,13 +249,12 @@ def extract_document_sequential(
         for c_i, chunk in enumerate(chunks):
             rendered = state.render()
             peak_state = max(peak_state, len(rendered))
-            block = _render_block(chunk)
             ctx = ContextRef(
                 kind=ContextKind.CARRIED_STATE, doc_id=source.doc_id,
                 n_chars=len(rendered), digest=digest_of(rendered),
             )
-            result, usage = extract_chunk(
-                client, model, rendered, block,
+            result, usage, failure = extract_chunk(
+                client, model, rendered, chunk,
                 extra=call_kwargs(
                     traced, f"chunk-{c_i}",
                     doc_id=source.doc_id, chunk_index=c_i,
@@ -263,8 +265,15 @@ def extract_document_sequential(
             )
             if progress:
                 progress(chunk, result, usage)
+            if failure is not None:
+                run.failures.append(failure)
+                # The text still moves the state forward, so the next chunk can resolve
+                # what this one introduced even though nothing was extracted from it.
+                state.update([], chunk[-1].text)
+                continue
 
             by_index = {u.index: u for u in chunk}
+            answered: set = set()
             produced: List[RawTriple] = []
             for unit_result in result.units:
                 unit = by_index.get(unit_result.unit_index)
@@ -273,6 +282,11 @@ def extract_document_sequential(
                     # attach, so the answer is dropped rather than anchored to a guess.
                     bad_index += 1
                     continue
+                if unit.index in answered:
+                    # A second answer for the same unit in one call would double its triples.
+                    repeated += 1
+                    continue
+                answered.add(unit.index)
                 if not unit_result.is_assertion:
                     continue
                 provenance = Provenance(
@@ -291,10 +305,13 @@ def extract_document_sequential(
             "n_anomalies": doc.anomaly_count,
             "n_chunks": len(chunks),
             "out_of_range_unit_indices": bad_index,
+            "repeated_unit_answers": repeated,
+            "n_failed_calls": len(run.failures),
             "peak_state_chars": peak_state,
         })
 
     flush(traced)
     doc.run.params["out_of_range_unit_indices"] = bad_index
+    doc.run.params["repeated_unit_answers"] = repeated
     doc.run.params["peak_state_chars"] = peak_state
     return doc
