@@ -56,3 +56,10 @@ def test_long_document_context_is_a_fixed_grid():
         ctx, start, end = build_context(text, u.start, u.end, max_chars=500)
         assert start <= u.start and u.end <= end and ctx == text[start:end]
 
+
+def test_ordinary_words_that_look_like_abbreviations_still_end_a_sentence():
+    assert texts("Le ofrecieron el cargo y dijo que no. Luego partió a Europa.") == [
+        "Le ofrecieron el cargo y dijo que no.",
+        "Luego partió a Europa.",
+    ]
+    assert texts("Vivió en la calle No. 5 de Santiago.") == ["Vivió en la calle No. 5 de Santiago."]

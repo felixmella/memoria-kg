@@ -17,10 +17,12 @@ from typing import List, NamedTuple
 _TERMINATORS = ".!?"
 _CLOSERS = "\"'”’)]»"
 
-# Tokens that end in a period but do not end a sentence.
+# Tokens that end in a period but do not end a sentence. Not "no" (número) or "san": both are
+# also ordinary words that end sentences ("dijo que no."), and "No. 5" never splits anyway,
+# since a boundary needs a capital after the period.
 _ABBREV = {
     "sr", "sra", "srta", "dr", "dra", "prof", "gral", "cnel", "tte", "cap", "sgto",
-    "av", "avda", "fr", "fray", "sto", "sta", "san", "núm", "nro", "no", "vol", "ed",
+    "av", "avda", "fr", "fray", "sto", "sta", "núm", "nro", "vol", "ed",
     "etc", "ej", "ca", "pp", "p", "vs", "ss", "a.c", "d.c", "ee.uu", "ud", "uds",
     # Company forms: in this corpus these are almost always mid-sentence ("Compañía de
     # Aceros del Pacífico S.A. (CAP)"), and splitting there cuts a clause in half.
