@@ -3,7 +3,9 @@
 The cases come from build-01, where they went wrong.
 """
 
-from graph.aligner import EntityAligner, JudgeDecision, PredicateAligner, PredJudgeDecision
+from graph.aligner import (
+    CanonicalDef, EntityAligner, JudgeDecision, PredicateAligner, PredJudgeDecision,
+)
 
 from tests.support import FakeClient, FakeConn
 
@@ -184,3 +186,30 @@ def test_a_resolution_says_how_it_was_reached():
     assert (merged.key, merged.route, merged.score) == (first.key, "judge:match", 0.6)
     again = a.align("CORFO", "ORG", "", client.vector("CORFO"))
     assert (again.route, again.score) == ("exact", None)
+
+
+def test_the_working_set_grows_past_its_initial_capacity():
+    client = FakeClient()
+    a = entity_aligner(client)
+    keys = [align_entity(a, client, f"Entidad número {i}") for i in range(200)]
+    assert len(set(keys)) == 200 and a.vectors.n == 200
+    assert align_entity(a, client, "Entidad número 150") == keys[150]  # exact, still found
+    nearest = a._candidates(client.vector("Entidad número 199"))[0]
+    assert nearest["key"] == keys[199] and round(nearest["score"], 4) == 1.0
+
+
+def test_redefinition_relabels_a_merged_predicate_and_its_vector():
+    client = FakeClient()
+    client.place("asume como", "asumió como", 0.8)
+    conn = FakeConn({"WHERE p.key IN $keys AND size(p.members)": lambda params: [
+        {"key": params["keys"][0], "members": ["asumió como", "asume como"]}]})
+    p = predicate_aligner(client, conn)
+    key = p.align("asumió como", client.vector("asumió como")).key
+    client.answer = answers(PredJudgeDecision(relation="same", match_key=key, reason="-"),
+                            CanonicalDef(label="asumir un cargo", definition="..."))
+    p.align("asume como", client.vector("asume como"))
+    assert p.redefine() == [key] and p.dirty == set()
+    assert p.labels[p.index[key]] == "asumir un cargo"
+    # A later mention is compared against the new label's embedding.
+    top = p._candidates(client.vector("asumir un cargo"))[0]
+    assert top["key"] == key and round(top["score"], 4) == 1.0

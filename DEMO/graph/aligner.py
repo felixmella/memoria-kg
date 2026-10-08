@@ -54,6 +54,35 @@ def _unit(v) -> np.ndarray:
     return a / n if n else a
 
 
+class _Vectors:
+    """The working set's unit vectors, one row per node, in a matrix that doubles as it fills.
+
+    Stacking a new row onto the matrix for every node created copied the whole matrix each
+    time, which is quadratic over a load; invisible at a few hundred entities, not at the
+    corpus.
+    """
+
+    def __init__(self) -> None:
+        self._m: Optional[np.ndarray] = None
+        self.n = 0
+
+    def add(self, v) -> None:
+        v = _unit(v)
+        if self._m is None:
+            self._m = np.empty((64, v.size), dtype=np.float32)
+        elif self.n == len(self._m):
+            self._m = np.concatenate([self._m, np.empty_like(self._m)])
+        self._m[self.n] = v
+        self.n += 1
+
+    def replace(self, i: int, v) -> None:
+        self._m[i] = _unit(v)
+
+    def similarities(self, v) -> np.ndarray:
+        """Cosine of `v` against every row (rows and `v` are unit-normalized)."""
+        return self._m[: self.n] @ _unit(v)
+
+
 def _now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -184,7 +213,7 @@ class EntityAligner:
         self._keyset: set = set()
         self.names: List[str] = []
         self.types: List[str] = []
-        self.mat: Optional[np.ndarray] = None  # N x dim, unit-normalized
+        self.vectors = _Vectors()  # row i is the embedding of keys[i]
         # Names already resolved, as (normalized name, type) -> key. A name two entities
         # share is a known homonym: it leaves the map and goes to the judge from then on.
         self._alias: dict = {}
@@ -212,8 +241,7 @@ class EntityAligner:
                     self._register_alias(alias, r["type"], r["key"])
 
     def _add_memory(self, key: str, name: str, etype: str, emb) -> None:
-        v = _unit(emb).reshape(1, -1)
-        self.mat = v if self.mat is None else np.vstack([self.mat, v])
+        self.vectors.add(emb)
         self.keys.append(key)
         self._keyset.add(key)
         self.names.append(name)
@@ -242,9 +270,9 @@ class EntityAligner:
             self._ambiguous.add(k)
 
     def _candidates(self, vec) -> list:
-        if self.mat is None or not self.keys:
+        if not self.keys:
             return []
-        sims = self.mat @ _unit(vec)
+        sims = self.vectors.similarities(vec)
         order = np.argsort(-sims)[: self.k]
         return [
             {"key": self.keys[i], "name": self.names[i],
@@ -471,7 +499,7 @@ class PredicateAligner:
         self.index: dict = {}          # key -> row in keys/labels/members
         self.labels: List[str] = []
         self.members: List[list] = []
-        self.mat: Optional[np.ndarray] = None
+        self.vectors = _Vectors()  # row i is the embedding of keys[i]
         # Referenced by this load, and (subset) those whose member set actually changed.
         self.touched: set = set()
         self.dirty: set = set()
@@ -498,8 +526,7 @@ class PredicateAligner:
             self._add_memory(r["key"], r["label"], r["members"] or [], r["emb"])
 
     def _add_memory(self, key: str, label: str, members: list, emb) -> None:
-        v = _unit(emb).reshape(1, -1)
-        self.mat = v if self.mat is None else np.vstack([self.mat, v])
+        self.vectors.add(emb)
         self.index[key] = len(self.keys)
         self.keys.append(key)
         self.labels.append(label)
@@ -508,9 +535,9 @@ class PredicateAligner:
             self._member.setdefault(_norm_key(m), key)
 
     def _candidates(self, vec) -> list:
-        if self.mat is None or not self.keys:
+        if not self.keys:
             return []
-        sims = self.mat @ _unit(vec)
+        sims = self.vectors.similarities(vec)
         order = np.argsort(-sims)[: self.k]
         return [
             {"key": self.keys[i], "label": self.labels[i],
@@ -714,7 +741,7 @@ class PredicateAligner:
             i = self.index.get(k)
             if i is not None:
                 self.labels[i] = label
-                self.mat[i] = _unit(vec)
+                self.vectors.replace(i, vec)
             self.stats["redefined"] += 1
         self.dirty.difference_update(keys)
         return keys
