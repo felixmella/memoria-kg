@@ -1,56 +1,6 @@
-"""Step 1 extraction package: raw historical text -> structured triples."""
+"""Step 1 extraction package: raw historical text -> structured triples.
 
-from .schema import (
-    SCHEMA_VERSION,
-    ContextKind,
-    ContextRef,
-    DocumentExtraction,
-    EntityMention,
-    EntityType,
-    ExtractionRun,
-    LLMTriple,
-    MultiUnitExtraction,
-    Provenance,
-    RawTriple,
-    SourceMeta,
-    TemporalInfo,
-    TemporalKind,
-    UnitExtraction,
-    UnitKind,
-    UnitResult,
-    build_raw_triple,
-    digest_of,
-    normalize_temporal,
-    verify_provenance,
-)
-from .segment import Sentence, build_context, split_sentences
-from .extract import extract_document, extract_unit
-
-__all__ = [
-    "SCHEMA_VERSION",
-    "ContextKind",
-    "ContextRef",
-    "DocumentExtraction",
-    "EntityMention",
-    "EntityType",
-    "ExtractionRun",
-    "LLMTriple",
-    "MultiUnitExtraction",
-    "Provenance",
-    "RawTriple",
-    "SourceMeta",
-    "TemporalInfo",
-    "TemporalKind",
-    "UnitExtraction",
-    "UnitKind",
-    "UnitResult",
-    "build_raw_triple",
-    "digest_of",
-    "normalize_temporal",
-    "verify_provenance",
-    "Sentence",
-    "build_context",
-    "split_sentences",
-    "extract_document",
-    "extract_unit",
-]
+Deliberately empty: import from the submodules (`extraction.schema`, `extraction.segment`,
+...). Re-exporting them here made importing the schema load the OpenAI client too, which
+`run.py --segment-only` is meant to work without.
+"""
