@@ -59,7 +59,28 @@ What these runs established:
 |---|---|---|---|
 | `build-01` (2026-09-22) | Pedro Aguirre Cerda, González Videla, Juan Antonio Ríos (narrative + chronology), El boxeo en Chile (narrative) | gpt-5.4, prompt v2; narratives sequential-state (chunk 2000), chronologies unit-context with the narrative as context | snapshot `data/snapshots/build-01.json.gz`; judge gpt-5.4 |
 
+| build-02 (2026-10-08) | the same seven files, re-aligned (no re-extraction; graph only) | build-01's | snapshot `data/snapshots/build-02.json.gz`; judge **gpt-5.4-mini**; aligner after the review fixes |
+
 build-01 cost USD 1.72 in Langfuse session `build-01`: extraction 0.83, alignment 0.84,
 predicate redefinition 0.06. Its alignment contradictions (the silver medal merged into the
 bronze one, converse predicates merged) were fixed after it, in the aligner; the build itself
 predates those fixes.
+
+build-02 re-aligned build-01's extractions with the fixed aligner, in build-01's load order
+and grouping, for USD 0.31 (session `build-02`). Two things changed at once, the aligner and
+the judge model (gpt-5.4 → gpt-5.4-mini, for budget), so differences are not attributable to
+either alone. Observed:
+
+- **The targeted defects are gone.** No statement is lost (363 of 363); "venciendo la
+  candidatura interna de" and "iniciada por" are judged `inverse` and kept apart; every source
+  carries its URL. The judge answered `inverse` 12 times in all.
+- **The cheaper judge merges much more, with clear contradictions.** 89 merged entity names
+  against 57, 216 entities against 248; 14 statements with the same entity as subject and
+  object against 3 (12 flagged in `alignment_anomalies`). Among the merges: "gobierno de
+  Gabriel González Videla" into "gobierno de Pedro Aguirre Cerda"; "gobierno de Juan Antonio
+  Ríos" and "política del antecesor de Juan Antonio Ríos" into Juan Antonio Ríos; "Carlos
+  Dávila" into the junta he presided; "boxeo chileno" into "logros internacionales del boxeo
+  chileno"; the bronze and silver medals both into "medallas obtenidas por Chile en ...
+  Melbourne". The pattern is an entity merged with something about it.
+- Labelling sheets: `data/audit/build-01-alignment.csv` (gpt-5.4) and
+  `data/audit/build-02-alignment.csv` (gpt-5.4-mini) measure judge precision per tier.
