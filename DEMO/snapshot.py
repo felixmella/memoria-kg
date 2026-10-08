@@ -27,6 +27,7 @@ import sys
 from pathlib import Path
 from typing import Dict, Iterator, List
 
+from env import load_env
 from graph.connection import Neo4jConnection
 from graph.embeddings import EMBED_DIM
 from graph.model import ensure_constraints, ensure_vector_indexes
@@ -143,8 +144,6 @@ def import_graph(conn: Neo4jConnection, snap: dict) -> None:
 
 
 def main() -> None:
-    from load import load_env
-
     parser = argparse.ArgumentParser(description="Export or import a graph snapshot")
     sub = parser.add_subparsers(dest="cmd", required=True)
     exp = sub.add_parser("export", help="write the graph to a snapshot file")

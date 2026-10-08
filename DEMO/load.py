@@ -22,25 +22,12 @@ import os
 import sys
 from pathlib import Path
 
+from env import load_env
 from extraction.schema import DocumentExtraction
 from extraction.tracing import document_trace, flush
 from graph.connection import Neo4jConnection
 from graph.loader import LoadResult, derive_article_id, load_document, load_document_aligned
 from graph.model import ensure_constraints, ensure_vector_indexes
-
-ROOT = Path(__file__).resolve().parent
-
-
-def load_env() -> None:
-    env_path = ROOT / ".env"
-    if not env_path.exists():
-        return
-    for line in env_path.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        key, _, value = line.partition("=")
-        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
 def assert_uniform_mode(conn: Neo4jConnection, aligned: bool) -> None:

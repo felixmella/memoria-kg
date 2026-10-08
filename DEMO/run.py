@@ -18,6 +18,7 @@ import os
 import sys
 from pathlib import Path
 
+from env import load_env
 from extraction.schema import SourceMeta
 from extraction.segment import split_sentences
 
@@ -38,19 +39,6 @@ def title_from_stem(stem: str) -> str:
         if stem.lower().endswith(suffix.lower()):
             return stem[: -len(suffix)]
     return stem
-
-
-def load_env() -> None:
-    """Load a local .env if present, without requiring python-dotenv."""
-    env_path = ROOT / ".env"
-    if not env_path.exists():
-        return
-    for line in env_path.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        key, _, value = line.partition("=")
-        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
 def cmd_segment_only(text: str) -> None:
