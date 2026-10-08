@@ -1,40 +1,95 @@
-# KG Demo — Step 1: Raw extraction
+# DEMO — the pipeline
 
-Turns any historical source text into structured, provenance-tagged Subject–Predicate–
-Object triples ready to be loaded into a knowledge graph. **No database and no alignment
-yet** — this step only produces the faithful raw material (raw predicates, entity
-surface + best canonical guess, temporal info, sentence-level provenance) that Step 2
-(entity/predicate alignment + Neo4j insertion) will consume.
-
-## How it works
-
-1. The text is segmented into sentences **in Python**, keeping exact character offsets
-   (`extraction/segment.py`). Provenance is therefore deterministic and verifiable.
-2. For each sentence, one structured LLM call receives the **target sentence + the broader
-   document context**. The model decides whether the sentence asserts a placeable fact and,
-   if so, returns the triples — resolving implicit subjects/objects/dates from the context
-   (`extraction/extract.py`). Predicates are kept **verbatim** (no normalization).
-3. We attach the sentence's offsets to each triple and write a `DocumentExtraction` JSON
-   (`extraction/schema.py`).
+Memoria Chilena text → provenance-anchored triples (JSON) → reified knowledge graph (Neo4j).
+The design is described in the repository README; this file is how to run it.
 
 ## Setup
 
 ```bash
 py -3.13 -m venv .venv
-.venv\Scripts\activate          # PowerShell: .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-copy .env.example .env          # then paste your OPENAI_API_KEY into .env
+.venv\Scripts\activate                 # Linux/macOS: source .venv/bin/activate
+pip install -r requirements-dev.txt    # requirements.txt + pytest
+copy .env.example .env                 # then fill it in; .env is gitignored
+docker compose up -d                   # local Neo4j: http://localhost:7474, bolt :7687
 ```
 
-## Run
+`.env` holds the OpenAI key, the extraction model (`OPENAI_MODEL`), the alignment judge
+(`JUDGE_MODEL`), the local and Aura Neo4j credentials, and optionally Langfuse keys (without
+them nothing is traced and everything else works the same).
+
+## Extract: `run.py`
 
 ```bash
-# Inspect segmentation only — no API key, no calls:
+# Segmentation only: no key, no calls.
 python run.py data/input/sample_synthetic.txt --segment-only
 
-# Full extraction -> data/output/<doc_id>.json
-python run.py data/input/sample_synthetic.txt
-python run.py data/input/sample_synthetic.txt --model gpt-4.1
+# A narrative, into a named run folder (named runs are committed; see below).
+python run.py "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
+  --method sequential-state --output-dir data/output/build-02 --session build-02
+
+# Its chronology: blank-line entries, the narrative as context for each.
+python run.py "data/input/Pedro Aguirre Cerda (1879-1941)_Chronology.txt" \
+  --chronology-context "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
+  --output-dir data/output/build-02 --session build-02
 ```
 
-Drop any `.txt` historical source into `data/input/` and point `run.py` at it.
+Methods, all writing the same `DocumentExtraction` contract (`extraction/schema.py`):
+
+| `--method` | Calls | Context |
+|---|---|---|
+| `unit-context` (default) | one per sentence or entry | the whole document (or narrative, in chronology mode) |
+| `sequential-state` | one per chunk of `--chunk-chars` | a bounded state carried from earlier chunks |
+| `whole-article` | one, plus `--gleanings N` | the whole article, numbered |
+
+A chronology (`*_Chronology.txt`) must be run with `--chronology-context`, which only
+`unit-context` supports; `--part presentacion` extracts one as plain narrative instead.
+
+A call that fails (truncated output, content filter, refusal, invalid output, API error) is
+recorded in `run.failures` with whatever the model returned, and the run goes on; a run where
+every call failed writes nothing. Contract violations the model makes are recorded per
+triple in `anomalies`, never raised.
+
+## Load: `load.py`
+
+```bash
+python load.py --align --session build-02 data/output/build-02/*.json   # into local
+python load.py                                                          # graph stats only
+```
+
+`--align` resolves entities and predicates with embeddings plus an LLM judge (always the
+judge above the similarity floor; never similarity alone). Without it, entities and
+predicates are deduplicated by exact string only; the two modes refuse to share a database.
+`--reset` wipes the graph first; `--target aura` writes to Aura instead of local.
+
+Each `Statement` carries its source span, its time as a queryable interval, the extraction
+run and trace, the mention names and types as extracted, and how each of subject, object and
+predicate was aligned (`*_route`, `*_score`). A statement whose subject and object were merged
+into one entity is flagged in `alignment_anomalies`. Re-loading the same file adds nothing.
+
+## Copy the graph: `snapshot.py`
+
+```bash
+python snapshot.py export                                   # local -> data/snapshots/<time>.json.gz
+python snapshot.py import data/snapshots/build-01.json.gz --to aura --reset
+```
+
+The graph is built once, on local, and copied from there: rebuilding would not reproduce it,
+since alignment asks a model.
+
+## Tests
+
+```bash
+python -m pytest                                  # offline, a few seconds, no API calls
+docker compose --profile test up -d neo4j-test    # optional: enables the Neo4j tests
+```
+
+The integration tests run the aligned load against a throwaway database on port 7688 (data
+in memory), wiping it on every test; they are skipped when it is down and refuse any other.
+
+## Data
+
+- `data/input/` — one file per Memoria Chilena tab, named for its article
+  (`<title>.txt`, `<title>_Chronology.txt`); `sources.json` gives each article's URL.
+- `data/output/<run>/` — named runs, committed; `EXPERIMENTS.md` indexes them. Files written
+  directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
+- `data/snapshots/` — graph snapshots; `build-01.json.gz` is the current build.

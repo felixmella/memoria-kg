@@ -73,8 +73,8 @@ extraction model, and the model's reasoning notes. Intransitive assertions (`X n
 
 Five figures were processed end to end (Pedro Aguirre Cerda, Gabriela Mistral, Gabriel González
 Videla, Juan Antonio Ríos, Carlos Ibáñez del Campo), both article and chronology for each,
-producing a graph of roughly 1,400 nodes. The saved extractions in `DEMO/data/output/` account
-for 434 triples.
+producing a graph of roughly 1,400 nodes. The saved extractions in
+`DEMO/data/output/legacy-v1/` account for 434 triples.
 
 Findings from that pilot:
 
@@ -91,6 +91,10 @@ Findings from that pilot:
   every sentence, input cost grows as O(n²) in sentence count — about USD 5 for 5 articles,
   which extrapolates to roughly USD 1,400 for the full corpus. Reducing this to linear while
   still resolving implicit references (coreference, inherited dates) is open work.
+  *Later measurement (build-01, September 2026) qualifies this:* with prompt caching the
+  quadratic input term is about a fifth of the extraction bill on these articles. Output
+  tokens are most of it, and entity/predicate alignment cost as much as extraction itself
+  (USD 0.84 of 1.72). See `DEMO/data/output/EXPERIMENTS.md`.
 - **Some relations exceed the schema.** Natural language occasionally asserts a three-entity
   relation that subject–predicate–object cannot hold without losing an argument. These are
   rare, and are left for a later refinement pass.
@@ -101,52 +105,54 @@ Findings from that pilot:
 DEMO/
   extraction/
     segment.py     sentence + block segmentation with character offsets
-    schema.py      Pydantic models: LLM output layer and stored layer
-    extract.py     the extraction call
+    schema.py      the output contract: LLM layer, provenance, stored layer
+    prompts.py     the extraction rules every method shares
+    extract.py     method unit-context: one call per unit, document as context
+    sequential.py  method sequential-state: chunks in order, bounded carried state
+    whole.py       method whole-article: one call, optional gleaning passes
+    calls.py       one structured call; a failure is recorded, not raised
+    tracing.py     Langfuse tracing (optional)
+    sources.py     published URL and attribution of each article
   graph/
-    connection.py  Neo4j driver wrapper
-    model.py       constraints and vector indexes
+    connection.py  Neo4j driver wrapper (local or Aura)
+    model.py       constraints and indexes
     loader.py      insertion, plain and aligned
     aligner.py     entity alignment and predicate canonicalization
     embeddings.py  embedding helpers
   run.py           CLI: text -> JSON extraction
   load.py          CLI: JSON -> Neo4j, with optional semantic alignment
-  data/input/      source texts from Memoria Chilena
-  data/output/     sample extractions
+  snapshot.py      CLI: copy the graph between databases through a file
+  tests/           offline test suite (pytest)
+  data/input/      source texts from Memoria Chilena, and sources.json
+  data/output/     named extraction runs, indexed in EXPERIMENTS.md
+  data/snapshots/  graph snapshots
 Informe_Final.pdf  full report (Spanish)
 Propuesta_Inicial.pdf  approved project proposal (Spanish)
 ```
 
 ## Running it
 
+Setup and every command are in [`DEMO/README.md`](DEMO/README.md). In short:
+
 ```bash
 cd DEMO
-python -m venv .venv && .venv/Scripts/activate     # Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env                                # add your OPENAI_API_KEY and Neo4j creds
-```
-
-```bash
-# Inspect segmentation only — no API key, no calls:
-python run.py data/input/sample_synthetic.txt --segment-only
-
-# Extract to data/output/<doc_id>.json:
-python run.py data/input/Pedro_Aguirre_Cerda_Memoria_Chilena.txt
-
-# Chronology mode: entries stay glued to their dates, article supplies context:
-python run.py data/input/Pedro_Aguirre_Cerda_Chronology.txt \
-  --chronology-context data/input/Pedro_Aguirre_Cerda_Memoria_Chilena.txt
-
-# Load into Neo4j with semantic entity/predicate alignment:
-python load.py --align data/output/Pedro_Aguirre_Cerda_*.json
+docker compose up -d          # the local Neo4j
+python run.py "data/input/Pedro Aguirre Cerda (1879-1941).txt" --method sequential-state
+python run.py "data/input/Pedro Aguirre Cerda (1879-1941)_Chronology.txt" \
+  --chronology-context "data/input/Pedro Aguirre Cerda (1879-1941).txt"
+python load.py --align "data/output/Pedro Aguirre Cerda (1879-1941).json" \
+  "data/output/Pedro Aguirre Cerda (1879-1941)_Chronology.json"
 ```
 
 ## Current stage
 
-The pipeline above is first-stage work, presented and approved by the department. The remaining
-work is to scale from 5 articles to the corpus, add call-level tracing, add graph refinement and
-correction passes, evaluate extraction faithfulness systematically across model tiers, and build
-a public query and visualization interface.
+The pipeline above is first-stage work, presented and approved by the department. Since then:
+three extraction methods sharing one versioned output contract (one of them linear in cost),
+call-level tracing in Langfuse, a local Neo4j as the source of truth with portable snapshots,
+and alignment that records on every statement how it was resolved. The remaining work is to
+scale from a handful of articles to the corpus, add graph refinement and correction passes,
+evaluate extraction faithfulness and alignment precision systematically, and build a public
+query and visualization interface.
 
 ## Sources and licensing
 
