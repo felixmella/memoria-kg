@@ -61,6 +61,15 @@ def cmd_segment_only(text: str) -> None:
 
 
 def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
+    # Memoria Chilena tabs: the chronology file carries the suffix, the narrative does not.
+    part = args.part or ("cronologia" if doc_id.endswith("_Chronology") else "presentacion")
+    if part == "cronologia" and not args.chronology_context:
+        # Checked before any call is paid for: without it the entries are split into
+        # sentences, so a date can land in a different unit from the event it dates.
+        sys.exit(f"{doc_id} is a chronology, but no --chronology-context was given. Pass its "
+                 f"narrative (--chronology-context <narrative>.txt), or --part presentacion "
+                 f"to extract it as narrative text on purpose.")
+
     load_env()
     if not os.environ.get("OPENAI_API_KEY"):
         sys.exit(
@@ -107,8 +116,7 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     source = SourceMeta(
         doc_id=doc_id,
         article_id=args.article_id or title,
-        # Memoria Chilena tabs: the chronology file carries the suffix, the narrative does not.
-        part=args.part or ("cronologia" if doc_id.endswith("_Chronology") else "presentacion"),
+        part=part,
         title=title,
         author=args.author,
         url=args.url,
