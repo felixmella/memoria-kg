@@ -3,7 +3,7 @@
 The cases come from build-01, where they went wrong.
 """
 
-from graph.aligner import EntityAligner, JudgeDecision, PredicateAligner
+from graph.aligner import EntityAligner, JudgeDecision, PredicateAligner, PredJudgeDecision
 
 from tests.support import FakeClient, FakeConn
 
@@ -98,3 +98,40 @@ def test_near_identical_predicates_always_go_to_the_judge():
     p.align(passive, client.vector(passive))
     p.align(active, client.vector(active))
     assert len(client.calls) == 1
+
+
+def test_an_inverse_predicate_is_kept_apart_and_linked():
+    # build-01 merged "venciendo la candidatura interna de" into "pierde las elecciones
+    # internas ante", so Ríos's win read as his defeat. The judge's own reason said "inversa".
+    lose = "pierde las elecciones internas ante"
+    win = "venciendo la candidatura interna de"
+    client = FakeClient()
+    client.place(win, lose, 0.72)
+    conn = FakeConn()
+    p = predicate_aligner(client, conn)
+    lose_key = p.align(lose, client.vector(lose))
+    client.answer = answers(PredJudgeDecision(relation="inverse", match_key=lose_key,
+                                              reason="relación inversa"))
+    win_key = p.align(win, client.vector(win))
+    assert win_key != lose_key
+    assert p.stats["judge_inverse"] == 1
+    created = conn.params_of("MERGE (p:Predicate")
+    assert [c["inverse_of"] for c in created] == [None, lose_key]
+
+
+def test_a_same_relation_predicate_is_merged():
+    client = FakeClient()
+    client.place("asume como", "asumió como", 0.8)
+    p = predicate_aligner(client)
+    key = p.align("asumió como", client.vector("asumió como"))
+    client.answer = answers(PredJudgeDecision(relation="same", match_key=key, reason="tiempo"))
+    assert p.align("asume como", client.vector("asume como")) == key
+
+
+def test_a_key_given_with_relation_none_is_not_a_match():
+    client = FakeClient()
+    client.place("murió en", "nació en", 0.8)
+    p = predicate_aligner(client)
+    key = p.align("nació en", client.vector("nació en"))
+    client.answer = answers(PredJudgeDecision(relation="none", match_key=key, reason="opuestas"))
+    assert p.align("murió en", client.vector("murió en")) != key

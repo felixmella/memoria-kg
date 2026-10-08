@@ -30,7 +30,7 @@ from __future__ import annotations
 
 import hashlib
 from datetime import datetime, timezone
-from typing import Iterable, List, Optional, TypedDict
+from typing import Iterable, List, Literal, Optional, TypedDict
 
 import numpy as np
 from openai import OpenAI
@@ -75,7 +75,7 @@ def _summary(out: dict, key_field: str) -> dict:
     """
     d = out["decision"]
     summary = {"route": d["route"], "key": out[key_field]}
-    for field in ("reason", "invalid_key"):
+    for field in ("reason", "invalid_key", "inverse_of"):
         if field in d:
             summary[field] = d[field]
     summary["candidates"] = [
@@ -100,6 +100,28 @@ def _judge_decision(answer, cands: list) -> dict:
         return {"action": "create", "route": "judge:invalid-key", "reason": reason,
                 "invalid_key": answer.match_key}
     return {"action": "create", "route": "judge:new", "reason": reason}
+
+
+def _pred_judge_decision(answer, cands: list) -> dict:
+    """`_judge_decision` for predicates, which can also be the inverse of a candidate.
+
+    An inverse is the same relation with subject and object swapped ("iniciada por" against
+    "inició"). Merging it as a plain match reverses every statement it lands on, which is how
+    build-01 came to say that Ríos lost the 1941 internal election to González Videla. For
+    now an inverse becomes a predicate of its own, exactly like a new one, and keeps the key
+    it inverts in `inverse_of`: whether to later merge it with subject and object swapped is
+    an open modelling decision, and with the link stored it can be applied without asking
+    the judge again.
+    """
+    if answer is not None and answer.relation == "inverse" and answer.match_key is not None:
+        if answer.match_key in {c["key"] for c in cands}:
+            return {"action": "create", "route": "judge:inverse", "reason": answer.reason,
+                    "inverse_of": answer.match_key}
+        return {"action": "create", "route": "judge:invalid-key", "reason": answer.reason,
+                "invalid_key": answer.match_key}
+    if answer is not None and answer.relation == "none":
+        answer = answer.model_copy(update={"match_key": None})
+    return _judge_decision(answer, cands)
 
 
 class JudgeDecision(BaseModel):
@@ -363,9 +385,14 @@ class EntityAligner:
 
 
 class PredJudgeDecision(BaseModel):
+    relation: Literal["same", "inverse", "none"] = Field(
+        description="'same': a candidate expresses the same relation with subject and object "
+                    "in the same roles. 'inverse': the same relation with subject and object "
+                    "swapped (active vs passive voice, or converses). 'none': no candidate "
+                    "expresses this relation."
+    )
     match_key: Optional[str] = Field(
-        description="Key of the canonical predicate expressing the SAME relation, or null "
-                    "if none match (a new relation)."
+        description="Key of the candidate meant by 'same' or 'inverse'; null for 'none'."
     )
     reason: str = Field(description="Brief justification.")
 
@@ -386,18 +413,22 @@ class PredAlignState(TypedDict, total=False):
 
 
 PRED_JUDGE_SYSTEM = """\
-Decides si un PREDICADO ENTRANTE (una relación expresada en texto) expresa la MISMA relación
-que alguno de los PREDICADOS CANÓNICOS de un grafo de conocimiento. Devuelve match_key SOLO
-si significan lo mismo —admitiendo variantes de redacción, tiempo verbal o forma (p. ej.
-"asumió como", "asume como" pueden ser la misma relación)—. NO los unas si son relaciones
-distintas, OPUESTAS o conversas (p. ej. "nació en" y "murió en" son DISTINTAS; "hijo de" y
-"padre de" son conversas, NO la misma). Si ninguno corresponde, match_key=null."""
+Decides si un PREDICADO ENTRANTE (una relación expresada en texto) expresa la misma relación
+que alguno de los PREDICADOS CANÓNICOS de un grafo de conocimiento, y en qué dirección.
+Responde relation:
+- "same": significan lo mismo con sujeto y objeto en los mismos papeles, admitiendo variantes
+  de redacción, tiempo verbal o forma ("asumió como" = "asume como"). match_key = ese candidato.
+- "inverse": la misma relación con sujeto y objeto intercambiados: voz activa frente a pasiva
+  ("derrotó a" / "fue derrotado por", "inició" / "iniciada por") o conversas ("padre de" /
+  "hijo de"). match_key = ese candidato.
+- "none": ningún candidato expresa la misma relación; las relaciones distintas u opuestas no
+  son la misma ("nació en" / "murió en"). match_key = null."""
 
 REDEFINE_SYSTEM = """\
 Te dan un conjunto de predicados en bruto que fueron agrupados como la MISMA relación. Da UNA
 etiqueta canónica concisa en infinitivo que cubra a TODO el conjunto sin sesgarte a un solo
-miembro (p. ej. {"fue nombrado","nombró","es nombrado"} -> "ser nombrado en un cargo"), y una
-definición breve de la relación."""
+miembro (p. ej. {"fue nombrado","es nombrado","fue designado como"} -> "ser nombrado en un
+cargo"), y una definición breve de la relación."""
 
 
 class PredicateAligner:
@@ -422,7 +453,7 @@ class PredicateAligner:
         # into it earlier can score below the threshold and be split off on a later load.
         self._member: dict = {}
         self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0,
-                      "redefined": 0}
+                      "judge_inverse": 0, "redefined": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -483,7 +514,8 @@ class PredicateAligner:
         user = (
             f'PREDICADO ENTRANTE: "{state["raw"]}"\n\nPREDICADOS CANÓNICOS:\n'
             + "\n".join(lines)
-            + "\n\n¿Con cuál expresa la MISMA relación (match_key), si alguno?"
+            + "\n\n¿Expresa la misma relación que algún candidato, y en qué dirección "
+              "(relation, match_key)?"
         )
         messages = [
             {"role": "system", "content": PRED_JUDGE_SYSTEM},
@@ -498,9 +530,11 @@ class PredicateAligner:
         )
         _add_usage(self.tokens, comp)
         self.stats["judged"] += 1
-        decision = _judge_decision(comp.choices[0].message.parsed, cands)
+        decision = _pred_judge_decision(comp.choices[0].message.parsed, cands)
         if decision["route"] == "judge:match":
             self.stats["judge_matched"] += 1
+        elif decision["route"] == "judge:inverse":
+            self.stats["judge_inverse"] += 1
         return {"decision": decision}
 
     def _commit(self, state: PredAlignState) -> dict:
@@ -525,8 +559,10 @@ class PredicateAligner:
         key = _key("p_", raw)
         self.conn.run(
             "MERGE (p:Predicate {key:$key}) ON CREATE SET p.id=$key, p.label=$raw, "
-            "p.members=[$raw], p.embedding=$emb, p.created_at=$now",
+            "p.members=[$raw], p.embedding=$emb, p.created_at=$now, "
+            "p.inverse_of=$inverse_of",
             key=key, raw=raw, emb=list(state["vec"]), now=_now(),
+            inverse_of=dec.get("inverse_of"),
         )
         self._add_memory(key, raw, [raw], state["vec"])
         self.touched.add(key)
