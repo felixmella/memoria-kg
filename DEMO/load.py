@@ -25,7 +25,7 @@ from pathlib import Path
 from extraction.schema import DocumentExtraction
 from extraction.tracing import document_trace, flush
 from graph.connection import Neo4jConnection
-from graph.loader import derive_article_id, load_document, load_document_aligned
+from graph.loader import LoadResult, derive_article_id, load_document, load_document_aligned
 from graph.model import ensure_constraints, ensure_vector_indexes
 
 ROOT = Path(__file__).resolve().parent
@@ -77,7 +77,7 @@ def _delta(before: dict, after: dict) -> dict:
 
 
 def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_model,
-                judge_model, traced, session_id) -> int:
+                judge_model, traced, session_id) -> LoadResult:
     """Aligned load of one document as one trace.
 
     The trace holds the embedding calls, every alignment decision -- with the judge's
@@ -97,12 +97,12 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
         tags=["graph-load", judge_model],
         session_id=session_id,
     ) as trace:
-        n = load_document_aligned(conn, doc, article_id, aligner, pred_aligner, client,
-                                  embed_model, load_trace_id=trace.id, traced=traced)
-        trace.update(output={"statements": n,
+        result = load_document_aligned(conn, doc, article_id, aligner, pred_aligner, client,
+                                       embed_model, load_trace_id=trace.id, traced=traced)
+        trace.update(output={**result._asdict(),
                              "entities": _delta(before_e, aligner.stats),
                              "predicates": _delta(before_p, pred_aligner.stats)})
-    return n
+    return result
 
 
 def print_stats(conn: Neo4jConnection) -> None:
@@ -228,11 +228,15 @@ def main() -> None:
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
         if aligner is not None:
-            n = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
+            r = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
                             embed_model, judge_model, traced, args.session)
+            notes = [f"{r.existing} already in the graph"] if r.existing else []
+            notes += [f"{r.duplicates} duplicate triple(s) folded"] if r.duplicates else []
+            print(f"Loaded {r.statements} statement(s) from {path.name} -> article "
+                  f"'{article_id}'" + (f" ({'; '.join(notes)})" if notes else ""))
         else:
             n = load_document(conn, doc, article_id)
-        print(f"Loaded {n} triple(s) from {path.name} -> article '{article_id}'")
+            print(f"Loaded {n} triple(s) from {path.name} -> article '{article_id}'")
 
     if aligner is not None:
         print("Normalizing predicates (redefinition pass)...")

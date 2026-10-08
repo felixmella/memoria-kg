@@ -9,7 +9,7 @@ deterministic keys/ids), so re-loading the same extraction never duplicates.
 from __future__ import annotations
 
 import hashlib
-from typing import List, Optional
+from typing import List, NamedTuple, Optional
 
 from extraction.schema import DocumentExtraction, RawTriple, temporal_interval
 from extraction.tracing import call_kwargs
@@ -139,6 +139,26 @@ FOREACH (_ IN CASE WHEN row.has_object THEN [1] ELSE [] END |
 """
 
 
+def statement_id(doc: DocumentExtraction, t: RawTriple, article_id: str) -> str:
+    """A Statement's identity: the raw triple and where it was read, never how it was aligned.
+
+    The aligned path used to hash the *aligned* subject and object keys, so identity depended
+    on alignment: two triples of one sentence whose objects were merged into one entity came
+    out identical, and MERGE silently kept only the first (build-01 lost "promoció actividades
+    culturales" that way). On the raw basis only a triple the model emitted twice collapses,
+    and a triple has the same id in either load path.
+    """
+    basis = "|".join([
+        _norm(t.subject.canonical_guess),
+        _norm(t.predicate_raw),
+        _norm(t.object.canonical_guess) if t.object is not None else "",
+        t.temporal.value or "", t.temporal.kind.value,
+        article_id, doc.source.doc_id,
+        str(t.provenance.unit_index), str(t.provenance.char_start),
+    ])
+    return _hid("s_", basis)
+
+
 def build_rows(doc: DocumentExtraction, article_id: str) -> List[dict]:
     src = doc.source
     rows: List[dict] = []
@@ -147,14 +167,6 @@ def build_rows(doc: DocumentExtraction, article_id: str) -> List[dict]:
         has_object = t.object is not None
         obj_key = _ekey(t.object.canonical_guess) if has_object else ""
         pred_key = _hid("p_", _norm(t.predicate_raw))
-        stmt_basis = "|".join([
-            _norm(t.subject.canonical_guess),
-            _norm(t.predicate_raw),
-            _norm(t.object.canonical_guess) if has_object else "",
-            t.temporal.value or "", t.temporal.kind.value,
-            article_id, src.doc_id,
-            str(t.provenance.unit_index), str(t.provenance.char_start),
-        ])
         rows.append({
             "article_id": article_id,
             "src_title": src.title, "src_author": src.author,
@@ -170,7 +182,7 @@ def build_rows(doc: DocumentExtraction, article_id: str) -> List[dict]:
             "obj_surface": t.object.surface if has_object else None,
             "pred_key": pred_key,
             "pred_label": t.predicate_raw, "predicate_raw": t.predicate_raw,
-            "stmt_id": _hid("s_", stmt_basis),
+            "stmt_id": statement_id(doc, t, article_id),
             "st": statement_props(doc, t),
         })
     return rows
@@ -187,11 +199,11 @@ def load_document(conn, doc: DocumentExtraction, article_id: str) -> int:
 # Step 2b: aligned load (entities resolved by the semantic aligner; predicates still naive)
 # --------------------------------------------------------------------------------------
 
+# A Statement is written once, with its edges, and never rewired: with an id that no longer
+# depends on alignment, MERGE-ing the edges of an existing statement on a re-load whose
+# alignment came out differently would give it a second subject.
 ALIGNED_STMT_QUERY = """
 UNWIND $rows AS row
-MATCH (subj:Entity {key: row.subj_key})
-MATCH (pred:Predicate {key: row.pred_key})
-OPTIONAL MATCH (obj:Entity {key: row.obj_key})
 MERGE (src:Source {article_id: row.article_id})
   ON CREATE SET src.title = row.src_title, src.author = row.src_author,
                 src.url = row.src_url, src.license = row.src_license
@@ -199,20 +211,34 @@ MERGE (src:Source {article_id: row.article_id})
                src.author = coalesce(row.src_author, src.author),
                src.url = coalesce(row.src_url, src.url),
                src.license = coalesce(row.src_license, src.license)
-MERGE (st:Statement {id: row.stmt_id})
-  ON CREATE SET st += row.st
-MERGE (st)-[:SUBJECT]->(subj)
-MERGE (st)-[:HAS_PREDICATE]->(pred)
-MERGE (st)-[:FROM]->(src)
+WITH row, src
+OPTIONAL MATCH (done:Statement {id: row.stmt_id})
+WITH row, src, done WHERE done IS NULL
+MATCH (subj:Entity {key: row.subj_key})
+MATCH (pred:Predicate {key: row.pred_key})
+OPTIONAL MATCH (obj:Entity {key: row.obj_key})
+CREATE (st:Statement {id: row.stmt_id})
+SET st += row.st
+CREATE (st)-[:SUBJECT]->(subj)
+CREATE (st)-[:HAS_PREDICATE]->(pred)
+CREATE (st)-[:FROM]->(src)
 FOREACH (_ IN CASE WHEN obj IS NOT NULL THEN [1] ELSE [] END |
-  MERGE (st)-[:OBJECT]->(obj)
+  CREATE (st)-[:OBJECT]->(obj)
 )
+RETURN count(st) AS written
 """
+
+
+class LoadResult(NamedTuple):
+    statements: int  # written by this load
+    existing: int    # already in the graph (a re-load); left untouched
+    duplicates: int  # triples identical to an earlier one of the same document, folded
 
 
 def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
                           aligner, pred_aligner, client, embed_model: str,
-                          load_trace_id: Optional[str] = None, traced: bool = False) -> int:
+                          load_trace_id: Optional[str] = None,
+                          traced: bool = False) -> LoadResult:
     """Resolve subjects/objects (entity aligner) AND predicates (predicate aligner)
     inductively, then write statements pointing at the resolved canonical nodes.
     Intransitive assertions (object is None) produce a SUBJECT-only Statement."""
@@ -245,13 +271,6 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
             obj=(t.object.canonical_guess, t.object.type.value) if has_object else None,
             sentence=t.provenance.text,
         )
-        # Statement identity uses the raw predicate (stable, independent of alignment).
-        stmt_basis = "|".join([
-            subj_key, _norm(t.predicate_raw), obj_key,
-            t.temporal.value or "", t.temporal.kind.value,
-            article_id, src.doc_id,
-            str(t.provenance.unit_index), str(t.provenance.char_start),
-        ])
         rows.append({
             "article_id": article_id,
             "src_title": src.title, "src_author": src.author,
@@ -259,9 +278,26 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
             "doc_id": src.doc_id,
             "subj_key": subj_key, "obj_key": obj_key,
             "pred_key": pred_key,
-            "stmt_id": _hid("s_", stmt_basis),
+            "stmt_id": statement_id(doc, t, article_id),
             "st": statement_props(doc, t, load_trace_id),
         })
-    if rows:
-        conn.write(ALIGNED_STMT_QUERY, rows=rows)
-    return len(rows)
+
+    unique, seen = [], set()
+    for r in rows:  # a triple the model emitted twice: keep the first
+        if r["stmt_id"] not in seen:
+            seen.add(r["stmt_id"])
+            unique.append(r)
+    if not unique:
+        return LoadResult(0, 0, 0)
+    ids = [r["stmt_id"] for r in unique]
+    existing = conn.run("MATCH (st:Statement) WHERE st.id IN $ids RETURN count(st) AS n",
+                        ids=ids)[0]["n"]
+    written = conn.write(ALIGNED_STMT_QUERY, rows=unique)[0]["written"]
+    if written + existing != len(unique):
+        # Every row is either written or already present; anything else means a row failed
+        # to match its subject or predicate node, which would otherwise vanish silently.
+        raise RuntimeError(
+            f"{doc.source.doc_id}: {len(unique)} statements to load, {written} written, "
+            f"{existing} already present -- {len(unique) - written - existing} lost"
+        )
+    return LoadResult(written, existing, len(rows) - len(unique))

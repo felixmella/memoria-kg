@@ -10,6 +10,7 @@ route the aligner takes.
 from __future__ import annotations
 
 import hashlib
+import re
 from types import SimpleNamespace
 from typing import Callable, Dict, List, Optional
 
@@ -94,3 +95,50 @@ class FakeConn:
     def params_of(self, fragment: str) -> List[dict]:
         """Parameters of every query so far that contains `fragment`."""
         return [p for q, p in self.queries if fragment in q]
+
+
+def merge_into_top(response_format, messages):
+    """A judge that merges every mention into the top candidate it is shown."""
+    from graph.aligner import JudgeDecision, PredJudgeDecision
+
+    key = re.search(r"key=(\S+)", messages[-1]["content"]).group(1)
+    if response_format is PredJudgeDecision:
+        return PredJudgeDecision(relation="same", match_key=key, reason="merge")
+    return JudgeDecision(match_key=key, reason="merge")
+
+
+def document(units: List[list], doc_id: str = "Doc (1900-1950)"):
+    """A DocumentExtraction whose unit i is one sentence asserting the triples in `units[i]`.
+
+    A triple is `(subject, predicate, object)`; an entity is a `(name, type)` pair and the
+    object is None for an intransitive assertion. Provenance spans are exact.
+    """
+    from extraction.schema import (
+        DocumentExtraction, EntityMention, EntityType, ExtractionRun, Provenance, RawTriple,
+        SourceMeta, TemporalInfo, TemporalKind, UnitKind,
+    )
+
+    def mention(entity):
+        name, etype = entity
+        return EntityMention(surface=None, canonical_guess=name, type=EntityType(etype))
+
+    sentences = [f"Oración número {i}." for i in range(len(units))]
+    text = " ".join(sentences)
+    triples, pos = [], 0
+    for i, (sentence, spec) in enumerate(zip(sentences, units)):
+        provenance = Provenance(unit_index=i, unit_kind=UnitKind.SENTENCE, char_start=pos,
+                                char_end=pos + len(sentence), text=sentence)
+        for subj, pred, obj in spec:
+            triples.append(RawTriple(
+                subject=mention(subj), predicate_raw=pred,
+                object=mention(obj) if obj else None,
+                temporal=TemporalInfo(value=None, kind=TemporalKind.UNKNOWN, explicit=False,
+                                      raw_mention=None),
+                confidence=0.9, provenance=provenance,
+            ))
+        pos += len(sentence) + 1
+    return DocumentExtraction(
+        source=SourceMeta(doc_id=doc_id, article_id=doc_id, n_chars=len(text)),
+        run=ExtractionRun(method="test", model="test", started_at="2026-01-01T00:00:00+00:00"),
+        triples=triples,
+    )
