@@ -24,6 +24,7 @@ from pathlib import Path
 
 from env import load_env
 from extraction.schema import DocumentExtraction
+from extraction.sources import published_source
 from extraction.tracing import document_trace, flush
 from graph.connection import Neo4jConnection
 from graph.loader import LoadResult, derive_article_id, load_document, load_document_aligned
@@ -223,6 +224,11 @@ def main() -> None:
         doc = DocumentExtraction.model_validate(json.loads(path.read_text(encoding="utf-8")))
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
+        # Documents extracted before data/input/sources.json existed carry no URL.
+        missing = {k: v for k, v in published_source(doc.source.title or article_id).items()
+                   if getattr(doc.source, k) is None}
+        if missing:
+            doc = doc.model_copy(update={"source": doc.source.model_copy(update=missing)})
         if aligner is not None:
             r = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
                             embed_model, judge_model, traced, args.session)

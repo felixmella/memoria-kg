@@ -53,3 +53,13 @@ def test_saved_extraction_loads_under_the_current_contract(path):
 def test_saved_extraction_provenance_still_holds(path):
     doc = _doc(path)
     assert verify_provenance(doc, _input_of(doc).read_text(encoding="utf-8")) == []
+
+
+@pytest.mark.parametrize("path", [p for p in INPUTS if p.stem != "sample_synthetic"],
+                         ids=lambda p: p.stem)
+def test_every_input_article_has_its_published_source(path):
+    # CC BY-SA attribution, and the link from a statement back to its published page.
+    from extraction.sources import published_source
+
+    title = path.stem.removesuffix("_Chronology")
+    assert published_source(title).get("url"), f"add {title!r} to data/input/sources.json"

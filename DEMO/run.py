@@ -20,6 +20,7 @@ from pathlib import Path
 
 from env import load_env
 from extraction.schema import SourceMeta
+from extraction.sources import published_source
 from extraction.segment import split_sentences
 
 ROOT = Path(__file__).resolve().parent
@@ -101,14 +102,15 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     # The title doubles as the topic handed to the model; both default to what the filename
     # says rather than being left null as they were before.
     title = args.title or title_from_stem(doc_id)
+    published = published_source(title)  # URL and attribution, data/input/sources.json
     source = SourceMeta(
         doc_id=doc_id,
         article_id=args.article_id or title,
         part=part,
         title=title,
-        author=args.author,
-        url=args.url,
-        license=args.license,
+        author=args.author or published.get("author"),
+        url=args.url or published.get("url"),
+        license=args.license or published.get("license"),
         n_chars=len(text),
         text_sha1=hashlib.sha1(text.encode("utf-8")).hexdigest(),
     )
