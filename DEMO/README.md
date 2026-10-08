@@ -76,6 +76,17 @@ python snapshot.py import data/snapshots/build-01.json.gz --to aura --reset
 The graph is built once, on local, and copied from there: rebuilding would not reproduce it,
 since alignment asks a model.
 
+## Audit alignment: `audit_alignment.py`
+
+```bash
+python audit_alignment.py build-01 --snapshot data/snapshots/build-01.json.gz
+```
+
+Reads a build's Langfuse session and writes `data/audit/<session>-alignment.csv`: one row
+per judged decision (merged into / kept apart from / inverse of), with the candidate,
+similarity, the judge's reason and the sentence, and empty `correct` and `note` columns to
+fill in by hand. Semicolon-separated, for Excel under es-CL.
+
 ## Tests
 
 ```bash
@@ -93,3 +104,4 @@ in memory), wiping it on every test; they are skipped when it is down and refuse
 - `data/output/<run>/` — named runs, committed; `EXPERIMENTS.md` indexes them. Files written
   directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
 - `data/snapshots/` — graph snapshots; `build-01.json.gz` is the current build.
+- `data/audit/` — alignment labelling sheets, one per build.

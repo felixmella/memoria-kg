@@ -122,10 +122,12 @@ DEMO/
   run.py           CLI: text -> JSON extraction
   load.py          CLI: JSON -> Neo4j, with optional semantic alignment
   snapshot.py      CLI: copy the graph between databases through a file
+  audit_alignment.py  CLI: a build's judged alignment decisions, as a sheet to label
   tests/           offline test suite (pytest)
   data/input/      source texts from Memoria Chilena, and sources.json
   data/output/     named extraction runs, indexed in EXPERIMENTS.md
   data/snapshots/  graph snapshots
+  data/audit/      alignment labelling sheets
 Informe_Final.pdf  full report (Spanish)
 Propuesta_Inicial.pdf  approved project proposal (Spanish)
 ```
