@@ -27,6 +27,21 @@ services:
       - neo4j-data:/data
       - neo4j-logs:/logs
 
+  # Throwaway database for tests/test_integration_neo4j.py, which wipes it. Not started by a
+  # plain `docker compose up`, and keeps nothing (its data lives in memory):
+  #   docker compose --profile test up -d neo4j-test
+  neo4j-test:
+    image: neo4j:5-community
+    container_name: memoria-neo4j-test
+    profiles: ["test"]
+    ports:
+      - "7688:7687"
+    environment:
+      NEO4J_AUTH: neo4j/testpassword
+      NEO4J_server_memory_heap_max__size: 512m
+    tmpfs:
+      - /data
+
 volumes:
   neo4j-data:
   neo4j-logs:
