@@ -21,7 +21,7 @@ def predicate_aligner(client, conn=None):
 
 
 def align_entity(aligner, client, name, etype="OTHER"):
-    return aligner.align(name, etype, "", client.vector(name), sentence="Una oración.")
+    return aligner.align(name, etype, "", client.vector(name), sentence="Una oración.").key
 
 
 def answers(*decisions):
@@ -109,10 +109,10 @@ def test_an_inverse_predicate_is_kept_apart_and_linked():
     client.place(win, lose, 0.72)
     conn = FakeConn()
     p = predicate_aligner(client, conn)
-    lose_key = p.align(lose, client.vector(lose))
+    lose_key = p.align(lose, client.vector(lose)).key
     client.answer = answers(PredJudgeDecision(relation="inverse", match_key=lose_key,
                                               reason="relación inversa"))
-    win_key = p.align(win, client.vector(win))
+    win_key = p.align(win, client.vector(win)).key
     assert win_key != lose_key
     assert p.stats["judge_inverse"] == 1
     created = conn.params_of("MERGE (p:Predicate")
@@ -123,18 +123,18 @@ def test_a_same_relation_predicate_is_merged():
     client = FakeClient()
     client.place("asume como", "asumió como", 0.8)
     p = predicate_aligner(client)
-    key = p.align("asumió como", client.vector("asumió como"))
+    key = p.align("asumió como", client.vector("asumió como")).key
     client.answer = answers(PredJudgeDecision(relation="same", match_key=key, reason="tiempo"))
-    assert p.align("asume como", client.vector("asume como")) == key
+    assert p.align("asume como", client.vector("asume como")).key == key
 
 
 def test_a_key_given_with_relation_none_is_not_a_match():
     client = FakeClient()
     client.place("murió en", "nació en", 0.8)
     p = predicate_aligner(client)
-    key = p.align("nació en", client.vector("nació en"))
+    key = p.align("nació en", client.vector("nació en")).key
     client.answer = answers(PredJudgeDecision(relation="none", match_key=key, reason="opuestas"))
-    assert p.align("murió en", client.vector("murió en")) != key
+    assert p.align("murió en", client.vector("murió en")).key != key
 
 
 def test_the_predicate_judge_sees_the_arguments_of_both_sides():
@@ -168,5 +168,19 @@ def test_examples_of_predicates_from_earlier_loads_come_from_the_graph():
     client.place("fallece en", "falleció en", 0.8)
     p = predicate_aligner(client, conn)
     assert p.align("fallece en", client.vector("fallece en"),
-                   subject=("Juan Antonio Ríos", "PERSON"), obj=("Santiago", "PLACE")) == "p_old"
+                   subject=("Juan Antonio Ríos", "PERSON"), obj=("Santiago", "PLACE")).key == "p_old"
     assert "ej: Pedro Aguirre Cerda (PERSON) — falleció en — Santiago (PLACE)" in client.prompts()[0]
+
+
+def test_a_resolution_says_how_it_was_reached():
+    client = FakeClient()
+    a = entity_aligner(client)
+    first = a.align("Corporación de Fomento de la Producción", "ORG", "",
+                    client.vector("Corporación de Fomento de la Producción"))
+    assert (first.route, first.score) == ("new:empty-graph", None)
+    client.answer = answers(JudgeDecision(match_key=first.key, reason="sigla"))
+    client.place("CORFO", "Corporación de Fomento de la Producción", 0.6)
+    merged = a.align("CORFO", "ORG", "", client.vector("CORFO"))
+    assert (merged.key, merged.route, merged.score) == (first.key, "judge:match", 0.6)
+    again = a.align("CORFO", "ORG", "", client.vector("CORFO"))
+    assert (again.route, again.score) == ("exact", None)

@@ -30,7 +30,7 @@ from __future__ import annotations
 
 import hashlib
 from datetime import datetime, timezone
-from typing import Iterable, List, Literal, Optional, TypedDict
+from typing import Iterable, List, Literal, NamedTuple, Optional, TypedDict
 
 import numpy as np
 from openai import OpenAI
@@ -84,6 +84,25 @@ def _summary(out: dict, key_field: str) -> dict:
         for c in (out.get("candidates") or [])[:3]
     ]
     return summary
+
+
+class Resolution(NamedTuple):
+    """Where a mention landed and how: the node's key, the route that decided it, and the
+    similarity of the candidate it was merged into -- or of the nearest one, when a new node
+    was created. No score for exact hits and an empty graph, which compare nothing."""
+
+    key: str
+    route: str
+    score: Optional[float]
+
+
+def _resolution(out: dict, key_field: str) -> Resolution:
+    d, cands = out["decision"], out.get("candidates") or []
+    if d["action"] == "match":
+        score = next((c["score"] for c in cands if c["key"] == d["key"]), None)
+    else:
+        score = cands[0]["score"] if cands else None
+    return Resolution(out[key_field], d["route"], None if score is None else round(score, 4))
 
 
 def _judge_decision(answer, cands: list) -> dict:
@@ -367,7 +386,7 @@ class EntityAligner:
         return b.compile()
 
     def align(self, name: str, etype: str, surface: str, vec,
-              sentence: str = "", notes: Optional[str] = None) -> str:
+              sentence: str = "", notes: Optional[str] = None) -> Resolution:
         with observation("align-entity", self.traced,
                          input={"name": name, "type": etype, "surface": surface or None,
                                 "sentence": sentence}) as obs:
@@ -376,7 +395,7 @@ class EntityAligner:
                  "sentence": sentence, "notes": notes or ""}
             )
             obs.update(output=_summary(out, "entity_key"))
-        return out["entity_key"]
+        return _resolution(out, "entity_key")
 
 
 # ======================================================================================
@@ -627,7 +646,7 @@ class PredicateAligner:
         return b.compile()
 
     def align(self, raw: str, vec, subject: Optional[tuple] = None,
-              obj: Optional[tuple] = None, sentence: str = "") -> str:
+              obj: Optional[tuple] = None, sentence: str = "") -> Resolution:
         """Resolve one raw predicate. `subject` and `obj` are the statement's (name, type)
         pairs, shown to the judge along with `sentence`; `obj` is None when intransitive."""
         example = _render_example(subject, raw, obj) if subject else ""
@@ -636,7 +655,7 @@ class PredicateAligner:
             out = self.graph.invoke({"raw": raw, "vec": vec, "example": example,
                                      "sentence": sentence})
             obs.update(output=_summary(out, "pred_key"))
-        return out["pred_key"]
+        return _resolution(out, "pred_key")
 
     def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
         """End-of-load: recompute a canonical's label/definition from its WHOLE member set

@@ -116,6 +116,11 @@ def print_stats(conn: Neo4jConnection) -> None:
         "MATCH (st:Statement) WHERE NOT (st)-[:OBJECT]->() RETURN count(st) AS n"
     )[0]["n"]
     print(f"  (intransitive Statements without object: {unary})")
+    flagged = conn.run(
+        "MATCH (st:Statement) WHERE st.alignment_anomalies IS NOT NULL RETURN count(st) AS n"
+    )[0]["n"]
+    if flagged:
+        print(f"  (Statements flagged by alignment: {flagged}; see st.alignment_anomalies)")
 
     print("\nTop entities by statement degree:")
     top = conn.run(

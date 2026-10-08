@@ -47,26 +47,38 @@ def _ekey(name: str) -> str:
 
 
 def statement_props(doc: DocumentExtraction, t: RawTriple,
-                    load_trace_id: Optional[str] = None) -> dict:
+                    load_trace_id: Optional[str] = None,
+                    alignment: Optional[dict] = None) -> dict:
     """Every property of one Statement node, for both load paths.
 
     Grouped by what a query needs: the assertion; its time, both as the model wrote it and
     as a queryable interval; where it sits in the source; and how it was produced -- which
-    extraction run and trace, and which load trace aligned its entities. Together the last
-    two make a statement auditable end to end: source span -> extraction call ->
-    alignment decision -> node.
+    extraction run and trace, which load trace aligned its entities, and (aligned path,
+    `alignment`) the route and score of each of its three alignments. Together these make a
+    statement auditable end to end: source span -> extraction call -> alignment decision ->
+    node.
+
+    `subject_name`/`object_name` and their types are the mentions as extracted, before
+    alignment: the entity a statement points at may carry another name and type, and these
+    are what tell which statements came in through which merge, so a wrong merge can be
+    undone.
 
     `sentence_index` keeps its old name for continuity, but holds the unit index, which is a
     block for chronologies and a sentence otherwise (see `unit_kind`).
     """
     interval = temporal_interval(t.temporal)
+    has_object = t.object is not None
     return {
-        # the assertion
+        # the assertion, as extracted
         "predicate_raw": t.predicate_raw,
         "confidence": t.confidence,
         "notes": t.notes,
+        "subject_name": t.subject.canonical_guess,
+        "subject_type": t.subject.type.value,
         "subject_surface": t.subject.surface,
-        "object_surface": t.object.surface if t.object is not None else None,
+        "object_name": t.object.canonical_guess if has_object else None,
+        "object_type": t.object.type.value if has_object else None,
+        "object_surface": t.object.surface if has_object else None,
         # time, as extracted and as an interval (None ends are open; None start+end: no time)
         "time_value": t.temporal.value,
         "time_kind": t.temporal.kind.value,
@@ -94,6 +106,33 @@ def statement_props(doc: DocumentExtraction, t: RawTriple,
         # read it back with coalesce(st.anomalies, []) either way.
         "anomalies": t.anomalies or None,
         "load_trace_id": load_trace_id,
+        **(alignment or {}),
+    }
+
+
+def _alignment_props(t: RawTriple, subj, obj, pred) -> dict:
+    """How a statement's subject, object and predicate were resolved, and what alignment
+    did to the statement as a whole.
+
+    A subject and object written differently but merged into one entity turn the statement
+    into a self-loop the text never asserted: "Antonio Fernández era apodado Fernandito"
+    became "Antonio Fernández era apodado Antonio Fernández" in build-01. Such a statement
+    is flagged in `alignment_anomalies` (kept apart from the extraction's `anomalies`). One
+    written the same on both sides is the extraction's doing and is already in `anomalies`.
+    """
+    anomalies = []
+    if obj is not None and obj.key == subj.key \
+            and _norm(t.subject.canonical_guess) != _norm(t.object.canonical_guess):
+        anomalies.append(
+            f"subject {t.subject.canonical_guess!r} and object {t.object.canonical_guess!r} "
+            f"were aligned to the same entity"
+        )
+    return {
+        "subject_route": subj.route, "subject_score": subj.score,
+        "object_route": obj.route if obj else None,
+        "object_score": obj.score if obj else None,
+        "predicate_route": pred.route, "predicate_score": pred.score,
+        "alignment_anomalies": anomalies or None,
     }
 
 
@@ -257,15 +296,15 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
     src = doc.source
     rows: List[dict] = []
     for t in doc.triples:
-        subj_key = aligner.align(t.subject.canonical_guess, t.subject.type.value,
-                                 t.subject.surface or "", vmap[t.subject.canonical_guess],
-                                 sentence=t.provenance.text, notes=t.notes)
+        subj = aligner.align(t.subject.canonical_guess, t.subject.type.value,
+                             t.subject.surface or "", vmap[t.subject.canonical_guess],
+                             sentence=t.provenance.text, notes=t.notes)
         has_object = t.object is not None
-        obj_key = aligner.align(t.object.canonical_guess, t.object.type.value,
-                                t.object.surface or "", vmap[t.object.canonical_guess],
-                                sentence=t.provenance.text, notes=t.notes) \
-            if has_object else ""
-        pred_key = pred_aligner.align(
+        obj = aligner.align(t.object.canonical_guess, t.object.type.value,
+                            t.object.surface or "", vmap[t.object.canonical_guess],
+                            sentence=t.provenance.text, notes=t.notes) \
+            if has_object else None
+        pred = pred_aligner.align(
             t.predicate_raw, pmap[t.predicate_raw],
             subject=(t.subject.canonical_guess, t.subject.type.value),
             obj=(t.object.canonical_guess, t.object.type.value) if has_object else None,
@@ -276,10 +315,11 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
             "src_title": src.title, "src_author": src.author,
             "src_url": src.url, "src_license": src.license,
             "doc_id": src.doc_id,
-            "subj_key": subj_key, "obj_key": obj_key,
-            "pred_key": pred_key,
+            "subj_key": subj.key, "obj_key": obj.key if obj else "",
+            "pred_key": pred.key,
             "stmt_id": statement_id(doc, t, article_id),
-            "st": statement_props(doc, t, load_trace_id),
+            "st": statement_props(doc, t, load_trace_id,
+                                  alignment=_alignment_props(t, subj, obj, pred)),
         })
 
     unique, seen = [], set()

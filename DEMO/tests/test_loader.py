@@ -71,3 +71,33 @@ def test_a_statement_that_matches_no_node_is_an_error_not_a_silent_loss():
     doc = document([[(DGIC, "fue fundada en", ("Santiago", "PLACE"))]])
     with pytest.raises(RuntimeError, match="1 lost"):
         load(doc, FakeClient(), graph_conn(lost=1))
+
+
+def test_a_statement_records_what_was_aligned_and_how():
+    doc = document([[(("Juan Antonio Ríos", "PERSON"), "nació en", ("Cañete", "PLACE"))],
+                    [(("Juan Antonio Ríos", "PERSON"), "falleció", None)]])
+    conn = graph_conn()
+    load(doc, FakeClient(), conn)
+    born, died = (row["st"] for row in written(conn))
+    assert (born["subject_name"], born["subject_type"]) == ("Juan Antonio Ríos", "PERSON")
+    assert (born["object_name"], born["object_type"]) == ("Cañete", "PLACE")
+    assert (born["subject_route"], born["object_route"]) == ("new:empty-graph",
+                                                            "new:below-threshold")
+    assert born["predicate_route"] == "new:empty-graph"
+    assert died["subject_route"] == "exact" and died["object_route"] is None
+    assert born["alignment_anomalies"] is None
+
+
+def test_a_subject_and_object_merged_into_one_entity_are_flagged():
+    # build-01: "Fernandito" was rightly merged into Antonio Fernández, which turned the
+    # nickname statement into "Antonio Fernández era apodado Antonio Fernández".
+    doc = document([[(("Antonio Fernández", "PERSON"), "era apodado", ("Fernandito", "OTHER"))]])
+    client = FakeClient(merge_into_top)
+    client.place("Fernandito", "Antonio Fernández", 0.66)
+    conn = graph_conn()
+    load(doc, client, conn)
+    [row] = written(conn)
+    assert row["subj_key"] == row["obj_key"]
+    assert row["st"]["alignment_anomalies"] == [
+        "subject 'Antonio Fernández' and object 'Fernandito' were aligned to the same entity"
+    ]
