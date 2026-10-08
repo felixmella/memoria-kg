@@ -239,7 +239,12 @@ def load_document_aligned(conn, doc: DocumentExtraction, article_id: str,
                                 t.object.surface or "", vmap[t.object.canonical_guess],
                                 sentence=t.provenance.text, notes=t.notes) \
             if has_object else ""
-        pred_key = pred_aligner.align(t.predicate_raw, pmap[t.predicate_raw])
+        pred_key = pred_aligner.align(
+            t.predicate_raw, pmap[t.predicate_raw],
+            subject=(t.subject.canonical_guess, t.subject.type.value),
+            obj=(t.object.canonical_guess, t.object.type.value) if has_object else None,
+            sentence=t.provenance.text,
+        )
         # Statement identity uses the raw predicate (stable, independent of alignment).
         stmt_basis = "|".join([
             subj_key, _norm(t.predicate_raw), obj_key,

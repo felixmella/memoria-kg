@@ -407,9 +407,17 @@ class CanonicalDef(BaseModel):
 class PredAlignState(TypedDict, total=False):
     raw: str
     vec: list
+    example: str
+    sentence: str
     candidates: list
     decision: dict
     pred_key: str
+
+
+def _render_example(subject: tuple, raw: str, obj: Optional[tuple]) -> str:
+    """One statement as the predicate judge sees it: "Name (TYPE) — predicate — Name (TYPE)"."""
+    tail = f"{obj[0]} ({obj[1]})" if obj else "(sin objeto)"
+    return f"{subject[0]} ({subject[1]}) — {raw} — {tail}"
 
 
 PRED_JUDGE_SYSTEM = """\
@@ -452,6 +460,10 @@ class PredicateAligner:
         # replaces a predicate's embedding with its new label's, after which a raw form merged
         # into it earlier can score below the threshold and be split off on a later load.
         self._member: dict = {}
+        # Example statements per predicate key, for the judge. Kept here because a document's
+        # statements are written only after all of its mentions are aligned, so a predicate
+        # created earlier in the same load has none in the database yet.
+        self._examples: dict = {}
         self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0,
                       "judge_inverse": 0, "redefined": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
@@ -504,16 +516,42 @@ class PredicateAligner:
     def _route(self, state: PredAlignState) -> str:
         return "commit" if state.get("decision") else "judge"
 
+    def _samples(self, keys: List[str]) -> dict:
+        """Up to two example statements per predicate: this load's first, then the database."""
+        out = {k: self._examples[k] for k in keys if self._examples.get(k)}
+        missing = [k for k in keys if k not in out]
+        if missing:
+            rows = self.conn.run(
+                "MATCH (p:Predicate)<-[:HAS_PREDICATE]-(st:Statement)-[:SUBJECT]->(s) "
+                "WHERE p.key IN $keys "
+                "OPTIONAL MATCH (st)-[:OBJECT]->(o) "
+                "RETURN p.key AS key, collect(s.canonical_name+' ('+s.type+') — '+"
+                "st.predicate_raw+' — '+CASE WHEN o IS NULL THEN '(sin objeto)' "
+                "ELSE o.canonical_name+' ('+o.type+')' END)[..2] AS ex",
+                keys=missing,
+            )
+            out.update({r["key"]: r["ex"] for r in rows})
+        return out
+
     def _judge(self, state: PredAlignState) -> dict:
+        # The arguments are what tell "es nombrado ministro de" (the ministry) from "es
+        # nombrado ministro ... por" (who appointed), and an active form from its passive.
         cands = state["candidates"]
-        lines = [
-            f"- key={c['key']} · canónico='{c['label']}' · sim={c['score']:.2f} · "
-            f"variantes: {'; '.join(c['members'][:4])}"
-            for c in cands
-        ]
+        samples = self._samples([c["key"] for c in cands])
+        lines = []
+        for c in cands:
+            lines.append(
+                f"- key={c['key']} · canónico='{c['label']}' · sim={c['score']:.2f} · "
+                f"variantes: {'; '.join(c['members'][:4])}"
+            )
+            lines += [f"    ej: {ex}" for ex in samples.get(c["key"], [])]
+        incoming = f'PREDICADO ENTRANTE: "{state["raw"]}"'
+        if state.get("example"):
+            incoming += f"\n  en: {state['example']}"
+        if state.get("sentence"):
+            incoming += f"\n  oración: «{state['sentence']}»"
         user = (
-            f'PREDICADO ENTRANTE: "{state["raw"]}"\n\nPREDICADOS CANÓNICOS:\n'
-            + "\n".join(lines)
+            incoming + "\n\nPREDICADOS CANÓNICOS:\n" + "\n".join(lines)
             + "\n\n¿Expresa la misma relación que algún candidato, y en qué dirección "
               "(relation, match_key)?"
         )
@@ -537,10 +575,16 @@ class PredicateAligner:
             self.stats["judge_inverse"] += 1
         return {"decision": decision}
 
+    def _remember_example(self, key: str, example: Optional[str]) -> None:
+        held = self._examples.setdefault(key, [])
+        if example and example not in held and len(held) < 2:
+            held.append(example)
+
     def _commit(self, state: PredAlignState) -> dict:
         dec, raw = state["decision"], state["raw"]
         if dec["action"] == "match":
             key = dec["key"]
+            self._remember_example(key, state.get("example"))
             self.touched.add(key)
             members = self.members[self.index[key]]
             if raw not in members:
@@ -565,6 +609,7 @@ class PredicateAligner:
             inverse_of=dec.get("inverse_of"),
         )
         self._add_memory(key, raw, [raw], state["vec"])
+        self._remember_example(key, state.get("example"))
         self.touched.add(key)
         self.stats["created"] += 1
         return {"pred_key": key}
@@ -581,9 +626,15 @@ class PredicateAligner:
         b.add_edge("commit", END)
         return b.compile()
 
-    def align(self, raw: str, vec) -> str:
-        with observation("align-predicate", self.traced, input={"raw": raw}) as obs:
-            out = self.graph.invoke({"raw": raw, "vec": vec})
+    def align(self, raw: str, vec, subject: Optional[tuple] = None,
+              obj: Optional[tuple] = None, sentence: str = "") -> str:
+        """Resolve one raw predicate. `subject` and `obj` are the statement's (name, type)
+        pairs, shown to the judge along with `sentence`; `obj` is None when intransitive."""
+        example = _render_example(subject, raw, obj) if subject else ""
+        with observation("align-predicate", self.traced,
+                         input={"raw": raw, "example": example or None}) as obs:
+            out = self.graph.invoke({"raw": raw, "vec": vec, "example": example,
+                                     "sentence": sentence})
             obs.update(output=_summary(out, "pred_key"))
         return out["pred_key"]
 

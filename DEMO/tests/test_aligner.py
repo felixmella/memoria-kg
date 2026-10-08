@@ -135,3 +135,38 @@ def test_a_key_given_with_relation_none_is_not_a_match():
     key = p.align("nació en", client.vector("nació en"))
     client.answer = answers(PredJudgeDecision(relation="none", match_key=key, reason="opuestas"))
     assert p.align("murió en", client.vector("murió en")) != key
+
+
+def test_the_predicate_judge_sees_the_arguments_of_both_sides():
+    lose = "pierde las elecciones internas ante"
+    win = "venciendo la candidatura interna de"
+    client = FakeClient(answers(PredJudgeDecision(relation="none", match_key=None, reason="-")))
+    client.place(win, lose, 0.72)
+    p = predicate_aligner(client)
+    p.align(lose, client.vector(lose), subject=("Gabriel González Videla", "PERSON"),
+            obj=("Juan Antonio Ríos", "PERSON"))
+    p.align(win, client.vector(win), subject=("Juan Antonio Ríos", "PERSON"),
+            obj=("Gabriel González Videla", "PERSON"), sentence="Es elegido candidato.")
+    [prompt] = client.prompts()
+    assert ("en: Juan Antonio Ríos (PERSON) — venciendo la candidatura interna de — "
+            "Gabriel González Videla (PERSON)") in prompt
+    assert "oración: «Es elegido candidato.»" in prompt
+    assert ("ej: Gabriel González Videla (PERSON) — pierde las elecciones internas ante — "
+            "Juan Antonio Ríos (PERSON)") in prompt
+
+
+def test_examples_of_predicates_from_earlier_loads_come_from_the_graph():
+    stored = {"key": "p_old", "label": "fallecer", "members": ["falleció en"],
+              "emb": FakeClient().vector("falleció en").tolist()}
+    conn = FakeConn({
+        "MATCH (p:Predicate) WHERE p.embedding": [stored],
+        "HAS_PREDICATE": lambda params: [
+            {"key": "p_old", "ex": ["Pedro Aguirre Cerda (PERSON) — falleció en — Santiago (PLACE)"]}
+        ],
+    })
+    client = FakeClient(answers(PredJudgeDecision(relation="same", match_key="p_old", reason="-")))
+    client.place("fallece en", "falleció en", 0.8)
+    p = predicate_aligner(client, conn)
+    assert p.align("fallece en", client.vector("fallece en"),
+                   subject=("Juan Antonio Ríos", "PERSON"), obj=("Santiago", "PLACE")) == "p_old"
+    assert "ej: Pedro Aguirre Cerda (PERSON) — falleció en — Santiago (PLACE)" in client.prompts()[0]
