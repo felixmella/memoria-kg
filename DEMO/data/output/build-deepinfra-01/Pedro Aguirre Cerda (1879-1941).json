@@ -1,0 +1,2123 @@
+{
+  "source": {
+    "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+    "article_id": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3647.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 4994,
+    "text_sha1": "e76ec76c74976c403a0c84aa935461cd8e27b91a"
+  },
+  "run": {
+    "method": "sequential-state",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "started_at": "2026-11-16T21:19:53+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "sentence",
+      "prompt_version": "v2",
+      "chunk_chars": 2000,
+      "max_state_entities": 40,
+      "tail_chars": 320,
+      "n_units": 22,
+      "n_chunks": 3,
+      "out_of_range_unit_indices": 0,
+      "repeated_unit_answers": 0,
+      "peak_state_chars": 1603,
+      "request_params": {
+        "max_tokens": 8192,
+        "reasoning_effort": "none"
+      }
+    },
+    "trace_id": "e4119d087dd7f461f259e156720b13fe",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "presidente del gobierno",
+      "object": null,
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938-1941"
+      },
+      "confidence": 0.8,
+      "notes": "El texto lo presenta como 'el gobierno de Pedro Aguirre Cerda'; el hecho relacional es que Aguirre Cerda encabezó ese gobierno/hubo un gobierno suyo. Se registra como relación sujeto=persona, predicado 'presidente del gobierno' (aprox.). Además el texto afirma que fue el primero de tres administraciones sucesivas radicales.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 132,
+        "text": "El gobierno de Pedro Aguirre Cerda (1938-1941) fue el primero de tres administraciones sucesivas encabezadas por el Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "predicate_raw": "encabezadas por",
+      "object": {
+        "surface": "el gobierno de Pedro Aguirre Cerda",
+        "canonical_guess": "gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938-1941"
+      },
+      "confidence": 0.85,
+      "notes": "'tres administraciones sucesivas encabezadas por el Partido Radical'; se toma la primera administración (el gobierno de Aguirre Cerda) como objeto del hecho que el Partido Radical encabezó. La cantidad de tres administraciones no se extrae como tripleta; queda en notes: 3 administraciones sucesivas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 132,
+        "text": "El gobierno de Pedro Aguirre Cerda (1938-1941) fue el primero de tres administraciones sucesivas encabezadas por el Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "liderar",
+      "object": {
+        "surface": "Frente Popular",
+        "canonical_guess": "Frente Popular",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido resuelto como Pedro Aguirre Cerda por el contexto ('el suyo' = su gobierno/él) y el tema del documento.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 133,
+        "char_end": 359,
+        "text": "De estos, el suyo fue el único en permanecer en la memoria popular del siglo XX, al liderar el Frente Popular y llevar a cabo un gobierno que promovió la industrialización y la educación al servicio de los intereses populares."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "llevar a cabo",
+      "object": {
+        "surface": null,
+        "canonical_guess": "gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'llevar a cabo un gobierno' con objeto elidido resuelto como su gobierno. El hecho es que llevó a cabo un gobierno que promovió industrialización y educación popular; las valoraciones ('memoria popular') no se extraen como tripletas.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 133,
+        "char_end": 359,
+        "text": "De estos, el suyo fue el único en permanecer en la memoria popular del siglo XX, al liderar el Frente Popular y llevar a cabo un gobierno que promovió la industrialización y la educación al servicio de los intereses populares."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": {
+        "surface": "Pocuro",
+        "canonical_guess": "Pocuro",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1879-02-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "6 de febrero de 1879"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido resuelto como Pedro Aguirre Cerda. Lugar de nacimiento: Pocuro, cerca de Los Andes.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 361,
+        "char_end": 485,
+        "text": "Hijo de agricultores, nació el 6 de febrero de 1879 en Pocuro, cerca de Los Andes y quedó huérfano de padre a los ocho años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser hijo de",
+      "object": {
+        "surface": "agricultores",
+        "canonical_guess": "agricultores (padres de Pedro Aguirre Cerda)",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'Hijo de agricultores': el objeto es una clase ocupacional, no un individuo concreto; se registra con baja precisión. Se evita inferir el nombre de los padres.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 361,
+        "char_end": 485,
+        "text": "Hijo de agricultores, nació el 6 de febrero de 1879 en Pocuro, cerca de Los Andes y quedó huérfano de padre a los ocho años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "quedar huérfano de padre",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a los ocho años"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. La fecha no es explícita; 'a los ocho años' permite acotar aprox. a 1887 (si nació en 1879), por lo que se deja period null-unknown salvo la edad. No se pone object.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 361,
+        "char_end": 485,
+        "text": "Hijo de agricultores, nació el 6 de febrero de 1879 en Pocuro, cerca de Los Andes y quedó huérfano de padre a los ocho años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ejercer",
+      "object": {
+        "surface": "la docencia",
+        "canonical_guess": "docencia",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'Ejercer la docencia en varios liceos': se extrae la relación con la docencia; 'varios liceos' es una entidad genérica plural que no se concreta. Podría considerarse objeto 'varios liceos' pero no es identificable; se omite.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 486,
+        "char_end": 645,
+        "text": "Para financiar sus estudios universitarios ejerció la docencia en varios liceos, mientras impartía clases en forma gratuita en escuelas nocturnas para obreros."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "titularse como",
+      "object": {
+        "surface": "profesor de castellano y filosofía",
+        "canonical_guess": "profesor de castellano y filosofía",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1900",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en 1900"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. Se separa 'titularse en la Universidad de Chile' como otra tripleta.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 646,
+        "char_end": 869,
+        "text": "Así, superando la modestia de sus recursos y con un gran esfuerzo, logró titularse como profesor de castellano y filosofía en la Universidad de Chile en 1900 y de abogado de la misma casa de estudios, cuatro años más tarde."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "titularse en",
+      "object": {
+        "surface": "Universidad de Chile",
+        "canonical_guess": "Universidad de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1900",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en 1900"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 646,
+        "char_end": 869,
+        "text": "Así, superando la modestia de sus recursos y con un gran esfuerzo, logró titularse como profesor de castellano y filosofía en la Universidad de Chile en 1900 y de abogado de la misma casa de estudios, cuatro años más tarde."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "titularse de",
+      "object": {
+        "surface": "abogado",
+        "canonical_guess": "abogado",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1904",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "cuatro años más tarde"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'Cuatro años más tarde' respecto a 1900 => 1904 (inferido, no explícito). Misma casa de estudios = Universidad de Chile, ya extraída en la tripleta anterior; se evita duplicar.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 646,
+        "char_end": 869,
+        "text": "Así, superando la modestia de sus recursos y con un gran esfuerzo, logró titularse como profesor de castellano y filosofía en la Universidad de Chile en 1900 y de abogado de la misma casa de estudios, cuatro años más tarde."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue profesor de",
+      "object": {
+        "surface": "Educación Cívica, Castellano y Filosofía",
+        "canonical_guess": "Educación Cívica, Castellano y Filosofía",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. Se separan las asignaturas como objeto; los lugares de desempeño van en tripletas aparte.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 870,
+        "char_end": 1043,
+        "text": "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue profesor en",
+      "object": {
+        "surface": "Escuela de Suboficiales del Ejército",
+        "canonical_guess": "Escuela de Suboficiales del Ejército",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 870,
+        "char_end": 1043,
+        "text": "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue profesor en",
+      "object": {
+        "surface": "Liceo Barros Borgoño",
+        "canonical_guess": "Liceo Barros Borgoño",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 870,
+        "char_end": 1043,
+        "text": "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue profesor en",
+      "object": {
+        "surface": "Instituto Nacional",
+        "canonical_guess": "Instituto Nacional",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 870,
+        "char_end": 1043,
+        "text": "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ingresó a",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Por esos años"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'Por esos años' no fija fecha exacta.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1045,
+        "char_end": 1123,
+        "text": "Por esos años ingresó al Partido Radical y más tarde (en 1906) a la masonería."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ingresó a",
+      "object": {
+        "surface": "masonería",
+        "canonical_guess": "masonería",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1906",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en 1906"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'más tarde (en 1906)'.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1045,
+        "char_end": 1123,
+        "text": "Por esos años ingresó al Partido Radical y más tarde (en 1906) a la masonería."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "continuó sus estudios en",
+      "object": {
+        "surface": "Francia",
+        "canonical_guess": "Francia",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1910",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En 1910"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'derecho y economía' son materias de estudio, no entidades separadas; se anotan en notes. El lugar es Francia.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1124,
+        "char_end": 1374,
+        "text": "En 1910, continuó sus estudios superiores en derecho y economía en Francia y de regreso a Chile, inició una exitosa carrera política que culminó el 24 de diciembre de 1938, cuando asumió como Presidente de la República, apoyado por el Frente Popular."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asumió como",
+      "object": {
+        "surface": "Presidente de la República",
+        "canonical_guess": "Presidente de la República de Chile",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1938-12-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "24 de diciembre de 1938"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. Se extrae por separado el apoyo del Frente Popular.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1124,
+        "char_end": 1374,
+        "text": "En 1910, continuó sus estudios superiores en derecho y economía en Francia y de regreso a Chile, inició una exitosa carrera política que culminó el 24 de diciembre de 1938, cuando asumió como Presidente de la República, apoyado por el Frente Popular."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "apoyado por",
+      "object": {
+        "surface": "Frente Popular",
+        "canonical_guess": "Frente Popular",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1938-12-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "24 de diciembre de 1938"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. Relación de apoyo en su asunción como presidente.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1124,
+        "char_end": 1374,
+        "text": "En 1910, continuó sus estudios superiores en derecho y economía en Francia y de regreso a Chile, inició una exitosa carrera política que culminó el 24 de diciembre de 1938, cuando asumió como Presidente de la República, apoyado por el Frente Popular."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "debió enfrentar",
+      "object": {
+        "surface": "terremoto de Chillán",
+        "canonical_guess": "terremoto de Chillán",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Antes de cumplir un año de gobierno"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. Fecha acotada al primer año de su gobierno (1938-1939), pero sin fecha exacta.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1376,
+        "char_end": 1477,
+        "text": "Antes de cumplir un año de gobierno debió enfrentar el terremoto de Chillán y el llamado \"Ariostazo\"."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "debió enfrentar",
+      "object": {
+        "surface": "Ariostazo",
+        "canonical_guess": "Ariostazo",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Antes de cumplir un año de gobierno"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'el llamado \"Ariostazo\"' se toma como nombre de evento.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1376,
+        "char_end": 1477,
+        "text": "Antes de cumplir un año de gobierno debió enfrentar el terremoto de Chillán y el llamado \"Ariostazo\"."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "impulsó",
+      "object": {
+        "surface": "un fuerte proceso de industrialización",
+        "canonical_guess": "proceso de industrialización",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su mandato"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'Durante su mandato' acota a 1938-1941.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1478,
+        "char_end": 1834,
+        "text": "Durante su mandato, impulsó un fuerte proceso de industrialización, para lo que fundó la Corporación de Fomento a la Producción como parte de un ambicioso plan de desarrollo económico que contemplaba la construcción de plantas eléctricas y siderúrgicas, la explotación de petróleo, el apoyo a la industria manufacturera y la mecanización de la agricultura."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fundó",
+      "object": {
+        "surface": "Corporación de Fomento a la Producción",
+        "canonical_guess": "Corporación de Fomento a la Producción",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su mandato"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido = Pedro Aguirre Cerda. 'para lo que fundó la CORFO'.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1478,
+        "char_end": 1834,
+        "text": "Durante su mandato, impulsó un fuerte proceso de industrialización, para lo que fundó la Corporación de Fomento a la Producción como parte de un ambicioso plan de desarrollo económico que contemplaba la construcción de plantas eléctricas y siderúrgicas, la explotación de petróleo, el apoyo a la industria manufacturera y la mecanización de la agricultura."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 51,
+        "digest": "7d6c3a9b1eb7"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "propuso en su libro",
+      "object": {
+        "surface": "El Problema Agrario",
+        "canonical_guess": "El Problema Agrario",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido resuelto como Pedro Aguirre Cerda por contexto.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1835,
+        "char_end": 2106,
+        "text": "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "propuso en su libro",
+      "object": {
+        "surface": "el Estado",
+        "canonical_guess": "Estado de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.7,
+      "notes": "Relación 'el Estado debía redistribuir las tierras improductivas' no se extrae como tripleta separada por ser una proposición dentro del libro.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1835,
+        "char_end": 2106,
+        "text": "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "su propio programa de gobierno",
+        "canonical_guess": "Programa de gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "predicate_raw": "contemplaba",
+      "object": {
+        "surface": "la reforma agraria",
+        "canonical_guess": "reforma agraria",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Se indica que la reforma agraria nunca llegó a efectuarse en esos años; no se codifica como hecho la no realización.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1835,
+        "char_end": 2106,
+        "text": "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "su administración",
+        "canonical_guess": "Gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "predicate_raw": "fue",
+      "object": {
+        "surface": "la expansión de la instrucción primaria",
+        "canonical_guess": "expansión de la instrucción primaria",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938-1941"
+      },
+      "confidence": 0.85,
+      "notes": "Se resuelve 'su' como gobierno de Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2428,
+        "text": "En concordancia con su lema de campaña \"gobernar es educar\", un eje fundamental de su administración (1938-1941) fue la expansión de la instrucción primaria, a partir de la construcción de más de 500 escuelas, lo que significó que para 1940 el número de establecimientos normales y de primaria alcanzó la cifra de 4.214."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "su administración",
+        "canonical_guess": "Gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "predicate_raw": "construyó",
+      "object": {
+        "surface": "más de 500 escuelas",
+        "canonical_guess": "más de 500 escuelas",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938-1941"
+      },
+      "confidence": 0.75,
+      "notes": "La cifra 'más de 500 escuelas' se trata como objeto institucional; podría considerarse cifra y no entidad. Se incluye con baja confianza.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2428,
+        "text": "En concordancia con su lema de campaña \"gobernar es educar\", un eje fundamental de su administración (1938-1941) fue la expansión de la instrucción primaria, a partir de la construcción de más de 500 escuelas, lo que significó que para 1940 el número de establecimientos normales y de primaria alcanzó la cifra de 4.214."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la matrícula",
+        "canonical_guess": "matrícula escolar en Chile",
+        "type": "EVENT"
+      },
+      "predicate_raw": "pasó de",
+      "object": {
+        "surface": "629.082",
+        "canonical_guess": "629.082",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cifra inicial de matrícula primaria; se ubica en el período de gobierno por contexto. Objeto cifra, no entidad clara.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2429,
+        "char_end": 2802,
+        "text": "En el caso de la matrícula, esta pasó de 629.082 a 683.608 sólo en la educación primaria en su período de gobierno, mientras que la suma de todos los niveles (pre-básica, primaria, secundaria y universitaria) pasó de los 663.777 matriculados a los 722.170 (Echeverría, Rafael. Evolución de la matrícula en Chile: 1935-1981. Santiago: Academia de Humanismo Cristiano, 1982)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la matrícula",
+        "canonical_guess": "matrícula escolar en Chile",
+        "type": "EVENT"
+      },
+      "predicate_raw": "pasó a",
+      "object": {
+        "surface": "683.608",
+        "canonical_guess": "683.608",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cifra final de matrícula primaria en el período; no es entidad identificable.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2429,
+        "char_end": 2802,
+        "text": "En el caso de la matrícula, esta pasó de 629.082 a 683.608 sólo en la educación primaria en su período de gobierno, mientras que la suma de todos los niveles (pre-básica, primaria, secundaria y universitaria) pasó de los 663.777 matriculados a los 722.170 (Echeverría, Rafael. Evolución de la matrícula en Chile: 1935-1981. Santiago: Academia de Humanismo Cristiano, 1982)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la suma de todos los niveles",
+        "canonical_guess": "matrícula total de todos los niveles educativos",
+        "type": "EVENT"
+      },
+      "predicate_raw": "pasó de",
+      "object": {
+        "surface": "663.777",
+        "canonical_guess": "663.777",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cifra inicial de matrícula total.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2429,
+        "char_end": 2802,
+        "text": "En el caso de la matrícula, esta pasó de 629.082 a 683.608 sólo en la educación primaria en su período de gobierno, mientras que la suma de todos los niveles (pre-básica, primaria, secundaria y universitaria) pasó de los 663.777 matriculados a los 722.170 (Echeverría, Rafael. Evolución de la matrícula en Chile: 1935-1981. Santiago: Academia de Humanismo Cristiano, 1982)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la suma de todos los niveles",
+        "canonical_guess": "matrícula total de todos los niveles educativos",
+        "type": "EVENT"
+      },
+      "predicate_raw": "pasó a",
+      "object": {
+        "surface": "722.170",
+        "canonical_guess": "722.170",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cifra final de matrícula total.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2429,
+        "char_end": 2802,
+        "text": "En el caso de la matrícula, esta pasó de 629.082 a 683.608 sólo en la educación primaria en su período de gobierno, mientras que la suma de todos los niveles (pre-básica, primaria, secundaria y universitaria) pasó de los 663.777 matriculados a los 722.170 (Echeverría, Rafael. Evolución de la matrícula en Chile: 1935-1981. Santiago: Academia de Humanismo Cristiano, 1982)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Este aumento de la matricula escolar",
+        "canonical_guess": "aumento de la matrícula escolar",
+        "type": "EVENT"
+      },
+      "predicate_raw": "tuvo relación directa con",
+      "object": {
+        "surface": "el fenómeno del aumento de la esperanza de vida",
+        "canonical_guess": "aumento de la esperanza de vida",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1940/1949",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "década de 1940"
+      },
+      "confidence": 0.75,
+      "notes": "Se acota a la década de 1940.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2803,
+        "char_end": 3409,
+        "text": "Este aumento de la matricula escolar tuvo relación directa con el fenómeno del aumento de la esperanza de vida y el crecimiento demográfico desarrollado durante la década de 1940 y específicamente durante los gobierno radicales (1938-1952), quienes implementaron una avanzada política educacional, siendo la instrucción pública, primaria y secundaria, la de mayor cobertura (Ponce de León, Macarena. \"Los dilemas del crecimiento de la educación\". En Serrano, Sol et. al, Historia de la educación en Chile (1810-2010). Tomo III: Democracia, exclusión y crisis (1930-1964). Santiago: Taurus, 2018, p. 63-92)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Este aumento de la matricula escolar",
+        "canonical_guess": "aumento de la matrícula escolar",
+        "type": "EVENT"
+      },
+      "predicate_raw": "tuvo relación directa con",
+      "object": {
+        "surface": "el crecimiento demográfico",
+        "canonical_guess": "crecimiento demográfico",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1940/1949",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "década de 1940"
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2803,
+        "char_end": 3409,
+        "text": "Este aumento de la matricula escolar tuvo relación directa con el fenómeno del aumento de la esperanza de vida y el crecimiento demográfico desarrollado durante la década de 1940 y específicamente durante los gobierno radicales (1938-1952), quienes implementaron una avanzada política educacional, siendo la instrucción pública, primaria y secundaria, la de mayor cobertura (Ponce de León, Macarena. \"Los dilemas del crecimiento de la educación\". En Serrano, Sol et. al, Historia de la educación en Chile (1810-2010). Tomo III: Democracia, exclusión y crisis (1930-1964). Santiago: Taurus, 2018, p. 63-92)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "los gobierno radicales",
+        "canonical_guess": "gobiernos radicales",
+        "type": "EVENT"
+      },
+      "predicate_raw": "implementaron",
+      "object": {
+        "surface": "una avanzada política educacional",
+        "canonical_guess": "política educacional",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938/1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938-1952"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto 'quienes' resuelto como gobiernos radicales.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2803,
+        "char_end": 3409,
+        "text": "Este aumento de la matricula escolar tuvo relación directa con el fenómeno del aumento de la esperanza de vida y el crecimiento demográfico desarrollado durante la década de 1940 y específicamente durante los gobierno radicales (1938-1952), quienes implementaron una avanzada política educacional, siendo la instrucción pública, primaria y secundaria, la de mayor cobertura (Ponce de León, Macarena. \"Los dilemas del crecimiento de la educación\". En Serrano, Sol et. al, Historia de la educación en Chile (1810-2010). Tomo III: Democracia, exclusión y crisis (1930-1964). Santiago: Taurus, 2018, p. 63-92)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Su gobierno",
+        "canonical_guess": "Gobierno de Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "predicate_raw": "se destacó por desarrollar",
+      "object": {
+        "surface": "una activa política cultural",
+        "canonical_guess": "política cultural",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Período inferido del contexto (1938-1941).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3411,
+        "char_end": 3487,
+        "text": "Su gobierno también se destacó por desarrollar una activa política cultural."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "promovió",
+      "object": {
+        "surface": "el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral",
+        "canonical_guess": "otorgamiento del Premio Nobel de Literatura a Gabriela Mistral",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido resuelto por contexto.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3488,
+        "char_end": 3649,
+        "text": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "lo",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "unía una estrecha amistad con",
+      "object": {
+        "surface": "Gabriela Mistral",
+        "canonical_guess": "Gabriela Mistral",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Relación de amistad; se indica sin fecha precisa.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3488,
+        "char_end": 3649,
+        "text": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "ésta",
+        "canonical_guess": "Gabriela Mistral",
+        "type": "PERSON"
+      },
+      "predicate_raw": "obtuvo",
+      "object": {
+        "surface": "Premio Nobel de Literatura",
+        "canonical_guess": "Premio Nobel de Literatura",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1945",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1945"
+      },
+      "confidence": 0.9,
+      "notes": "'ésta' resuelve a Gabriela Mistral.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3488,
+        "char_end": 3649,
+        "text": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ordenó elaborar",
+      "object": {
+        "surface": "un proyecto de ley",
+        "canonical_guess": "proyecto de ley para crear el Premio Nacional de Literatura",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido resuelto por contexto. El proyecto de ley es evento con identidad propia.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3650,
+        "char_end": 3775,
+        "text": "También ordenó elaborar un proyecto de ley para crear el Premio Nacional de Literatura que finalmente fue promulgado en 1942."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "que",
+        "canonical_guess": "Premio Nacional de Literatura",
+        "type": "EVENT"
+      },
+      "predicate_raw": "fue promulgado en",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.7,
+      "notes": "'que' se refiere al proyecto de ley/Premio Nacional de Literatura; se interpreta como la creación del premio.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3650,
+        "char_end": 3775,
+        "text": "También ordenó elaborar un proyecto de ley para crear el Premio Nacional de Literatura que finalmente fue promulgado en 1942."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1104,
+        "digest": "a983a3e39433"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "sectores populares",
+        "canonical_guess": "sectores populares de Chile",
+        "type": "OTHER"
+      },
+      "predicate_raw": "creó",
+      "object": {
+        "surface": "espacios orientados a la ocupación del tiempo libre de hombres, mujeres y niños",
+        "canonical_guess": "espacios de ocupación del tiempo libre",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Sujeto elidido: Pedro Aguirre Cerda. 'Sectores populares' como entidad es discutible; 'espacios' es vago.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3776,
+        "char_end": 3887,
+        "text": "En los sectores populares creó espacios orientados a la ocupación del tiempo libre de hombres, mujeres y niños."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gestionó el traslado al país de",
+      "object": {
+        "surface": "numerosos refugiados españoles",
+        "canonical_guess": "refugiados españoles",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: Aguirre Cerda. El objeto son los refugiados; 'el traslado al país' va en el predicado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3889,
+        "char_end": 4169,
+        "text": "En el campo internacional, tras la derrota del bando republicano en la guerra civil española, gestionó el traslado al país de numerosos refugiados españoles en el carguero Winnipeg y más tarde recibió a refugiados judíos que huían de los territorios ocupados por la Alemania Nazi."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "recibió",
+      "object": {
+        "surface": "refugiados judíos que huían de los territorios ocupados por la Alemania Nazi",
+        "canonical_guess": "refugiados judíos",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto elidido: Aguirre Cerda. El objeto incluye una cláusula relativa; el núcleo es 'refugiados judíos'.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3889,
+        "char_end": 4169,
+        "text": "En el campo internacional, tras la derrota del bando republicano en la guerra civil española, gestionó el traslado al país de numerosos refugiados españoles en el carguero Winnipeg y más tarde recibió a refugiados judíos que huían de los territorios ocupados por la Alemania Nazi."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "carguero Winnipeg",
+        "canonical_guess": "carguero Winnipeg",
+        "type": "OTHER"
+      },
+      "predicate_raw": "trasladó al país",
+      "object": {
+        "surface": "numerosos refugiados españoles",
+        "canonical_guess": "refugiados españoles",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "Relación inferida de 'en el carguero Winnipeg'; el texto no lo dice como verbo principal. Dudosa.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3889,
+        "char_end": 4169,
+        "text": "En el campo internacional, tras la derrota del bando republicano en la guerra civil española, gestionó el traslado al país de numerosos refugiados españoles en el carguero Winnipeg y más tarde recibió a refugiados judíos que huían de los territorios ocupados por la Alemania Nazi."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "gobierno de Aguirre Cerda",
+        "canonical_guess": "Gobierno de Pedro Aguirre Cerda",
+        "type": "ORG"
+      },
+      "predicate_raw": "declaró oficialmente su intención de incorporar a la vida nacional",
+      "object": {
+        "surface": "el territorio sobre el cual reclamaba soberanía",
+        "canonical_guess": "territorio antártico reclamado por Chile",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1940",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto: gobierno de Aguirre Cerda. Objeto vago; 'territorio sobre el cual reclamaba soberanía'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4170,
+        "char_end": 4460,
+        "text": "Por otra parte, luego de la reclamación hecha por Noruega sobre territorio antártico, el gobierno de Aguirre Cerda declaró oficialmente en 1940, su intención de incorporar a la vida nacional el territorio sobre el cual reclamaba soberanía, estableciendo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "gobierno de Aguirre Cerda",
+        "canonical_guess": "Gobierno de Pedro Aguirre Cerda",
+        "type": "ORG"
+      },
+      "predicate_raw": "estableció los límites de",
+      "object": {
+        "surface": "la Antártica Chilena",
+        "canonical_guess": "Antártica Chilena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1940",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto: gobierno de Aguirre Cerda. El año 1940 aplica a la oración.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4170,
+        "char_end": 4460,
+        "text": "Por otra parte, luego de la reclamación hecha por Noruega sobre territorio antártico, el gobierno de Aguirre Cerda declaró oficialmente en 1940, su intención de incorporar a la vida nacional el territorio sobre el cual reclamaba soberanía, estableciendo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Noruega",
+        "canonical_guess": "Noruega",
+        "type": "PLACE"
+      },
+      "predicate_raw": "reclamó",
+      "object": {
+        "surface": "territorio antártico",
+        "canonical_guess": "territorio antártico",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Relación derivada de 'reclamación hecha por Noruega sobre territorio antártico'. No hay verbo explícito.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4170,
+        "char_end": 4460,
+        "text": "Por otra parte, luego de la reclamación hecha por Noruega sobre territorio antártico, el gobierno de Aguirre Cerda declaró oficialmente en 1940, su intención de incorporar a la vida nacional el territorio sobre el cual reclamaba soberanía, estableciendo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "revista Topaze",
+        "canonical_guess": "Revista Topaze",
+        "type": "WORK"
+      },
+      "predicate_raw": "lo convirtió en",
+      "object": {
+        "surface": "\"Don Tinto\"",
+        "canonical_guess": "Don Tinto",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto: revista Topaze. Objeto: apodo 'Don Tinto'. 'Lo' refiere a Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 4462,
+        "char_end": 4674,
+        "text": "Durante su mandato, la revista Topaze lo convirtió en \"Don Tinto\", debido a las viñas que poseía y su lema \"gobernar es educar\" fue modificado en \"gobernar es viajar\", debido a sus constantes salidas al exterior."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "poseía",
+      "object": {
+        "surface": "viñas",
+        "canonical_guess": "viñas",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Relación inferida de 'debido a las viñas que poseía'; sujeto elidido: Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 4462,
+        "char_end": 4674,
+        "text": "Durante su mandato, la revista Topaze lo convirtió en \"Don Tinto\", debido a las viñas que poseía y su lema \"gobernar es educar\" fue modificado en \"gobernar es viajar\", debido a sus constantes salidas al exterior."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "lema",
+        "canonical_guess": "lema de Pedro Aguirre Cerda",
+        "type": "OTHER"
+      },
+      "predicate_raw": "fue modificado en",
+      "object": {
+        "surface": "\"gobernar es viajar\"",
+        "canonical_guess": "gobernar es viajar",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.4,
+      "notes": "Sujeto 'lema' no es entidad clara; el lema original 'gobernar es educar' se menciona en la oración.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 4462,
+        "char_end": 4674,
+        "text": "Durante su mandato, la revista Topaze lo convirtió en \"Don Tinto\", debido a las viñas que poseía y su lema \"gobernar es educar\" fue modificado en \"gobernar es viajar\", debido a sus constantes salidas al exterior."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juanita Aguirre Luco",
+        "canonical_guess": "Juanita Aguirre Luco",
+        "type": "PERSON"
+      },
+      "predicate_raw": "siguió desplegando una activa función social",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto: Juanita Aguirre Luco. Sin objeto directo.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4676,
+        "char_end": 4993,
+        "text": "Después de su muerte, la figura del presidente se consolidó en el imaginario popular a través de su viuda Juanita Aguirre Luco, quien siguió desplegando una activa función social que ayudó a realzar su propia figura y la de su esposo, como exponentes de una política popular puesta al servicio de los más desposeídos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juanita Aguirre Luco",
+        "canonical_guess": "Juanita Aguirre Luco",
+        "type": "PERSON"
+      },
+      "predicate_raw": "realzó",
+      "object": {
+        "surface": "su propia figura",
+        "canonical_guess": "figura de Juanita Aguirre Luco",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Relación de 'ayudó a realzar su propia figura'; sujeto implícito: Juanita Aguirre Luco.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4676,
+        "char_end": 4993,
+        "text": "Después de su muerte, la figura del presidente se consolidó en el imaginario popular a través de su viuda Juanita Aguirre Luco, quien siguió desplegando una activa función social que ayudó a realzar su propia figura y la de su esposo, como exponentes de una política popular puesta al servicio de los más desposeídos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juanita Aguirre Luco",
+        "type": "PERSON"
+      },
+      "predicate_raw": "era viuda de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Relación de 'su viuda Juanita Aguirre Luco'; el difunto es Pedro Aguirre Cerda. Sujeto elidido.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4676,
+        "char_end": 4993,
+        "text": "Después de su muerte, la figura del presidente se consolidó en el imaginario popular a través de su viuda Juanita Aguirre Luco, quien siguió desplegando una activa función social que ayudó a realzar su propia figura y la de su esposo, como exponentes de una política popular puesta al servicio de los más desposeídos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1603,
+        "digest": "d313e0b23651"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    }
+  ]
+}

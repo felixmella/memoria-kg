@@ -1,0 +1,2518 @@
+{
+  "source": {
+    "doc_id": "Gabriel González Videla (1898-1980)",
+    "article_id": "Gabriel González Videla (1898-1980)",
+    "part": "presentacion",
+    "title": "Gabriel González Videla (1898-1980)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3430.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 4233,
+    "text_sha1": "47bcf75921f2098d63bd979fb41f7a89c0181b8a"
+  },
+  "run": {
+    "method": "sequential-state",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "started_at": "2026-11-16T21:22:15+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "sentence",
+      "prompt_version": "v2",
+      "chunk_chars": 2000,
+      "max_state_entities": 40,
+      "tail_chars": 320,
+      "n_units": 24,
+      "n_chunks": 3,
+      "out_of_range_unit_indices": 0,
+      "repeated_unit_answers": 0,
+      "peak_state_chars": 1571,
+      "request_params": {
+        "max_tokens": 8192,
+        "reasoning_effort": "none"
+      }
+    },
+    "trace_id": "80451f269119cd6edf3122c90b26b4f0",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Presidente de Chile",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1946 y 1952"
+      },
+      "confidence": 0.75,
+      "notes": "Atributo 'último presidente radical' se interpreta como cargo de Presidente de Chile, no entidad de tipo persona.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 219,
+        "text": "Gabriel González Videla, fue el último presidente radical y gobernó entre 1946 y 1952, período en el cual hermoseó La Serena, declaró ilegales a los comunistas y continuó con el desarrollo industrial de sus antecesores."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gobernó",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Chile",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1946 y 1952"
+      },
+      "confidence": 0.8,
+      "notes": "Objeto inferido: gobernó como presidente, se sobreentiende Chile.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 219,
+        "text": "Gabriel González Videla, fue el último presidente radical y gobernó entre 1946 y 1952, período en el cual hermoseó La Serena, declaró ilegales a los comunistas y continuó con el desarrollo industrial de sus antecesores."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "hermoseó",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Temporal heredado del período de gobierno mencionado en la misma oración.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 219,
+        "text": "Gabriel González Videla, fue el último presidente radical y gobernó entre 1946 y 1952, período en el cual hermoseó La Serena, declaró ilegales a los comunistas y continuó con el desarrollo industrial de sus antecesores."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "declaró ilegales",
+      "object": {
+        "surface": "los comunistas",
+        "canonical_guess": "Partido Comunista de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'los comunistas' se interpreta como el Partido Comunista, aunque la mención no lo especifica.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 219,
+        "text": "Gabriel González Videla, fue el último presidente radical y gobernó entre 1946 y 1952, período en el cual hermoseó La Serena, declaró ilegales a los comunistas y continuó con el desarrollo industrial de sus antecesores."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "Nació",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1898",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1898"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido resuelto como Gabriel González Videla.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 221,
+        "char_end": 311,
+        "text": "Nació en La Serena en 1898, ciudad en la que realizó sus estudios primarios y secundarios."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "realizó sus estudios primarios y secundarios",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La oración menciona 'ciudad' refiriéndose a La Serena; el complemento es el lugar. Estudios sin fecha.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 221,
+        "char_end": 311,
+        "text": "Nació en La Serena en 1898, ciudad en la que realizó sus estudios primarios y secundarios."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "se graduó de",
+      "object": {
+        "surface": "abogado",
+        "canonical_guess": "abogado",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1922",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido resuelto como Gabriel González Videla.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 473,
+        "text": "En 1922 se graduó de abogado en la Universidad de Chile y fue en esta casa de estudio, en donde inició su ascendente carrera política dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "se graduó en",
+      "object": {
+        "surface": "la Universidad de Chile",
+        "canonical_guess": "Universidad de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1922",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 473,
+        "text": "En 1922 se graduó de abogado en la Universidad de Chile y fue en esta casa de estudio, en donde inició su ascendente carrera política dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "inició",
+      "object": {
+        "surface": "su ascendente carrera política",
+        "canonical_guess": "carrera política",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Objeto abstracto; se acepta como evento. No se especifica el partido en esta tripleta.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 473,
+        "text": "En 1922 se graduó de abogado en la Universidad de Chile y fue en esta casa de estudio, en donde inició su ascendente carrera política dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "dentro de",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La relación 'dentro del Partido Radical' se interpreta como pertenencia militante; predicado literal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 473,
+        "text": "En 1922 se graduó de abogado en la Universidad de Chile y fue en esta casa de estudio, en donde inició su ascendente carrera política dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "contrajo matrimonio con",
+      "object": {
+        "surface": "Rosa Markmann",
+        "canonical_guess": "Rosa Markmann",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1926",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1926"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido resuelto como Gabriel González Videla.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 474,
+        "char_end": 520,
+        "text": "En 1926 contrajo matrimonio con Rosa Markmann."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue elegido diputado por",
+      "object": {
+        "surface": "su distrito natal",
+        "canonical_guess": "distrito natal (La Serena)",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1932",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1930 y 1932"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido. Distrito natal probablemente La Serena, pero se mantiene la mención.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "siendo reelegido",
+      "object": {
+        "surface": null,
+        "canonical_guess": "diputado",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1933/1937",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1933-37"
+      },
+      "confidence": 0.8,
+      "notes": "Reelección como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "siendo reelegido",
+      "object": {
+        "surface": null,
+        "canonical_guess": "diputado",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1937/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1937-1941"
+      },
+      "confidence": 0.8,
+      "notes": "Segunda reelección como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "representando a",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Representación como diputado, período deducido.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "representando a",
+      "object": {
+        "surface": "Elqui",
+        "canonical_guess": "Elqui",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Representación como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "representando a",
+      "object": {
+        "surface": "Ovalle",
+        "canonical_guess": "Ovalle",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Representación como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "representando a",
+      "object": {
+        "surface": "Combarbalá",
+        "canonical_guess": "Combarbalá",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Representación como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "representando a",
+      "object": {
+        "surface": "Illapel",
+        "canonical_guess": "Illapel",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Representación como diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 751,
+        "text": "Entre 1930 y 1932 fue elegido diputado por su distrito natal en el llamado \"Congreso Termal\", siendo reelegido en dos ocasiones (1933-37 y 1937-1941), representando a las comunas de La Serena, Elqui, Ovalle, Combarbalá e Illapel."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue nombrado embajador en",
+      "object": {
+        "surface": "Francia",
+        "canonical_guess": "Francia",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido. Embajador en Francia durante gobierno de Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 753,
+        "char_end": 919,
+        "text": "Durante el gobierno de Aguirre Cerda fue nombrado embajador en Francia (1939) y Portugal (1940) y rivalizó con Juan Antonio Ríos por el liderazgo del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue nombrado embajador en",
+      "object": {
+        "surface": "Portugal",
+        "canonical_guess": "Portugal",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1940",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 753,
+        "char_end": 919,
+        "text": "Durante el gobierno de Aguirre Cerda fue nombrado embajador en Francia (1939) y Portugal (1940) y rivalizó con Juan Antonio Ríos por el liderazgo del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "rivalizó con",
+      "object": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Rivalidad por liderazgo del Partido Radical; sin fecha explícita.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 753,
+        "char_end": 919,
+        "text": "Durante el gobierno de Aguirre Cerda fue nombrado embajador en Francia (1939) y Portugal (1940) y rivalizó con Juan Antonio Ríos por el liderazgo del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "Regresó al país",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Chile",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1941",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.8,
+      "notes": "Objeto inferido: Chile (el país).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 920,
+        "char_end": 1104,
+        "text": "Regresó al país en 1941, poco después del fallecimiento de Aguirre Cerda para enfrentar a Ríos en las elecciones internas que designarían el candidato del radicalismo a la presidencia."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "enfrentar a",
+      "object": {
+        "surface": "Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1941",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.8,
+      "notes": "'Ríos' resuelto como Juan Antonio Ríos por contexto previo.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 920,
+        "char_end": 1104,
+        "text": "Regresó al país en 1941, poco después del fallecimiento de Aguirre Cerda para enfrentar a Ríos en las elecciones internas que designarían el candidato del radicalismo a la presidencia."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "un tribunal de honor",
+        "canonical_guess": "tribunal de honor",
+        "type": "ORG"
+      },
+      "predicate_raw": "resolvió en favor de",
+      "object": {
+        "surface": "Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1941",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Temporal derivado de la oración anterior (1941).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1105,
+        "char_end": 1194,
+        "text": "Como los resultados fueron muy estrechos, un tribunal de honor resolvió en favor de Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue embajador en",
+      "object": {
+        "surface": "Brasil",
+        "canonical_guess": "Brasil",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1942",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido. 'éste último' refiere a Ríos.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1195,
+        "char_end": 1290,
+        "text": "Durante el gobierno de éste último fue embajador en Brasil (1942) y, más tarde, senador (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "senador",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Senado de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1945",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1945"
+      },
+      "confidence": 0.85,
+      "notes": "Cargo de senador; sin objeto explícito, se coloca null o institución inferida.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1195,
+        "char_end": 1290,
+        "text": "Durante el gobierno de éste último fue embajador en Brasil (1942) y, más tarde, senador (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue designado como",
+      "object": {
+        "surface": "candidato presidencial",
+        "canonical_guess": "candidato presidencial",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Temporal inferido por contexto: tras muerte de Ríos (1946).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1291,
+        "char_end": 1468,
+        "text": "A la muerte de Ríos, González Videla fue designado como candidato presidencial por su colectividad, para más tarde recibir el apoyo del Partido Comunista y el Partido Demócrata."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "recibir el apoyo de",
+      "object": {
+        "surface": "Partido Comunista",
+        "canonical_guess": "Partido Comunista",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Apoyo recibido para candidatura presidencial.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1291,
+        "char_end": 1468,
+        "text": "A la muerte de Ríos, González Videla fue designado como candidato presidencial por su colectividad, para más tarde recibir el apoyo del Partido Comunista y el Partido Demócrata."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "recibir el apoyo de",
+      "object": {
+        "surface": "Partido Demócrata",
+        "canonical_guess": "Partido Demócrata",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Apoyo recibido para candidatura presidencial.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1291,
+        "char_end": 1468,
+        "text": "A la muerte de Ríos, González Videla fue designado como candidato presidencial por su colectividad, para más tarde recibir el apoyo del Partido Comunista y el Partido Demócrata."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "designado por",
+      "object": {
+        "surface": "su colectividad",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'su colectividad' se interpreta como Partido Radical por contexto.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1291,
+        "char_end": 1468,
+        "text": "A la muerte de Ríos, González Videla fue designado como candidato presidencial por su colectividad, para más tarde recibir el apoyo del Partido Comunista y el Partido Demócrata."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "obtener",
+      "object": {
+        "surface": "la primera mayoría relativa",
+        "canonical_guess": "primera mayoría relativa",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Logro electoral; se menciona 40,1% en notes. Fecha inferida.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1469,
+        "char_end": 1623,
+        "text": "Tras obtener la primera mayoría relativa con un 40,1% de los votos, su triunfo fue ratificado por el Congreso Pleno, gracias al apoyo del Partido Liberal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "su triunfo fue ratificado por",
+      "object": {
+        "surface": "el Congreso Pleno",
+        "canonical_guess": "Congreso Pleno de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Ratificación del triunfo electoral.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1469,
+        "char_end": 1623,
+        "text": "Tras obtener la primera mayoría relativa con un 40,1% de los votos, su triunfo fue ratificado por el Congreso Pleno, gracias al apoyo del Partido Liberal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gracias al apoyo de",
+      "object": {
+        "surface": "Partido Liberal",
+        "canonical_guess": "Partido Liberal",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Apoyo del Partido Liberal.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1469,
+        "char_end": 1623,
+        "text": "Tras obtener la primera mayoría relativa con un 40,1% de los votos, su triunfo fue ratificado por el Congreso Pleno, gracias al apoyo del Partido Liberal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Su primer gabinete",
+        "canonical_guess": "Primer gabinete de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "estuvo integrado por",
+      "object": {
+        "surface": "radicales",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto es el gabinete. Fecha inferida del inicio de gobierno.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1625,
+        "char_end": 1822,
+        "text": "Su primer gabinete estuvo integrado por radicales, liberales y, por primera vez en la historia del país, comunistas, quienes ocuparon las carteras del Trabajo, Agricultura y Tierras y Colonización."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Su primer gabinete",
+        "canonical_guess": "Primer gabinete de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "estuvo integrado por",
+      "object": {
+        "surface": "liberales",
+        "canonical_guess": "Partido Liberal",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto es el gabinete.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1625,
+        "char_end": 1822,
+        "text": "Su primer gabinete estuvo integrado por radicales, liberales y, por primera vez en la historia del país, comunistas, quienes ocuparon las carteras del Trabajo, Agricultura y Tierras y Colonización."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Su primer gabinete",
+        "canonical_guess": "Primer gabinete de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "estuvo integrado por",
+      "object": {
+        "surface": "comunistas",
+        "canonical_guess": "Partido Comunista",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Primera vez en la historia del país que comunistas ocupan carteras.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1625,
+        "char_end": 1822,
+        "text": "Su primer gabinete estuvo integrado por radicales, liberales y, por primera vez en la historia del país, comunistas, quienes ocuparon las carteras del Trabajo, Agricultura y Tierras y Colonización."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "los comunistas",
+        "canonical_guess": "Partido Comunista de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "abandonaron",
+      "object": {
+        "surface": "el gabinete",
+        "canonical_guess": "Primer gabinete de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1947-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "abril de 1947"
+      },
+      "confidence": 0.85,
+      "notes": "Se resuelve la correferencia de 'estos' como los comunistas del gabinete",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1823,
+        "char_end": 2018,
+        "text": "Sin embargo, en abril de 1947, debido a una serie de movilizaciones sociales impulsadas por los comunistas y producto del impacto de la Guerra Fría en Chile, estos debieron abandonar el gabinete."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gobernó con",
+      "object": {
+        "surface": "los más diversos sectores",
+        "canonical_guess": "sectores políticos diversos",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Sujeto con que gobernó, colectivo y vago",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2019,
+        "char_end": 2236,
+        "text": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "incluyó",
+      "object": {
+        "surface": "militares",
+        "canonical_guess": "militares",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "Gobernó con militares incluidos en sus gabinetes; complemento genérico",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2019,
+        "char_end": 2236,
+        "text": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "almirante Holger",
+        "canonical_guess": "almirante Holger",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue Ministro del Interior",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Ocupó el cargo en dos ocasiones; no se especifican fechas",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2019,
+        "char_end": 2236,
+        "text": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "la Dirección General de Informaciones y Cultura",
+        "canonical_guess": "Dirección General de Informaciones y Cultura (DIC)",
+        "type": "ORG"
+      },
+      "predicate_raw": "cesó su funcionamiento",
+      "object": null,
+      "temporal": {
+        "value": "1947",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En 1947"
+      },
+      "confidence": 0.75,
+      "notes": "Se expande DIC como Dirección General de Informaciones y Cultura",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2238,
+        "char_end": 2432,
+        "text": "En 1947, la Dirección General de Informaciones y Cultura (DIC) cesó su funcionamiento, partición estatal a cargo de la promoción y superfición de actividades culturales, artísticas y turísticas."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "La Dirección de Información del Estado",
+        "canonical_guess": "Dirección de Información del Estado (DIE)",
+        "type": "ORG"
+      },
+      "predicate_raw": "fue la institución continuadora de",
+      "object": {
+        "surface": "la DIC",
+        "canonical_guess": "Dirección General de Informaciones y Cultura (DIC)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1947",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "este año"
+      },
+      "confidence": 0.7,
+      "notes": "Se expande DIC; 'fundada este año' se refiere a 1947 del contexto del bloque",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2433,
+        "char_end": 2578,
+        "text": "La Dirección de Información del Estado (DIE), fundada este año, fue la institución continuadora de la DIC durante el gobierno de González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "promulgó",
+      "object": {
+        "surface": "la Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Ley de Defensa Permanente de la Democracia",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1948-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en septiembre de 1948"
+      },
+      "confidence": 0.85,
+      "notes": "Se reconoce a González Videla como Gabriel González Videla",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Ley de Defensa Permanente de la Democracia",
+        "type": "ORG"
+      },
+      "predicate_raw": "declaró ilegal",
+      "object": {
+        "surface": "el Partido Comunista",
+        "canonical_guess": "Partido Comunista de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1948-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en septiembre de 1948"
+      },
+      "confidence": 0.8,
+      "notes": "La ley declaró ilegal al Partido Comunista",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "la Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Ley de Defensa Permanente de la Democracia",
+        "type": "ORG"
+      },
+      "predicate_raw": "desencadenó",
+      "object": {
+        "surface": "una persecución en contra de sus militantes",
+        "canonical_guess": "persecución contra militantes comunistas",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1948-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en septiembre de 1948"
+      },
+      "confidence": 0.6,
+      "notes": "Persecución contra militantes; el colectivo no tiene identidad propia clara",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Pablo Neruda",
+        "canonical_guess": "Pablo Neruda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "estuvo entre",
+      "object": {
+        "surface": "sus militantes",
+        "canonical_guess": "militantes del Partido Comunista de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1948",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "'entre ellos, Pablo Neruda' implica que fue uno de los militantes perseguidos; relación inferida",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "el gobierno",
+        "canonical_guess": "gobierno de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "logró desbaratar",
+      "object": {
+        "surface": "el llamado complot de las patitas de chancho",
+        "canonical_guess": "complot de las patitas de chancho",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1948-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en octubre"
+      },
+      "confidence": 0.75,
+      "notes": "El año 1948 se hereda del contexto inmediato (septiembre de 1948 en la oración anterior); 'en octubre' corresponde a 1948",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2844,
+        "char_end": 3043,
+        "text": "Poco después, en octubre, el gobierno logró desbaratar el llamado complot de las patitas de chancho, organizado por miembros del Ejército y la Aviación para elevar al poder a Carlos Ibáñez del Campo."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "miembros del Ejército y la Aviación",
+        "canonical_guess": "miembros del Ejército y la Aviación",
+        "type": "ORG"
+      },
+      "predicate_raw": "organizaron",
+      "object": {
+        "surface": "el llamado complot de las patitas de chancho",
+        "canonical_guess": "complot de las patitas de chancho",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1948-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "en octubre"
+      },
+      "confidence": 0.7,
+      "notes": "El complot fue organizado por miembros del Ejército y la Aviación; año 1948 heredado",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2844,
+        "char_end": 3043,
+        "text": "Poco después, en octubre, el gobierno logró desbaratar el llamado complot de las patitas de chancho, organizado por miembros del Ejército y la Aviación para elevar al poder a Carlos Ibáñez del Campo."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "el llamado complot de las patitas de chancho",
+        "canonical_guess": "complot de las patitas de chancho",
+        "type": "EVENT"
+      },
+      "predicate_raw": "buscaba elevar al poder a",
+      "object": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1948-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "en octubre"
+      },
+      "confidence": 0.75,
+      "notes": "Intención del complot: elevar al poder a Carlos Ibáñez del Campo",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2844,
+        "char_end": 3043,
+        "text": "Poco después, en octubre, el gobierno logró desbaratar el llamado complot de las patitas de chancho, organizado por miembros del Ejército y la Aviación para elevar al poder a Carlos Ibáñez del Campo."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "el gobierno",
+        "canonical_guess": "gobierno de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "triunfó en",
+      "object": {
+        "surface": "las elecciones parlamentarias de marzo de 1949",
+        "canonical_guess": "elecciones parlamentarias de marzo de 1949",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1949-03",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "marzo de 1949"
+      },
+      "confidence": 0.7,
+      "notes": "Triunfo electoral del gobierno en las parlamentarias de 1949",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3301,
+        "text": "En las elecciones parlamentarias de marzo de 1949, además de triunfar el gobierno con un aplastante triunfo de 73% de los votos a su favor, se marcó un hito al ser la primera vez que votaban las mujeres, gracias a la extensión del derecho al voto femenino."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "las mujeres",
+        "canonical_guess": "mujeres de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "votaron",
+      "object": null,
+      "temporal": {
+        "value": "1949-03",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "marzo de 1949"
+      },
+      "confidence": 0.8,
+      "notes": "Primera vez que votaban las mujeres en elecciones; sujeto plural",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3301,
+        "text": "En las elecciones parlamentarias de marzo de 1949, además de triunfar el gobierno con un aplastante triunfo de 73% de los votos a su favor, se marcó un hito al ser la primera vez que votaban las mujeres, gracias a la extensión del derecho al voto femenino."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "impulsó",
+      "object": {
+        "surface": "el \"Plan Serena\"",
+        "canonical_guess": "Plan Serena",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El Plan Serena fue un proyecto relevante durante su mandato",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3303,
+        "char_end": 3475,
+        "text": "Uno de los proyectos más revelantes durante su mandato fue el \"Plan Serena\" en el cual invirtió grandes sumas de dinero para remodelar arquitectónicamente, su ciudad natal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null",
+        "subject surface 'González Videla' does not occur in unit 19; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "el \"Plan Serena\"",
+        "canonical_guess": "Plan Serena",
+        "type": "EVENT"
+      },
+      "predicate_raw": "remodeló arquitectónicamente",
+      "object": {
+        "surface": "su ciudad natal",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Se resuelve 'su ciudad natal' como La Serena por el contexto del estado",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3303,
+        "char_end": 3475,
+        "text": "Uno de los proyectos más revelantes durante su mandato fue el \"Plan Serena\" en el cual invirtió grandes sumas de dinero para remodelar arquitectónicamente, su ciudad natal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Jorge Alessandri Rodríguez",
+        "canonical_guess": "Jorge Alessandri Rodríguez",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue ministro de Hacienda de",
+      "object": {
+        "surface": "su",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Se resuelve 'su ministro de Hacienda' como ministro de Gabriel González Videla",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3477,
+        "char_end": 3666,
+        "text": "A su vez, su ministro de Hacienda Jorge Alessandri Rodríguez, no sólo logró detener la inflación que venía aumentando desde hacía una década, sino que consiguió obtener un superávit fiscal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Jorge Alessandri Rodríguez",
+        "canonical_guess": "Jorge Alessandri Rodríguez",
+        "type": "PERSON"
+      },
+      "predicate_raw": "logró detener",
+      "object": {
+        "surface": "la inflación",
+        "canonical_guess": "inflación",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Logró detener la inflación que venía aumentando desde hacía una década",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3477,
+        "char_end": 3666,
+        "text": "A su vez, su ministro de Hacienda Jorge Alessandri Rodríguez, no sólo logró detener la inflación que venía aumentando desde hacía una década, sino que consiguió obtener un superávit fiscal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Jorge Alessandri Rodríguez",
+        "canonical_guess": "Jorge Alessandri Rodríguez",
+        "type": "PERSON"
+      },
+      "predicate_raw": "consiguió obtener",
+      "object": {
+        "surface": "un superávit fiscal",
+        "canonical_guess": "superávit fiscal",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "Obtuvo un superávit fiscal; hecho económico no es entidad con identidad propia clara",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3477,
+        "char_end": 3666,
+        "text": "A su vez, su ministro de Hacienda Jorge Alessandri Rodríguez, no sólo logró detener la inflación que venía aumentando desde hacía una década, sino que consiguió obtener un superávit fiscal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1057,
+        "digest": "c240c321d273"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "política de gasto fiscal",
+        "canonical_guess": "política de gasto fiscal restrictiva del gobierno de Gabriel González Videla",
+        "type": "EVENT"
+      },
+      "predicate_raw": "provocó",
+      "object": {
+        "surface": "paro de los empleados de varios servicios públicos",
+        "canonical_guess": "paro de los empleados de servicios públicos de 1950",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1950-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "enero de 1950"
+      },
+      "confidence": 0.9,
+      "notes": "Se mantiene la mención tal cual; 'restrictiva' es valoración.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3667,
+        "char_end": 3889,
+        "text": "Sin embargo, la restrictiva política de gasto fiscal provocó en enero de 1950 el paro de los empleados de varios servicios públicos (electricidad, teléfonos y ferrocarriles), lo que provocó la caída de todos los ministros."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "paro de los empleados de varios servicios públicos",
+        "canonical_guess": "paro de los empleados de servicios públicos de 1950",
+        "type": "EVENT"
+      },
+      "predicate_raw": "provocó",
+      "object": {
+        "surface": "caída de todos los ministros",
+        "canonical_guess": "caída de todos los ministros del gabinete de Gabriel González Videla",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1950-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "enero de 1950"
+      },
+      "confidence": 0.85,
+      "notes": "La caída se infiere en enero de 1950 por la oración.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3667,
+        "char_end": 3889,
+        "text": "Sin embargo, la restrictiva política de gasto fiscal provocó en enero de 1950 el paro de los empleados de varios servicios públicos (electricidad, teléfonos y ferrocarriles), lo que provocó la caída de todos los ministros."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "nuevo gabinete de \"Sensibilidad Social\"",
+        "canonical_guess": "gabinete de Sensibilidad Social de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "no contó con mayoría en",
+      "object": {
+        "surface": "Congreso",
+        "canonical_guess": "Congreso Nacional de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1950/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Periodo acotado a los últimos años del gobierno de González Videla (1946-1952); no hay fecha explícita.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "nuevo gabinete de \"Sensibilidad Social\"",
+        "canonical_guess": "gabinete de Sensibilidad Social de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "debilitó",
+      "object": {
+        "surface": "presidente",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1950/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'presidente' resuelto como Gabriel González Videla por el tema y el contexto del gobierno.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "nuevo gabinete de \"Sensibilidad Social\"",
+        "canonical_guess": "gabinete de Sensibilidad Social de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "predicate_raw": "dio término a",
+      "object": {
+        "surface": "\"era radical\"",
+        "canonical_guess": "era radical",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1950/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "El cierre de la 'era radical' se atribuye al debilitamiento descrito; fecha acotada a los últimos años del gobierno.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "\"era radical\"",
+        "canonical_guess": "era radical",
+        "type": "EVENT"
+      },
+      "predicate_raw": "iniciada en",
+      "object": null,
+      "temporal": {
+        "value": "1936",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.7,
+      "notes": "Se registra el inicio de la era radical; el agente iniciador (Pedro Aguirre Cerda) se recoge en otra tripleta.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "inició",
+      "object": {
+        "surface": "\"era radical\"",
+        "canonical_guess": "era radical",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1936",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.75,
+      "notes": "Relación derivada de 'iniciada en 1936 por el presidente Pedro Aguirre Cerda'.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "falleció en",
+      "object": {
+        "surface": "Santiago",
+        "canonical_guess": "Santiago de Chile",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1980",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1980"
+      },
+      "confidence": 0.95,
+      "notes": "'Tras un largo ocaso político' es valoración, no tripleta.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4149,
+        "char_end": 4233,
+        "text": "Tras un largo ocaso político, Gabriel González Videla falleció en Santiago, en 1980."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1571,
+        "digest": "1e755eb40c7f"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    }
+  ]
+}
