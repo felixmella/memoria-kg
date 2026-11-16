@@ -61,7 +61,8 @@ python run.py "data/input/Pedro Aguirre Cerda (1879-1941)_Chronology.txt" \
   --output-dir data/output/build-03 --session build-03
 ```
 
-Methods, all writing the same `DocumentExtraction` contract (`extraction/schema.py`):
+Three methods write triples, the `DocumentExtraction` contract (`extraction/schema.py`,
+schema version 2):
 
 | `--method` | Calls | Context |
 |---|---|---|
@@ -71,6 +72,33 @@ Methods, all writing the same `DocumentExtraction` contract (`extraction/schema.
 
 A chronology (`*_Chronology.txt`) must be run with `--chronology-context`, which only
 `unit-context` supports; `--part presentacion` extracts one as plain narrative instead.
+
+`run.py` refuses to start when its output file already exists; pass another `--output-dir`,
+or `--force` to overwrite.
+
+### The document graph: `--method document-graph`
+
+```bash
+# A whole minisite: the narrative, and "<narrative>_Chronology.txt" when it is next to it.
+python run.py "data/input/Carlos Ibáñez del Campo (1877-1960).txt" \
+  --method document-graph --output-dir data/output/build-04 --session build-04
+```
+
+The fourth method writes another contract, schema version 3 (`extraction/docgraph.py`), one
+JSON per minisite: an inventory that declares each entity of the document once, and
+statements with any number of arguments. An argument has a role (`sujeto`, `objeto`,
+`atributo`, or the preposition the text introduces it with) and a value, which is an
+inventory entity or a literal copied from the text. `IMPLEMENTATION_PLAN.md` has the design.
+
+It takes two steps (prompt `v3`, `extraction/prompts_v3.py`): one call for the inventory,
+then one call per range of `--range-chars` source characters for the statements, each with
+the whole document and the inventory as context. Units the model leaves unanswered are asked
+again (`--retries`), and `--gleanings N` adds passes asking for what was missed. Python then
+checks every entry and statement against the text; what fails is recorded in its
+`anomalies` as `<name>: <detail>`.
+
+`extraction/reader.py` opens a saved file of either version. `load.py` loads version 2 only:
+the loader for document graphs is not built yet.
 
 A call that fails (truncated output, content filter, refusal, invalid output, API error) is
 recorded in `run.failures` with whatever the model returned, and the run goes on; a run where

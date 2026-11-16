@@ -7,6 +7,10 @@ Examples:
     # Full extraction -> JSON in data/output/:
     python run.py data/input/sample_synthetic.txt
     python run.py data/input/sample_synthetic.txt --model Qwen/Qwen3.6-35B-A3B
+
+    # Document graph of a whole minisite: the narrative, plus its chronology when the file
+    # "<narrative>_Chronology.txt" is next to it.
+    python run.py "data/input/Carlos Ibáñez del Campo (1877-1960).txt" --method document-graph
 """
 
 from __future__ import annotations
@@ -49,16 +53,17 @@ def cmd_segment_only(text: str) -> None:
         print(f"[{s.index:>3}] ({s.start:>5}-{s.end:<5}) {s.text}")
 
 
-def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
-    # Memoria Chilena tabs: the chronology file carries the suffix, the narrative does not.
-    part = args.part or ("cronologia" if doc_id.endswith("_Chronology") else "presentacion")
-    if part == "cronologia" and not args.chronology_context:
-        # Checked before any call is paid for: without it the entries are split into
-        # sentences, so a date can land in a different unit from the event it dates.
-        sys.exit(f"{doc_id} is a chronology, but no --chronology-context was given. Pass its "
-                 f"narrative (--chronology-context <narrative>.txt), or --part presentacion "
-                 f"to extract it as narrative text on purpose.")
+def output_path(args: argparse.Namespace, doc_id: str) -> Path:
+    """Where the run writes. Refuses, before any call is paid for, to replace a file that is
+    already there: a saved extraction cannot be reproduced."""
+    out_path = Path(args.output_dir) / f"{doc_id}.json"
+    if out_path.exists() and not args.force:
+        sys.exit(f"{out_path} already exists; nothing was run. Pass another --output-dir, or "
+                 f"--force to overwrite it.")
+    return out_path
 
+
+def extraction_model(args: argparse.Namespace) -> str:
     load_env()
     # One source of truth: --model for a one-off, otherwise EXTRACT_MODEL from .env. No
     # hardcoded fallback -- a stale default silently running the wrong model is worse than
@@ -68,6 +73,146 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
         sys.exit(
             "No model set. Pass --model, or set EXTRACT_MODEL in .env (see .env.example)."
         )
+    return model
+
+
+def model_client(args: argparse.Namespace):
+    """`(client, traced)` for the model endpoint, or exit saying why no call can be made."""
+    from extraction.models import endpoint_problem
+    from extraction.tracing import build_client, tracing_available
+
+    if endpoint_problem():
+        sys.exit(endpoint_problem())
+    client, traced = build_client()
+    if traced:
+        print(f"Langfuse tracing: ON (session {args.session or '-'})")
+    else:
+        _, why = tracing_available()
+        print(f"Langfuse tracing: OFF ({why})")
+    return client, traced
+
+
+def minisite_parts(args: argparse.Namespace, in_path: Path, text: str, doc_id: str) -> list:
+    """The texts of the minisite whose narrative is `in_path`: the narrative, and its
+    chronology when there is one."""
+    from extraction.two_step import CHRONOLOGY, NARRATIVE, DocumentPart
+
+    if doc_id.endswith("_Chronology"):
+        sys.exit(f"{doc_id} is a chronology. document-graph extracts a whole minisite: pass "
+                 f"its narrative, and the chronology next to it is read too.")
+    chronology = Path(args.chronology) if args.chronology \
+        else in_path.with_name(f"{doc_id}_Chronology.txt")
+    if args.chronology and not chronology.exists():
+        sys.exit(f"Chronology file not found: {chronology}")
+    parts = [DocumentPart(NARRATIVE, doc_id, text)]
+    if chronology.exists() and not args.no_chronology:
+        parts.append(DocumentPart(CHRONOLOGY, chronology.stem,
+                                  chronology.read_text(encoding="utf-8")))
+    return parts
+
+
+def print_graph_summary(doc, out_path: Path) -> None:
+    from collections import Counter
+
+    cov = doc.coverage
+    with_statements = len({s.provenance.unit_index for s in doc.statements})
+    late = sum(1 for e in doc.inventory if e.origin != "inventory")
+    print(f"\n{len(doc.inventory)} entit(ies) ({late} declared in step 2), "
+          f"{len(doc.statements)} statement(s) from {with_statements}/{cov.n_units} unit(s); "
+          f"{cov.answered} unit(s) answered -> {out_path}")
+    if cov.unit_missing or cov.unit_duplicated or cov.unit_out_of_range or cov.flag_mismatch:
+        print(f"Coverage: missing {cov.unit_missing}, duplicated {cov.unit_duplicated}, "
+              f"out of range {cov.unit_out_of_range}, flag mismatch {cov.flag_mismatch}")
+    if doc.run.failures:
+        print(f"FAILURES: {len(doc.run.failures)} (recorded in run.failures):")
+        for f in doc.run.failures:
+            print(f"  {f.step} units {f.units}: {f.error}  {(f.detail or '')[:90]!r}")
+    for label, items in (("Inventory", doc.inventory), ("Statement", doc.statements)):
+        kinds = Counter(a.split(":")[0] for item in items for a in item.anomalies)
+        if kinds:
+            flagged = sum(1 for item in items if item.anomalies)
+            print(f"{label} anomalies: {sum(kinds.values())} across {flagged} of {len(items)}")
+            for k, n in kinds.most_common():
+                print(f"  {n:>3}  {k}")
+    if doc.run.trace_id:
+        print(f"Langfuse trace: {doc.run.trace_id}")
+    totals: Counter = Counter()
+    for c in doc.run.calls:
+        for step in (c.step, "total"):
+            totals[step, "calls"] += 1
+            totals[step, "prompt"] += c.prompt_tokens
+            totals[step, "cached"] += c.cached_tokens
+            totals[step, "completion"] += c.completion_tokens
+    print(f"Tokens (model {doc.run.model}):")
+    for step in [*dict.fromkeys(c.step for c in doc.run.calls), "total"]:
+        print(f"  {step:<10} calls={totals[step, 'calls']:<3} prompt={totals[step, 'prompt']}"
+              f"  cached={totals[step, 'cached']}  completion={totals[step, 'completion']}")
+
+
+def cmd_document_graph(args: argparse.Namespace, in_path: Path, text: str, doc_id: str) -> None:
+    """The document-graph extraction of one minisite: narrative and chronology together."""
+    parts = minisite_parts(args, in_path, text, doc_id)
+    out_path = output_path(args, doc_id)
+    model = extraction_model(args)
+
+    from extraction.docgraph import MinisiteSource
+    from extraction.models import request_params
+    from extraction.two_step import extract_document_graph
+
+    client, traced = model_client(args)
+    title = args.title or doc_id
+    published = published_source(title)
+    source = MinisiteSource(
+        doc_id=doc_id, article_id=args.article_id or title, title=title,
+        author=args.author or published.get("author"),
+        url=args.url or published.get("url"),
+        license=args.license or published.get("license"),
+    )
+
+    def progress(call):
+        where = f"units {call.units[0]}-{call.units[-1]}" if call.units else "document"
+        tokens = (f"in {call.prompt_tokens} (cached {call.cached_tokens}) "
+                  f"out {call.completion_tokens}")
+        if call.error:
+            print(f"  {call.step:<10} {where:<14} ! call failed: {call.error}  [{tokens}]")
+        else:
+            print(f"  {call.step:<10} {where:<14} {call.entities} entit(ies), "
+                  f"{call.statements} statement(s)  [{tokens}]")
+
+    print(f"Extracting {doc_id!r} ({' + '.join(p.part for p in parts)}) with model {model} "
+          f"[method document-graph] ...")
+    doc = extract_document_graph(
+        parts, source, client, model, range_chars=args.range_chars, gleanings=args.gleanings,
+        retries=args.retries, progress=progress, traced=traced, session_id=args.session,
+    )
+    params = request_params(model)
+    if params:
+        doc.run.params["request_params"] = params
+
+    failures = doc.run.failures
+    if failures and not doc.statements:
+        # Typically a systemic problem (key, quota, model name, a rejected schema).
+        first = failures[0]
+        sys.exit(f"\nNo statements, and {len(failures)} failure(s); nothing written.\n"
+                 f"  first failure: {first.step}: {first.error}: {(first.detail or '')[:300]}")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
+        json.dumps(doc.model_dump(mode="json"), ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print_graph_summary(doc, out_path)
+
+
+def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
+    # Memoria Chilena tabs: the chronology file carries the suffix, the narrative does not.
+    part = args.part or ("cronologia" if doc_id.endswith("_Chronology") else "presentacion")
+    if part == "cronologia" and not args.chronology_context:
+        # Checked before any call is paid for: without it the entries are split into
+        # sentences, so a date can land in a different unit from the event it dates.
+        sys.exit(f"{doc_id} is a chronology, but no --chronology-context was given. Pass its "
+                 f"narrative (--chronology-context <narrative>.txt), or --part presentacion "
+                 f"to extract it as narrative text on purpose.")
+    out_path = output_path(args, doc_id)
+    model = extraction_model(args)
 
     # Chronology mode: process the input as blank-line-separated blocks (each entry keeps
     # its date with its event) and send the given narrative file as context for every block.
@@ -82,20 +227,11 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
 
     # Imported lazily so --segment-only works without the model client installed.
     from extraction.extract import extract_document
-    from extraction.models import endpoint_problem, request_params
+    from extraction.models import request_params
     from extraction.sequential import extract_document_sequential
-    from extraction.tracing import build_client, tracing_available
-
     from extraction.whole import extract_document_whole
 
-    if endpoint_problem():
-        sys.exit(endpoint_problem())
-    client, traced = build_client()
-    if traced:
-        print(f"Langfuse tracing: ON (session {args.session or '-'})")
-    else:
-        _, why = tracing_available()
-        print(f"Langfuse tracing: OFF ({why})")
+    client, traced = model_client(args)
     # The title doubles as the topic handed to the model; both default to what the filename
     # says rather than being left null as they were before.
     title = args.title or title_from_stem(doc_id)
@@ -218,9 +354,7 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
     if params:
         doc.run.params["request_params"] = params
 
-    out_dir = Path(args.output_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / f"{doc_id}.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     failures = doc.run.failures
     if failures and not doc.triples:
         # Typically a systemic problem (key, quota, model name). Writing would replace an
@@ -268,15 +402,34 @@ def main() -> None:
     parser.add_argument("--model", default=None,
                         help="Override the model for this run; otherwise EXTRACT_MODEL from .env")
     parser.add_argument("--method", default="unit-context",
-                        choices=["unit-context", "sequential-state", "whole-article"],
+                        choices=["unit-context", "sequential-state", "whole-article",
+                                 "document-graph"],
                         help="unit-context: one call per unit with the document as context "
                              "(O(n^2) input, needs the document to fit). sequential-state: "
                              "one call per chunk carrying bounded state (O(n), no whole-text "
-                             "step). whole-article: the entire article in a single call.")
+                             "step). whole-article: the entire article in a single call. "
+                             "document-graph: the whole minisite (narrative and chronology) "
+                             "as an entity inventory plus statements with roles; it writes "
+                             "schema version 3, the other three write triples (version 2).")
     parser.add_argument("--gleanings", type=int, default=0, metavar="N",
-                        help="whole-article only: N extra passes asking only for what the "
-                             "previous pass missed. Counters the recall loss of putting a lot "
-                             "of text in one call; costs one more pass of input each.")
+                        help="whole-article and document-graph: N extra passes asking only "
+                             "for what the previous pass missed. Counters the recall loss of "
+                             "putting a lot of text in one call; costs one more pass of input "
+                             "each.")
+    parser.add_argument("--range-chars", type=int, default=2000,
+                        help="document-graph only: source characters of units per "
+                             "statements call")
+    parser.add_argument("--retries", type=int, default=1, metavar="N",
+                        help="document-graph only: rounds asking again for the units left "
+                             "without an answer")
+    parser.add_argument("--chronology", default=None, metavar="CHRONOLOGY.txt",
+                        help="document-graph only: the minisite's chronology; otherwise "
+                             "<input>_Chronology.txt when it exists")
+    parser.add_argument("--no-chronology", action="store_true",
+                        help="document-graph only: extract the narrative alone")
+    parser.add_argument("--force", action="store_true",
+                        help="Overwrite the output file if it exists; without it the run "
+                             "refuses to start")
     parser.add_argument("--max-context-chars", type=int, default=12000,
                         help="unit-context only")
     parser.add_argument("--chunk-chars", type=int, default=2000,
@@ -310,6 +463,8 @@ def main() -> None:
 
     if args.segment_only:
         cmd_segment_only(text)
+    elif args.method == "document-graph":
+        cmd_document_graph(args, in_path, text, doc_id)
     else:
         cmd_extract(args, text, doc_id)
 
