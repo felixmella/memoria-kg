@@ -17,13 +17,13 @@ Examples:
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import sys
 from pathlib import Path
 
 from env import load_env
 from extraction.models import endpoint_problem, request_params
+from extraction.reader import read_extraction
 from extraction.schema import DocumentExtraction
 from extraction.sources import published_source
 from extraction.tracing import document_trace, flush
@@ -171,6 +171,20 @@ def print_stats(conn: Neo4jConnection) -> None:
             print(f"  '{r['label']}'  <-  {r['members']}")
 
 
+def read_triples(path: Path) -> DocumentExtraction:
+    """A saved triple extraction, or exit saying why the file cannot be loaded."""
+    if not path.exists():
+        sys.exit(f"Input not found: {path}")
+    doc = read_extraction(path)
+    if not isinstance(doc, DocumentExtraction):
+        # A document graph has no SUBJECT and OBJECT to write; its loader (ARG edges, one
+        # alignment per inventory entry) is not built yet.
+        sys.exit(f"{path} is a document-graph extraction (schema version "
+                 f"{doc.run.schema_version}); load.py only loads triple extractions "
+                 f"(version 2) so far.")
+    return doc
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Step 2a: load Step-1 JSON into Neo4j")
     parser.add_argument("inputs", nargs="*", help="Step-1 JSON files to load")
@@ -190,6 +204,9 @@ def main() -> None:
                         help="Langfuse session. Reuse the extraction run's session id to see "
                              "a whole build, extraction through graph, in one place.")
     args = parser.parse_args()
+
+    for inp in args.inputs:  # refuse an unloadable file before touching any database
+        read_triples(Path(inp))
 
     load_env()
     judge_model = embed_model = embed_dim = None
@@ -246,9 +263,7 @@ def main() -> None:
 
     for inp in args.inputs:
         path = Path(inp)
-        if not path.exists():
-            sys.exit(f"Input not found: {path}")
-        doc = DocumentExtraction.model_validate(json.loads(path.read_text(encoding="utf-8")))
+        doc = read_triples(path)
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
         # Documents extracted before data/input/sources.json existed carry no URL.

@@ -34,6 +34,7 @@ from __future__ import annotations
 import calendar
 import hashlib
 import re
+import unicodedata
 from datetime import date
 from enum import Enum
 from typing import Any, Dict, List, NamedTuple, Optional, Tuple
@@ -264,7 +265,8 @@ _TYPOGRAPHY = str.maketrans({
 
 
 def _flat(text: str) -> str:
-    """Whitespace-, case- and typography-normalized, for substring comparison."""
+    """Unicode-, whitespace-, case- and typography-normalized, for substring comparison."""
+    text = unicodedata.normalize("NFC", text)
     return " ".join(text.translate(_TYPOGRAPHY).split()).casefold()
 
 
@@ -559,6 +561,10 @@ class UnitFailure(BaseModel):
 
     units: List[int] = Field(description="Indices of the units the failed call covered.")
     pass_index: int = Field(default=0, ge=0)
+    step: Optional[str] = Field(
+        default=None,
+        description="Document-graph runs only: inventory | statements | retry | gleaning.",
+    )
     error: str = Field(
         description="length | content_filter | refusal | invalid_output | api_error"
     )
