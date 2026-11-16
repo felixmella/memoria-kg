@@ -2,7 +2,9 @@
 
 Written 2026-11-16 against commit `957ea0b` plus the uncommitted move to open-weight models
 (branch `dev`), and updated the same day after the first build on DeepInfra
-(`build-deepinfra-01`; what it showed is in section 12 and in `EXPERIMENTS.md`). This is the single work document for the next sessions. It merges two earlier
+(`build-deepinfra-01`; what it showed is in section 12 and in `EXPERIMENTS.md`) and after
+steps 3 to 5 of section 14 were implemented (section 1.5). This is the single work document
+for the next sessions. It merges two earlier
 ones and checks both against the code:
 
 - `CONTEXTO_EXTRACCION_V2.md` (Spanish, November 2026): the design of the new extraction,
@@ -24,7 +26,7 @@ Read `CLAUDE.md` first. The rules that matter most here:
 - **No paid model call without the author's go-ahead for that run.** Before asking, estimate
   the cost of the run in tokens and dollars. Every step in section 14 is marked
   **Tokens: none** or **Tokens: yes**. Everything else is verified offline: `python -m pytest`
-  from `DEMO/` (208 tests pass, 5 Neo4j tests skipped when the test database is down), the
+  from `DEMO/` (291 tests pass, 5 Neo4j tests skipped when the test database is down), the
   saved runs, the snapshots, and Langfuse, which is free to read.
 - **Models are open-weight only**, served by DeepInfra or a local server
   (`DEMO/README.md`, "Models"). OpenAI is not used. The saved gpt-5.4 runs remain as the
@@ -80,7 +82,7 @@ Literals are quoted; everything else is an entity.
 | Name in the report and in `CONTEXTO_EXTRACCION_V2.md` | In the code |
 |---|---|
 | First version of the extraction (triples) | `SCHEMA_VERSION = 2` in `extraction/schema.py`; prompts `v1` and `v2` (`PROMPT_VERSION = "v2"`) |
-| Second version of the extraction (document graph) | Does not exist. It will be **schema version 3** and **prompt `v3`** |
+| Second version of the extraction (document graph) | **Schema version 3** (`extraction/docgraph.py`) and **prompt `v3`** (`extraction/prompts_v3.py`), `--method document-graph`. Extraction only: nothing loads it into a graph yet (section 1.5) |
 | `build-01` | gpt-5.4 extractions (prompt v2), first aligner, judge gpt-5.4 |
 | `build-02` | The same extractions, aligner after a first round of fixes, judge gpt-5.4-mini |
 | `build-local-01` | Nine files extracted, judged and embedded locally: qwen3.5 9b, bge-m3 |
@@ -126,9 +128,61 @@ document graph.
 
 ### 1.4 Not implemented
 
-The document-graph extraction, the graph model with `ARG`, the per-document alignment, the
+The graph model with `ARG`, the loader for document graphs, the per-document alignment, the
 aligner corrections, a versioned metrics tool, any measurement of correctness, the query
 interface, the corpus collection.
+
+### 1.5 The document-graph extraction, as built (2026-11-16)
+
+Steps 3, 4 and 5 of section 14 are done. Where the names below differ from sections 4, 7
+and 8, the code holds.
+
+| Component | Where | Notes |
+|---|---|---|
+| Contract v3 | `extraction/docgraph.py` | Model answer: `EntityEntry`, `Argument`, `Statement`, `UnitStatements`, `InventoryResponse`, `StatementsResponse`. Stored: `InventoryEntry`, `StoredStatement`, `DocumentGraph` with `MinisiteSource` (one `PartSource` per text), `GraphRun` (`calls`: tokens per call and step), `units` and `Coverage`. `UnitProvenance` is the `Provenance` of version 2 plus `part` |
+| Checks | `docgraph.py`: `Inventory` (`add`, `add_new`, `close`), `check_statement`, `build_statement` | Every anomaly of section 8, written `<name>: <detail>`. Time anomalies are those of version 2, prefixed `time:` |
+| Compact notation | `docgraph.py`: `compact(statement, names, group=False)` | |
+| Reader | `extraction/reader.py`: `read_extraction`, `parse_extraction` | Dispatches on `run.schema_version`. Used by `tests/test_data.py` and `load.py`, which refuses version 3 until the loader exists |
+| Prompt v3 | `extraction/prompts_v3.py` | Two system prompts sharing the entity definition and one invented example minisite. The rules of section 5 are there without their illustrations, which come from the pilot; a test checks no pilot name or sentence is in the prompts |
+| Method | `extraction/two_step.py`: `extract_document_graph`, `segment_document`, `build_ranges` | Inventory call, then one statements call per range; retry rounds for unanswered units, in ranges half the size each round; gleaning passes |
+| CLI | `run.py --method document-graph` | Takes the narrative and reads `<stem>_Chronology.txt` next to it (`--chronology`, `--no-chronology`). `--range-chars`, `--retries`, `--gleanings`. `--force` is now required to overwrite an output, for every method |
+| Tests | `tests/test_docgraph.py`, `tests/test_two_step.py` | The reference cases of section 6 written by hand, one violation per anomaly, and the method against `FakeClient` |
+| First outputs | `data/output/dev-v3-smoke/` | The synthetic sample and Carlos Ibáñez del Campo; findings in `EXPERIMENTS.md` |
+
+Choices made while implementing, beyond what sections 4 to 8 say:
+
+- **`units` comes before `new_entities` in the step-2 answer.** The answer is written in
+  order, so the model cites a missing entity with a provisional id (`n1`) while writing a
+  statement and declares it afterwards. Python gives it the next `e<n>` and rewrites that
+  call's arguments. Later calls are shown the added entities after the shared prefix, so the
+  cached prefix does not change.
+- **Answers are validated item by item.** The model is constrained by the strict schema, but
+  the answer is parsed with a lenient class (`StatementsAnswer`, `InventoryAnswer`) and each
+  unit or entry is validated on its own; an invalid one becomes a `UnitFailure` with error
+  `invalid_output` and the unit is asked again. `UnitFailure` gained an optional `step`.
+- **An answer about a unit the call was not asked about is not kept**, also when the unit
+  exists; it counts as `unit_out_of_range`. Its own call answers it.
+- **Coverage problems are stored on the document** (`coverage`), not on statements. It also
+  lists the units whose `has_statements` disagrees with their list (`flag_mismatch`); the
+  statements are kept.
+- **Two checks were added to section 8**: `marker_not_normalized` (a role with capitals, or
+  written as the contraction `al` or `del`, rule R3), and `duplicate_id` also covers an
+  empty id. A duplicated id is stored under the next free id, with the anomaly.
+- **`entity_not_in_document` counts the name as a form**: it fires when neither the name nor
+  any form is written in the document.
+- **A fact the text gives without a verb or a marker**, as in "(Quillota, 1871 - Santiago,
+  1934)", is written with a short infinitive, `predicate_text` null and role `atributo` for
+  the place: no marker is invented. The prompt says so.
+- **Gleaning drops a statement identical to one the unit already has** (same normalized
+  predicate, roles and values) and counts it in `run.params.gleaning_repeats_dropped`, the
+  backlog item of 16.1.
+- **`_flat` now normalizes to NFC**, which section 8 assumed it did.
+- **Case 10 of section 6 is not a sentence of the article.** *El boxeo en Chile* writes the
+  nickname as an apposition («Antonio Fernández, "Fernandito"»); the test uses the fragment
+  as section 6 words it.
+
+Not done from sections 4 to 8: the predicate signature of 9.3 (step 8), and what to do at
+load time with an entry whose name is not in the document (section 12).
 
 ## 2. Vocabulary
 
@@ -1102,19 +1156,26 @@ One step per session where possible, each ending in small commits the author rev
 2. **Aligner corrections** (10.2, 10.3 with the numbered candidates of 10.4, and 10.5; each
    its own commit), validated against the audit sheets. The guard of 10.4 is done.
    Independent of steps 3 to 6 and can run in parallel with them. **Tokens: none.**
-3. **Schema v3, checks and compact notation** (sections 4 and 8), with unit tests written
-   from the reference cases of section 6, the versioned reader, and `test_data.py` going
-   through it. **Tokens: none.**
-4. **Prompt v3 and the two-step method** (sections 5 and 7) as `--method document-graph`,
-   tested with `FakeClient`: coverage, ranges, per-unit validation, missing-unit retry,
-   failures, the overwrite guard. **Tokens: none.**
-5. **Smoke test of the v3 schemas.** The synthetic sample, then one development minisite.
-   The endpoint and the model are already proven with the v2 schemas (`build-deepinfra-01`);
-   this confirms the v3 answer schemas are accepted and gives the first real outputs to
-   read. **Tokens: yes** (cents; estimate and ask).
+3. **Done (2026-11-16).** Schema v3, checks and compact notation (sections 4 and 8), with
+   unit tests written from the reference cases of section 6, the versioned reader, and
+   `test_data.py` going through it. See section 1.5.
+4. **Done (2026-11-16).** Prompt v3 and the two-step method (sections 5 and 7) as
+   `--method document-graph`, tested with `FakeClient`: coverage, ranges, per-unit
+   validation, missing-unit retry, failures, the overwrite guard.
+5. **Done (2026-11-16).** Smoke test of the v3 schemas: the synthetic sample and Carlos
+   Ibáñez del Campo, USD 0.011 together (`data/output/dev-v3-smoke/`, `EXPERIMENTS.md`). The
+   schemas are accepted, no call or item failed, and the prompt cache served 87% of the
+   Ibáñez input.
 6. **Prompt adjustment on the development set.** Read outputs against the rules, adjust,
    repeat. Try the alternative of decision 1 here. Freeze the prompt.
-   **Tokens: yes** per iteration.
+   **Tokens: yes** per iteration (about USD 0.01 per run of Ibáñez; Gabriela Mistral is three
+   times as long). Where the first output breaks the rules, in order of weight: a noun phrase
+   that contains an entity is kept whole as a literal instead of being split (row 4 of 5.5),
+   which leaves 13 of 42 inventory entries unused; a passive without an agent gets its
+   patient as `sujeto` ("fue elegido"); a quarter of the statements have no entity, from
+   narrative sentences about unnamed groups; and a literal object keeps its preposition
+   ("a la oposición"). A check that flags a literal containing a form of an inventory entity
+   would measure the first one mechanically; it is not implemented.
 7. **Pilot extraction.** v3 and v2 (build C's extraction) of the four pilot minisites with
    the chosen model; indicators and comparison; the acceptance criteria. This is the
    decision point: if v3 does not hold on the chosen model, stop before the graph work.

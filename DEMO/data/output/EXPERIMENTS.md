@@ -190,3 +190,46 @@ build-02 is not a like-for-like column: its extractions and judge are different.
 - **This judge merges much less than gpt-5.4-mini did**, and both graphs avoid most of
   build-02's catalogued wrong merges. Whether it under-merges has not been measured.
 - The floors (0.50, 0.55) were not recalibrated for either model.
+
+## Document-graph extraction (schema version 3)
+
+Runs of `--method document-graph` (prompt `v3`): one JSON per minisite, narrative and
+chronology together, holding an entity inventory and statements with roles
+(`extraction/docgraph.py`). They are read through `extraction/reader.py`; `load.py` does not
+load them yet.
+
+| Folder | Minisite | Model | Params | Entities | Statements | Units with statements | Cost USD |
+|---|---|---|---|---|---|---|---|
+| `dev-v3-smoke` (2026-11-16) | synthetic sample (narrative only) | DeepSeek V4.1 Flash, thinking off | range 2000 | 16 | 22 | 16 of 17 | 0.002 |
+| `dev-v3-smoke` | Carlos Ibáñez del Campo (narrative + chronology) | same | range 2000, 1 retry round | 42 | 99 | 46 of 46 | 0.009 |
+
+Costs are computed from the token counts in `run.calls` at USD 0.098 and 0.294 per million
+input and output tokens (Langfuse session `dev-v3-smoke`).
+
+`dev-v3-smoke` is the first run of the method, made to check that DeepInfra accepts the v3
+answer schemas. It is not a quality run: the prompt has not been adjusted, and Carlos Ibáñez
+del Campo is a development document, not a pilot one. What it shows:
+
+- **The schemas are accepted and followed.** Nine calls, none failed, no item failed
+  validation. Two units the model skipped (44 and 45 of Ibáñez) were answered on the retry.
+- **The prompt cache works across the statements calls**: 87% of the Ibáñez input was served
+  from cache (38,528 of 44,127 tokens).
+- **Output is 17,057 tokens for 7,184 source characters** in Ibáñez. A range of 2,000 source
+  characters needed up to 4,502 output tokens, so the default cap of 8,192 holds with this
+  range size but leaves little room to enlarge it.
+- **25 of the 99 Ibáñez statements have no entity** (`no_entity_argument`), all in the
+  narrative: their participants are unnamed groups and abstractions ("los militares", "la
+  inflación", "las reformas electorales"). They would not be loaded.
+- **13 of its 42 inventory entries are cited by no statement** (`entity_unused`). Most were
+  swallowed by a literal instead of becoming an argument: "la expropiación del periódico La
+  Nación", "la misión militar en El Salvador", "oficial del Estado Mayor". The rule that
+  splits such a phrase (plan 5.5, row 4) is the one the model follows least.
+- **Passives without an agent are written two ways.** The chronology mostly gets them right
+  (`ascender {objeto: Ibáñez, a: "capitán de Ejército"}`, `derrotar {sujeto: Juan Antonio
+  Ríos, objeto: Ibáñez}`), but across the two documents "fue elegido" and "es electo" put
+  the person elected as `sujeto` three times out of four, and "es electo" is normalized once
+  to `elegir` and once to an invented `electar`.
+- **The inventory splits one office in two**, because the text spells it two ways:
+  "Ministro de Interior" and "Ministro del Interior".
+- Other mechanical anomalies are rare: one literal not in its unit, one copied predicate not
+  in its unit, one normalized predicate ending in a marker (`llevar a`).

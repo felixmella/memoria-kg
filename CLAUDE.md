@@ -35,9 +35,11 @@ just the HTTP client for that protocol: OpenAI itself is not used, and its model
 - Named runs go to `--output-dir data/output/<name>/` and are committed; files written
   directly into `data/output/` are ad hoc and gitignored. Never overwrite a build's outputs.
 - Every input article needs its URL in `data/input/sources.json` (a test enforces it).
-- `extraction/schema.py` is the contract every method writes. Additive optional fields are
-  fine; anything that makes existing files unreadable bumps `SCHEMA_VERSION`, and
-  `tests/test_data.py` loads every saved run to catch it.
+- `extraction/schema.py` is the contract the triple methods write (version 2) and
+  `extraction/docgraph.py` the one `--method document-graph` writes (version 3);
+  `extraction/reader.py` opens either. Additive optional fields are fine; anything that makes
+  existing files unreadable bumps `SCHEMA_VERSION`, and `tests/test_data.py` loads every saved
+  run to catch it.
 - Model contract violations are recorded (`anomalies`, `run.failures`), never raised.
 - `models.json` holds the request parameters per model (`defaults` plus per-model entries);
   a model tried for the first time gets an entry there, not a special case in code.
