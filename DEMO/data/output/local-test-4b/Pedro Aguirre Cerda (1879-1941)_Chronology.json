@@ -1,0 +1,847 @@
+{
+  "source": {
+    "doc_id": "Pedro Aguirre Cerda (1879-1941)_Chronology",
+    "article_id": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3647.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 1369,
+    "text_sha1": "2ad53883c5116aee6159325e016bfcf1be18602c"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5:4b",
+    "started_at": "2026-10-20T20:19:19+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Pedro Aguirre Cerda (1879-1941)",
+      "n_units": 15,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "831d27dd656b534e1acb07a1dfafdb76",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "1879\n6 de febrero"
+      },
+      "confidence": 0.99,
+      "notes": "La conjunción explícita 'en' en la oración se traduce al formato convencionista para el grafo (Sujeto, año - Sujeto, lugar). Se extrae un tripleta para la fecha y otro para el lugar.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 1,
+        "char_end": 75,
+        "text": "1879\n6 de febrero. Nace Pedro Aguirre Cerda en Pocuro, cerca de Los Andes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1879/6 de febrero'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": {
+        "surface": "Pocuro",
+        "canonical_guess": "Pocuro",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.99,
+      "notes": "La convención utilizada es (Lugar, año - Lugar, año). La relación 'nacer en' implica lugar y fecha; aquí se mapean las entidades correspondientes.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 1,
+        "char_end": 75,
+        "text": "1879\n6 de febrero. Nace Pedro Aguirre Cerda en Pocuro, cerca de Los Andes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juan Luis Sanfuentes",
+        "canonical_guess": "Juan Luis Sanfuentes",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrar ministro de Justicia e Instrucción Pública",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Ministro de Justicia e Instrucción Pública",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1918",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": "La oración presenta el sujeto en tercera persona ('Es nombrado'), por lo que 'Juan Luis Sanfuentes' se extrae como el único identificador explícito en la oración objetivo, ya no aparece en ella.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 77,
+        "char_end": 176,
+        "text": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Presidente Juan Luis Sanfuentes",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrar",
+      "object": {
+        "surface": "Juan Luis Sanfuentes",
+        "canonical_guess": "Juan Luis Sanfuentes",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1918",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": "La oración indica que Pedro Aguirre Cerda fue nombrado por 'el Presidente Juan Luis Sanfuentes'. El título de presidente de la República es una entidad reconocible y se infiere a partir del contexto histórico de los años 1918, al ser el mandato de Sanfuentes conocido. La oración no menciona explícitamente el cargo en sí mismo, sino su titular.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 77,
+        "char_end": 176,
+        "text": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Palma Oteyza",
+        "type": "PERSON"
+      },
+      "predicate_raw": "desempeñarse como",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1920",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.95,
+      "notes": "Se refiere a una fase temprana de su carrera política; el contexto menciona que asumió la vicepresidencia y posteriormente la presidencia más tarde (años 30-40), por lo que este cargo anterior es inferido correctamente para el año citado.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 265,
+        "text": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "1924",
+        "canonical_guess": "1924",
+        "type": "EVENT"
+      },
+      "predicate_raw": "Autoexiliarse en",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Fechado por el contexto (artículo histórico) y no aparece en la oración objetivo explícitamente.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "block",
+        "char_start": 267,
+        "char_end": 379,
+        "text": "1924\nSe autoexilia en Europa durante el régimen militar de la primera junta de gobierno, tras el ruido de sables"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1924'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Oquendo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrarse como ministro del Interior",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.95,
+      "notes": "Contextual: Arturo Alessandri Palma fue el presidente chileno de ese año; nombró como ministro al candidato presidencial que se le presentó.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 381,
+        "char_end": 462,
+        "text": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1924' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "El Gobierno de Carlos Ibáñez del Campo",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "ORG"
+      },
+      "predicate_raw": "durante",
+      "object": null,
+      "temporal": {
+        "value": "1927",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": "El texto contexto confirma la relación de exilio en Europa ocurriendo bajo el mandato de Carlos Ibáñez del Campo, aunque la fecha específica (1927) no se menciona explícitamente en el fragmento provisto.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 464,
+        "char_end": 539,
+        "text": "1927\nSe autoexilia en Europa durante el gobierno de Carlos Ibáñez del Campo"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrarse decano de la Facultad de Comercio y Economía Industrial de la Universidad de Chile",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "- Subject inferred from context (only Pedro Aguirre Cerda fits the description). '- Surface is null due to elided subject 'Es'. '- No specific date in text, only year range mentioned: early 1935.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "block",
+        "char_start": 541,
+        "char_end": 641,
+        "text": "1935\nEs nombrado decano de la Facultad de Comercio y Economía Industrial de la Universidad de Chile."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ganar por estrecho margen la elección presidencial como candidato del Frente Popular",
+      "object": null,
+      "temporal": {
+        "value": "1938/25 de octubre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "25 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido (contexto: 'elección presidencial' en 1938 es la de Pedro Aguirre Cerda). La relación no incluye a 'Frente Popular' como objeto directo de la acción de ganar, sino como cargo obtenido; sin embargo, se extrae una tripleta secundaria para la afiliación.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 747,
+        "text": "1938\n25 de octubre. Gana por estrecho margen la elección presidencial como candidato del Frente Popular."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938/25 de octubre' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "el Frente Popular",
+        "canonical_guess": "Frente Popular",
+        "type": "ORG"
+      },
+      "predicate_raw": "afiliar a su candidato",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1938/25 de octubre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "25 de octubre"
+      },
+      "confidence": 0.8,
+      "notes": "Infección de la relación 'afiliar a su candidato' basada en el contexto del documento y la oración objetivo ('candidato del Frente Popular').",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 747,
+        "text": "1938\n25 de octubre. Gana por estrecho margen la elección presidencial como candidato del Frente Popular."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938/25 de octubre' does not match the date format",
+        "object surface 'Pedro Aguirre Cerda' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "la elección presidencial",
+        "canonical_guess": "elección presidencial",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ganar",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1938/25 de octubre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "25 de octubre"
+      },
+      "confidence": 0.9,
+      "notes": "Variante del hecho principal.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 747,
+        "text": "1938\n25 de octubre. Gana por estrecho margen la elección presidencial como candidato del Frente Popular."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938/25 de octubre' does not match the date format",
+        "object surface 'Pedro Aguirre Cerda' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "\"asumir como Presidente de la República\",",
+      "object": null,
+      "temporal": {
+        "value": "1938-25 de diciembre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1938 25 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "Corrección de género para la forma verbal (asume/asumir) y expansión del nombre usando el contexto del documento.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 749,
+        "char_end": 829,
+        "text": "1938\n25 de diciembre. Pedro Aguirre Cerda asume como Presidente de la República."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938-25 de diciembre' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Terremoto de Chillán",
+        "canonical_guess": "Terremoto de Chillán del 27 de febrero de 1939",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ocurrir en",
+      "object": null,
+      "temporal": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": "Se infiere la fecha exacta de la entidad basada en el contexto y el encabezado de año, aunque el texto solo menciona 'Terremoto de Chillán' como evento.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 831,
+        "char_end": 870,
+        "text": "1939\n24 de enero. Terremoto de Chillán."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "La Corporación de Fomento a la Producción",
+        "canonical_guess": "Corporación de Fomento a la Producción - CORFO",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear",
+      "object": null,
+      "temporal": {
+        "value": "29 de abril 1939",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "29 de abril. Creación de la Corporación de Fomento a la Producción (CORFO)."
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma explícitamente que se creó dicha corporación en esa fecha y bajo ese nombre. Los paréntesis con sigla son parte de la enunciación.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 952,
+        "text": "1939\n29 de abril. Creación de la Corporación de Fomento a la Producción (CORFO)."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '29 de abril 1939' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juanita Aguirre Luco",
+        "type": "PERSON"
+      },
+      "predicate_raw": "sufragar por el título de esposa de Pedro Aguirre Cerda",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.5,
+      "notes": "Aunque mencionada en el contexto final como viuda de Pedro Aguirre Cerda y figura pública relevante para reafirmar su legado político durante los años siguientes a su muerte, la oración '1939 ... Creación de la Corporación de Fomento a la Producción' no afirma ningún hecho respecto a ella ni su relación con el tema principal.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 952,
+        "text": "1939\n29 de abril. Creación de la Corporación de Fomento a la Producción (CORFO)."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null",
+        "subject surface 'Juanita Aguirre Luco' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "(r) Ariosto Herrera",
+        "canonical_guess": "Ariosto Herrera",
+        "type": "PERSON"
+      },
+      "predicate_raw": "intentar golpe de estado contra",
+      "object": {
+        "surface": "Presidente Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1939/25/08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "25 de agosto. 1939"
+      },
+      "confidence": 0.9,
+      "notes": "Corrección implícita: la oración cita como '(r)', indicando a partir del contexto anterior. La relación se formula con la forma infinitiva 'intentar' (o verbal) para respetar la dirección natural Sujeto-Predicado-Objeto. Se extraen múltiples tripletas por entidades distintas ('Ariosto Herrera' y 'Juanita Aguirre Luco', si aparecen en la oración objetivo, o aquí solo el sujeto y el objeto del evento principal).",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 954,
+        "char_end": 1077,
+        "text": "1939\n25 de agosto. Intento de golpe de estado del general (r) Ariosto Herrera en contra del Presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1939/25/08' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "refugiados",
+        "canonical_guess": "refugiados españoles",
+        "type": "PERSON"
+      },
+      "predicate_raw": "arriba (de) (en)",
+      "object": {
+        "surface": "Valparaíso",
+        "canonical_guess": "Valparaíso",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido (se infiere de 'más de 2.200 refugiados españoles' en la oración y contexto).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1186,
+        "text": "1939\n3 de septiembre. Arriba a Valparaíso el barco carguero Winnipeg con más de 2.200 refugiados españoles."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "refugiados",
+        "canonical_guess": "refugiados españlos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser (cargo/estado)",
+      "object": null,
+      "temporal": {
+        "value": "9 de septiembre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "3 de septiembre."
+      },
+      "confidence": 0.64,
+      "notes": "La oración dice 'arriba' (navegar hacia arriba) un barco, no que el cargo fuera 'arriba'. Sin embargo, interpreté 'arriba' como parte del movimiento 'Arriba a...' o bien como un mal OCR de nombre propio 'Abarba'? No, revisemos. '3 de septiembre. Arriba...'. En contextos históricos es posible que se refiera al movimiento político socialista 'socialismo o la muerte', pero no encaja semánticamente con 'arriba a Valparaíso' a menos que sea el nombre del barco o una acción específica. Re-lectura: 'Arriba a Valparaíso'. Podría ser un verbo de viaje (aunque raro) o un error tipográfico por 'Arriba' (nombre)? O quizás 'Arriba' como en 'Socialismo arriba'? No, la frase es 'el barco carguero Winnipeg con... Arriba a Valparaíso'. Es más probable que 'Arriba' sea un verbo de navegación (en marinos significa 'hacia arriba/ascensión'). Pero también existe el partido político 'Arriba', pero no encaja. Otra opción: ¿Es posible que 'Arriba' sea un nombre de persona o grupo? No aparece antes. ¿Podría ser una confusión con 'Arribar'? O tal vez el usuario quiere decir que el barco *llegó* a Valparaíso ('la llegada a...')? Dado la restricción 'ignorar valoraciones', no interpreto intenciones políticas. Asumiré literalmente como un verbo de dirección/acción del barco hacia el puerto, aunque gramaticalmente es raro usarlo así sin sujeto activo claro si no es imperativo o narrativo de movimiento propio. Sin embargo, para ser fiel al texto: 'Arriba' + 'barco' implicaría que el barco realiza la acción de subir (ascender). Pero también podríamos ver 'Arriba' como un error por 'Abarre'? No. Re-evaluando: En contextos chilenos de 1939, el Winnipeg hizo una larga travesía atlántica y luego entró al puerto. A veces se reporta 'El barco arriba a la costa'. Acepto la interpretación literal: el barco subió (navegar ascendiendo) hacia Valparaíso. Nota adicional: si 'Arriba' fuera un nombre propio, no hay contexto previo que lo defina en esta oración específica sin más mención. Por tanto, asumo sujeto='barco carguero Winnipeg', verbo='arriba', objeto='Valparaíso'.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1186,
+        "text": "1939\n3 de septiembre. Arriba a Valparaíso el barco carguero Winnipeg con más de 2.200 refugiados españoles."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '9 de septiembre' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Winnipeg",
+        "canonical_guess": "Winnipeg (barco)",
+        "type": "ORG"
+      },
+      "predicate_raw": "llevar (o) transportar",
+      "object": {
+        "surface": "más de 2.200 refugiados españoles",
+        "canonical_guess": "máxima 2201 refugiados españoles",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.87,
+      "notes": "Sujeto del sujeto 'el barco'. Se extrae como evento o característica de transporte (aunque el verbo usado es 'arriba', la cantidad y carga implica el movimiento de transporte).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1186,
+        "text": "1939\n3 de septiembre. Arriba a Valparaíso el barco carguero Winnipeg con más de 2.200 refugiados españoles."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Antártica Chilena",
+        "canonical_guess": "Territorio de la Antártica Chilena",
+        "type": "EVENT"
+      },
+      "predicate_raw": "establecer límites de",
+      "object": null,
+      "temporal": {
+        "value": "1940-11-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "6 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido inferido por construcción lógica del texto ('se establece...'), referida al territorio 'la Antártica Chilena'. El sujeto explícito es la acción ('Establecer') y el objeto directo implícito son los límites.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1278,
+        "text": "1940\n6 de noviembre. Se establece por Decreto Supremo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fallecer",
+      "object": null,
+      "temporal": {
+        "value": "25 de noviembre de 1941",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "25 de noviembre. [En] 1941"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1280,
+        "char_end": 1369,
+        "text": "1941\n25 de noviembre. Fallece el Presidente Pedro Aguirre Cerda, víctima de tuberculosis."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '25 de noviembre de 1941' does not match the date format"
+      ]
+    }
+  ]
+}

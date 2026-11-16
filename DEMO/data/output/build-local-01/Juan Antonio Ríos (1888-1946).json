@@ -1,0 +1,2351 @@
+{
+  "source": {
+    "doc_id": "Juan Antonio Ríos (1888-1946)",
+    "article_id": "Juan Antonio Ríos (1888-1946)",
+    "part": "presentacion",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3486.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 4070,
+    "text_sha1": "7bcb9bdb6aa96e36c7a73b75cdf103040a35c69a"
+  },
+  "run": {
+    "method": "sequential-state",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:43:22+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "sentence",
+      "prompt_version": "v2",
+      "chunk_chars": 2000,
+      "max_state_entities": 40,
+      "tail_chars": 320,
+      "n_units": 22,
+      "n_chunks": 3,
+      "out_of_range_unit_indices": 0,
+      "repeated_unit_answers": 0,
+      "peak_state_chars": 1409,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "ec69370c0e70b280557be0942be82f42",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": {
+        "surface": "Cañete",
+        "canonical_guess": "Cañete",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "c. 1888",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Contexto del ESTADO indica el rango de vida (1888-1946), la oración [0] usa solo 'en 1888' para la localidad. La fecha exacta no es día/mes, se acota al año.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 125,
+        "text": "Hijo del tercer matrimonio de un acaudalado agricultor, Juan Antonio Ríos nació en Cañete en el fundo de Huichicura, en 1888."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'c. 1888' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser hijo de",
+      "object": {
+        "surface": "agricultor",
+        "canonical_guess": "agricultor (padre)",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Relación biológica con el padre. El objeto es una clase/ocupación genérica mencionada en la oración.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 125,
+        "text": "Hijo del tercer matrimonio de un acaudalado agricultor, Juan Antonio Ríos nació en Cañete en el fundo de Huichicura, en 1888."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "casarse con",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Marta Ide",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en 1921"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 125,
+        "text": "Hijo del tercer matrimonio de un acaudalado agricultor, Juan Antonio Ríos nació en Cañete en el fundo de Huichicura, en 1888."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1921'",
+        "object surface 'Marta Ide' does not occur in unit 0; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser hijo de",
+      "object": {
+        "surface": "agricultor",
+        "canonical_guess": "agricultor (padre)",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Relación con el padre menciónada en [0]; duplicidad de tripleta para contexto de 'hijo'.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 125,
+        "text": "Hijo del tercer matrimonio de un acaudalado agricultor, Juan Antonio Ríos nació en Cañete en el fundo de Huichicura, en 1888."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser miembro de",
+      "object": {
+        "surface": "masonería",
+        "canonical_guess": "Masonería",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 126,
+        "char_end": 304,
+        "text": "Miembro de la masonería y representante de la clase media laica, en 1914 se recibió de abogado y en 1921 se casó con Marta Ide, con quien tuvo tres hijos Juan, Carlos y Fernando."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "elegirse como presidente de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Juventud Radical de Concepción",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 126,
+        "char_end": 304,
+        "text": "Miembro de la masonería y representante de la clase media laica, en 1914 se recibió de abogado y en 1921 se casó con Marta Ide, con quien tuvo tres hijos Juan, Carlos y Fernando."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'Juventud Radical de Concepción' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser regidor de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Concepción",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 126,
+        "char_end": 304,
+        "text": "Miembro de la masonería y representante de la clase media laica, en 1914 se recibió de abogado y en 1921 se casó con Marta Ide, con quien tuvo tres hijos Juan, Carlos y Fernando."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'Concepción' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "adherirse a",
+      "object": {
+        "surface": "ideas radicales",
+        "canonical_guess": "Radicalismo político (Chile)",
+        "type": "OTHER"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 306,
+        "char_end": 441,
+        "text": "Desde muy joven adhirió a las ideas radicales, siendo elegido presidente de la Juventud Radical de Concepción y regidor por Concepción."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido presidente de",
+      "object": {
+        "surface": "Juventud Radical de Concepción",
+        "canonical_guess": "Juventud Radical de Concepción",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 306,
+        "char_end": 441,
+        "text": "Desde muy joven adhirió a las ideas radicales, siendo elegido presidente de la Juventud Radical de Concepción y regidor por Concepción."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser regidor de",
+      "object": {
+        "surface": "Concepción",
+        "canonical_guess": "Concepción",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 306,
+        "char_end": 441,
+        "text": "Desde muy joven adhirió a las ideas radicales, siendo elegido presidente de la Juventud Radical de Concepción y regidor por Concepción."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "participar en campaña de",
+      "object": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Palma",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "En 1920"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 443,
+        "char_end": 644,
+        "text": "En 1920, participó activamente en la campaña electoral de Arturo Alessandri Palma y desempeñó un papel esencial en la zona sur del país, además de consolidar su protagonismo dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1920'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "consolidar su rol en",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 443,
+        "char_end": 644,
+        "text": "En 1920, participó activamente en la campaña electoral de Arturo Alessandri Palma y desempeñó un papel esencial en la zona sur del país, además de consolidar su protagonismo dentro del Partido Radical."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido encargado de negocios en",
+      "object": {
+        "surface": "Panamá",
+        "canonical_guess": "Panamá",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1920/1924",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Infiere período entre designación y fin en 1924.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 645,
+        "char_end": 917,
+        "text": "Al año siguiente, el Presidente electo lo designó para desempeñar el cargo diplomático de encargado de negocios y cónsul general en Panamá, función que ejerció hasta 1924, cuando fue elegido diputado por Arauco, Lebu y Cañete tras las elecciones parlamentarias de ese año."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser diputado de",
+      "object": {
+        "surface": "Arauco, Lebu y Cañete",
+        "canonical_guess": "Distrito electoral compuesto (Arauco, Lebu, Cañete)",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1920/1924",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Trascurre hasta 1924 cuando es elegido diputado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 645,
+        "char_end": 917,
+        "text": "Al año siguiente, el Presidente electo lo designó para desempeñar el cargo diplomático de encargado de negocios y cónsul general en Panamá, función que ejerció hasta 1924, cuando fue elegido diputado por Arauco, Lebu y Cañete tras las elecciones parlamentarias de ese año."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "elegirse como diputado por",
+      "object": {
+        "surface": "Arauco, Lebu y Cañete",
+        "canonical_guess": "Distrito electoral compuesto (Arauco, Lebu, Cañete)",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "tras las elecciones parlamentarias de ese año [1920]"
+      },
+      "confidence": 0.8,
+      "notes": "El año explícito es 1924 en el texto: 'tras las elecciones parlamentarias de ese año'. La designación diplomática fue hasta 1924.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 645,
+        "char_end": 917,
+        "text": "Al año siguiente, el Presidente electo lo designó para desempeñar el cargo diplomático de encargado de negocios y cónsul general en Panamá, función que ejerció hasta 1924, cuando fue elegido diputado por Arauco, Lebu y Cañete tras las elecciones parlamentarias de ese año."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1920 (electorales)'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser cónsul general en",
+      "object": {
+        "surface": "Panamá",
+        "canonical_guess": "Consulado General de Chile en Panamá",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1920/1924",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 645,
+        "char_end": 917,
+        "text": "Al año siguiente, el Presidente electo lo designó para desempeñar el cargo diplomático de encargado de negocios y cónsul general en Panamá, función que ejerció hasta 1924, cuando fue elegido diputado por Arauco, Lebu y Cañete tras las elecciones parlamentarias de ese año."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser parte de comisión consultiva para redactar",
+      "object": {
+        "surface": "nueva Constitución",
+        "canonical_guess": "Constitución Política de Chile de 1925",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 919,
+        "char_end": 1037,
+        "text": "En 1925 formó parte de la comisión consultiva que redactó la nueva Constitución y en 1926 fue reelegido como diputado."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1925'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser reelegido como diputado por",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Distrito de Arauco, Lebu y Cañete",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 919,
+        "char_end": 1037,
+        "text": "En 1925 formó parte de la comisión consultiva que redactó la nueva Constitución y en 1926 fue reelegido como diputado."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1926'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface '\"Arauco, Lebu y Cañete\" (o el distrito correspondiente)' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser presidente de",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1295,
+        "text": "Como presidente del Partido Radical, no obstante protestar contra la detención de parlamentarios, apoyó el gobierno de Carlos Ibáñez del Campo (1927-1931), quien lo designó como senador por Arauco, Malleco y Cautín (1930-1932) en el llamado Congreso Termal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "apoyar gobierno de",
+      "object": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1927/1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Gobierno de Carlos Ibáñez del Campo fue 1927-1931.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1295,
+        "text": "Como presidente del Partido Radical, no obstante protestar contra la detención de parlamentarios, apoyó el gobierno de Carlos Ibáñez del Campo (1927-1931), quien lo designó como senador por Arauco, Malleco y Cautín (1930-1932) en el llamado Congreso Termal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido senador por",
+      "object": {
+        "surface": "Arauco, Malleco y Cautín",
+        "canonical_guess": "Distrito electoral compuesto (Arauco, Malleco, Cautín)",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El rango 1930-1932 se hereda de la oración.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1295,
+        "text": "Como presidente del Partido Radical, no obstante protestar contra la detención de parlamentarios, apoyó el gobierno de Carlos Ibáñez del Campo (1927-1931), quien lo designó como senador por Arauco, Malleco y Cautín (1930-1932) en el llamado Congreso Termal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser parte de Congreso Termal",
+      "object": {
+        "surface": "Congreso Termal",
+        "canonical_guess": "Congreso Constituyente del Terreno (1930-1931)",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Relación temporal implícita con el gobierno de Ibáñez (1927-1931).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1295,
+        "text": "Como presidente del Partido Radical, no obstante protestar contra la detención de parlamentarios, apoyó el gobierno de Carlos Ibáñez del Campo (1927-1931), quien lo designó como senador por Arauco, Malleco y Cautín (1930-1932) en el llamado Congreso Termal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser expulsado de",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en diciembre de 1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1297,
+        "char_end": 1416,
+        "text": "Tras la caída de Ibáñez, fue expulsado del Partido Radical en diciembre de 1931, acusado de colaborar con la dictadura."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'diciembre de 1931'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "colaborar con",
+      "object": {
+        "surface": "dictadura",
+        "canonical_guess": "Dictadura chilena (pos-Ibáñez, pre-Alessandri)",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Acotado por la expulsión en dic 1931.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1297,
+        "char_end": 1416,
+        "text": "Tras la caída de Ibáñez, fue expulsado del Partido Radical en diciembre de 1931, acusado de colaborar con la dictadura."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "participar en golpes militares",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Golpe militar del 4 de febrero de 1932 (y otros)",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "durante 1932",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sufrir golpes militares en 1932.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1417,
+        "char_end": 1556,
+        "text": "Durante 1932, participó en sucesivos golpes militares hasta que a fines de ese año, resultó electo como presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante 1932' does not match the period format",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser electo presidente de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Presidencia de la República (Chile)",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1932/1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Electo a fines de 1932 (elección formal en 1932/1936, término usual).",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1417,
+        "char_end": 1556,
+        "text": "Durante 1932, participó en sucesivos golpes militares hasta que a fines de ese año, resultó electo como presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser hijo de",
+      "object": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Palma",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Arturo Alessandri Palma es el padre de Juan Antonio Ríos (contexto biográfico).",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1417,
+        "char_end": 1556,
+        "text": "Durante 1932, participó en sucesivos golpes militares hasta que a fines de ese año, resultó electo como presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser electo presidente por",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Partido Liberal Radical (o coalición)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "La oración no especifica partido de apoyo para esa elección.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1417,
+        "char_end": 1556,
+        "text": "Durante 1932, participó en sucesivos golpes militares hasta que a fines de ese año, resultó electo como presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1932'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido diputado por",
+      "object": {
+        "surface": "Arauco y Cañete",
+        "canonical_guess": "Distrito electoral compuesto (Arauco y Cañete)",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1933/1937",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Explicitamente 1933-1937.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1558,
+        "char_end": 1781,
+        "text": "En 1933, fue elegido diputado por Arauco y Cañete (1933-1937) y en 1938, luego de ser reincorporado al Partido Radical, perdió en la elección interna como candidato del partido a la presidencia frente a Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 9; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "perder elección interna de candidato a presidente frente a",
+      "object": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Tras reincorporación en 1938.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1558,
+        "char_end": 1781,
+        "text": "En 1933, fue elegido diputado por Arauco y Cañete (1933-1937) y en 1938, luego de ser reincorporado al Partido Radical, perdió en la elección interna como candidato del partido a la presidencia frente a Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 9; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser candidato a presidente por Partido Radical",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Partido Radical (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1558,
+        "char_end": 1781,
+        "text": "En 1933, fue elegido diputado por Arauco y Cañete (1933-1937) y en 1938, luego de ser reincorporado al Partido Radical, perdió en la elección interna como candidato del partido a la presidencia frente a Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 9; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "desempeñarse como presidente de",
+      "object": {
+        "surface": "Caja de Crédito Hipotecario",
+        "canonical_guess": "Caja de Crédito Hipotecario (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Durante gobierno de 'este último' (Aguirre Cerda). El período no es explícito en la oración.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1783,
+        "char_end": 1958,
+        "text": "Durante el gobierno de este último, se desempeñó como presidente de la Caja de Crédito Hipotecario, mientras que al mismo tiempo continuó consolidando su liderazgo partidario."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "consolidar su liderazgo en",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1783,
+        "char_end": 1958,
+        "text": "Durante el gobierno de este último, se desempeñó como presidente de la Caja de Crédito Hipotecario, mientras que al mismo tiempo continuó consolidando su liderazgo partidario."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 49,
+        "digest": "82f8554299fc"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "elegido como candidato radical",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "elecciones convocadas para el año siguiente"
+      },
+      "confidence": 0.85,
+      "notes": "La elección se refiere a la fecha de los comicios (1942), pero el resultado 'eligido' se afirma como hecho ocurrido entonces; el texto sitúa la consecuencia en 1941 ('rindió frutos'). La entidad 'Radicales' no aparece explícitamente en esta oración, pero es inferida por 'candidato radical'. El objeto 'correligionario' se ignora para mantener una sola tripleta por relación.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1959,
+        "char_end": 2174,
+        "text": "Su estrategia rindió frutos en 1941 cuando fue elegido candidato radical para las elecciones presidenciales convocadas para el año siguiente, venciendo a la postulación de su correligionario Gabriel González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 11; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser candidato a la presidencia",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "elecciones convocadas para el año siguiente"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto aparece como 'correligionario' en la lista de postulantes vencidos por Ríos (1942). Se asume que era candidato presidencial según el contexto general del párrafo aunque aquí solo se menciona la postulación.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1959,
+        "char_end": 2174,
+        "text": "Su estrategia rindió frutos en 1941 cuando fue elegido candidato radical para las elecciones presidenciales convocadas para el año siguiente, venciendo a la postulación de su correligionario Gabriel González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "elegir como candidato radical",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "elecciones convocadas para el año siguiente"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho de elección del sujeto por parte de sus propios seguidores como candidato.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1959,
+        "char_end": 2174,
+        "text": "Su estrategia rindió frutos en 1941 cuando fue elegido candidato radical para las elecciones presidenciales convocadas para el año siguiente, venciendo a la postulación de su correligionario Gabriel González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 11; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser postulado por su partido",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "postulación de su correligionario"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho inferido: ser postulado a las elecciones. No hay fecha exacta.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1959,
+        "char_end": 2174,
+        "text": "Su estrategia rindió frutos en 1941 cuando fue elegido candidato radical para las elecciones presidenciales convocadas para el año siguiente, venciendo a la postulación de su correligionario Gabriel González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "elegir Presidente de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1° de febrero de 1942"
+      },
+      "confidence": 0.85,
+      "notes": "Elección como candidato en las elecciones del 02/02/1942.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2176,
+        "char_end": 2435,
+        "text": "Con el lema de campaña \"gobernar es producir\", Juan Antonio Ríos fue elegido Presidente de la República el 1° de febrero de 1942 con un 55,93% de los votos, con los cuales derrotó al candidato de la derecha Carlos Ibáñez y asumió la presidencia el 2 de abril."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1942-02-01'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asumir la Presidencia de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "2 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "Asumió la presidencia el 2 de abril (año implícito 1942 por el contexto de la elección anterior).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2176,
+        "char_end": 2435,
+        "text": "Con el lema de campaña \"gobernar es producir\", Juan Antonio Ríos fue elegido Presidente de la República el 1° de febrero de 1942 con un 55,93% de los votos, con los cuales derrotó al candidato de la derecha Carlos Ibáñez y asumió la presidencia el 2 de abril."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1942-04-02'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser candidato a la presidencia",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "En 1942"
+      },
+      "confidence": 0.85,
+      "notes": "Mención de derrota electoral ante Ríos en las elecciones del 2/2/1942.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2176,
+        "char_end": 2435,
+        "text": "Con el lema de campaña \"gobernar es producir\", Juan Antonio Ríos fue elegido Presidente de la República el 1° de febrero de 1942 con un 55,93% de los votos, con los cuales derrotó al candidato de la derecha Carlos Ibáñez y asumió la presidencia el 2 de abril."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1942'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "enfrentar el tema de la neutralidad en la Segunda Guerra Mundial",
+      "object": null,
+      "temporal": {
+        "value": "1942-01-01/1943-01-01",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su primer año de gobierno"
+      },
+      "confidence": 0.7,
+      "notes": "Período aproximado entre el inicio del gobierno y principios de 1943.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2437,
+        "char_end": 2666,
+        "text": "Durante su primer año de gobierno, Juan Antonio Ríos debió enfrentar el delicado tema de la neutralidad en la Segunda Guerra Mundial y a principios de 1943, decretó la ruptura de relaciones diplomáticas con las potencias del Eje."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "decretar ruptura de relaciones diplomáticas con las potencias del Eje",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "inmediatamente a principios de 1943"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho específico en 1943.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2437,
+        "char_end": 2666,
+        "text": "Durante su primer año de gobierno, Juan Antonio Ríos debió enfrentar el delicado tema de la neutralidad en la Segunda Guerra Mundial y a principios de 1943, decretó la ruptura de relaciones diplomáticas con las potencias del Eje."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Juan Antonio Ríos",
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "fundar la Dirección General de Informaciones y Cultura",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "En 1942"
+      },
+      "confidence": 0.85,
+      "notes": "La entidad Gobierno se infiere del contexto.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2668,
+        "char_end": 2931,
+        "text": "En 1942, el gobierno de Juan Antonio Ríos fundó la Dirección General de Informaciones y Cultura, partición estatal que promoció actividades turísticas, de esparcimiento y cultura, por medio de publicaciones como las revistas Antártica (1944-1946) y Cartel (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1942'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Dirección General de Informaciones y Cultura",
+        "canonical_guess": "Dirección General de Informaciones y Cultura",
+        "type": "ORG"
+      },
+      "predicate_raw": "promocionar actividades turísticas, de esparcimiento y cultura",
+      "object": null,
+      "temporal": {
+        "value": "1942/1946",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1944-1946 (publicaciones)"
+      },
+      "confidence": 0.75,
+      "notes": "El período estimado se basa en la existencia de las revistas mencionadas.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2668,
+        "char_end": 2931,
+        "text": "En 1942, el gobierno de Juan Antonio Ríos fundó la Dirección General de Informaciones y Cultura, partición estatal que promoció actividades turísticas, de esparcimiento y cultura, por medio de publicaciones como las revistas Antártica (1944-1946) y Cartel (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Juan Antonio Ríos",
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear la Revista Antártica",
+      "object": null,
+      "temporal": {
+        "value": "1944/01-01/1946/12-31",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1944-1946)"
+      },
+      "confidence": 0.85,
+      "notes": "Se asume que el gobierno de Ríos creó la revista para su publicación en dicho lapso.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2668,
+        "char_end": 2931,
+        "text": "En 1942, el gobierno de Juan Antonio Ríos fundó la Dirección General de Informaciones y Cultura, partición estatal que promoció actividades turísticas, de esparcimiento y cultura, por medio de publicaciones como las revistas Antártica (1944-1946) y Cartel (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1944/01-01/1946/12-31' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Juan Antonio Ríos",
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear la Revista Cartel",
+      "object": null,
+      "temporal": {
+        "value": "1945/01-01/1946/12-31",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1945)"
+      },
+      "confidence": 0.8,
+      "notes": "Mención de la creación en 1945.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2668,
+        "char_end": 2931,
+        "text": "En 1942, el gobierno de Juan Antonio Ríos fundó la Dirección General de Informaciones y Cultura, partición estatal que promoció actividades turísticas, de esparcimiento y cultura, por medio de publicaciones como las revistas Antártica (1944-1946) y Cartel (1945)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1945/01-01/1946/12-31' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Corporación de Fomento de la Producción",
+        "canonical_guess": "Corporación de Fomento de la Producción",
+        "type": "ORG"
+      },
+      "predicate_raw": "continuar impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo",
+      "object": null,
+      "temporal": {
+        "value": "1942-06/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su gobierno"
+      },
+      "confidence": 0.6,
+      "notes": "Se infiere que la Corporación operaba durante todo el mandato de Ríos.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2933,
+        "char_end": 3276,
+        "text": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-06/1950/12-31' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "continuar impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo",
+      "object": null,
+      "temporal": {
+        "value": "1943/01-01/1946/12-31",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En 1943 (ENDESA)"
+      },
+      "confidence": 0.75,
+      "notes": "Se usa el nombre 'J.A.R.' como sujeto encauzado por la oración anterior.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2933,
+        "char_end": 3276,
+        "text": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1943/01-01/1946/12-31' does not match the period format",
+        "subject surface 'J.A.R.' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear Empresa Nacional de Electricidad S.A. (ENDESA)",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en 1943"
+      },
+      "confidence": 0.85,
+      "notes": "Mención de la creación de ENDESA en 1943.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2933,
+        "char_end": 3276,
+        "text": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1943'",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear Compañía de Aceros del Pacífico S.A. (CAP)",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en 1946"
+      },
+      "confidence": 0.85,
+      "notes": "Mención de la creación de CAP en 1946.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2933,
+        "char_end": 3276,
+        "text": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946'",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "realizar la prospección de petróleo en Magallanes",
+      "object": null,
+      "temporal": {
+        "value": "1942-06/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su gobierno"
+      },
+      "confidence": 0.75,
+      "notes": "Se asume que la actividad se desarrolló a lo largo del mandato.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2933,
+        "char_end": 3276,
+        "text": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-06/1950/12-31' does not match the period format",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "promover la política de protección a la infancia",
+      "object": null,
+      "temporal": {
+        "value": "1942-04/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En materia social, mantuvo la política de su antecesor"
+      },
+      "confidence": 0.7,
+      "notes": "Se infiere que la política se mantuvo durante el gobierno.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3277,
+        "char_end": 3406,
+        "text": "En materia social, mantuvo la política de su antecesor, promovió políticas de protección a la infancia y creó la Ciudad del Niño."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-04/1950/12-31' does not match the period format",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 16; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear la Ciudad del Niño",
+      "object": null,
+      "temporal": {
+        "value": "1942-06/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante su gobierno"
+      },
+      "confidence": 0.85,
+      "notes": "Se asume creación durante el mandato.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3277,
+        "char_end": 3406,
+        "text": "En materia social, mantuvo la política de su antecesor, promovió políticas de protección a la infancia y creó la Ciudad del Niño."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-06/1950/12-31' does not match the period format",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 16; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "adopción de una política de contención de las demandas sindicales",
+      "object": null,
+      "temporal": {
+        "value": "1939/01-01/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En el campo laboral, la circunstancia de la guerra"
+      },
+      "confidence": 0.7,
+      "notes": "La 'circunstancia de la guerra' se refiere a la Segunda Guerra Mundial.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3407,
+        "char_end": 3588,
+        "text": "En el campo laboral, la circunstancia de la guerra determinó la adopción de una política de contención de las demandas sindicales lo que provocó conflictos al interior del gobierno."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1939/01-01/1950/12-31' does not match the period format",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 17; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Juan Antonio Ríos",
+        "type": "ORG"
+      },
+      "predicate_raw": "promulgar la ley Nº 7.368 que institucionalizó el Premio Nacional de Literatura",
+      "object": null,
+      "temporal": {
+        "value": "1942-06/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En el plano cultural marcó un hito"
+      },
+      "confidence": 0.85,
+      "notes": "Se asume que la ley se promulgó durante el gobierno.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3589,
+        "char_end": 3752,
+        "text": "En el plano cultural marcó un hito al promulgar la ley Nº 7.368 que institucionalizó el Premio Nacional de Literatura, otorgado por primera vez a Augusto D'Halmar."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-06/1950/12-31' does not match the period format",
+        "subject surface 'Gobierno de Juan Antonio Ríos' does not occur in unit 18; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Augusto D'Halmar",
+        "canonical_guess": "Augusto D'Halmar",
+        "type": "PERSON"
+      },
+      "predicate_raw": "recibir el Premio Nacional de Literatura por primera vez",
+      "object": null,
+      "temporal": {
+        "value": "1943/01-01/1950/12-31",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "primeramente otorgado"
+      },
+      "confidence": 0.75,
+      "notes": "La primera entrega de la premio se asume dentro del lapso en que el gobierno promovió la institución.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3589,
+        "char_end": 3752,
+        "text": "En el plano cultural marcó un hito al promulgar la ley Nº 7.368 que institucionalizó el Premio Nacional de Literatura, otorgado por primera vez a Augusto D'Halmar."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1943/01-01/1950/12-31' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "no terminar el período de gobierno",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.95,
+      "notes": "Referencia externa al fin abrupto de su mandato (golpe militar o crisis política).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3754,
+        "char_end": 3834,
+        "text": "Al igual que su predecesor, Juan Antonio Ríos no terminó su período de gobierno."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1302,
+        "digest": "61c5cdd4ff61"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946/04/02'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "causar muerte (por cáncer)",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "27 de junio de ese mismo año"
+      },
+      "confidence": 0.95,
+      "notes": "Relación de causalidad/fallecimiento. El sustrato 'cáncer' se maneja en predicado porque es la causa médica del evento biológico.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3835,
+        "char_end": 3997,
+        "text": "Aquejado por un fatal cáncer, debió renunciar a su cargo en enero de 1946 y falleció el 27 de junio de ese mismo año, sin haber terminado su mandato presidencial."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1409,
+        "digest": "70fe00bcf49e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946-06-27'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 20; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "renunciar a cargo",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Presidencia de la República (Chile)",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1946-01",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "enero de 1946"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido se resuelve por el estado acumulado del texto anterior y el contexto biográfico.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3835,
+        "char_end": 3997,
+        "text": "Aquejado por un fatal cáncer, debió renunciar a su cargo en enero de 1946 y falleció el 27 de junio de ese mismo año, sin haber terminado su mandato presidencial."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1409,
+        "digest": "70fe00bcf49e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946-01' does not match the period format",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 20; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'presidencia' does not occur in unit 20; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Alfredo Duhalde",
+        "canonical_guess": "Alfredo Duhalde Vásquez",
+        "type": "PERSON"
+      },
+      "predicate_raw": "sucesor en cargo de Juan Antonio Ríos",
+      "object": null,
+      "temporal": {
+        "value": "1946-01~1946-06",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El 'cargo' al que sucede es implícitamente la Presidencia de la República (ROLE). La fecha se acota inferencialmente entre el fin del mandato oficial (enero) y el fallecimiento real del predecesor (junio).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3998,
+        "char_end": 4070,
+        "text": "En el cargo lo sucedió el Ministro del Interior Alfredo Duhalde Vásquez."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1409,
+        "digest": "70fe00bcf49e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946-01~1946-06' does not match the period format"
+      ]
+    }
+  ]
+}

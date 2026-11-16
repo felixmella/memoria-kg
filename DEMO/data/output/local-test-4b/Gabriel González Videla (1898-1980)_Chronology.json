@@ -1,0 +1,766 @@
+{
+  "source": {
+    "doc_id": "Gabriel González Videla (1898-1980)_Chronology",
+    "article_id": "Gabriel González Videla (1898-1980)",
+    "part": "cronologia",
+    "title": "Gabriel González Videla (1898-1980)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3430.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 1375,
+    "text_sha1": "abbe58f70201584e566ee2ff09095642bded8fa0"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5:4b",
+    "started_at": "2026-10-20T20:23:05+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Gabriel González Videla (1898-1980)",
+      "n_units": 18,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "04ddc378400cbd04480bc3d22ed30f2a",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "Nacer en",
+      "object": {
+        "surface": null,
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1898/22 de noviembre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1898\n22 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 63,
+        "text": "1898\n22 de noviembre. Nace Gabriel González Videla en La Serena"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1898/22 de noviembre' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1930 (inference: inicio del mandato de elección)"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es elimplícito (él) referente a Gabriel González Videla. El objeto 'diputado por [distritos]' se descompone en dos hechos: la elección y la reelección.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1930'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser reelegido",
+      "object": null,
+      "temporal": {
+        "value": "1930 - 1932",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "entre 1930 y 1932"
+      },
+      "confidence": 0.95,
+      "notes": "La oración indica \"en dos ocasiones\" dentro del periodo 1930-1932; por tanto la reelección sitúa en este lapso cronológico (probablemente 1932 y/o 1933). Las comunas se omiten para evitar duplicidad, ya que son el contexto de la elección como sujeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930 - 1932' does not match the period format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "desempeñarse como",
+      "object": {
+        "surface": "Francia",
+        "canonical_guess": "Francia",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1939)"
+      },
+      "confidence": 0.95,
+      "notes": "Resuelta mediante el contexto: 'Gabriel González Videla' por primera mención en el párrafo inicial; la relación va entre el suceso (desempeño) y la entidad objeto.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 204,
+        "char_end": 247,
+        "text": "1939\nSe desempeña como embajador en Francia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Gabriel González Videla' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrarse",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: inferido al contexto 'En abril de 1939 fue nombrado embajador en Francia... y Portugal (1940)'.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "block",
+        "char_start": 249,
+        "char_end": 287,
+        "text": "1940\nEs nombrado embajador en Portugal"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1940'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla (1898-1980)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "perder elecciones internas ante",
+      "object": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos (militante del Partido Radical)",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.95,
+      "notes": "Se infiere que se refiere a las elecciones internas de 1941 en Chile, mencionadas en el contexto como punto de inflexión para el candidato radical. Se asume la entidad 'Gabriel González Videla' debido a que es el sujeto del texto y se menciona explícitamente que recibió el apoyo del Partido Radical ante Ríos.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 289,
+        "char_end": 422,
+        "text": "1941\nPierde las elecciones internas ante Juan Antonio Ríos para ser el candidato del Partido Radical a la Presidencia de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1941'",
+        "subject surface 'Pablo González Videla' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrar embajador en",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'él' en la oración objetivo se resuelve mediante correferencia con 'González Videla' en el texto; el objeto (Brasil) está implícito en el predicado y no se extrae como entidad independiente porque la frase completa del verbo es 'nombrar embajador en [lugar]', donde la relación principal recae sobre la acción de nombramiento y el lugar funciona más como complemento directional que sujeto/objeto directo de una relación tipo 'X sirve en Y'. El texto contextualiza este hecho bajo el gobierno de Juan Antonio Ríos.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 424,
+        "char_end": 460,
+        "text": "1942\nEs nombrado embajador en Brasil"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'González Videla' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido senador por",
+      "object": null,
+      "temporal": {
+        "value": "1945",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1945"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido; se infiere sobre 'González Videla' por su proximidad temporal en el texto (tras ser nombrado embajador en Brasil en la misma año y antes de recibir mayorías presidenciales). Objeto específico ('Tarapacá y Antofagasta') no aparece explícito en esta oración objetivo, sino que es un hecho contextual del periodo. El predicado se reconstruye como infinitivo para representar la acción afirmada.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "block",
+        "char_start": 462,
+        "char_end": 512,
+        "text": "1945\nEs elegido senador por Tarapacá y Antofagasta"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'González Videla' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asume como Presidente de la República",
+      "object": null,
+      "temporal": {
+        "value": "1946",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1946"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto completo por corresponder con el contexto; objeto (cargo) no requiere objeto en este formato de tripleta si es parte del predicado nominal o bien es sujeto-predicado-intransitivo con cargo como atributo del sujeto, pero la solicitud pide solo hechos. 'Presidente' aquí funciona como título/rol asignado al sujeto en ese momento temporal.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 514,
+        "char_end": 596,
+        "text": "1946\n3 de noviembre. Gabriel González Videla asume como Presidente de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "obtener la primera mayoría relativa",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1946"
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma explícitamente 'Obtiene la primera mayoría relativa ... en las elecciones presidenciales'. La entidad es Gabriel González Videla (confirmado por el contexto como sujeto implícito en el periodo de mandato). El objeto del resultado ('mayoría') y el evento ('las elecciones') no son entities identificables como entidades propias para este grafo; la relación se centra en la acción política alcanzada en la fecha.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 598,
+        "char_end": 688,
+        "text": "1946\n4 de septiembre. Obtiene la primera mayoría relativa en las elecciones presidenciales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "obtener la primera mayoría relativa",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1946"
+      },
+      "confidence": 0.95,
+      "notes": "Duplicada la tripleta para mantener la coherencia con hechos similares en el documento (la misma acción política atribuida al mismo año por diferentes referencias contextuales). El sujeto se infiere del contexto de las elecciones presidenciales mencionadas como el evento que define su triunfo.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 598,
+        "char_end": 688,
+        "text": "1946\n4 de septiembre. Obtiene la primera mayoría relativa en las elecciones presidenciales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "militantes comunistas",
+        "canonical_guess": "militantes del Partido Comunista (o comunistas en Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "integrar",
+      "object": null,
+      "temporal": {
+        "value": "1946-3 de noviembre",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1946 3 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma explícitamente la fecha y el hecho del evento histórico descrito.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 690,
+        "char_end": 819,
+        "text": "1946\n3 de noviembre. Por primera vez en la historia nacional, tres militantes comunistas pasan a integrar un gabinete de gobierno"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946-3 de noviembre' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Congreso Pleno",
+        "canonical_guess": "Congreso Pleno",
+        "type": "ORG"
+      },
+      "predicate_raw": "ratificar",
+      "object": null,
+      "temporal": {
+        "value": "1946/24/10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1946 24 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "Oración afirmativa: ratificar es el predicado relacional directo entre 'Su triunfo' (implícitamente el triunfo presidencial referenciado por el antecedente inmediato en el contexto) y un objeto conceptual no nominado; se cumple una tripleta sin objeto real.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 821,
+        "char_end": 887,
+        "text": "1946\n24 de octubre. Su triunfo es ratificado por el Congreso Pleno"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946/24/10' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Ley de Defensa Permanente de la Democracia",
+        "type": "OTHER"
+      },
+      "predicate_raw": "prolucrarse",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "3 de septiembre"
+      },
+      "confidence": 1.0,
+      "notes": "",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 889,
+        "char_end": 968,
+        "text": "1948\n3 de septiembre. Se promulga la Ley de Defensa Permanente de la Democracia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1948-09-03'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "el complot de las patitas de chancho",
+        "canonical_guess": "complot de las patitas de chancho",
+        "type": "EVENT"
+      },
+      "predicate_raw": "desarticula",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La relación es inferida por el verbo 'desarticula' que implica la acción de destruir o poner fin a un evento; la oración está en pasado ('desarticula' se refiere al descubrimiento que ocurrió en 1948 según el contexto temporal implícito de la oración y el documento). La entidad es el evento, no el objeto del verbo. Contexto utilizado para confirmar que 'desarticula' es un acto de terminación/desconstrucción de un complot.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 970,
+        "char_end": 1047,
+        "text": "1948\nSe descubre y desarticula el llamado \"complot de las patitas de chancho\""
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1948'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "mujeres",
+        "canonical_guess": "votantes mujeres",
+        "type": "PERSON"
+      },
+      "predicate_raw": "participar",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma un hecho específico sobre el año 1949, sin especificar a quién. Se inferen las participantes en elecciones como entidades colectivas (votantes) y el evento (elecciones).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1049,
+        "char_end": 1121,
+        "text": "1949\nLas mujeres participan por primera vez en elecciones parlamentarias"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1949/kind=\"unknown\"/explicit=false'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Empresa Nacional del Petróleo",
+        "canonical_guess": "Empresa Nacional del Petróleo",
+        "type": "ORG"
+      },
+      "predicate_raw": "crear",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma que ENAP se crea en 1950 como entidad concreta. No aparece un sujeto (quien la creó), ni detalles sobre el contexto inmediato de la creación en el texto proporcionado, por lo que no hay hechos adicionales extraibles de esta o a partir del contexto para añadir sujetos o atributos específicos a este hecho.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1123,
+        "char_end": 1175,
+        "text": "1950\nSe crea la Empresa Nacional del Petróleo (ENAP)"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1950'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Fundición Paipote",
+        "canonical_guess": "Fundición Paipote",
+        "type": "ORG"
+      },
+      "predicate_raw": "inaugurar",
+      "object": null,
+      "temporal": {
+        "value": "1952",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1952"
+      },
+      "confidence": 0.98,
+      "notes": "La fundación se inaugura en 1952.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1177,
+        "char_end": 1214,
+        "text": "1952\nSe inaugura la Fundición Paipote"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser miembro de",
+      "object": null,
+      "temporal": {
+        "value": "1975",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1975"
+      },
+      "confidence": 0.85,
+      "notes": "La oración afirma implícitamente la existencia del Consejo del Estado y su ubicación en el tiempo; no se extraen entidades por convención de fecha o título.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 1216,
+        "char_end": 1311,
+        "text": "1975\nEs nombrado vicepresidente del Consejo del Estado, durante el gobierno de Augusto Pinochet"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'González Videla' does not occur in unit 16; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel Gonzalez Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fallecer",
+      "object": null,
+      "temporal": {
+        "value": "1980",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1980"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha del contexto (Septiembre/Senator/1945) no es la correcta; esta oración establece explícitamente el año 1980 como hecho independiente.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1313,
+        "char_end": 1375,
+        "text": "1980\n22 de agosto. Fallece en Santiago Gabriel González Videla"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    }
+  ]
+}

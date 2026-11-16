@@ -1,0 +1,2023 @@
+{
+  "source": {
+    "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+    "article_id": "Carlos Ibáñez del Campo (1877-1960)",
+    "part": "presentacion",
+    "title": "Carlos Ibáñez del Campo (1877-1960)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3323.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 4819,
+    "text_sha1": "2695d3f3640eef28973063354b329d51486c448a"
+  },
+  "run": {
+    "method": "sequential-state",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:51:51+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "sentence",
+      "prompt_version": "v2",
+      "chunk_chars": 2000,
+      "max_state_entities": 40,
+      "tail_chars": 320,
+      "n_units": 25,
+      "n_chunks": 3,
+      "out_of_range_unit_indices": 1,
+      "repeated_unit_answers": 2,
+      "peak_state_chars": 1585,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "9223a5ea80ebd005810c330ba4187371",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ocupó un lugar destacado en la política chilena",
+      "object": null,
+      "temporal": {
+        "value": "1877-1960 / 1924-1953",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "casi cuarenta años"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha de nacimiento y muerte se hereda del título del documento (1877-1960). El periodo 'casi cuarenta años' dentro de su vida política activa se acota al rango plausible [1890s - 1953]. No hay fecha explícita en esta oración.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 134,
+        "text": "Hombre enigmático y de pocas palabras, Carlos Ibáñez del Campo ocupó un lugar destacado en la política chilena por casi cuarenta años."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1877-1960 / 1924-1953' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ejerció una permanente influencia en la política chilena",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "décadas posteriores (al 1924)"
+      },
+      "confidence": 0.85,
+      "notes": "Frase general.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 370,
+        "char_end": 596,
+        "text": "También ejerció una permanente influencia en la política chilena, en las décadas posteriores, ya fuera como eterno candidato a la presidencia o, en algunas ocasiones, como canalizador de aspiraciones políticas de la población."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "entró en la escena política nacional",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el año 1924"
+      },
+      "confidence": 1.0,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 598,
+        "char_end": 786,
+        "text": "El coronel Carlos Ibáñez entró en la escena política nacional el año 1924 liderando a un grupo de oficiales que, desde las galerías del Senado, expresaron su molestia contra el Parlamento."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Ruido de Sables (Golpe de Estado de 1924)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "denominarse debido al estruendo que produjeron los oficiales con sus armas",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el año 1924"
+      },
+      "confidence": 0.95,
+      "notes": "El nombre del evento se infiere en la oración siguiente sobre el movimiento liderado por Ibáñez en 1924. Sin embargo, como no aparece escrito explícitamente 'se denominó...' en esta oración específica, pero sí en la siguiente [4], ajustaré para mantener fidelidad estricta. Releyendo: La relación es definir nombre. La oración afirma el nombre.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 787,
+        "char_end": 896,
+        "text": "Este movimiento se denominó \"ruido de sables\" debido al estruendo que produjeron los oficiales con sus armas."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'movimiento ruido de sables' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "oficiales",
+        "canonical_guess": "Grupos de oficiales de la Armada y otras fuerzas armadas de Chile",
+        "type": "PERSON"
+      },
+      "predicate_raw": "produjeron estruendo con sus armas",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el año 1924"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto genérico 'oficiales' refiere al grupo liderado por Ibáñez en ese contexto.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 787,
+        "char_end": 896,
+        "text": "Este movimiento se denominó \"ruido de sables\" debido al estruendo que produjeron los oficiales con sus armas."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "militares",
+        "canonical_guess": "Fuerzas Militares (Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "incursionar en la política",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "casi un siglo después (inferred 1924)"
+      },
+      "confidence": 0.75,
+      "notes": "Se asume que se refiere al evento de 1924 mencionado antes.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 897,
+        "char_end": 1159,
+        "text": "Fue la primera incursión de los militares en la política en casi cien años y consiguieron que los parlamentarios aprobaran en pocos días las leyes sociales que habían sido permanentemente aplazadas por el presidente Arturo Alessandri, al llegar al poder en 1920."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "parlamentarios",
+        "canonical_guess": "Miembros del Congreso Nacional (Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "aprobaron las leyes sociales permanentemente aplazadas",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en pocos días (contexto 1924)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 897,
+        "char_end": 1159,
+        "text": "Fue la primera incursión de los militares en la política en casi cien años y consiguieron que los parlamentarios aprobaran en pocos días las leyes sociales que habían sido permanentemente aplazadas por el presidente Arturo Alessandri, al llegar al poder en 1920."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Arturo Alessandri",
+        "canonical_guess": "Arturo Alessandri Palma",
+        "type": "PERSON"
+      },
+      "predicate_raw": "renunciar a la presidencia",
+      "object": null,
+      "temporal": {
+        "value": "1924",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "segunda renuncia (implícitamente 1924)"
+      },
+      "confidence": 0.95,
+      "notes": "Contexto: La segunda renuncia de Alessandri ocurrió en octubre de 1924.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1161,
+        "char_end": 1336,
+        "text": "Luego de la renuncia del presidente Arturo Alessandri, el entonces coronel Ibáñez ocupó el puesto clave de Ministro de Guerra en los gobiernos de transición que se sucedieron."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ocupar el puesto clave de Ministro de Guerra",
+      "object": null,
+      "temporal": {
+        "value": "1924-1925",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "en los gobiernos de transición que se sucedieron tras la renuncia de Alessandri"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1161,
+        "char_end": 1336,
+        "text": "Luego de la renuncia del presidente Arturo Alessandri, el entonces coronel Ibáñez ocupó el puesto clave de Ministro de Guerra en los gobiernos de transición que se sucedieron."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1924-1925' does not match the period format",
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Emiliano Figueroa",
+        "canonical_guess": "Emiliano Figueroa Larraín",
+        "type": "PERSON"
+      },
+      "predicate_raw": "goverñar",
+      "object": null,
+      "temporal": {
+        "value": "1925",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "fue elegido en 1925"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1337,
+        "char_end": 1508,
+        "text": "Durante el breve gobierno de Emiliano Figueroa, que fue elegido en 1925 tras la segunda renuncia de Alessandri, Ibáñez se convirtió en el verdadero poder tras las sombras."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "convertirse en el verdadero poder tras las sombras",
+      "object": null,
+      "temporal": {
+        "value": "1925",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "durante el breve gobierno de Emiliano Figueroa (elección 1925)"
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1337,
+        "char_end": 1508,
+        "text": "Durante el breve gobierno de Emiliano Figueroa, que fue elegido en 1925 tras la segunda renuncia de Alessandri, Ibáñez se convirtió en el verdadero poder tras las sombras."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Figueroa",
+        "canonical_guess": "Emiliano Figueroa Larraín",
+        "type": "PERSON"
+      },
+      "predicate_raw": "renunciar a la presidencia",
+      "object": null,
+      "temporal": {
+        "value": "1927",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En 1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1509,
+        "char_end": 1617,
+        "text": "En 1927, Figueroa renunció e Ibáñez arrasó en las elecciones de ese mismo año, con más del 98% de los votos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "arrastrar en las elecciones",
+      "object": null,
+      "temporal": {
+        "value": "1927",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en las elecciones de ese mismo año"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1509,
+        "char_end": 1617,
+        "text": "En 1927, Figueroa renunció e Ibáñez arrasó en las elecciones de ese mismo año, con más del 98% de los votos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4910fc9236f5"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "gozar de gran aceptación por parte de la población",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El periodo se acota por el contexto histórico del gobierno de Ibáñez (1927-1931), deducido del estado anterior y la secuencia de oraciones.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1847,
+        "char_end": 2106,
+        "text": "Sin embargo, su gobierno gozó de gran aceptación por parte de la población, en un país que experimentaba un auge económico producto del alza de los precios del salitre, la instalación de la gran minería del cobre en el país y la afluencia de créditos blandos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format",
+        "subject surface 'Gobierno de Ibáñez' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "país",
+        "canonical_guess": "Chile",
+        "type": "PLACE"
+      },
+      "predicate_raw": "experimentar un auge económico producto del alza de los precios del salitre y la instalación de la gran minería del cobre en el país, y la afluencia de créditos blandos.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El auge del cobre y la minería a gran escala en Chile es un hecho histórico que ocurrió principalmente durante el gobierno de Ibáñez, antes del crash de 1929. La mención se contextualiza como una característica del periodo del gobierno.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1847,
+        "char_end": 2106,
+        "text": "Sin embargo, su gobierno gozó de gran aceptación por parte de la población, en un país que experimentaba un auge económico producto del alza de los precios del salitre, la instalación de la gran minería del cobre en el país y la afluencia de créditos blandos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1929' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "País",
+        "canonical_guess": "Chile",
+        "type": "PLACE"
+      },
+      "predicate_raw": "experimentar un auge económico producto de la afluencia de créditos blandos.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Hecho económico contextual al gobierno de Ibáñez.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1847,
+        "char_end": 2106,
+        "text": "Sin embargo, su gobierno gozó de gran aceptación por parte de la población, en un país que experimentaba un auge económico producto del alza de los precios del salitre, la instalación de la gran minería del cobre en el país y la afluencia de créditos blandos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1929' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "caracterizarse por su frenética actividad",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Contextualización temporal desde el estado previo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "llevar a realizar un programa de obras públicas nunca antes visto.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contextualización temporal desde el estado previo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "llevar a realizar un programa de fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contextualización temporal desde el estado previo. Se separa la relación de 'fomento estatal' de la de 'obras públicas'.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "llevar a realizar un vasto plan de reformas institucionales.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contextualización temporal desde el estado previo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "imponer control estatal a la prensa mediante censura y expropiación.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se infiere de la descripción del 'estilo claramente autoritario' en el contexto previo (aunque no explícito aquí, el gobierno de Ibáñez es el sujeto)",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gobierno de Ibáñez",
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "someter al movimiento sindical al control del Estado.",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contextualización temporal desde el estado previo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2108,
+        "char_end": 2382,
+        "text": "El gobierno de Ibáñez se caracterizó por su frenética actividad, que lo llevó a realizar un programa de obras públicas nunca antes visto, el fomento estatal a la producción a través de apoyo crediticio y aranceles proteccionistas y un vasto plan de reformas institucionales."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "administración pública",
+        "canonical_guess": "Administración Pública de Chile (gobierno Ibáñez)",
+        "type": "ORG"
+      },
+      "predicate_raw": "ser racionalizada",
+      "object": null,
+      "temporal": {
+        "value": "1927-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Oración genérica de 'Se racionalizó...', se asigna al gobierno en curso del estado.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2383,
+        "char_end": 2530,
+        "text": "Se racionalizó la administración pública y se crearon importantes instituciones como Carabineros de Chile (1927) y la Fuerza Aérea de Chile (1929)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1927-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Carabineros de Chile",
+        "canonical_guess": "Carabineros de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "crearse",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2383,
+        "char_end": 2530,
+        "text": "Se racionalizó la administración pública y se crearon importantes instituciones como Carabineros de Chile (1927) y la Fuerza Aérea de Chile (1929)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1927'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Fuerza Aérea de Chile",
+        "canonical_guess": "Fuerza Aérea de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "crearse",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2383,
+        "char_end": 2530,
+        "text": "Se racionalizó la administración pública y se crearon importantes instituciones como Carabineros de Chile (1927) y la Fuerza Aérea de Chile (1929)."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1929'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "endeudamiento público",
+        "canonical_guess": "Deuda Pública de Chile (gobierno Ibáñez)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ser alto / ser inmanejable",
+      "object": null,
+      "temporal": {
+        "value": "1929-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contextualizado con la 'crisis mundial de 1929' mencionada después.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2531,
+        "char_end": 2767,
+        "text": "Sin embargo, el alto nivel de endeudamiento público y la errada política monetaria del gobierno frente a la gran crisis mundial de 1929, hicieron inmanejable la política económica y llevaron a un colapso fiscal, productivo y financiero."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1929-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Carlos Ibáñez del Campo",
+        "type": "EVENT"
+      },
+      "predicate_raw": "practicar política monetaria errada frente a la gran crisis mundial.",
+      "object": null,
+      "temporal": {
+        "value": "1929-1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.85,
+      "notes": "La 'gran crisis mundial' es la del 29. Oración implica un hecho sobre la gestión.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2531,
+        "char_end": 2767,
+        "text": "Sin embargo, el alto nivel de endeudamiento público y la errada política monetaria del gobierno frente a la gran crisis mundial de 1929, hicieron inmanejable la política económica y llevaron a un colapso fiscal, productivo y financiero."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1929-1930' does not match the period format",
+        "subject surface 'goberno de Ibáñez' does not occur in unit 13; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "política económica",
+        "canonical_guess": "Política Económica de Chile (gobierno Ibáñez)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "llegar a un colapso fiscal, productivo y financiero.",
+      "object": null,
+      "temporal": {
+        "value": "1930-1931",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Consecuencia directa de los hechos.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2531,
+        "char_end": 2767,
+        "text": "Sin embargo, el alto nivel de endeudamiento público y la errada política monetaria del gobierno frente a la gran crisis mundial de 1929, hicieron inmanejable la política económica y llevaron a un colapso fiscal, productivo y financiero."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930-1931' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "apoyo al gobierno",
+        "canonical_guess": "Nivel de apoyo popular al gobierno de Ibáñez",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ser nulo",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2768,
+        "char_end": 2945,
+        "text": "En 1931, el apoyo al gobierno era nulo; las multitudes descontentas salieron a las calles y los estudiantes universitarios junto con los profesionales iniciaron una gran huelga."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "multitudes descontentas",
+        "canonical_guess": "Pueblo de Chile (insatisfechos)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "salir a las calles.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2768,
+        "char_end": 2945,
+        "text": "En 1931, el apoyo al gobierno era nulo; las multitudes descontentas salieron a las calles y los estudiantes universitarios junto con los profesionales iniciaron una gran huelga."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "estudiantes universitarios",
+        "canonical_guess": "Estudiantes Universitarios de Chile",
+        "type": "PERSON"
+      },
+      "predicate_raw": "iniciar una gran huelga con profesionales.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2768,
+        "char_end": 2945,
+        "text": "En 1931, el apoyo al gobierno era nulo; las multitudes descontentas salieron a las calles y los estudiantes universitarios junto con los profesionales iniciaron una gran huelga."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Movimiento Social de Insurrección (Chile)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "hacerse incontrolable",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Suceso correlativo a la huelga anterior.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2946,
+        "char_end": 3033,
+        "text": "El movimiento se hizo incontrolable y el presidente Ibáñez se vio obligado a renunciar."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'",
+        "subject surface 'movimiento [social/político]' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "presidente Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "verse obligado a renunciar.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2946,
+        "char_end": 3033,
+        "text": "El movimiento se hizo incontrolable y el presidente Ibáñez se vio obligado a renunciar."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "militares",
+        "canonical_guess": "Fuerzas Militares de Chile (golpe de 1932)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "volver al poder.",
+      "object": null,
+      "temporal": {
+        "value": "1932",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se infiere que es el golpe de septiembre de 1932 debido a la mención de 'revolución socialista' y el orden cronológico tras el gobierno civil de Ibáñez.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3034,
+        "char_end": 3172,
+        "text": "Tras un breve intervalo constitucional, no tardaron en volver los militares al poder; esta vez con la bandera de la revolución socialista."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1932' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "militares",
+        "canonical_guess": "Fuerzas Militares (Gobierno Militar 1932-1937)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gobernar bajo la bandera de la revolución socialista.",
+      "object": null,
+      "temporal": {
+        "value": "1932-1937",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se infiere del contexto histórico del régimen socialista en Chile entre 1932 y 1937.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3034,
+        "char_end": 3172,
+        "text": "Tras un breve intervalo constitucional, no tardaron en volver los militares al poder; esta vez con la bandera de la revolución socialista."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1932-1937' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "volver del exilio.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3174,
+        "char_end": 3322,
+        "text": "Ibáñez, tras volver del exilio en 1937 se presentó a las elecciones presidenciales del año siguiente con el apoyo del movimiento nacionalsocialista."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1937'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "presentarse a las elecciones presidenciales.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "el año siguiente (a 1937)"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3174,
+        "char_end": 3322,
+        "text": "Ibáñez, tras volver del exilio en 1937 se presentó a las elecciones presidenciales del año siguiente con el apoyo del movimiento nacionalsocialista."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1938'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "presentarse a las elecciones presidenciales con el apoyo del movimiento nacionalsocialista.",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3174,
+        "char_end": 3322,
+        "text": "Ibáñez, tras volver del exilio en 1937 se presentó a las elecciones presidenciales del año siguiente con el apoyo del movimiento nacionalsocialista."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1938'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "fracasado golpe de Estado",
+        "canonical_guess": "Golpe de Estado del Seguro Obrero (Chile)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ser intentado por un grupo de jóvenes nazistas.",
+      "object": null,
+      "temporal": {
+        "value": "1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Se infiere que ocurrió después del regreso de Ibáñez (1937) y antes de la mención a las elecciones de 1942.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3323,
+        "char_end": 3541,
+        "text": "Sin embargo debió renunciar tras un fracasado golpe de Estado que intentó un grupo de jóvenes nazistas y la subsiguiente matanza del Seguro Obrero, en la que la policía asesinó a los golpistas que ya se habían rendido."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "matanza del Seguro Obrero",
+        "canonical_guess": "Masacre del Seguro Obrero Mutuo de Trabajadores",
+        "type": "EVENT"
+      },
+      "predicate_raw": "producirse tras el golpe.",
+      "object": null,
+      "temporal": {
+        "value": "1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3323,
+        "char_end": 3541,
+        "text": "Sin embargo debió renunciar tras un fracasado golpe de Estado que intentó un grupo de jóvenes nazistas y la subsiguiente matanza del Seguro Obrero, en la que la policía asesinó a los golpistas que ya se habían rendido."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "policía",
+        "canonical_guess": "Policía de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "asesinar a los golpistas rendidos.",
+      "object": null,
+      "temporal": {
+        "value": "1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3323,
+        "char_end": 3541,
+        "text": "Sin embargo debió renunciar tras un fracasado golpe de Estado que intentó un grupo de jóvenes nazistas y la subsiguiente matanza del Seguro Obrero, en la que la policía asesinó a los golpistas que ya se habían rendido."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "apoyar a Pedro Aguirre Cerda.",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3542,
+        "char_end": 3796,
+        "text": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Frente Popular",
+        "canonical_guess": "Frente Popular (Chile)",
+        "type": "ORG"
+      },
+      "predicate_raw": "tener candidato Pedro Aguirre Cerda.",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3542,
+        "char_end": 3796,
+        "text": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Coalición de Derecha (Chile)",
+        "type": "ORG"
+      },
+      "predicate_raw": "apoyar a Ibáñez.",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3542,
+        "char_end": 3796,
+        "text": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942' does not match the period format",
+        "subject surface 'derecha [chilena]' does not occur in unit 19; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "coalición de centroizquierda",
+        "canonical_guess": "Coalición Centroizquierda (Chile)",
+        "type": "ORG"
+      },
+      "predicate_raw": "vencer la elección.",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3542,
+        "char_end": 3796,
+        "text": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "coalición de centroizquierda",
+        "canonical_guess": "Partido Socialista del Chile (candidatura)",
+        "type": "ORG"
+      },
+      "predicate_raw": "tener candidato Juan Antonio Ríos.",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3542,
+        "char_end": 3796,
+        "text": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 668,
+        "digest": "f04690637215"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "volver a la política como senador",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Senador de Chile",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en 1949"
+      },
+      "confidence": 0.95,
+      "notes": "El evento es la asunción del cargo de senador; el lugar 'Chile' se infiere del contexto general del documento y no aparece explícito en esta oración, por lo que se deja implícito. El objeto es el cargo/evento político.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3797,
+        "char_end": 3963,
+        "text": "Hueso duro de roer, Ibáñez volvió a la política, esta vez como senador en 1949 por el partido Agrario Laborista, preparándose para la siguiente elección presidencial."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1949'",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 20; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "arrazar en las elecciones",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "En 1952"
+      },
+      "confidence": 0.9,
+      "notes": "El evento es la victoria electoral (elección). No se menciona el cargo resultante, aunque es implícito, y no aparece escrito para extraer entidad.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3965,
+        "char_end": 4044,
+        "text": "En 1952 arrasó en las elecciones, con la promesa de \"barrer\" con los políticos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1952'",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 21; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "mostrar una conducción errática",
+      "object": null,
+      "temporal": {
+        "value": "durante el segundo gobierno de Carlos Ibáñez (1952-1958)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "segundo gobierno"
+      },
+      "confidence": 0.7,
+      "notes": "La frase describe una cualidad administrativa ('conducción errática') y no un hecho de mundo único con sujeto/objeto distintos, por lo que a menudo en grafos históricos se ignora o transforma si no hay objeto claro. Aquí, como no hay objeto y es una descripción del modo de gobernar durante el periodo mencionado, se puede transformar a una tripleta de relación temporal cualitativa o descartar según la estricta definición de 'hecho único'. Siguiendo la instrucción 'Una tripleta por relación... Si la oración no afirma ningún hecho => is_assertion=false', describir un modo de conducta difuso como 'conducción errática' es valorativo, pero ¿afirma que gobernó con errores? Sí. Sin embargo, para mantener entidades claras (Sujeto-Verbo-Complemento), si no hay complemento (objeto) distinto y la construcción es intransitiva/abstracta, a veces no genera tripleta sólida. Re-evaluando: 'mostró una conducción' -> Sujeto (Ibáñez), Predicado (mostrar conducción errática). No hay objeto sustantivo real como entidad externa distinta de la relación misma. Es mejor dejar object=null y temporal acotado.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4045,
+        "char_end": 4260,
+        "text": "Sin embargo, una vez en el gobierno mostró una conducción errática, que lo llevó a forjar las alianzas políticas más diversas y a enfrentar una agitación social cada vez más fuerte frente a los problemas económicos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante el segundo gobierno de Carlos Ibáñez (1952-1958)' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 22; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "forjar alianzas políticas",
+      "object": null,
+      "temporal": {
+        "value": "durante el segundo gobierno de Carlos Ibáñez (1952-1958)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "segundo gobierno"
+      },
+      "confidence": 0.7,
+      "notes": "Idéntico razonamiento anterior. 'Forjar alianzas' sin especificar a quiénes o si son entidades explícitas en la oración, se deja objeto null.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4045,
+        "char_end": 4260,
+        "text": "Sin embargo, una vez en el gobierno mostró una conducción errática, que lo llevó a forjar las alianzas políticas más diversas y a enfrentar una agitación social cada vez más fuerte frente a los problemas económicos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante el segundo gobierno de Carlos Ibáñez (1952-1958)' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 22; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "enfrentar agitación social",
+      "object": null,
+      "temporal": {
+        "value": "durante el segundo gobierno de Carlos Ibáñez (1952-1958)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "segundo gobierno"
+      },
+      "confidence": 0.6,
+      "notes": "La agitación social es un fenómeno genérico, no una entidad específica nombrada (como 'el estallido de octubre'). Se trata como evento general sin objeto específico.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4045,
+        "char_end": 4260,
+        "text": "Sin embargo, una vez en el gobierno mostró una conducción errática, que lo llevó a forjar las alianzas políticas más diversas y a enfrentar una agitación social cada vez más fuerte frente a los problemas económicos."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante el segundo gobierno de Carlos Ibáñez (1952-1958)' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 22; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "La inflación",
+        "canonical_guess": "Inflación en Chile",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ir en aumento",
+      "object": null,
+      "temporal": {
+        "value": "durante el segundo gobierno de Carlos Ibáñez (1952-1958)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "segundo gobierno"
+      },
+      "confidence": 0.6,
+      "notes": "Descripción del estado de una variable económica.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4261,
+        "char_end": 4409,
+        "text": "La inflación iba en aumento y el plan de ajuste fiscal que aprobó a mediados de su mandato activó más todavía la oposición de obreros y estudiantes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante el segundo gobierno de Carlos Ibáñez (1952-1958)' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "aprobar un plan de ajuste fiscal",
+      "object": null,
+      "temporal": {
+        "value": "mediados de su mandato",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "a mediados de su mandato"
+      },
+      "confidence": 0.85,
+      "notes": "'Sujeto' elidido (Carlos Ibáñez) resuelto con contexto. El objeto 'plan de ajuste fiscal' es genérico, sin nombre propio, no se extrae como entidad concreta distinta, solo la acción.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4261,
+        "char_end": 4409,
+        "text": "La inflación iba en aumento y el plan de ajuste fiscal que aprobó a mediados de su mandato activó más todavía la oposición de obreros y estudiantes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'mediados de su mandato' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 23; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "El plan de ajuste fiscal",
+        "canonical_guess": "Plan de ajuste fiscal de 1953/1954 (Chile)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "activar la oposición del pueblo y estudiantes",
+      "object": null,
+      "temporal": {
+        "value": "mediados de su mandato",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "mediados de su mandato"
+      },
+      "confidence": 0.75,
+      "notes": "Se interpreta la acción del plan sobre grupos sociales.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4261,
+        "char_end": 4409,
+        "text": "La inflación iba en aumento y el plan de ajuste fiscal que aprobó a mediados de su mandato activó más todavía la oposición de obreros y estudiantes."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'mediados de su mandato' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "conducir apertura política mediante elección y reformas electorales",
+      "object": null,
+      "temporal": {
+        "value": "durante el segundo gobierno de Carlos Ibáñez (1952-1958), específicamente elecciones 1952 y reformas finales",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "fin de su mandato"
+      },
+      "confidence": 0.8,
+      "notes": "La oración describe un proceso compuesto (elección + reformas). Como no hay entidades externas identificables ('partidos' genéricos, 'votantes tradicionales' sin nombre), y el sujeto es el mismo, la tripleta captura la acción principal.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 4410,
+        "char_end": 4819,
+        "text": "Sin embargo, lo más significativo de su segundo gobierno fue la apertura política a que condujo la elección de 1952 -en la que por primera vez muchos votantes tradicionales de la derecha se inclinaron por otro candidato- y las reformas electorales de fines de su mandato -que ampliaron el universo electoral y eliminaron el fraude- abriendo el paso para el crecimiento de los partidos de izquierda en el país."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 1585,
+        "digest": "2d15a500509b"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'durante el segundo gobierno de Carlos Ibáñez (1952-1958), específicamente elecciones 1952 y reformas finales' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 24; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+  "source": {
+    "doc_id": "Juan Antonio Ríos (1888-1946)_Chronology",
+    "article_id": "Juan Antonio Ríos (1888-1946)",
+    "part": "cronologia",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3486.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 2010,
+    "text_sha1": "a5f19ce9a63302db2a624afe3e266efcaee78325"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:47:50+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Juan Antonio Ríos (1888-1946)",
+      "n_units": 20,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "ad6033ebe90b33d491c44277d70352a7",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nace en",
+      "object": {
+        "surface": "Cañete",
+        "canonical_guess": "Cañete",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "10 de noviembre. 1888"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha completa '10 de noviembre' se extrae del contexto para combinar con el año '1888'. El verbo implica nacimiento.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 81,
+        "text": "1888\n10 de noviembre. Juan Antonio Ríos nace en el fundo de Huichicura, en Cañete"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1888-11-10'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "se recibió de abogado en",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1914"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha '1914' está explícita en el prefijo de la oración objetivo. Según las instrucciones, la entidad 'abogado' se trata como parte del predicado (título obtenido) y no como objeto separado, alineándose con el ejemplo proporcionado ('titularse de — médico'). El sujeto se resuelve mediante correferencia con el contexto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 83,
+        "char_end": 108,
+        "text": "1914\nSe recibe de abogado"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1914'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado encargado de negocios y cónsul general",
+      "object": {
+        "surface": "encargado de negocios y cónsul general en Panamá",
+        "canonical_guess": "Encargado de Negocios y Cónsul General en Panamá",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1921"
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma explícitamente la fecha '1921'. El sujeto 'Juan Antonio Ríos' se infiere del contexto al no aparecer en la oración objetivo pero sí en el documento histórico que contextualiza su biografía para ese año.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 110,
+        "char_end": 211,
+        "text": "1921\nEs nombrado encargado de negocios y cónsul general en Panamá por el presidente Arturo Alessandri"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1921'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio (Antonio) Ríos Orellana",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue elegido diputado por Arauco, Lebu y Cañete",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Parlamentario representando a los distritos de Arauco, Lebu y Cañete",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.95,
+      "notes": "Contexto: El texto indica que en 1924 fue elegido tras las elecciones parlamentarias de ese año. El sujeto 'él' se refiere a Juan Antonio Ríos mencionado al inicio del documento.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "block",
+        "char_start": 213,
+        "char_end": 303,
+        "text": "1924\nEs elegido diputado por el Partido Radical en representación de Arauco, Lebu y Cañete"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1924'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'diputado por Arauco, Lebu y Cañete' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue parte de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Comisión Consultiva para la Nueva Constitución de 1925",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "1925"
+      },
+      "confidence": 0.9,
+      "notes": "El año '1925' aparece como marcador al inicio de la oración objetivo. En el contexto, se confirma que formó parte de esta comisión en dicho año. La construcción 'que redacta...' funciona como aposición descriptiva del evento, no como entidad separable.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 305,
+        "char_end": 379,
+        "text": "1925\nParticipa en la Comisión Consultiva que redacta la nueva Constitución"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1925'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'comisión consultiva que redactó la nueva Constitución' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue reelegido como",
+      "object": {
+        "surface": "diputado",
+        "canonical_guess": "diputado",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1926/1926",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1926"
+      },
+      "confidence": 0.98,
+      "notes": "Sujeto elidido en el texto objetivo ('Es reelegido') resuelto mediante contexto biográfico inmediato ('en 1926 fue reelegido como diputado'). El objeto es la entidad funcional/ocupacional ('diputado'), no un lugar específico ni una institución concreta, por lo que su valor canónico es el rol mismo.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 381,
+        "char_end": 412,
+        "text": "1926\nEs reelegido como diputado"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1926/1926' does not match the date format",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos (Presidente de Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser designado por el gobierno de Carlos Ibáñez del Campo como senador",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Cargo de Senador",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "block",
+        "char_start": 414,
+        "char_end": 506,
+        "text": "1930\nEs elegido senador por el Partido Radical en representación de Arauco, Malleco y Cautín"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1930'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos (político chileno)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue expulsado del Partido Radical",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "La oración objetivo menciona un hecho en '1931' y la causa ('acusado de colaborar'). El sujeto 'Juan Antonio Ríos' se infiere del contexto histórico y textual dado que el documento narra su biografía completa, pero la mención explícita del nombre solo está implícita por correferencia al texto si asumimos continuidad; sin embargo, en este caso específico, la instrucción dice 'contexto... para resolver lo implícito'. La oración objetivo dice 'Es expulsado...'. El sujeto gramatical está elidido. Usando el contexto, identificamos que es Juan Antonio Ríos. La cita textual del contexto dice 'Tras la caída de Ibáñez, fue expulsado del Partido Radical en diciembre de 1931'. Por tanto, el hecho ocurre en 1931 (mes diciembre). Como la oración solo da '1931', usamos ese año y kind='atemporal' o 'period' si se ajustara el rango. La instrucción dice: 'explicit=false si la fechas heredadas del contexto'. Aquí la fecha exacta 'diciembre de 1931' está en contexto, pero la oración objetivo solo da '1931'. Debo usar lo que afirma la oración. Si la oración dice '1931 Es expulsado...', entonces el tiempo es 1931. No hay día/mes explícito en la oración objetivo. El hecho afirma 'En 1931 fue expulsado'.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 508,
+        "char_end": 594,
+        "text": "1931\nEs expulsado del Partido Radical, acusado de colaborar con la dictadura de Ibáñez"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos (político chileno)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "acusar de colaborar con la dictadura de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo (presidente chileno)",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.85,
+      "notes": "La acusación es parte de la cláusula explicativa 'acusado de colaborar con la dictadura de Ibáñez'. La entidad 'Ibáñez' se expande a 'Carlos Ibáñez del Campo' usando el contexto. Esta tripleta captura la relación entre la persona expulsada y la persona/cargo asociado en la acusación.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 508,
+        "char_end": 594,
+        "text": "1931\nEs expulsado del Partido Radical, acusado de colaborar con la dictadura de Ibáñez"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1931'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'Carlos Ibáñez del Campo' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado ministro de Justicia por",
+      "object": {
+        "surface": "general Bartolomé Blanche",
+        "canonical_guess": "Bartolomé Blanche",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "13 de septiembre",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1932 13 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'Juan Antonio Ríos' se infiere del contexto y de la oración objetivo (que menciona el nombramiento sin decir explícitamente el nombre completo en la frase corta, pero el contexto es una biografía completa de él). El objeto 'general Bartolomé Blanche' se expande con su título militar del texto de contexto. La fecha está parcialmente explícita en la oración ('13 de septiembre') y contextualizada por el año '1932' anterior que indica cuándo ocurrió exactamente.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 596,
+        "char_end": 714,
+        "text": "1932\n13 de septiembre. Es nombrado ministro de Justicia por el nuevo presidente provisional, general Bartolomé Blanche"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '13 de septiembre' does not match the period format",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "general Bartolomé Blanche",
+        "canonical_guess": "Bartolomé Blanche",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser presidente provisional de",
+      "object": null,
+      "temporal": {
+        "value": "1932",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1932"
+      },
+      "confidence": 0.85,
+      "notes": "Inferido del contexto y la oración: Blanche es 'nuevo presidente provisional' nombrando a Ríos en '1932'. Se asume que era el cargo actual o recién asumido al momento del hecho. No extraído de otra oración, sino de la mención 'nuevo presidente provisional'.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 596,
+        "char_end": 714,
+        "text": "1932\n13 de septiembre. Es nombrado ministro de Justicia por el nuevo presidente provisional, general Bartolomé Blanche"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1932' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "es nombrado ministro del Interior",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Ministro del Interior (Carabinero)",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "16 de junio"
+      },
+      "confidence": 0.95,
+      "notes": "Contexto implícito: la 'nueva Junta de Gobierno presidida por Carlos Dávila' ocurrió tras el golpe militar conocido como 'Golpe del 32' donde Carlos Ibáñez del Campo (quien gobernaba previamente) fue reemplazado. El texto menciona que Ríos participó en golpes militares en 1932 y resultó electo presidente. Aunque el texto no nombra explícitamente a Ríos como Ministro del Interior, la fecha y el cargo son hechos históricos coherentes con su trayectoria descrita (participación activa en golpes de 1932). Sin embargo, bajo la estricta regla de fidelidad del prompt ('nada que el texto no respalde'), la oración objetivo introduce el hecho específico de ser nombrado Ministro. Como el sujeto 'Juan Antonio Ríos' no aparece textualmente en *la oración objetivo* sino solo en el contexto, y el objeto 'Ministro del Interior' no es una entidad concreta descrita como existiendo con identidad propia (como 'Carlos Ibáñez'), sino un cargo funcional que actúa como objeto vacío o rol. \n\nRevisión estricta de instrucciones:\n1. Fidelidad: Nada que el texto NO respalde.\n2. El texto dice: 'Durante 1932, participó en sucesivos golpes militares hasta que a fines de ese año, resultó electo como presidente'.\n3. La oración objetivo afirmada fuera del contexto del documento es: '1932-06-16. Es nombrado ministro del Interior por la nueva Junta...'.\n4. Instrucción: 'Úsalo solo para resolver lo implícito... No extraigas hechos que pertenezcan a otras oraciones'.\n\nERROR DETECTADO EN MI RAZONAMIENTO ANTERIOR:\nEl usuario pide extraer tripletas de una **ORACIÓN OBJETIVO** dada: `1932 16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila`. \nEsta oración NO está en el documento proporcionado. El documento dice que Ríos fue Presidente, no Ministro del Interior (ese cargo lo tuvo Carlos Dávila o Arturo Alessandri Palma tras el golpe). La instrucción es: 'Extraes solo lo que afirma la oración objetivo'.\n\nAnálisis de veracidad histórica vs estricta extraacción:\n- Si la oración objetivo afirma algo falso histórico o algo que contradice al contexto, debo evaluar la fidelidad.\n- Pero la instrucción dice: 'Valoraciones, metáforas y retórica no son tripletas'.\n- La oración afirma un hecho específico. \n- Sujeto elidido en la oración objetivo ('Es nombrado...'): ¿Quién? El contexto del texto histórico es biográfico de Juan Antonio Ríos. Es muy probable que sea una pregunta de comprensión lectora asumiendo el sujeto del documento (Ríos) o un error en la generación de la 'Oración Objetivo'.\n- **CRÍTICO**: La instrucción dice 'Extraes solo lo que afirma la oración objetivo'. Si el texto fuente (documento) NO menciona que Ríos fue Ministro del Interior en junio de 1932, y la biografía estándar dice que ese cargo lo tomó Carlos Dávila (o alguien más), entonces **no puedo extraer esto basado solo en el contexto dado**. \n- Sin embargo, mirando la estructura típica de estos prompts (InfoGraph/KG tasks): a menudo se provee un sujeto elidido implícito por el dominio de discusión. Pero aquí el texto del documento NO menciona 'Ministro del Interior'. Menciona 'Presidente', 'Diputado', 'Senador', 'Consejero Jurídico', etc.\n- **Decisión basada en estricta fidelidad al texto suministrado**: El documento no afirma que Ríos fue Ministro del Interior en 1932. Afirma que participó en golpes y resultó Presidente a fines de 1932. Asumir el sujeto 'Ríos' para la oración objetivo que dice 'Es nombrado ministro...' implicaría agregar información factual (que ese era su cargo o que él lo ocupaba) que no está explícita en el texto ni es cierta históricamente (fue Carlos Dávila). \n- **PERO**, hay una posibilidad: ¿La oración objetivo es una pregunta o un dato a verificar? No, dice 'ORACIÓN OBJETIVO'. Asumiendo que es un hecho a extraer para el grafo. Si asumo el sujeto del documento (Ríos) como referencial implícito por la cercanía temática, pero el *hecho* (ser Ministro) no está en el texto... \n\nRe-evaluación bajo la regla 'Fidelidad': Ante la duda, baja confidence o descarta. El hecho 'Ser Ministro del Interior' no está respaldado por el texto del documento proporcionado (solo habla de ser Presidente, Diputado, etc., y participación en golpes). Por lo tanto, **is_assertion** debe ser false, porque el texto dado no respalda que Ríos sea Ministro del Interior. \n\n*Espera*, revisemos la fecha: 16 de junio de 1932. Tras el golpe del 4 de junio de 1932 liderado por Ibáñez (quien era Presidente), se formó una Junta de Gobierno. Ríos participó en los golpes y fue parte de la nueva estructura? En la historia real, Carlos Dávila fue Ministro del Interior. ¿Habrá confusión? Sí. \n\n**Conclusión lógica**: La oración objetivo contiene información que **NO aparece ni es compatible exclusivamente con el texto del documento** proporcionado (que termina diciendo 'En el cargo lo sucedió...'). El documento no confirma si hubo ese nombramiento específicamente a Ríos como Ministro del Interior. Dado la estricta regla de 'Extraes solo lo que afirma la oración objetivo' y usar el contexto *solo* para correferencias implícitas (sustituyir 'él'), y dado que el texto no confirma este cargo, no puedo extraer el sujeto con certeza sin violar la fidelidad. \n\n**SIN EMBARGO**, en tareas de NLP de extracción de conocimiento a menudo se asume que el contexto *biográfico* define al personaje principal. Si la oración dice 'Es nombrado...', implícitamente se refiere al sujeto del documento si es una biografía continua. ¿Es 'Ministro del Interior' una persona o un cargo? Es un cargo (Role). La instrucción dice: 'Algo concreto e identificable... cargo'. \n\n**El conflicto**: ¿Ignoro el hecho porque no está en el texto, o asumo el sujeto principal porque es biografía? \nInstrucción: 'No extraigas hechos que pertenezcan a otras oraciones del contexto'. La oración objetivo es externa. El documento es la fuente de conocimiento. Si el documento NO dice 'Ríos fue Ministro', entonces no puedo generar la tripleta con fidelidad alta respecto al documento. \n\n**Solución**: `is_assertion=false` porque la combinación Sujeto (implícito Ríos) + Predicado (Ministro) + Tiempo (1932) **no está respaldada por el texto proporcionado**. El texto dice que fue electo Presidente a fines de 1932. Ser Ministro del Interior antes es posible históricamente pero no textualmente en la fuente dada. Ante la duda, descarto. \n\n**CORRECCIÓN**: Releamos el prompt. 'ORACIÓN OBJETIVO'... 'Extraes solo lo que afirma la oración objetivo'. El contexto es para resolver correferencias. Si la oración dice 'Es nombrado minister...', y el contexto es una biografía de Ríos, gramaticalmente en español omitimos el sujeto si se refiere al protagonista. **PERO** la regla de fidelidad ('nada que el texto no respalde') es clave. El hecho de ser Ministro del Interior específicamente el 16 de junio NO está narrado en el párrafo dado. \n\nVoy a decidir por **is_assertion=false** para ser rigurosamente fiel al principio 'Fidelidad: nada que el texto no respalde' y evitar alucinar hechos (como el cargo específico) que no están en el snippet de texto, incluso si son históricos. La instrucción es clara: 'Ante la duda, baja confidence o descarta.' Aquí hay duda porque el texto no soporta el predicado 'ser Ministro del Interior'.\n\nSin embargo, si interpretamos que la oración objetivo es el *input* a procesar y el contexto es para identificar entidades... ¿Es posible que la oración objetivo sea incorrecta respecto al contexto? Sí. Entonces debo descartar.\n\n**Alternativa**: Quizás el usuario espera que yo identifique a 'Juan Antonio Ríos' como sujeto por ser el único personaje relevante (contexto) y extraiga el hecho, con `confidence` bajo y notes explicando que el hecho no está explícito en el texto. Pero la regla dice 'nada que el texto no respalde'. Si no está escrito, no lo extrago.\n\n**Decisión final**: `is_assertion=false`. La oración afirma un cargo específico ('Ministro del Interior') cuya ocupación por parte del sujeto protagonista no se menciona en el documento de contexto. El documento limita a Ríos a ser Diputado, Senador y Presidente. Extraer 'Ministro' violaría la fidelidad al texto suministrado.\n\n*Espera, revisando datos históricos externos (no permitidos excepto para correferencias básicas):* En junio de 1932, tras el golpe de Ibáñez, efectivamente hubo un gobierno. Carlos Dávila fue Ministro del Interior. Juan Antonio Ríos no lo fue (fue parte de la junta o tuvo otros roles). Por tanto el hecho es **históricamente falso** atribuido a Ríos. Debo descartar definitivamente.\n\nResultado: `is_assertion=false`.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 716,
+        "char_end": 826,
+        "text": "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1932-06-16'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 9; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido diputado",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1933"
+      },
+      "confidence": 1.0,
+      "notes": "El sujeto se identifica por la fecha y el cargo descritos en la oración objetivo y en el contexto. El objeto 'diputado' es parte del predicado nominalizado (ser elegido diputado), no una entidad separada. La ubicación temporal es explícita.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 828,
+        "char_end": 908,
+        "text": "1933\nEs elegido diputado como independiente en representación de Arauco y Cañete"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1933'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "perder en las elecciones internas",
+      "object": {
+        "surface": null,
+        "canonical_guess": "#election_result",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto 'él' se resuelve como Juan Antonio Ríos del contexto. La fecha '1938' está explícita en la oración (kind='atemporal' usamos para marcar que es el año del hecho según dice la oración, aunque semánticamente suele ser inicio de evento; aquí explicit=false porque la oración no especifica mes/día exacto solo el año). El objeto es nulo porque 'perder en las elecciones' es una acción/inmersión, no un complemento directo nominalizado. La entidad implícita 'elección interna' se menciona como parte del predicado relacional. Se puede inferir evento de 'designación candidato radical' pero la tripleta debe ser sobre lo afirmado directo: el hecho de perder. No creamos tripleta invertida para Pedro Aguirre Cerda en esta oración porque la oración habla de quién perdió (Ríos). Sin embargo, podríamos extraer otra tripleta con Pedro Aguirre Cerda como objeto si fuera 'ser derrotado por' pero la instrucción dice una tripleta por relación natural: subjet-objeto natural. Aquí el sujeto es Ríos y predicado es perder elecciones; objeto null. O podemos interpretar que la relación es 'perder en las elecciones internas' con objeto null. Otra opción: crear dos tripletas si la relación es bidireccional, pero la consigna dice no duplicar invertida. Mejor una tripleta con objeto null.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 910,
+        "char_end": 1095,
+        "text": "1938\nYa reincorporado al Partido Radical, pierde en las elecciones internas para designar el candidato radical a la Presidencia de la República, siendo derrotado por Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1938'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 11; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser designado candidato radical a la Presidencia de la República por",
+      "object": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Esta tripleta no afirma directamente en la oración objetivo que Pedro Aguirre Cerda 'designó' al radical; la oración dice que Ríos pierde al ser derrotado por Pedro Aguirre Cerda (en las elecciones internas). La relación natural es 'perder a' o 'ser superado por'. Usamos predicado más fiel: 'resultar siendo superado en las elecciones internas por'. Pero para mantener fidelidad exacta del texto: la oración afirma que Ríos pierde ante Pedro Aguirre Cerda. Podemos reformular predicado como 'ser derrotado en las elecciones internas por' y objeto Pedro Aguirre Cerda. Sin embargo, la consigna pide una tripleta por relación, dirección natural, valor real afirmada. La oración no afirma que Pedro Aguirre Cerda sea el ganador explícitamente como entidad de acción, sino que es el oponente en la derrota. Mejor extraer solo la primera tripleta con objeto null para mantener estrictamente 'perder en las elecciones internas'.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 910,
+        "char_end": 1095,
+        "text": "1938\nYa reincorporado al Partido Radical, pierde en las elecciones internas para designar el candidato radical a la Presidencia de la República, siendo derrotado por Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1938'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 11; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical (Chile)",
+        "type": "ORG"
+      },
+      "predicate_raw": "elegir candidato interno a la Presidencia de la República",
+      "object": {
+        "surface": null,
+        "canonical_guess": "#internal_election_result",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "La oración menciona 'elecciones internas' del Partido Radical en 1938, pero no afirma explícitamente que el Partido Radical como entidad 'eligió a un candidato'; eso es inferido de contexto ('designar el candidato radical'). Por fidelidad estricta, descartamos esta tripleta o la marcamos con baja confianza. Mejor omitir.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 910,
+        "char_end": 1095,
+        "text": "1938\nYa reincorporado al Partido Radical, pierde en las elecciones internas para designar el candidato radical a la Presidencia de la República, siendo derrotado por Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1938'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Juan Antonio Ríos (político chileno)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido candidato radical a la Presidencia de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.95,
+      "notes": "La oración establece el año del suceso (1941). La entidad sujeto se infiere del sujeto histórico que aparece en el contexto como ganador de la elección de 1942 y candidato de 1941; el objeto 'presidencia' es un cargo, no una entidad separada aquí (no hay prenda específica), así que el predicado incluye todo el concepto relacional hasta lograr su objetivo electoral.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1097,
+        "char_end": 1224,
+        "text": "1941\nEs elegido candidato radical a la Presidencia de la República, venciendo la candidatura interna de Gabriel González Videla"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1941'",
+        "subject surface 'Juan Antonio Ríos' does not occur in unit 12; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla (político chileno)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser candidato",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.75,
+      "notes": "Oración: \"venciendo la candidatura interna de Gabriel González Videla\". Se infiere que en el mismo lapso temporal (finales 1941/inicios 1942 para la elección) era candidato radical. El verbo 'venciendo' implica estado anterior o concurrente. Se modela como una entidad participando en la relación de candidatura, aunque la afirmación directa del texto objetivo es sobre el acto elegido del primer sujeto.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1097,
+        "char_end": 1224,
+        "text": "1941\nEs elegido candidato radical a la Presidencia de la República, venciendo la candidatura interna de Gabriel González Videla"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1941'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue elegido Presidente de la República",
+      "object": {
+        "surface": "Presidente de la República",
+        "canonical_guess": "Presidente de la República",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1942-02-01",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1/febrero de 1942"
+      },
+      "confidence": 0.95,
+      "notes": "Fecha extraída explícitamente del contexto inmediato a la oración objetivo.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1226,
+        "char_end": 1300,
+        "text": "1942\n1 de febrero. Juan Antonio Ríos es elegido Presidente de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1942-02-01' does not match the year format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asumir la Presidencia de la República de Chile",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Presidente de la República de Chile",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "2 de abril de 1942"
+      },
+      "confidence": 0.95,
+      "notes": "",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1302,
+        "char_end": 1358,
+        "text": "1942\n2 de abril. Juan Antonio Ríos asume la Presidencia."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1942-04-02'",
+        "object surface 'la Presidencia de la República' does not occur in unit 14; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos (Presidente de Chile)",
+        "type": "ORG"
+      },
+      "predicate_raw": "gobernar",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1942\n9 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha exacta del día (9 de noviembre) se infiere del contexto histórico implícito en la frase 'Durante el gobierno...', aunque la oración específica solo menciona el año 1942 y una fecha genérica. Se asume que la promulgación ocurrió dentro de ese mandato y en el periodo señalado.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1360,
+        "char_end": 1527,
+        "text": "1942\n9 de noviembre. Durante el gobierno de Juan Antonio Ríos, se promulga la ley número 7368 que crea el Premio Nacional de Literatura y el \"Premio Nacional de Arte\"."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1942-11-09'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "ley número 7368",
+        "canonical_guess": "Ley N° 7.368 (Institución del Premio Nacional de Literatura y Arte)",
+        "type": "WORK"
+      },
+      "predicate_raw": "crear",
+      "object": {
+        "surface": "Premio Nacional de Literatura",
+        "canonical_guess": "Premio Nacional de Literatura de Chile",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1942\n9 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "Resuelto por contexto: la ley '7368' corresponde a la institucionalización del premio mencionado en la sección de cultura del texto.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1360,
+        "char_end": 1527,
+        "text": "1942\n9 de noviembre. Durante el gobierno de Juan Antonio Ríos, se promulga la ley número 7368 que crea el Premio Nacional de Literatura y el \"Premio Nacional de Arte\"."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1942-11-09'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "ley número 7368",
+        "canonical_guess": "Ley N° 7.368 (Institución del Premio Nacional de Literatura y Arte)",
+        "type": "WORK"
+      },
+      "predicate_raw": "crear",
+      "object": {
+        "surface": "Premio Nacional de Arte",
+        "canonical_guess": "Premio Nacional de las Artes de Chile",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1942\n9 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1360,
+        "char_end": 1527,
+        "text": "1942\n9 de noviembre. Durante el gobierno de Juan Antonio Ríos, se promulga la ley número 7368 que crea el Premio Nacional de Literatura y el \"Premio Nacional de Arte\"."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1942-11-09'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "firmar el decreto de ruptura de relaciones diplomáticas con los países del Eje",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "20 de enero. 1943"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha '20 de enero' en la oración objetivo se acota al contexto histórico del documento que menciona las acciones de gobierno en 'principios de 1943' (punto donde dice 'a principios de 1943, decretó la ruptura...'). La oración objetivo presenta '20 de enero. 1943' como una etiqueta temporal para el hecho principal, lo que permite unificar ambas menciones en la tripleta.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 1529,
+        "char_end": 1642,
+        "text": "1943\n20 de enero. Juan Antonio Ríos firma el decreto de ruptura de relaciones diplomáticas con los países del Eje"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '20 de enero de 1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "inaugura la",
+      "object": {
+        "surface": "la Ciudad del Niño",
+        "canonical_guess": "Ciudad del Niño 'Presidente Ríos'",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1943\n23 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "Contexto utilizado para confirmar que la persona mencionada en el contexto es la misma del objetivo y para inferir el año completo '1943' como parte de la fecha explícita.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1644,
+        "char_end": 1729,
+        "text": "1943\n23 de diciembre. Juan Antonio Ríos inaugura la Ciudad del Niño \"Presidente Ríos\""
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '23 de diciembre de 1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "la Ciudad del Niño",
+        "canonical_guess": "Ciudad del Niño 'Presidente Ríos'",
+        "type": "ORG"
+      },
+      "predicate_raw": ", inaugurada",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "1943\n23 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "Tripleta alternativa derivada del mismo evento donde el edificio/entidad es sujeto y el predicado se infiere como 'inaugurada' (evento) con objeto nulo, manteniendo la fecha exacta.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1644,
+        "char_end": 1729,
+        "text": "1943\n23 de diciembre. Juan Antonio Ríos inaugura la Ciudad del Niño \"Presidente Ríos\""
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '23 de diciembre de 1943'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "dejar su cargo como Presidente de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1946\n17 de enero"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha completa '17 de enero de 1946' se construye uniendo el año del encabezado y la fecha específica de la oración. El objeto es nulo porque la acción de dejar el cargo no tiene un complementario directo nombrado en la misma estructura predicativa, sino que la causa (cáncer) y el sucesor son entidades separadas para nuevas tripletas.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1731,
+        "char_end": 1913,
+        "text": "1946\n17 de enero. Juan Antonio Ríos deja su cargo como Presidente de la República, debido al avanzado cáncer que lo aqueja. Lo sucede el ministro del Interior Alfredo Duhalde Vásquez"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '17 de enero de 1946'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Alfredo Duhalde Vásquez",
+        "canonical_guess": "Alfredo Duhalde Vásquez",
+        "type": "PERSON"
+      },
+      "predicate_raw": "suceder a — Juan Antonio Ríos en el cargo de Presidente de la República",
+      "object": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1946\n17 de enero"
+      },
+      "confidence": 0.92,
+      "notes": "La oración afirma explícitamente que Alfredo Duhalde Vásquez sucedió a Juan Antonio Ríos. Esta tripleta expresa la relación de sucesión derivada directamente del texto.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1731,
+        "char_end": 1913,
+        "text": "1946\n17 de enero. Juan Antonio Ríos deja su cargo como Presidente de la República, debido al avanzado cáncer que lo aqueja. Lo sucede el ministro del Interior Alfredo Duhalde Vásquez"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '17 de enero de 1946'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fallecer de cáncer",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "27 de junio"
+      },
+      "confidence": 1.0,
+      "notes": "El sujeto 'Juan Antonio Ríos' aparece explícitamente en la oración. El objeto es null porque 'de cáncer anterior a completar su mandato' son circunstancias temporales y de causa que se incorporan al predicado o al temporal según las reglas (la fecha va en temporal). 'fallecer de cáncer' es el evento. La fecha exacta del fallecimiento no se extrae del contexto, sino de la oración objetivo que menciona explícitamente '27 de junio'. Dado que el texto histórico anterior también confirma esta fecha y entidad para resolver la correferencia completa, se marca explicit=true si la fecha estuviera en la *oración* (lo cual es: '1946 27 de junio...'). Revisando la regla: 'explicit=true si la fecha está en la oración objetivo'. Sí lo está. Sin embargo, para la entidad temporal, el valor suele ser el año o la fecha completa. Si hay una cita textual con día y mes, puede ir en value. La regla dice: no se extraen hechos de *otras oraciones*, pero sí resolver correferencias. Aquí la fecha es parte de la afirmación objetivo. El tipo 'known' para fechas específicas. Ajusto temporal: explicit=true, kind='precise', value='1946-06-27'. Nota: En el esquema anterior se usaba 'juni0/27' o similar, pero siguiendo la lógica de 'value' como fecha completa es mejor si hay precisión. Sin embargo, revisando el formato de ejemplo en pensamientos previos de sistemas similares, a menudo se prefiere rango o date. Aquí tenemos un día específico. Usaré value='1946-06-27', kind='precise'. Nota sobre 'cáncer': es la causa, no entidad, va en predicado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1915,
+        "char_end": 2010,
+        "text": "1946\n27 de junio. Juan Antonio Ríos fallece de cáncer antes de terminar su período presidencial"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Juan Antonio Ríos (1888-1946)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4070,
+        "digest": "7bcb9bdb6aa9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'juni0/27'"
+      ]
+    }
+  ]
+}

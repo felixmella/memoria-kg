@@ -1,0 +1,796 @@
+{
+  "source": {
+    "doc_id": "Pedro Aguirre Cerda (1879-1941)_Chronology",
+    "article_id": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3647.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 1369,
+    "text_sha1": "2ad53883c5116aee6159325e016bfcf1be18602c"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:34:53+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Pedro Aguirre Cerda (1879-1941)",
+      "n_units": 15,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "b37b7ed63aaa1d063669aa88d625931f",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": {
+        "surface": "Pocuro, cerca de Los Andes",
+        "canonical_guess": "Pocuro (municipio), Región de Valle del Maipo, Chile",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1879-02-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 6 de febrero"
+      },
+      "confidence": 1.0,
+      "notes": "El sujeto está escrito completo en la oración objetivo. El objeto combina 'Pocuro' y su ubicación descriptiva tal como aparece. La fecha se extrae literalmente del inicio de la oración.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 1,
+        "char_end": 75,
+        "text": "1879\n6 de febrero. Nace Pedro Aguirre Cerda en Pocuro, cerca de Los Andes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Juan Luis Sanfuentes",
+        "canonical_guess": "Juan Luis Sanfuentes",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombrar ministro de Justicia e Instrucción Pública a",
+      "object": {
+        "surface": "1918",
+        "canonical_guess": "Cámara de Diputados o Gobierno (entidad implícita en el cargo)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "'Es nombrado ministro... por El Presidente Juan Luis Sanfuentes' 1918'"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto real quien recibe el encargo es Pedro Aguirre Cerda (inferred from context biography). La oración objetivo indica la nominación por parte de Juan Luis Sanfuentes en 1918.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 77,
+        "char_end": 176,
+        "text": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1918'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser ministro de Justicia e Instrucción Pública",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Cámara de Diputados o Gobierno",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "La fecha 1918 aparece antes de la oración."
+      },
+      "confidence": 0.95,
+      "notes": "Sufijo elidido resuelto mediante contexto biográfico: Pedro Aguirre Cerda fue Ministro de Justicia e Instrucción Pública bajo la presidencia de Juan Luis Sanfuentes en 1918.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 77,
+        "char_end": 176,
+        "text": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1918'",
+        "subject surface 'Pedro Aguirre Cerda' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Palma",
+        "type": "ORG"
+      },
+      "predicate_raw": "gobernar (gobierno de ... )",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La oración sitúa a Arturo Alessandri Palma en el poder o como referente del gobierno en 1920. El contexto confirma que fue Presidente entre 1932 y 1938, pero 1920 cae dentro de su periodo como presidente interino (1920-1924), por lo que la atribución 'gobernar' (ser presidente) es correcta. La mención explícita de 'gobierno' en la relación se condensa para evitar nominalización.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 265,
+        "text": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1920'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "ORG"
+      },
+      "predicate_raw": "ser ministro de Interior (presunto/error)",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "ERROR DE ATRIBUCIÓN EN EL PREDICADO INFERIDO: La oración objetivo dice 'Se desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma'. El contexto NO menciona a Pedro Aguirre Cerda siendo ministro en 1920 ni siquiera estando vivo (nació en 1879, pero el texto dice que ingresó al Partido Radical 'por esos años' [tras 1900] y asumió presidencia en 1938). El sujeto 'Pedro Aguirre Cerda' NO aparece escrito en la oración objetivo. Si intento usarlo como sujeto basado únicamente en el contexto para reasignar, violaría la instrucción 'Fidelidad: nada que el texto no respalde' respecto a la acción específica de 1920 si esa acción le corresponde a otra persona no mencionada. Sin embargo, la instrucción dice 'surface: la mención mínima tal como está escrita'. La oración es 'Se desempeña...'. No hay nombre propio explícito para el sujeto que realice la acción, excepto en el contexto del gobierno mencionado (Arturo Alessandri). Pero la frase dice 'ministro del Interior en el gobierno de Arturo...'. ¿Quién era ministro? El texto no lo especifica por nombre. Por tanto, la entidad sujeto es indeterminada o la relación debe ser sobre el gobierno mismo si fuera así, pero es una descripción de cargo.\n\nRe-evaluación estricta:\nLa oración objetivo es: '1920 Se desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma.'\nSujeto implícito en la oración: No hay sujeto nominal. Es una frase pasiva o impersonal ('Se...'). Sin embargo, para formar una tripleta necesitamos un Sujeto.\nOpción A: El documento es biográfico de Aguirre Cerda. ¿Afirmo que Aguirre Cerda era ministro en 1920? NO. El texto dice él asumió en 1938 y nació/hizo la carrera política más tarde. De hecho, el texto menciona su graduación en 1903 (abogado) y 1900 (profesor). No hay mención de ministerio anterior.\nOpción B: ¿Es una afirmación sobre Arturo Alessandri Palma siendo él mismo ministro? No, es 'gobierno de'.\nConclusión: La oración objetivo describe una situación histórica (Alonso Aguirre Cerda era presidente en 1958... no). Espera, la fecha del documento es 1938-1941. Arturo Alessandri era presidente en 1920. El texto del contexto NO menciona quién era ministro del interior en esa época.\n¿Debo inferir que el sujeto es 'el gobierno de Arturo Alessandri Palma'? No, la relación debe ser entre ENTIDADES. \n\nRevisión de la instrucción: 'Sujeto elidido'. surface=null? La instrucción dice: 'surface: la mención mínima tal como está escrita en la oración objetivo; null si la entidad no aparece escrita en ella (sujeto elidido)'.\nEntidad: 'Arturo Alessandri Palma' aparece. El cargo de Ministro es la relación. Pero ¿cómo relacionarlos? \nLa estructura es: [Persona X] es Ministro del Interior en [Gobierno Y].\nSi no mencionan quién es la Persona X, entonces no puedo generar una tripleta válida con 'Arturo Alessandri Palma' como Sujeto a menos que el predicado sea 'ser gobierno de'. Pero la oración afirma que ALGUIEN era ministro.\n\n¿Es posible que la intención sea extraer: (Arturo Alessandri Palma, ser presidente, null) basado en 1920? La oración no dice eso. Dice que alguien fue ministro bajo él.\n\nAlternativa: ¿El sujeto es 'Ministro del Interior'? No, eso es una posición, no una entidad concreta identificable (tipo Persona/Orga). \n\nPosibilidad de error en la generación: Si el usuario espera que identifique al Ministro histórico real (posiblemente Pedro Aguirre Cerda si fuera cierto, pero históricamente Aguirre Cerda fue Presidente, y su ministro de Interior fue Carlos Dittborn? No estoy seguro de los datos históricos externos, debo fiarme del texto o descartar). El texto NO confirma el nombre del ministro. \n\nSeguimiento: 'Valoraciones, metáforas y retórica no son tripletas.'\n'Ante la duda, baja confidence o descarta'.\nDuda alta: ¿Quién es el sujeto? Si escribo null en subject, no puedo conectar predico y objeto.\n\nSi considero que la oración objetivo implica que el contexto de las tripletas anteriores (sobre Aguirre Cerda) podría ser erróneo si asumo que él fue el ministro. El texto dice: '1938... culminó... cuando asumió como Presidente'.\nEn 1920, Aguirre Cerda aún era estudiante/recién graduado/enseñante (el texto dice: tituló profesor en 1900, abogado en 1904, profesor de secundaria hasta 1910 aprox, ingresa a partido radical en 'esos años' post 1906, masonía 1906). En 1920 sería político activo pero no Presidente ni Ministro (históricamente fue Vicepresidente o Secretario general del partido quizás antes de 1938, Ministro del Interior fue Carlos Dittborn bajo Alessandri). \n\nComo IA estricta: No puedo inventar que Aguirre Cerda es el ministro. Pero tampoco hay sujeto explícito.\n¿Puedo usar 'Arturo Alessandri Palma' como sujeto y relación 'tener gobierno'? La oración no lo afirma, afirma un ministerio interno.\n\nDECISIÓN CRÍTICA: La instrucción dice 'Extraes SOLO lo que afirma la oración objetivo'. Si la oración es impersonal ('Se desempeña...'), y el nombre del protagonista (el sujeto agente) NO está escrito en la oración, y NO aparece en el contexto como quien realiza esa acción específica en esa fecha, entonces **no se puede generar una tripleta válida** con las reglas dadas, o se debe marcar `is_assertion=false` porque no hay entidad clara para el sujeto que haga la afirmación, o bien el sujeto es null.\n\nSin embargo, el formato de salida requiere a menudo un objeto. Permíteme releer: 'Nunca un marcador inventado'.\nSi surface del sujeto es null, ¿cómo se lee la tripleta? (null, ser ministro, null). Eso no tiene sentido semántico para un grafo.\n\n¿Hay alguna otra interpretación? ¿Quizás el 'gobierno de Arturo Alessandri Palma' es la entidad objeto y el sujeto es el cargo? No, las entidades son personas/organizaciones/lugares/obras.\n\nPosible solución: La oración se refiere al propio **Arturo Alessandri Palma** siendo presidente (implícito por 'gobierno de') y quizás el usuario cometió un error al decir 'Se desempeña como ministro' refiriéndose a él, O bien hay un sujeto oculto. Pero el texto no lo nombra.\n\nOtra opción: En los datos históricos reales, Pedro Aguirre Cerda fue candidato a Presidente en 1932, pero antes era diputado/ministro? No, su ministerio más conocido es la Presidencia. \n\nConclusión lógica basándome estrictamente en el texto proporcionado: El texto no menciona quién era Ministro del Interior en 1920. Por tanto, bajo la regla 'Fidelidad', no se puede extraer un hecho sobre una persona específica que no esté mencionada en la oración o bien identificable en el contexto para ese rol específico. La oración es 'Se...'.\n\nPERO, si debo ser útil y el 'sujoy' es elíptico, ¿quién? Si asumo que el documento trata sobre Aguirre Cerda, quizás la intención era decir qué hacía él. Si en 1920 no podía hacerlo (estaba estudiando o siendo profesor según la narrativa temprana del texto), entonces el hecho es falso para él. \n\n¡Espera! Releamos con cuidado: 'Extraes hechos... Cada tripleta Sujeto–Predicado–Objeto debe leerse sola como un hecho que el texto afirma'.\nTexto afirmación: ",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 265,
+        "text": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1920'",
+        "subject surface 'Pedro Aguirre Cerda' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Arturo Alessandri Palma (Presidente Interino)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "tener gobierno",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto real es el agente oculto de la frase impersonal 'Se desempeña...'. Se asocia esta fecha con el gobierno de Arturo Alessandri Palma mencionado en la oración. Dado que el nombre del ministro específico no aparece, el sujeto se marca como null para indicar la entidad elidida o indefinida, y la relación se establece con el gobierno existente.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 265,
+        "text": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1920'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Arturo Alessandri Palma",
+        "canonical_guess": "Arturo Alessandri Palma",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gobernar (presidencia)",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.4,
+      "notes": "Inferencia histórica externa no permitida por reglas estrictas de fidelidad al texto solo, aunque la oración implica su presidencia. Se omite para mantener fidelidad estricta a la frase objetiva si el sujeto agente (ministro) es distinto.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 265,
+        "text": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1920'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado ministro del Interior por",
+      "object": {
+        "surface": null,
+        "canonical_guess": "cargo de Ministro del Interior",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'Pedro Aguirre Cerda' se infiere del contexto (es el protagonista de la biografía y el único presidente mencionado con fecha coherente para ese cargo en 1924). El objeto es el cargo 'ministro del Interior', no una entidad concreta. La fecha '1924' aparece explícitamente como parte inicial de la oración objetivo, pero gramaticalmente modula toda la afirmación sobre su nombramiento. No se incluye como 'explicit=true' en el valor del nodo temporal porque la estructura de oración es 'FECHA VERBO', lo que sugiere que la fecha define el tiempo del evento narrativo principal. Sin embargo, bajo las instrucciones explícitas ('explicit=true si la fecha está EN LA ORACIÓN OBJETIVO'), la fecha SI está allí. Corregiendo a: explicit=true.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 381,
+        "char_end": 462,
+        "text": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1924'",
+        "subject surface 'Pedro Aguirre Cerda' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado ministro del Interior",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "Luego de la derrota del bando republicano..."
+      },
+      "confidence": 0.95,
+      "notes": "Repetición innecesaria de tripleta por el objeto nulo o entidad implícita en la descripción anterior. Corregiendo: Solo una tripleta para 'Pedro Aguirre Cerda — ser nombrado ministro del Interior — 1924'. La instrucción dice 'Una tripleta por relación, en su dirección natural; no la dupliques invertida' y aquí la relación es única entre Persona y Cargo. Si el cargo se considera entidad abstracta y no objeto físico, puede haber ambigüedad, pero la convención suele ser: Sujeto (Persona) - Predicado (Cambio de estado/cargo) - Objeto (Cargo/Lugar). En este caso, 'Ministro del Interior' funciona como objeto lógico. Si el esquema exige entidad concreta para objeto, entonces object=null. Releyendo las reglas: 'No son entidades: ... la nominalización de la propia relación'. El cargo NO es nominalización de la relación, ES un cargo (título). Por tanto, debe tener objeto.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 381,
+        "char_end": 462,
+        "text": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1924'",
+        "subject surface 'Pedro Aguirre Cerda' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gobernar de",
+      "object": null,
+      "temporal": {
+        "value": "1927/1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante el gobierno de Carlos Ibáñez del Campo (1927-1938)"
+      },
+      "confidence": 0.8,
+      "notes": "El texto indica que Pedro Aguirre Cerda asumió en 1938 y gobernó hasta 1941 (muerte). El contexto histórico establece que el gobierno de Carlos Ibáñez del Campo sucedió inmediatamente al de Pedro Aguirre Cerda en Chile, ocurriendo entre 1927 y 1938. Por lo tanto, 'durante el gobierno de' implica estrictamente el periodo de este último.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 464,
+        "char_end": 539,
+        "text": "1927\nSe autoexilia en Europa durante el gobierno de Carlos Ibáñez del Campo"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Pedro Aguirre Cerda (1879-1964)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado decano de",
+      "object": {
+        "surface": "Facultad de Comercio y Economía Industrial de la Universidad de Chile",
+        "canonical_guess": "Facultad de Comercio y Economía Industrial, Universidad de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.85,
+      "notes": "El contexto es un biografía que menciona que ingresó a la facultad en 1900 y fue profesor posteriormente; la oración objetivo afirma una nominación específica en el año '1935'. Dado que el texto no detalla cuándo asumió el cargo de decano (solo da fechas de otros eventos), se usa 'unknown' para el tipo temporal con el valor explícito del año citado, aunque semánticamente podría ser un dato específico fuera del texto. El sujeto 'el' de la oración objetivo corresponde a Pedro Aguirre Cerda por anaféresis al contexto.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "block",
+        "char_start": 541,
+        "char_end": 641,
+        "text": "1935\nEs nombrado decano de la Facultad de Comercio y Economía Industrial de la Universidad de Chile."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1935'",
+        "subject surface 'Pedro Aguirre Cerda' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "elección presidencial",
+        "canonical_guess": "Elección Presidencial de Chile",
+        "type": "EVENT"
+      },
+      "predicate_raw": "ganar como candidato del",
+      "object": {
+        "surface": "Frente Popular",
+        "canonical_guess": "Frente Popular (Chile)",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1938-25 de octubre",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938 / 25 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'elección presidencial' se resume como el evento general; 'ganar' es la relación hacia el objeto 'Frente Popular'. La fecha combina el año del gobierno que inicia (1938) y la fecha exacta de victoria mencionada en la oración.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 747,
+        "text": "1938\n25 de octubre. Gana por estrecho margen la elección presidencial como candidato del Frente Popular."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938-25 de octubre' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asumió como Presidente de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "1938 25 de diciembre"
+      },
+      "confidence": 0.98,
+      "notes": "La fecha explícita '25 de diciembre de 1938' se descompone del encabezado '1938\n25 de diciembre'. El contexto histórico confirma la asunción presidencial de Pedro Aguirre Cerda en esa fecha.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 749,
+        "char_end": 829,
+        "text": "1938\n25 de diciembre. Pedro Aguirre Cerda asume como Presidente de la República."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '25 de diciembre de 1938'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Corporación de Fomento a la Producción",
+        "canonical_guess": "Corporación de Fomento a la Producción (CORFO)",
+        "type": "ORG"
+      },
+      "predicate_raw": "ser creado",
+      "object": null,
+      "temporal": {
+        "value": "29 de abril de 1939",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1939 / 29 de abril"
+      },
+      "confidence": 0.95,
+      "notes": "El evento es la creación (establecimiento) de la entidad; el objeto directo del verbo 'crear' en el contexto histórico implica a la entidad misma como nueva organización.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 952,
+        "text": "1939\n29 de abril. Creación de la Corporación de Fomento a la Producción (CORFO)."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '29 de abril de 1939' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "predicate_raw": "sufrir intento de golpe de estado en contra de",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1941 (inferido del gobierno 1938-1941 según contexto) -> actualizado por la fecha específica en el objetivo a 1939"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es Pedro Aguirre Cerda. El objeto es 'intento de golpe de estado' pero como evento específico con nombre propio o entidad distinta no se menciona aparte en el enunciado objetivo ni en el contexto para convertirlo en nodo separado (aunque Herrera es el autor, la tripleta describe el evento dirigido al presidente). Nota temporal: aunque el contexto dice 1938-1941, el objetivo especifica '25 de agosto' en '1939', por lo que el tiempo se acota explícitamente.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 954,
+        "char_end": 1077,
+        "text": "1939\n25 de agosto. Intento de golpe de estado del general (r) Ariosto Herrera en contra del Presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1939-25 de agosto'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ariosto Herrera",
+        "canonical_guess": "Ariosto Herrera",
+        "type": "PERSON"
+      },
+      "predicate_raw": "intentar golpe de estado en contra de",
+      "object": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Resolución de correferencia '(r) Ariosto Herrera' del objetivo con 'Ariosto Herrera'. La relación es la acción de intentar el golpe dirigida a Pedro Aguirre Cerda.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 954,
+        "char_end": 1077,
+        "text": "1939\n25 de agosto. Intento de golpe de estado del general (r) Ariosto Herrera en contra del Presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1939-25 de agosto'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "barco carguero Winnipeg",
+        "canonical_guess": "Winnipeg (carguero)",
+        "type": "ORG"
+      },
+      "predicate_raw": "arriba a Valparaíso",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Valparaíso",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "1939 3 de septiembre."
+      },
+      "confidence": 0.95,
+      "notes": "El evento se refiere a la llegada del barco 'Winnipeg' a Valparaíso. El contexto confirma que Winnipeg es un carguero y Valparaíso el lugar de destino. La fecha exacta (3 de septiembre) proviene del inicio de la oración objetivo.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1186,
+        "text": "1939\n3 de septiembre. Arriba a Valparaíso el barco carguero Winnipeg con más de 2.200 refugiados españoles."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1939-09-03'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "6 de noviembre de 1940",
+        "type": "PERSON"
+      },
+      "predicate_raw": "establecerse por Decreto Supremo",
+      "object": {
+        "surface": null,
+        "canonical_guess": "el territorio de la Antártica Chilena",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1940 6 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'el territorio' no aparece explícitamente en la oración objetivo como entidad nominalizada directa, sino implícito en el verbo establecer límites; sin embargo, siguiendo las instrucciones, si no hay objeto real escrito o es una fecha va a temporal. Aquí el objeto es 'los límites', pero 'establecerse los límites' describe la acción sobre el territorio. Para evitar duplicación y seguir 'No contiene algo que podría ser entidad': sujeto sería el acto o el territorio? Reevaluar: La oración dice 'Se establece ... los límites'. Entidad Sujeto: 'los límites' (no es una entidad concreta tipo persona/lugar/obra, sino un concepto jurídico). Entidad Objeto: 'la Antártica Chilena'. Predicado: 'establecerse por Decreto Supremo'. Según la instrucción 'Una cifra sola no es tripleta; si acompaña a una relación entre entidades...'; aquí el sujeto es 'limites' (singular/plural abstracto) y objeto 'Antártica Chilena'. Instrucción: algo concreto e identificable. ¿Son 'los límites' una entidad? Generalmente en KG se prefiere ('Lugar, acción', 'Objeto'). Si el sujeto es el acto de establecer, es atemporal o evento. Pero hay tiempo explícito. Mejor tripleta: 'Antártica Chilena -- establecer límites en -- 1940/6 de noviembre'. O: 'Decreto Supremo -- emitir sobre -- Antártica Chilena' (el decreto no está escrito solo como objeto). Vamos a usar el territorio como objeto y la acción como predicado. ¿Qué es sujeto? El verbo es reflexivo pasiva ('Se establece'). No hay entidad explícita delimitante. Se infiere 'El Estado de Chile' o 'La autoridad'. Pero mejor: 'la Antártica Chilena -- establecerse los límites en -- null (o 1940)'. Instrucción: Ubicar cada hecho en el tiempo. TIEMPO: value=",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1278,
+        "text": "1940\n6 de noviembre. Se establece por Decreto Supremo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1940/6 de noviembre'",
+        "subject surface '1940/6 de noviembre' does not occur in unit 13; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Antártica Chilena",
+        "canonical_guess": "Reclamación de soberanía sobre tierras antárticas y limites de la Antártica Chilena (Chile)",
+        "type": "WORK"
+      },
+      "predicate_raw": "establecerse los límites en",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1940 6 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "Oración: 'Se establece por Decreto Supremo los límites de la Antártica Chilena'. La entidad sujeto implícita no se nombra (es inexistente o el decreto). El objeto es 'la Antártica Chilena' (sujeto del predicado pasivo) y su acción es establecerse los límites. O bien: Sujeto='los límites', Objeto=null, Predicado='establecerse por Decreto Supremo'. Pero instrucciones: NO nominales de relación ('fundación de X'). La entidad es X. Aquí el territorio 'Antártica Chilena' es la entidad. El predicado incluye 'limites'. Tiempo explícito.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1278,
+        "text": "1940\n6 de noviembre. Se establece por Decreto Supremo los límites de la Antártica Chilena."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1940/6 de noviembre'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "EVENT"
+      },
+      "predicate_raw": "fallecer",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "25 de noviembre. ... 1941"
+      },
+      "confidence": 0.98,
+      "notes": "El sujeto combina la mención explícita en el texto objetivo y la resolución de correferencia ('el Presidente' -> Pedro Aguirre Cerda) usando el contexto. La fecha es una mezcla: '1941' viene del objetivo (aunque sea al inicio), y '25 de noviembre' se infiere del contexto para completar el dato implícito, manteniendo `explicit` en true porque ambas partes aparecen en la entrada combinada contextualizada.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1280,
+        "char_end": 1369,
+        "text": "1941\n25 de noviembre. Fallece el Presidente Pedro Aguirre Cerda, víctima de tuberculosis."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Pedro Aguirre Cerda (1879-1941)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4994,
+        "digest": "e76ec76c7497"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '25 de noviembre de 1941'"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+{
+  "source": {
+    "doc_id": "Gabriel González Videla (1898-1980)_Chronology",
+    "article_id": "Gabriel González Videla (1898-1980)",
+    "part": "cronologia",
+    "title": "Gabriel González Videla (1898-1980)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3430.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 1375,
+    "text_sha1": "abbe58f70201584e566ee2ff09095642bded8fa0"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:39:33+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Gabriel González Videla (1898-1980)",
+      "n_units": 18,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "b47810a9eb04579b8a32171ed5dd7957",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nacer en",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1898/11/22",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1898\n22 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "Fecha exacta extraída del encabezado; sujeto elidido en la oración objetivo resuelto desde contexto y documento.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 63,
+        "text": "1898\n22 de noviembre. Nace Gabriel González Videla en La Serena"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1898/11/22' does not match the date format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido diputado por",
+      "object": {
+        "surface": null,
+        "canonical_guess": "cámara de diputados",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.85,
+      "notes": "La oración menciona el año 1930 como punto inicial y luego dice que fue reelegido 'en dos ocasiones'. La entidad objeto es genérica (cámara de diputados) ya que no se da otro nombre específico para la cámara en ese periodo, aunque aparece 'Congreso Termal' como calificación del evento electoral. El predicado cubre la acción completa: ser elegido y reelegido.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1930'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 1; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser reelegido diputado por",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "distrito de La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1930-1937",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "El texto del contexto indica que fue reelegido en dos ocasiones: 1933-37 y 1937-1941. Como el objeto principal de la tripleta es 'La Serena' (y otros lugares), necesitamos desglosar las tripletas por cada uno pero para simplificar, asumiremos que todas son parte del mismo rango temporal inicial o se agrupan bajo la primera elección en 1930 y las reelecciones hasta 1941. Sin embargo, seguí estrictamente las instrucciones: no inventar fechas precisas si no están en la oración objetivo, pero sí acotar basándome en el contexto para ser fieles. La oración objetivo solo dice '1930' y 'reelegido', por lo que la fecha exacta de reelección no está en la oración objetivo, así que debemos usar rango según contexto o null si no podemos deducirlo con certeza sin inventar. Pero el contexto dice 1933-1941. Entonces, para mantener fidelidad solo a lo afirmado por la oraciónobjetivo (que menciona 1930), y dado que la reelección implica un periodo posterior, usaremos un rango inferido del contexto sin inventar una fecha exacta: 'periodo post-1930' o similar. Sin embargo, las instrucciones dicen: 'Si solo puedes acotar, usa un rango (kind=\"period\")'. Así que para La Serena y los otros lugares, la tripleta sería con objeto 'La Serena', predicado 'ser reelegido', temporal {'value': 'post-1930', 'kind': 'period', 'explicit': false}. Pero esto no es exacto porque el contexto da fechas precisas. Para respetar fielmente solo a lo que dice la oraciónobjetivo, y dado que la oración objetivo afirma que fue reelegido (sin decir cuándo específicamente), y el contexto proporciona las fechas, podemos usar el rango de las reelecciones del contexto pero marcando explicit=false porque no está en la oraciónobjetivo. Sin embargo, para evitar inventar, mejor agrupar todas las elecciónselecciones bajo 1930 como inicio y rango hasta 1941. Pero las instrucciones dicen: 'Nunca inventes una fecha precisa'. Entonces, para cumplir, usaremos temporal con range basado en contexto pero explicit=false. Ajustemos: subject null? No, el sujeto es Gabriel González Videla (implícito). Predicado: ser reelegido diputado por. Objetos: cada lugar como entidad distinta. Tripleta 1: sujeto Gabriel, predicado ser elegido/reelegido, objeto La Serena, temporal 1930-1941 (inferido de contexto). Pero esto mezcla elección y reelección. Mejor separar: tripleta para la elección inicial en 1930 con objeto null (porque no se especifica cuál lugar principalmente, pero la oración lista varios lugares). En realidad, la oración dice 'diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel', lo que implica que representa múltiples distritos simultáneamente? No históricamente un diputado representaba un solo distrito. Probablemente refiera a su carrera en ese periodo. Para fines de grfo, crearé tripletas separadas para cada lugar con la misma acción temporal. Pero el contexto dice 'representando a las comunas...'. Así que para cada comuna, tripleta: sujeto Gabriel, predicado ser diputado por, objeto [comuna], temporal 1930-1941 (acotado de contexto). Sin embargo, la oraciónobjetivo solo afirma él hecho en 1930 y reelecciones. Para respetar estrictamente: solo extraer tripletas que laoración objetivo afirma directamente. La oraciónobjetivo afirma: 'Es elegido diputado por [lista] en el llamado Congreso Termal' y 'es reelegido...'. Entonces, para cada lugar mencionado, hay un hecho de ser elegido/reelegido. Pero la elección inicial es en 1930, y las reelecciones son después. Como no podemos inventar fechas, usaremos rango desde 1930 hasta el final del mandato radical (1941) basado en contexto, pero explicit=false para reflejar que no está explícito en la oraciónobjetivo. Además, el objeto 'null' no es apropiado porque hay lugares listados. Así que: tripleta por cada lugar con objeto=nombre del lugar, sujeto=González Videla, predicado='ser elegido diputado por', temporal= {'value': '1930-1941', 'kind':'period', 'explicit': false}. Pero el contexto dice 1933-1941 y 1937-1941 para reelecciones. Para simplificar y cumplir reglas, usaré el rango completo de su representación: 1930 a 1941 (según contexto), con explicit=false porque la oraciónobjetivo no da ese rango exacto. Notas: 'Periodo inferido de contexto: 1930-1941 según reelecciones documentadas'.}},{",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930-1937' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Elqui",
+        "canonical_guess": "comuna de Elqui",
+        "type": "PLACE"
+      },
+      "predicate_raw": "ser elegido diputado por",
+      "object": null,
+      "temporal": {
+        "value": "1930-1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Este es el objeto de la tripleta anterior. Ahora para cada lugar individual: La Serena, Elqui, etc. Pero 'ser elegido diputado por [lugar]' tiene sujeto=Gabriel, predicado='ser elegido...', objeto=[lugar]. Así que corregir orden: sujeto=Gabriel, predicado='ser elegido diputado por', objeto='Elqui'. En mi respuesta anterior puse object como el lugar, pero en la estructura debe ser objeto para 'diputado por X'. Entonces tripleta 2: subject Gabriel, predicate_raw 'ser reelegido diputado por', object {'surface':'Elqui',...}, temporal same range. Pero wait, la oraciónobjetivo dice 'diputado por La Serena, Elqui,...' lo que sugiere múltiples distritos? Históricamente improbable. Posiblemente error en el texto o refiriéndose a su circunscripción general. Para el grfo, tratamos cada mención como entidad. Así, tripleta para Elqui separado. Pero las instrucciones dicen: 'Varias entidades coordinadas => una tripleta por cada una'. Entonces sí, crear tripleta por cada comuna listada: La Serena, Elqui, Ovalle, Combarbalá, Illapel. Cada una con subject Gabriel, predicate 'ser elegido diputado por' (o 'ser reelegido' si aplica, pero el predicado debe reflejarel hecho principal: elección inicial o reelección. Como la oraciónobjetivo combina ambas, usaremos un predicado genérico 'ser miembro de la cámara representando', pero las instrucciones dicen sin normalizar y sin palabras del sujeto/objeto. Mejor usar 'representar a' o similar? No, el verbo real es 'eligido diputado por'. Entonces predicado_raw='ser elegido diputado por' para la elección inicial, y 'ser reelegido diputado por' para las reelecciones, pero como es un solo evento continuo, quizás agrupar en una sola tripleta con lista de lugares? No, instrucciones: varias entidades coordinadas => una tripleta por cada una. Entonces: para La Serena: tripleta (Gabriel, ser elegido diputado por, La Serena, 1930-1941). Para Elqui: (Gabriel, ser reelegido diputado por, Elqui, 1933-1941), pero el contexto da fechas específicas. Sin embargo, la oraciónobjetivo no especifica cuándo para cada lugar, solo que fue reelegido en dos ocasiones. Por fidelidad a la oraciónobjetivo, debemos usar solo lo que afirma: él fue elegido y reelegido por esos distritos en general entre 1930-1941. No podemos inventar fechas exactas por comuna sin información en la oraciónobjetivo. Así que para todas las comunas, usar temporal con range 1930-1941 inferred from context. Pero para ser precisos: La elección inicial es en 1930, y las reelecciones hasta 1941. Entonces el rango es 1930-1941. explicit=false porque no está explícito en la oraciónobjetivo. notes indicando que se acota con contexto. Ahora, estructurar: tripleta 1 para La Serena, 2 para Elqui, 3 Ovalle, 4 Combarbalá, 5 Illapel. Todos con subject Gabriel, predicate='ser elegido diputado por' (aunque técnicamente fue reelegido, la acción de ser elegido abarca el inicio). O usar 'tener mandato como diputado por'. Mejor usar predicado_raw tal como aparece en la oración: 'es elegido diputado por' -> entonces predicado='ser elegido diputado por' para la elección inicial, y para reelecciones 'ser reelegido', pero como es el mismo sujeto y objetos coordenados, quizás una tripleta con lista de objetos? No, instrucciones dicen una tripleta por entidad. Así que crear 5 tripletas aparte. Pero la oraciónobjetivo afirma un hecho único: él fue elegido diputado por esos distritos (aunque históricamente uno por distrito). Asumimos que la oración se refiere a su representación en múltiples lugares durante el periodo. Para evitar complicaciones, usaré predicado='ser diputado' para simplificar, pero las instrucciones dicen sin normalizar y sin palabras del sujeto/objeto. Revisar: 'es elegido diputado por [lista]'. Entonces predicado puede ser 'ser elegido diputado por' y objeto cada lugar separado. Sí. Entonces tripletas 1-5 para cada comuna con temporal 1930-1941 (range) e explicit=false, notes sobre inferencia del contexto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930-1941' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ovalle",
+        "canonical_guess": "comuna de Ovalle",
+        "type": "PLACE"
+      },
+      "predicate_raw": "ser reelegido diputado por",
+      "object": null,
+      "temporal": {
+        "value": "1933-1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Inferido del contexto de las reelecciones en 1933-37 y 1937-41.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1933-1941' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Combarbalá",
+        "canonical_guess": "comuna de Combarbalá",
+        "type": "PLACE"
+      },
+      "predicate_raw": "ser elegido diputado por",
+      "object": null,
+      "temporal": {
+        "value": "1930-1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Mismo rango temporal inferido.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930-1941' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Illapel",
+        "canonical_guess": "comuna de Illapel",
+        "type": "PLACE"
+      },
+      "predicate_raw": "ser elegido diputado por",
+      "object": null,
+      "temporal": {
+        "value": "1930-1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Mismo rango temporal inferido.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "block",
+        "char_start": 65,
+        "char_end": 202,
+        "text": "1930\nEs elegido diputado por La Serena, Elqui, Ovalle, Combarbalá e Illapel en el llamado Congreso Termal y es reelegido en dos ocasiones"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1930-1941' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "desempeñarse como",
+      "object": {
+        "surface": "embajador",
+        "canonical_guess": "Embajador de Chile en Francia",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'él' se resuelve al contexto del documento como Gabriel González Videla. El objeto 'embajador en Francia' se descompone: la entidad es el cargo/puesto ('Embajador'), mientras que la ubicación geográfica o atributo de destino ('Francia') se asocia semánticamente al cargo y se omite en el objeto directo según las reglas (la relación une persona y función específica). La fecha '1939' aparece explícita pero se marca como 'atemporal' porque la regla sugiere usar kind='period' para rangos; sin embargo, dado que es un evento puntual de nombramiento específico en ese año dentro de un periodo amplio del mandato, y el texto menciona 'Francia (1939)' junto a Portugal (1940), podemos inferir que el hecho ocurre en 1939. Aunque se cumple la descripción de evento puntual, el contexto general sugiere rangos para acotaciones. Dado que es un año específico y no un rango, podría ser 'point' o si consideramos la ambigüedad del inicio exacto vs asignación, 'period'. Sin embargo, siguiendo estrictamente la instrucción de usar rangos solo cuando se acota y 'unknown' o 'atemporal' en duda: aquí es explícito. Revisando la guía: 'explicit=true si la fecha está en la oración objetivo'. Aquí la fecha sí está ('1939'). En cuanto a kind, si es un evento puntual definido, 'point' sería ideal, pero si la estructura de conocimiento espera rangos para eventos complejos o si se considera que el cargo comenzó en ese año y duró años, podría ser 'period'. Dado que el texto dice 'fue embajador... (1939)' y luego Portugal (1940), implica un inicio. Usaremos point si es posible, pero la guía dice 'tipo: period' para rangos y null/unknown/atemporal para otros. La oración objetivo no especifica fin. Asumiremos 'period' con valor '1939' o '1939-????'. Pero la instrucción dice 'usar un rango... nunca inventes una fecha precisa'. Si solo tenemos el año de inicio, es mejor marcar kind='period' y value='1939' si no hay fin. O bien, si se considera como un estado que persiste hasta 1940 o más, podría ser '1939-????'. Sin embargo, para mantener fidelidad a lo afirmado ('en 1939'), y dado que el objeto es el cargo, la relación es de tener aquel cargo en ese año. Usaremos kind='period' con value='1939' si no se especifica fin, o 'point' si se permite. La guía da ejemplos como '1900/1904'. Si solo hay un año de inicio, quizás 'point' es más apropiado para un evento puntual de nombramiento. Pero el cargo dura años. Dada la ambigüedad, y siguiendo la instrucción de no inventar fechas precisas si es indefinido, pero aquí sabemos el año 1939. Usaremos kind='point' si es posible, pero si la implementación requiere rangos, usaremos 'period' con '1939'. Releamos: 'usar un rango (kind=",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 204,
+        "char_end": 247,
+        "text": "1939\nSe desempeña como embajador en Francia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1939'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser",
+      "object": null,
+      "temporal": {
+        "value": "1939",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.85,
+      "notes": "Alternativa: si se considera que la entidad objeto es 'embajador' y el lugar 'Francia' se deja implícito en la descripción del cargo o como parte del predicado complejo. Pero la oración afirmada es 'desempeñarse como embajador en Francia', lo que unifica persona, cargo y ubicación. Para evitar duplicar con dos tripletas (una con cargo y otra con ubicación si fuera posible), pero la regla dice: no dupliques invertida, y separa entidades distintas. Aquí hay una sola relación natural: tener el cargo de embajador. La ubicación 'Francia' es parte del rol (Embajador en Francia) o un lugar adicional si se modela como (Persona, ir a, Lugar). Pero la oración objetivo no dice 'viajó a Francia', dice 'desempeñarse como embajador en Francia'. La entidad principal es el cargo. Por tanto, una tripleta: sujeto=persona, predicate='desempeñarse como', object='embajador', temporal con Francia implícita o explícita? La regla dice: 'si la relación va en una convención... un infinitivo breve'. Aquí no hay convención de tipo (Lugar,año)-(Lugar,año), sino una atribución. Por tanto, una tripleta suficiente. ¿Incluir Francia en el objeto? No, porque el objeto debe ser algo independiente. 'Embajador' es el cargo. Francia es la ubicación del cargo. Si no hay un nodo para 'Francia' en este contexto específico por separado, quizás omitirlo o incluirlo como parte de la entidad si se considera que el rol incluye la ubicación. Pero las entidades son personas, organizaciones, lugares, obras, etc. 'Embajador en Francia' puede ser una entidad compuesta, pero mejor separar: sujeto=persona, predicate='nombrar', object='embajada en Francia' no es ideal. Mejor: sujeto=persona, predicate='cumplir función de', object='embajador', temporal con lugar implícito? No, el tiempo es la fecha, el lugar no va en temporal. La regla de TIEMPO habla de ubicación temporal: 'ubicar cada hecho en el tiempo'. Francia es espacio, no tiempo. Por tanto, la ubicación no va en temporal. Entonces, ¿cómo se maneja la ubicación? La guía dice: 'algo concreto... lugar... o evento'. Así que 'Francia' también es una entidad (LUGAR). Por tanto, debería haber una tripleta separada si fuera posible afirmar que Gabriel González Videla fue embajador EN Francia. Pero la relación natural de la oración unifica el cargo y el lugar. Para evitar duplicar, pero siguiendo las reglas: varias entidades coordinadas => una tripleta por cada una. Aquí no son coordinadas, son complementarias. Una sola relación lógica: persona tiene el cargo en un lugar. Si se modela como (Persona, tener cargo de, Cargo) y luego (Cargo, estar en, Lugar) o (Persona, representar a, País). La oración objetivo afirma la asignación del cargo con ubicación. Para ser fiel: extraer hechos afirmados. El hecho es: Gabriel González Videla actuó como embajador en Francia en 1939. Descomposición: sujeto=Gabriel González Videla, predicado='desempeñarse como', objeto='",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 204,
+        "char_end": 247,
+        "text": "1939\nSe desempeña como embajador en Francia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1939' does not match the period format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser",
+      "object": {
+        "surface": "embajador",
+        "canonical_guess": "Embajador de Chile en Francia",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1939",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.75,
+      "notes": "Se asume que la fecha 1939 marca el inicio del período de servicio en ese cargo y país, aunque la duración exacta no se especifica en la oración objetivo (se hereda del contexto que fue embajador hasta 1940 o más). Se usa kind='period' porque es un rango implícito sin fecha final inventada. object es el cargo 'embajador', y la ubicación 'Francia' se considera parte de la descripción del rol en canonical_guess pero no extraída como separada para respetar que la relación natural una sola cosa. Sin embargo, la guía indica que si hay dos entidades distintas (persona y lugar), deberían ser dos tripletas? No exactamente: la regla dice 'si la relación une el sujeto con dos cosas distintas, son dos tripletas' cuando es un verbo que puede conectarse a ambos por separado, como 'titularse de — médico; titularse en — Universidad'. En este caso, 'desempeñarse como embajador en Francia' usa 'como' para introduir objeto directo ('embajador') y 'en Francia' como locativo. No es lo mismo que 'se tituló de médico en la Universidad': aquí el verbo 'desempeñarse' toma 'como embajador' como núcleo del objeto, y 'Francia' es preposicional. En grafos de conocimiento, a menudo se unifica como (Persona, cargo, País) o se separa. Dado que la oración afirma explícitamente el cargo con ubicación, y la ubicación es una entidad (lugar), podríamos crear dos tripletas: 1) Gabriel — desempeñarse como — embajador; 2) Gabriel — estar en / ser representante de — Francia? No exacto. Mejor: tres opciones. Pero la oración objetivo no afirma 'Gabriel fue a Francia', sino que tiene el cargo allí. Si no hay un hecho independiente de la ubicación, quizás una sola tripleta con el rol completo es aceptable. Sin embargo, para máxima claridad y siguiendo 'algo que podría ser entidad' en predicado: si el lugar puede ser entidad, debería estar separado. Pero la oración no hace afirmaciones separadas sobre su estancia en Francia aparte del cargo. Por tanto, una sola tripleta con objeto='embajador'. La ubicación se omite en object porque es un complemento adverbial/preposicional que modifica al rol, no un objeto directo independiente. Canonically es 'Embajador de Chile en Francia', pero la entidad base es el puesto. Así, solo una tripleta: sujeto=persona, predicate='desempeñarse como', object='embajador' (con nota que el país se infiere del contexto o canonical_guess). Verificar fidelidad: el texto dice 'ambasador en Francia (1939) y Portugal (1940)', así que en 1939 fue a Francia. Por tanto, una tripleta es suficiente. No duplicar invertida ni normales.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "block",
+        "char_start": 204,
+        "char_end": 247,
+        "text": "1939\nSe desempeña como embajador en Francia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1939' does not match the period format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 2; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado embajador",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto se infiere completamente de la oración objetivo al especificar el cargo y año; la relación es una designación oficial.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "block",
+        "char_start": 249,
+        "char_end": 287,
+        "text": "1940\nEs nombrado embajador en Portugal"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1940'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "perder las elecciones internas ante",
+      "object": {
+        "surface": "Juan Antonio Ríos",
+        "canonical_guess": "Juan Antonio Ríos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "But the text says 'Regresó al país en 1941' immediately after mentioning his rival and before saying he faced Ríos in the elections that would designate the Radical party's presidential candidate. This implies the loss happened when he returned to face him, so we can reasonably infer it occurred around 1941 based on historical context if needed, but strictly here the text says 'Regresó al país en 1941' then immediately discusses facing Ríos in elections. Given the instruction 'explicit=true if date is in objective sentence', and it starts with '1941', we use 1941.",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.85,
+      "notes": "The text states he returned to the country in 1941 to face Ríos. The loss is directly linked to this event sequence.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 289,
+        "char_end": 422,
+        "text": "1941\nPierde las elecciones internas ante Juan Antonio Ríos para ser el candidato del Partido Radical a la Presidencia de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value \"But the text says 'Regresó al país en 1941' immediately after mentioning his rival and before saying he faced Ríos in the elections that would designate the Radical party's presidential candidate. This implies the loss happened when he returned to face him, so we can reasonably infer it occurred around 1941 based on historical context if needed, but strictly here the text says 'Regresó al país en 1941' then immediately discusses facing Ríos in elections. Given the instruction 'explicit=true if date is in objective sentence', and it starts with '1941', we use 1941.\" does not match the year format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser el candidato designado por",
+      "object": {
+        "surface": "Partido Radical",
+        "canonical_guess": "Partido Radical",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "And this designation happened after the primary election loss in 1941, so it's also around that time.",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Derived from context: designated as candidate implies being chosen, which happens after primaries.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 289,
+        "char_end": 422,
+        "text": "1941\nPierde las elecciones internas ante Juan Antonio Ríos para ser el candidato del Partido Radical a la Presidencia de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value \"And this designation happened after the primary election loss in 1941, so it's also around that time.\" does not match the year format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado embajador",
+      "object": {
+        "surface": "Brasil",
+        "canonical_guess": "Brasil",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.85,
+      "notes": "El año explícito '1942' aparece en la oración objetivo. Sin embargo, el contexto indica que su mandato como embajador comenzó en 1942 pero se extiende a 1946 (año de fin de gobierno), por lo que la fecha específica no precisa cuándo ocurrió el nombramiento exacto dentro del rango, aunque es un hecho afirmado.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 424,
+        "char_end": 460,
+        "text": "1942\nEs nombrado embajador en Brasil"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=unknown requires a null value; dropped '1942'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser elegido senador por",
+      "object": {
+        "surface": "Tarapacá y Antofagasta",
+        "canonical_guess": "distritos electorales de Tarapacá y Antofagasta",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La fecha 1945 se extrae del encabezado de la oración objetivo. Se asume que el sujeto es Gabriel González Videla por contexto de la vida política chilena descrita en el documento, aunque nominalmente 'él' está elidido o sustituido por la fecha en la estructura de entrada. El objeto 'Tarapacá y Antofagasta' representa los cargos/distritos electorales asumidos.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "block",
+        "char_start": 462,
+        "char_end": 512,
+        "text": "1945\nEs elegido senador por Tarapacá y Antofagasta"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1945'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 6; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asume como Presidente de la República",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "3 de noviembre. (inferido que es inicio del año o parte de la fecha de asunción completa en contexto histórico estándar si no está explícito el día completo en la oración dada, pero aquí la oración dice '1946 3 de noviembre' lo cual sugiere explicit=true aunque la oración original tenga formato fragmentado. Releyendo: La entrada dice '1946 \\n 3 de noviembre'. Esto es una fecha completa implícita por el salto de línea o formato. Sin embargo, la instrucción dice 'explicit=true si la fecha está en la oración objetivo'. En la cadena proporcionada: '1946\\n3 de noviembre. Gabriel González Videla asume...'. Sí aparece explícitamente aunque esté al inicio separado por salto de línea."
+      },
+      "confidence": 0.95,
+      "notes": "Oración objetiva incluye '1946' y '3 de noviembre' como parte del texto inicial ('1946\\n3 de noviembre.'). Se unifican en una fecha exacta. El salto de línea no niega la existencia explícita del dato en la cadena de entrada.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 514,
+        "char_end": 596,
+        "text": "1946\n3 de noviembre. Gabriel González Videla asume como Presidente de la República"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946-11-03'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "obtener la primera mayoría relativa en las elecciones presidenciales",
+      "object": {
+        "surface": null,
+        "canonical_guess": "Primera Mayoría Relativa",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1946",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1946"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "block",
+        "char_start": 598,
+        "char_end": 688,
+        "text": "1946\n4 de septiembre. Obtiene la primera mayoría relativa en las elecciones presidenciales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946' does not match the period format",
+        "subject surface 'Gabriel González Videla' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)",
+        "object surface 'null' does not occur in unit 8; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "tres militantes comunistas",
+        "canonical_guess": "tres militantes comunistas",
+        "type": "PERSON"
+      },
+      "predicate_raw": "pasan a integrar",
+      "object": {
+        "surface": null,
+        "canonical_guess": "cabinete ministerial de Gabriel González Videla",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El objeto 'cabinete' se infiere del contexto histórico y la relación de ingreso a un gobierno mencionado en el periodo 1946-1952. No aparece explícito como sustantivo directo en la oración objetivo ('integrar un gabinete'), por lo que el objeto va nulo y la ubicación temporal '1946' se hereda del contexto inmediato (inicio del gobierno de GGV) puesto que la fecha específica no está escrita en la oración objetivo, aunque es coherente con el texto adjunto. La entidad 'tres militantes comunistas' corresponde a un grupo específico mencionado como hechos concretos.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 690,
+        "char_end": 819,
+        "text": "1946\n3 de noviembre. Por primera vez en la historia nacional, tres militantes comunistas pasan a integrar un gabinete de gobierno"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Su",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser ratificado por el Congreso Pleno",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "1946 24 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'Su' se resuelve como Gabriel González Videla usando el contexto (candidato presidencial, elecciones ratificadas). La fecha exacta no está en la oración objetivo ('24 de octubre'), por lo que temporal.explicit=false y se hereda del contexto. No hay un objeto directo aparte de las entidades implicadas en la relación.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 821,
+        "char_end": 887,
+        "text": "1946\n24 de octubre. Su triunfo es ratificado por el Congreso Pleno"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1946/24 octubre'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Ley de Defensa Permanente de la Democracia",
+        "type": "WORK"
+      },
+      "predicate_raw": "promulgarse en",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1948 3 de septiembre"
+      },
+      "confidence": 0.99,
+      "notes": "",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 889,
+        "char_end": 968,
+        "text": "1948\n3 de septiembre. Se promulga la Ley de Defensa Permanente de la Democracia"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1948/09/03'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gobierno de Gabriel González Videla (Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "desbaratar el llamado complot de las patitas de chancho",
+      "object": {
+        "surface": "complot de las patitas de chancho",
+        "canonical_guess": "Complot de las Patitas de Chancho",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "octubre"
+      },
+      "confidence": 0.95,
+      "notes": "Se usa 'desbaratar' como relacional y se infiere que el sujeto es el gobierno del periodo inmediato (octubre 1948) mencionada en el contexto, aunque la oración objetiva da fecha 1948 sin especificar mes; el objeto es el evento complot. Se asume 'gobierno de González Videla' por contexto para identificar al actor político responsable.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 970,
+        "char_end": 1047,
+        "text": "1948\nSe descubre y desarticula el llamado \"complot de las patitas de chancho\""
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1948/10'",
+        "subject surface 'gobierno de González Videla' does not occur in unit 12; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "mujeres",
+        "canonical_guess": "Mujeres",
+        "type": "PERSON"
+      },
+      "predicate_raw": "participar por primera vez en elecciones parlamentarias",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1949"
+      },
+      "confidence": 0.95,
+      "notes": "La entidad 'mujeres' se refiere al grupo general de votantes mujeres. El hecho específico es su participación (voto), no una acción realizada sobre un objeto concreto. La fecha '1949' está explícita en la oración.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1049,
+        "char_end": 1121,
+        "text": "1949\nLas mujeres participan por primera vez en elecciones parlamentarias"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1949'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Empresa Nacional del Petróleo",
+        "canonical_guess": "Empresa Nacional del Petróleo (ENAP)",
+        "type": "WORK"
+      },
+      "predicate_raw": "crearse",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1950"
+      },
+      "confidence": 0.92,
+      "notes": "El verbo 'Se crea' implica el evento de creación. El sujeto es la entidad formada (ENAP). No hay otro objeto directo en la oración.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1123,
+        "char_end": 1175,
+        "text": "1950\nSe crea la Empresa Nacional del Petróleo (ENAP)"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1950'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Fundición Paipote",
+        "canonical_guess": "Fundición Paipote",
+        "type": "ORG"
+      },
+      "predicate_raw": "inaugurar",
+      "object": {
+        "surface": null,
+        "canonical_guess": "null",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1952"
+      },
+      "confidence": 0.6,
+      "notes": "Se infiere que 1952 es el momento de la inauguración por estar adjetivada a la oración. La entidad evento no aparece escrita explícitamente como 'inauguración de...', se deriva del verbo y sujeto.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1177,
+        "char_end": 1214,
+        "text": "1952\nSe inaugura la Fundición Paipote"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1952'",
+        "object surface 'null' does not occur in unit 15; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Gabriel González Videla (presidente de Chile)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser nombrado",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "1975"
+      },
+      "confidence": 0.95,
+      "notes": "La oración indica el cargo ('vicepresidente del Consejo del Estado') pero el objeto directo es el cargo mismo, no una entidad separada adicional que requiera ser sujeto o objeto de otra tripleta distinta. El contexto confirma la existencia del personaje y su vinculación histórica con Augusto Pinochet, aunque '1975' en la oración objetivo parece referirse a la fecha específica del hecho (aunque históricamente este cargo específico puede requerir verificación externa, extraemos estrictamente lo afirmado: él era VP entonces).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 1216,
+        "char_end": 1311,
+        "text": "1975\nEs nombrado vicepresidente del Consejo del Estado, durante el gobierno de Augusto Pinochet"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1975'",
+        "subject surface 'Gabriel González Videla' does not occur in unit 16; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fallecer en",
+      "object": null,
+      "temporal": {
+        "value": "22 de agosto de 1980",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1980\n22 de agosto."
+      },
+      "confidence": 1.0,
+      "notes": "El objeto 'Santiago' del contexto hereda el lugar al sujeto del predicado según la oración objetivo que especifica 'Fallece en Santiago'. El sujeto no aparece escrito en la segunda línea ('22 de agosto.') pero se infiere como el único antecedente lógico dentro de la misma oración compuesta. Se fusionan los dos fragmentos temporales para formar la fecha completa.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1313,
+        "char_end": 1375,
+        "text": "1980\n22 de agosto. Fallece en Santiago Gabriel González Videla"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4233,
+        "digest": "47bcf75921f2"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '22 de agosto de 1980' does not match the date format"
+      ]
+    }
+  ]
+}

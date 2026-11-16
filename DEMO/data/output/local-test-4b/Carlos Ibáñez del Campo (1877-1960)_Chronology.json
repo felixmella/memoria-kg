@@ -1,0 +1,815 @@
+{
+  "source": {
+    "doc_id": "Carlos Ibáñez del Campo (1877-1960)_Chronology",
+    "article_id": "Carlos Ibáñez del Campo (1877-1960)",
+    "part": "cronologia",
+    "title": "Carlos Ibáñez del Campo (1877-1960)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3323.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 2365,
+    "text_sha1": "3f457b8e4338c9d18c8ed31c87ed85ff8325442a"
+  },
+  "run": {
+    "method": "unit-context",
+    "model": "qwen3.5:4b",
+    "started_at": "2026-10-20T20:29:00+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "block",
+      "prompt_version": "v2",
+      "max_context_chars": 12000,
+      "context_doc": "Carlos Ibáñez del Campo (1877-1960)",
+      "n_units": 21,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "bc774acaa370dd52fa407518dcb91712",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nace",
+      "object": null,
+      "temporal": {
+        "value": "{\"year\": 1877}",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1877"
+      },
+      "confidence": 0.95,
+      "notes": "Subyecto (lugar) omitido explícitamente por la gramática ('nace en' suele funcionar como predicado directo con lugar en español cuando el verbo es intransitivo en cierto contexto o se considera parte de la locución verbal). El texto afirma el hecho del nacimiento. La fecha '1877' está en el contexto pero no en la oración objetivo, por lo tanto explicit=false.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 44,
+        "text": "1877\nCarlos Ibáñez del Campo nace en Linares"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '{\"year\": 1877}' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ascender a capitán de Ejército",
+      "object": null,
+      "temporal": {
+        "value": "1908",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1908"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto reconocido por contexto de crono lógica; el objeto se omite (es una simple promoción de rango) conforme las reglas.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "block",
+        "char_start": 135,
+        "char_end": 174,
+        "text": "1908\nEs ascendido a capitán de Ejército"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 3; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "regresar",
+      "object": null,
+      "temporal": {
+        "value": "1909",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1909"
+      },
+      "confidence": 0.9,
+      "notes": "Resuelto mediante correferencia con 'El coronel Carlos Ibáñez' del contexto.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 176,
+        "char_end": 235,
+        "text": "1909\nRegresa a Chile y es destinado al regimiento Cazadores"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "destinar",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Resuelto mediante correferencia con 'El coronel Carlos Ibáñez'; el objeto ('regimiento Cazadores') funciona como preposicional y no es referencia directa a un individuo concreto.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "block",
+        "char_start": 176,
+        "char_end": 235,
+        "text": "1909\nRegresa a Chile y es destinado al regimiento Cazadores"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 4; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ingresar a",
+      "object": null,
+      "temporal": {
+        "value": "1912",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.95,
+      "notes": "La entidad se extrae de la referencia explícita del contexto 'El coronel Carlos Ibáñez', que define su nombre y título en este momento histórico. La oración afirma el hecho de ingresión a la institución.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "block",
+        "char_start": 237,
+        "char_end": 273,
+        "text": "1912\nIngresa a la Academia de Guerra"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1912' does not match the period format",
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 5; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "asumir como",
+      "object": {
+        "surface": "Prefecto de Policía",
+        "canonical_guess": "Prefecto de Policía",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": "1919",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1919"
+      },
+      "confidence": 1.0,
+      "notes": "Carlos Ibáñez del Campo aparece explícitamente en el contexto ('el coronel Carlos Ibáñez') como sujeto implícito de la oración objetivo.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "block",
+        "char_start": 360,
+        "char_end": 406,
+        "text": "1919\nAsume como Prefecto de Policía en Iquique"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 7; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "dirigir",
+      "object": null,
+      "temporal": {
+        "value": "1925",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Dos meses después, la nueva Junta Militar entrega el poder al presidente constitucional Arturo Alessandri}"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto explícito en oración objetivo y confirmado por contexto. Predicado inferido para 'Dirige' (infinitivo relacional). Temporalidad heredada del contexto: 'Dos meses después' de la fecha inicial de 1925. Objeto nulo porque la acción es ejercer poder contra una entidad, no tener objeto directo nominal en la estructura de tripleta SOO.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 683,
+        "char_end": 962,
+        "text": "1925\nDirige los movimientos militares del 23 de enero contra la Junta de Gobierno encabezada por el general Luis Altamirano. Dos meses después, la nueva Junta Militar entrega el poder al presidente constitucional Arturo Alessandri, quien mantiene a Ibáñez como Ministro de Guerra"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1925' does not match the period format",
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser Ministro de Guerra",
+      "object": null,
+      "temporal": {
+        "value": "1925-08/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Mantiene a Ibáñez como Ministro de Guerra en los gobiernos de transición que se sucedieron"
+      },
+      "confidence": 0.9,
+      "notes": "El texto objetivo afirma que Alessandri mantiene su cargo, y el contexto lo vincula al mandato hasta finales del año o principios del siguiente (imantando la extensión 'hasta su renuncia'). El objeto nulo ya que es un estado de cargo inherente al sujeto en esa conjunción.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 683,
+        "char_end": 962,
+        "text": "1925\nDirige los movimientos militares del 23 de enero contra la Junta de Gobierno encabezada por el general Luis Altamirano. Dos meses después, la nueva Junta Militar entrega el poder al presidente constitucional Arturo Alessandri, quien mantiene a Ibáñez como Ministro de Guerra"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez del Campo' does not occur in unit 10; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Emiliano Figueroa",
+        "canonical_guess": "Emiliano Figueroa Alcayaga",
+        "type": "PERSON"
+      },
+      "predicate_raw": "gana las elecciones presidenciales",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'Figueroa' está explícito en la oración objetivo. La fecha 1925 proviene del encabezado de la oración y está presente en el contexto (renuncia de Alessandri en 1925).",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 964,
+        "char_end": 1250,
+        "text": "1925\nEn octubre gana las elecciones presidenciales Emiliano Figueroa, el que en un año y medio después nombra a Ibáñez -el verdadero poder tras las sombras- Ministro de Interior. Figueroa renuncia en 1927 y abre el camino para que Ibáñez se presente y gane las elecciones presidenciales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1925'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Emiliano Figueroa",
+        "canonical_guess": "Emiliano Figueroa Alcayaga",
+        "type": "PERSON"
+      },
+      "predicate_raw": "nombra a",
+      "object": {
+        "surface": "Ibáñez",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.9,
+      "notes": "La oración dice 'en un año y medio después'. Esto acota la relación pero no da una fecha explícita (no es una cita directal). Por seguridad de fidelidad con el texto objetivo, no se establece fecha. Se infiere que sucede entre octubre 1925 y principios de 1927 según contexto.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 964,
+        "char_end": 1250,
+        "text": "1925\nEn octubre gana las elecciones presidenciales Emiliano Figueroa, el que en un año y medio después nombra a Ibáñez -el verdadero poder tras las sombras- Ministro de Interior. Figueroa renuncia en 1927 y abre el camino para que Ibáñez se presente y gane las elecciones presidenciales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo Castillo y Valdés (1892-1970)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "er el elegido Presidente de la República con el 98% de los votos",
+      "object": null,
+      "temporal": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1927... arrasó en las elecciones"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 1326,
+        "char_end": 1416,
+        "text": "1927\nCarlos Ibáñez del Campo es electo Presidente de la República con el 98% de los votos."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Tratado de Lima",
+        "canonical_guess": "Tratado de Lima",
+        "type": "EVENT"
+      },
+      "predicate_raw": "firmar",
+      "object": null,
+      "temporal": {
+        "value": "1929",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma la acción de firmar el tratado; no hay un objeto directo en la frase (el Tratado es el sujeto del verbo nominal/filosofado como 'Firma'), ni entidades adicionales que necesiten resolver mediante contexto para ser extractidas de esta cláusula.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 1418,
+        "char_end": 1568,
+        "text": "1929\nFirma del Tratado de Lima entre Chile y Perú, que resuelve definitivamente el estatuto de Tacna y Arica y delimita la frontera entre ambos países"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1929' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "renunciar de",
+      "object": {
+        "surface": "la Presidencia",
+        "canonical_guess": "la Presidencia de la República de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1931",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 1.0,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 1570,
+        "char_end": 1625,
+        "text": "1931\nCarlos Ibáñez del Campo renuncia a la Presidencia."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "renunciar a la presidencia de",
+      "object": {
+        "surface": "La Presidencia",
+        "canonical_guess": "La Presidencia de la República de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto identificado explícitamente en la oración objetivo. 'La Presidencia' se infiere como cargo/entidad político-institucional basada en la redacción; el contexto confirma que renunciar es la acción ejercida sobre este cargo.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 1627,
+        "char_end": 1713,
+        "text": "1931\n26 de julio. Carlos Ibáñez del Campo renuncia a la presidencia y parte al exilio."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "embarcar para el exilio",
+      "object": null,
+      "temporal": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.8,
+      "notes": "La oración afirma dos sucesos ocurridos el mismo año: la renuncia y el traslado al exilio. Se extrae como segunda tripleta, asumiendo una entidad genérica 'el exilio' implícita en la acción de partir hacia él, sin un lugar específico nombrado en el texto objetivo.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 1627,
+        "char_end": 1713,
+        "text": "1931\n26 de julio. Carlos Ibáñez del Campo renuncia a la presidencia y parte al exilio."
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "presentarse a las elecciones presidenciales de",
+      "object": {
+        "surface": "las elecciones presidenciales",
+        "canonical_guess": "elecciones presidenciales chilenas de 1938",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido (Carlos Ibáñez del Campo por contexto inmediato); la mención 'las elecciones presidenciales' es un marcador referencia al evento genérico de 1938 según los hechos adjetivos.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1715,
+        "char_end": 1948,
+        "text": "1938\nSe presenta a las elecciones presidenciales con el apoyo de la Alianza Popular Libertadora, pero renuncia a su candidatura tras la Masacre del Seguro Obrero y entrega su apoyo al candidato del Frente Popular, Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "retirarse su candidatura tras",
+      "object": {
+        "surface": "la Masacre del Seguro Obrero",
+        "canonical_guess": "masacre del Seguro Obrero de 1938",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": "1938",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1938/tras la Masacre del Seguro Obrero"
+      },
+      "confidence": 0.95,
+      "notes": "La oración afirma directamente que retiró su candidatura tras el evento;",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1715,
+        "char_end": 1948,
+        "text": "1938\nSe presenta a las elecciones presidenciales con el apoyo de la Alianza Popular Libertadora, pero renuncia a su candidatura tras la Masacre del Seguro Obrero y entrega su apoyo al candidato del Frente Popular, Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1938' does not match the period format",
+        "subject surface 'Carlos Ibáñez' does not occur in unit 17; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "entregar apoyo a",
+      "object": {
+        "surface": "el candidato del Frente Popular, Pedro Aguirre Cerda",
+        "canonical_guess": "Pedro Aguirre Cerda",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La decisión de apoyo se menciona como consecuencia directa del golpe; no se especifica si fue simultáneo a la masacre o posterior inmediato.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 1715,
+        "char_end": 1948,
+        "text": "1938\nSe presenta a las elecciones presidenciales con el apoyo de la Alianza Popular Libertadora, pero renuncia a su candidatura tras la Masacre del Seguro Obrero y entrega su apoyo al candidato del Frente Popular, Pedro Aguirre Cerda"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Carlos Ibáñez' does not occur in unit 17; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "presentarse a las elecciones presidenciales de",
+      "object": null,
+      "temporal": {
+        "value": "1942",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto 'él' implícito referencias al contexto previo (Carlos Ibáñez). El año 1942 se menciona explícitamente en la entrada.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1950,
+        "char_end": 2106,
+        "text": "1942\nSe presenta nuevamente a las elecciones presidenciales, esta vez con el apoyo de los partidos de derecha. Es derrotado por el radical Juan Antonio Ríos"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Ibáñez' does not occur in unit 18; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Carlos Ibáñez del Campo",
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "ser electo",
+      "object": {
+        "surface": "Presidente de la República",
+        "canonical_guess": "Presidente de la República de Chile",
+        "type": "ROLE"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": null
+      },
+      "confidence": 0.98,
+      "notes": "El objeto 'Presidente de la República' se identifica como el cargo; no añade nueva entidad.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 2108,
+        "char_end": 2339,
+        "text": "1952\nCarlos Ibáñez del Campo es electo por segunda vez Presidente de la República con el apoyo de una heterogénea coalición de partidos pequeños y sectores independientes y con la promesa de \"barrer\" con los políticos tradicionales"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1952'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": null,
+        "canonical_guess": "Carlos Ibáñez del Campo",
+        "type": "PERSON"
+      },
+      "predicate_raw": "Fallece en",
+      "object": null,
+      "temporal": {
+        "value": "1960",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1960"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto se elide pero su identificador es Carlos Ibáñez del Campo según todo el texto contexto.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 2341,
+        "char_end": 2365,
+        "text": "1960\nFallece en Santiago"
+      },
+      "context": {
+        "kind": "sibling_doc",
+        "doc_id": "Carlos Ibáñez del Campo (1877-1960)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 4819,
+        "digest": "2695d3f3640e"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "subject surface 'Ibáñez' does not occur in unit 20; stored as null (mention recovered from context, or the wrong unit was cited)"
+      ]
+    }
+  ]
+}

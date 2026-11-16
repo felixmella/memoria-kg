@@ -1,0 +1,563 @@
+{
+  "source": {
+    "doc_id": "Gabriel González Videla (1898-1980)",
+    "article_id": "Gabriel González Videla (1898-1980)",
+    "part": "presentacion",
+    "title": "Gabriel González Videla (1898-1980)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3430.html",
+    "license": "CC BY-SA 3.0",
+    "n_chars": 4233,
+    "text_sha1": "47bcf75921f2098d63bd979fb41f7a89c0181b8a"
+  },
+  "run": {
+    "method": "sequential-state",
+    "model": "qwen3.5-text:9b",
+    "started_at": "2026-10-20T20:38:16+00:00",
+    "schema_version": 2,
+    "params": {
+      "unit_kind": "sentence",
+      "prompt_version": "v2",
+      "chunk_chars": 2000,
+      "max_state_entities": 40,
+      "tail_chars": 320,
+      "n_units": 24,
+      "n_chunks": 3,
+      "out_of_range_unit_indices": 0,
+      "repeated_unit_answers": 0,
+      "peak_state_chars": 877,
+      "request_params": {
+        "reasoning_effort": "none",
+        "max_tokens": 8192
+      }
+    },
+    "trace_id": "a3592f4b761ccab6c45ce07492347cb0",
+    "failures": []
+  },
+  "triples": [
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "hermosear (La Serena)",
+      "object": {
+        "surface": "La Serena",
+        "canonical_guess": "La Serena",
+        "type": "PLACE"
+      },
+      "temporal": {
+        "value": "1946-1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "gobernó entre 1946 y 1952"
+      },
+      "confidence": 0.95,
+      "notes": "El verbo 'hermosear' (mejorar/decorar) es una acción concreta atribuida al sujeto durante el periodo presidencial.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 219,
+        "text": "Gabriel González Videla, fue el último presidente radical y gobernó entre 1946 y 1952, período en el cual hermoseó La Serena, declaró ilegales a los comunistas y continuó con el desarrollo industrial de sus antecesores."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 55,
+        "digest": "4d55137a3632"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1946-1952' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "gabinetes",
+        "canonical_guess": "Gabinete del Gobierno de Chile",
+        "type": "ORG"
+      },
+      "predicate_raw": "incluyó a",
+      "object": {
+        "surface": "militares",
+        "canonical_guess": "Militares chilenos",
+        "type": "PERSON"
+      },
+      "temporal": {
+        "value": "1947-1958 (aproximado)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto 'gabinetes' refiere a los gabinetes de González Videla en segunda y tercera administración (post-1947). Fecha aproximada basada en gobierno de GV.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2019,
+        "char_end": 2236,
+        "text": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1947-1958 (aproximado)' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Holger",
+        "canonical_guess": "Holger Mardersteig (?)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "destacó la presencia del almirante [como] Ministro del Interior",
+      "object": null,
+      "temporal": {
+        "value": "1947-1952 (aproximado)",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El texto menciona 'el almirante Holger'. Basado en la realidad histórica y el contexto de GV, se infiere que es Holger Mardersteig quien fue ministro de Interior (1947 y 1952). No aparece su apellido explícito en la oración para ser 'surface', pero sí su rol como entidad identificable en el mundo externo. La fecha es aproximada.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2019,
+        "char_end": 2236,
+        "text": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value '1947-1952 (aproximado)' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Dirección General de Informaciones y Cultura (DIC)",
+        "canonical_guess": "Dirección General de Información y Cultura",
+        "type": "ORG"
+      },
+      "predicate_raw": "cesó su funcionamiento",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "en 1947"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2238,
+        "char_end": 2432,
+        "text": "En 1947, la Dirección General de Informaciones y Cultura (DIC) cesó su funcionamiento, partición estatal a cargo de la promoción y superfición de actividades culturales, artísticas y turísticas."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1947'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Dirección de Información del Estado (DIE)",
+        "canonical_guess": "Dirección de Información del Estado",
+        "type": "ORG"
+      },
+      "predicate_raw": "fundada",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "este año"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2433,
+        "char_end": 2578,
+        "text": "La Dirección de Información del Estado (DIE), fundada este año, fue la institución continuadora de la DIC durante el gobierno de González Videla."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped '1947'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "promulgó",
+      "object": {
+        "surface": "Ley de Defensa Permanente de la Democracia",
+        "canonical_guess": "Decreto-Ley 145 (Falla Neruda)",
+        "type": "WORK"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "septiembre de 1948"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'septiembre de 1948'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "'Ley de Defensa Permanente de la Democracia'",
+        "canonical_guess": "Decreto-Ley 145 (Falla Neruda)",
+        "type": "WORK"
+      },
+      "predicate_raw": "declaró ilegal",
+      "object": {
+        "surface": "Partido Comunista",
+        "canonical_guess": "Partido Comunista de Chile",
+        "type": "ORG"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "septiembre de 1948"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2580,
+        "char_end": 2843,
+        "text": "Tras un año de fuertes conflictos sociales, González Videla promulgó en septiembre de 1948 la Ley de Defensa Permanente de la Democracia, que declaró ilegal al Partido Comunista y desencadenó una persecución en contra de sus militantes, entre ellos, Pablo Neruda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'septiembre de 1948'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "gobierno",
+        "canonical_guess": "Gobierno de Chile (de Gabriel González Videla)",
+        "type": "ORG"
+      },
+      "predicate_raw": "logró desbaratar",
+      "object": {
+        "surface": "complot de las patitas de chancho",
+        "canonical_guess": "Complot de las patitas de chancho (golpe de Estado fallido)",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "octubre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2844,
+        "char_end": 3043,
+        "text": "Poco después, en octubre, el gobierno logró desbaratar el llamado complot de las patitas de chancho, organizado por miembros del Ejército y la Aviación para elevar al poder a Carlos Ibáñez del Campo."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'octubre de 1948'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "gobierno",
+        "canonical_guess": "Gobierno de Chile (de Gabriel González Videla)",
+        "type": "ORG"
+      },
+      "predicate_raw": "triunfó",
+      "object": {
+        "surface": null,
+        "canonical_guess": "elecciones parlamentarias",
+        "type": "EVENT"
+      },
+      "temporal": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": true,
+        "raw_mention": "marzo de 1949"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3301,
+        "text": "En las elecciones parlamentarias de marzo de 1949, además de triunfar el gobierno con un aplastante triunfo de 73% de los votos a su favor, se marcó un hito al ser la primera vez que votaban las mujeres, gracias a la extensión del derecho al voto femenino."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=atemporal requires a null value; dropped 'marzo de 1949'"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Plan Serena",
+        "canonical_guess": "Plan Serena (programa de desarrollo urbano)",
+        "type": "EVENT"
+      },
+      "predicate_raw": "fue un proyecto durante su mandato",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1947-1952"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3303,
+        "char_end": 3475,
+        "text": "Uno de los proyectos más revelantes durante su mandato fue el \"Plan Serena\" en el cual invirtió grandes sumas de dinero para remodelar arquitectónicamente, su ciudad natal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Jorge Alessandri Rodríguez",
+        "canonical_guess": "Jorge Alessandri",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fue ministro de Hacienda",
+      "object": null,
+      "temporal": {
+        "value": null,
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3477,
+        "char_end": 3666,
+        "text": "A su vez, su ministro de Hacienda Jorge Alessandri Rodríguez, no sólo logró detener la inflación que venía aumentando desde hacía una década, sino que consiguió obtener un superávit fiscal."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 369,
+        "digest": "d93ef6adcfa8"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "kind=period requires a value but it is null"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "los empleados de varios servicios públicos",
+        "canonical_guess": "Personal de los servicios públicos (Electricidad, Teléfonos y Ferrocarriles)",
+        "type": "PERSON"
+      },
+      "predicate_raw": "parar (de trabajar por protesta)",
+      "object": null,
+      "temporal": {
+        "value": "1950",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "enero de 1950"
+      },
+      "confidence": 0.85,
+      "notes": "Se refiere a un grupo específico mencionado en oración [21]; el sujeto explícito en la mención es 'empleados'.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3667,
+        "char_end": 3889,
+        "text": "Sin embargo, la restrictiva política de gasto fiscal provocó en enero de 1950 el paro de los empleados de varios servicios públicos (electricidad, teléfonos y ferrocarriles), lo que provocó la caída de todos los ministros."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 877,
+        "digest": "5c1eaa2a8ec9"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    },
+    {
+      "subject": {
+        "surface": "el nuevo gabinete",
+        "canonical_guess": "Gabinete de Sensibilidad Social (Gobierno de Gabriel González Videla)",
+        "type": "ORG"
+      },
+      "predicate_raw": "no contar con mayoría en el Congreso",
+      "object": null,
+      "temporal": {
+        "value": "después_del_golpe_de_1950",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": ""
+      },
+      "confidence": 0.95,
+      "notes": "Relacionado con el resultado de las elecciones parlamentarias posteriores al paro de 1950. El sujeto 'nuevo gabinete' se infiere como la reconfiguración post-González Videla o dentro de su mandato tardío descrita.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3890,
+        "char_end": 4147,
+        "text": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 877,
+        "digest": "5c1eaa2a8ec9"
+      },
+      "pass_index": 0,
+      "anomalies": [
+        "value 'después_del_golpe_de_1950' does not match the period format"
+      ]
+    },
+    {
+      "subject": {
+        "surface": "Gabriel González Videla",
+        "canonical_guess": "Gabriel González Videla",
+        "type": "PERSON"
+      },
+      "predicate_raw": "fallecer",
+      "object": null,
+      "temporal": {
+        "value": "1980",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1980"
+      },
+      "confidence": 1.0,
+      "notes": "Evento de muerte confirmado explícitamente.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4149,
+        "char_end": 4233,
+        "text": "Tras un largo ocaso político, Gabriel González Videla falleció en Santiago, en 1980."
+      },
+      "context": {
+        "kind": "carried_state",
+        "doc_id": "Gabriel González Videla (1898-1980)",
+        "char_start": null,
+        "char_end": null,
+        "n_chars": 877,
+        "digest": "5c1eaa2a8ec9"
+      },
+      "pass_index": 0,
+      "anomalies": []
+    }
+  ]
+}
