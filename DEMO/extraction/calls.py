@@ -2,14 +2,16 @@
 
 A document is extracted as a sequence of calls. Before this, any one of them failing -- an
 answer cut off at the output limit, a content filter, an answer that fails validation, a
-refusal, an API error that outlived the SDK's retries -- raised out of the method and lost
+refusal, an API error that outlived the client's retries -- raised out of the method and lost
 every call already paid for, and a refusal was silently read as "asserts nothing". Now a
 failed call becomes a `UnitFailure` on the run, carrying whatever the model did return, and
 the method goes on to the next unit.
 
-`temperature` is deliberately not sent. The 5.x tiers reject any value but their default,
-and every model applies its own default when the parameter is absent -- so passing it bought
-nothing and cost a rejected request per call.
+`temperature` is not sent: every model applies its own default. What is sent besides the
+messages and the answer's JSON schema are the model's parameters from models.json.
+
+The exception classes are the `openai` package's because it is the HTTP client for the
+endpoint (see `extraction.models`); they are raised for any server it talks to.
 """
 
 from __future__ import annotations
@@ -19,6 +21,7 @@ from typing import Any, List, Optional, Tuple
 import openai
 from pydantic import BaseModel, ValidationError
 
+from .models import request_params
 from .schema import UnitFailure
 
 
@@ -40,8 +43,11 @@ def structured_call(
                                         detail=detail)
 
     try:
+        # `extra` wins over the model's parameters, so a caller can tighten one of them
+        # (the alignment judges cap their short answers well below the default).
         completion = client.chat.completions.parse(
-            model=model, messages=messages, response_format=response_format, **(extra or {})
+            model=model, messages=messages, response_format=response_format,
+            **{**request_params(model), **(extra or {})}
         )
     except openai.LengthFinishReasonError as e:
         return failed("length", e.completion.choices[0].message.content, e.completion.usage)

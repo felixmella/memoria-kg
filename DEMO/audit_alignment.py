@@ -28,12 +28,14 @@ from pathlib import Path
 from typing import Dict, Iterator, List, Optional, Tuple
 
 AUDIT_DIR = Path(__file__).resolve().parent / "data" / "audit"
-JUDGED = ("judge:match", "judge:new", "judge:inverse", "judge:invalid-key", "auto")
+JUDGED = ("judge:match", "judge:new", "judge:inverse", "judge:invalid-key", "judge:error",
+          "auto")
 FIELDS = ["kind", "document", "route", "incoming", "incoming_type", "decision", "candidate",
           "candidate_type", "score", "reason", "sentence", "correct", "note"]
 DECISION = {"judge:match": "merged into", "auto": "merged into (no judge)",
             "judge:inverse": "inverse of", "judge:new": "kept apart from",
-            "judge:invalid-key": "kept apart from"}
+            "judge:invalid-key": "kept apart from",
+            "judge:error": "kept apart from (judge failed)"}
 
 
 def _json(value):

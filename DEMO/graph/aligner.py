@@ -12,8 +12,11 @@ bronce" vs "medalla de plata", 0.95; "nombra" vs "es nombrado", 0.91), and in bu
 shortcut saved 17 judge calls out of ~350 while producing two of its contradictions.
 
 Every decision carries a `route` saying how it was reached -- exact, judge:match,
-judge:new, judge:inverse (predicates), judge:invalid-key, new:below-threshold,
+judge:new, judge:inverse (predicates), judge:invalid-key, judge:error, new:below-threshold,
 new:empty-graph -- so any merge in the graph can be explained after the fact.
+
+A judge call that fails never aborts a load and never merges: the mention becomes a new node
+with route judge:error and the failure as its reason (see `_ask`).
 
 Known limitation, by design: an identical full name with the same type is taken to be the
 same entity without asking the judge (exact route). Homonyms that share their complete
@@ -33,11 +36,18 @@ from datetime import datetime, timezone
 from typing import Iterable, List, Literal, NamedTuple, Optional, TypedDict
 
 import numpy as np
-from openai import OpenAI
 from pydantic import BaseModel, Field
 from langgraph.graph import END, START, StateGraph
 
+from extraction.calls import structured_call
 from extraction.tracing import call_kwargs, observation
+
+# A judge or redefinition answer is a key and a sentence: around 100 tokens, 150 at most in
+# the builds so far. The cap is what bounds a runaway generation, which the open-weight
+# judges do produce (in build-deepinfra-01, about one predicate-judge call in seven filled
+# the model-wide 8192-token limit). Each failed call is asked once more before giving up.
+JUDGE_MAX_TOKENS = 1024
+JUDGE_ATTEMPTS = 2
 
 
 def _norm_key(name: str) -> str:
@@ -87,8 +97,7 @@ def _now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
-def _add_usage(tokens: dict, comp) -> None:
-    u = getattr(comp, "usage", None)
+def _add_usage(tokens: dict, u) -> None:
     if not u:
         return
     tokens["prompt"] += getattr(u, "prompt_tokens", 0) or 0
@@ -96,6 +105,32 @@ def _add_usage(tokens: dict, comp) -> None:
     det = getattr(u, "prompt_tokens_details", None)
     if det is not None:
         tokens["cached"] += getattr(det, "cached_tokens", 0) or 0
+
+
+def _ask(client, model: str, messages: list, response_format: type, extra: dict,
+         tokens: dict) -> tuple:
+    """One judge or redefinition call that cannot take the load down with it.
+
+    Returns `(answer, error)`, exactly one of them set. These calls used to go straight to
+    the client, so a truncated answer or an API error raised out of the load in the middle
+    of a document: its entities were already written, its statements were not, and the
+    predicates waiting for redefinition were forgotten.
+    """
+    error = "no attempt made"
+    for _ in range(JUDGE_ATTEMPTS):
+        answer, usage, failure = structured_call(
+            client, model, messages, response_format, units=[],
+            extra={"max_tokens": JUDGE_MAX_TOKENS, **extra})
+        _add_usage(tokens, usage)
+        if failure is None:
+            return answer, None
+        error = f"{failure.error}: {' '.join((failure.detail or '').split())[:300]}"
+    return None, error
+
+
+def _failed_judgment(error: str) -> dict:
+    """The decision when the judge gave no usable answer: a new node, never a merge."""
+    return {"action": "create", "route": "judge:error", "reason": error}
 
 
 def _summary(out: dict, key_field: str) -> dict:
@@ -202,7 +237,7 @@ distinguir homónimos (personas, lugares o instituciones distintas con nombre pa
 
 
 class EntityAligner:
-    def __init__(self, conn, client: OpenAI, judge_model: str,
+    def __init__(self, conn, client, judge_model: str,
                  low: float = 0.50, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
@@ -218,7 +253,8 @@ class EntityAligner:
         # share is a known homonym: it leaves the map and goes to the judge from then on.
         self._alias: dict = {}
         self._ambiguous: set = set()
-        self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0}
+        self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0,
+                      "judge_errors": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -338,16 +374,17 @@ class EntityAligner:
             {"role": "system", "content": JUDGE_SYSTEM},
             {"role": "user", "content": user},
         ]
-        # No temperature: the 5.x tiers reject any value but their default, and every
-        # model applies its own when it is absent.
-        comp = self.client.chat.completions.parse(
-            model=self.judge_model, messages=messages, response_format=JudgeDecision,
-            **call_kwargs(self.traced, "entity-judge", incoming=state["name"],
-                          type=state["etype"], top_score=round(cands[0]["score"], 3)),
-        )
-        _add_usage(self.tokens, comp)
+        # No temperature: every model applies its own default.
+        answer, error = _ask(
+            self.client, self.judge_model, messages, JudgeDecision,
+            call_kwargs(self.traced, "entity-judge", incoming=state["name"],
+                        type=state["etype"], top_score=round(cands[0]["score"], 3)),
+            self.tokens)
         self.stats["judged"] += 1
-        decision = _judge_decision(comp.choices[0].message.parsed, cands)
+        if error:
+            self.stats["judge_errors"] += 1
+            return {"decision": _failed_judgment(error)}
+        decision = _judge_decision(answer, cands)
         if decision["route"] == "judge:match":
             self.stats["judge_matched"] += 1
         return {"decision": decision}
@@ -487,7 +524,7 @@ cargo"), y una definición breve de la relación."""
 
 
 class PredicateAligner:
-    def __init__(self, conn, client: OpenAI, judge_model: str, embed_model: str,
+    def __init__(self, conn, client, judge_model: str, embed_model: str,
                  low: float = 0.55, k: int = 5, traced: bool = False):
         self.conn = conn
         self.client = client
@@ -512,7 +549,8 @@ class PredicateAligner:
         # created earlier in the same load has none in the database yet.
         self._examples: dict = {}
         self.stats = {"exact": 0, "created": 0, "judged": 0, "judge_matched": 0,
-                      "judge_inverse": 0, "redefined": 0}
+                      "judge_inverse": 0, "judge_errors": 0, "redefined": 0,
+                      "redefine_errors": 0}
         self.tokens = {"prompt": 0, "completion": 0, "cached": 0}
         self._load_existing()
         self.graph = self._build_graph()
@@ -605,16 +643,17 @@ class PredicateAligner:
             {"role": "system", "content": PRED_JUDGE_SYSTEM},
             {"role": "user", "content": user},
         ]
-        # No temperature: the 5.x tiers reject any value but their default, and every
-        # model applies its own when it is absent.
-        comp = self.client.chat.completions.parse(
-            model=self.judge_model, messages=messages, response_format=PredJudgeDecision,
-            **call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
-                          top_score=round(cands[0]["score"], 3)),
-        )
-        _add_usage(self.tokens, comp)
+        # No temperature: every model applies its own default.
+        answer, error = _ask(
+            self.client, self.judge_model, messages, PredJudgeDecision,
+            call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
+                        top_score=round(cands[0]["score"], 3)),
+            self.tokens)
         self.stats["judged"] += 1
-        decision = _pred_judge_decision(comp.choices[0].message.parsed, cands)
+        if error:
+            self.stats["judge_errors"] += 1
+            return {"decision": _failed_judgment(error)}
+        decision = _pred_judge_decision(answer, cands)
         if decision["route"] == "judge:match":
             self.stats["judge_matched"] += 1
         elif decision["route"] == "judge:inverse":
@@ -693,6 +732,8 @@ class PredicateAligner:
         plus one embedding per multi-member canonical *per load*, so ingesting a corpus
         article-by-article would spend far more on re-deriving unchanged labels than on the
         extraction itself. Pass `keys=self.keys` to force a full pass.
+
+        A predicate whose call fails keeps its label and stays in `self.dirty`.
         """
         from .embeddings import embed_texts
 
@@ -711,15 +752,15 @@ class PredicateAligner:
                 {"role": "system", "content": REDEFINE_SYSTEM},
                 {"role": "user", "content": user},
             ]
-            # No temperature: the 5.x tiers reject any value but their default, and every
-            # model applies its own when it is absent.
-            comp = self.client.chat.completions.parse(
-                model=self.judge_model, messages=messages, response_format=CanonicalDef,
-                **call_kwargs(self.traced, "predicate-redefine", key=r["key"],
-                              n_members=len(r["members"])),
-            )
-            _add_usage(self.tokens, comp)
-            d = comp.choices[0].message.parsed
+            # No temperature: every model applies its own default.
+            d, error = _ask(
+                self.client, self.judge_model, messages, CanonicalDef,
+                call_kwargs(self.traced, "predicate-redefine", key=r["key"],
+                            n_members=len(r["members"])),
+                self.tokens)
+            if error:
+                self.stats["redefine_errors"] += 1
+                continue
             new[r["key"]] = (d.label, d.definition)
 
         if not new:

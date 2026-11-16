@@ -3,11 +3,15 @@
 The cases come from build-01, where they went wrong.
 """
 
+import pytest
+
 from graph.aligner import (
-    CanonicalDef, EntityAligner, JudgeDecision, PredicateAligner, PredJudgeDecision,
+    JUDGE_ATTEMPTS, CanonicalDef, EntityAligner, JudgeDecision, PredicateAligner,
+    PredJudgeDecision,
 )
 
 from tests.support import FakeClient, FakeConn
+from tests.test_extraction import FAILURES
 
 BRONZE = "medalla de bronce en boxeo en las Olimpiadas de Melbourne"
 SILVER = "medalla de plata en boxeo en las Olimpiadas de Melbourne"
@@ -94,7 +98,8 @@ def test_near_identical_predicates_always_go_to_the_judge():
     # build-01 merged active "nombra" into passive "es nombrado" at 0.909 without asking.
     passive = "es nombrado encargado de negocios y cónsul general en"
     active = "nombra encargado de negocios y cónsul general en"
-    client = FakeClient(answers(None))
+    client = FakeClient(answers(
+        PredJudgeDecision(relation="none", match_key=None, reason="otra dirección")))
     client.place(active, passive, 0.95)
     p = predicate_aligner(client)
     p.align(passive, client.vector(passive))
@@ -213,3 +218,57 @@ def test_redefinition_relabels_a_merged_predicate_and_its_vector():
     # A later mention is compared against the new label's embedding.
     top = p._candidates(client.vector("asumir un cargo"))[0]
     assert top["key"] == key and round(top["score"], 4) == 1.0
+
+
+
+# ---- a judge that fails ----
+# In build-deepinfra-01 one predicate-judge call in about seven ran to the output limit, and
+# each one aborted the load of its document.
+
+@pytest.mark.parametrize("error", FAILURES)
+def test_a_failed_entity_judgment_creates_a_new_entity_and_says_so(error):
+    client = FakeClient(lambda response_format, messages: FAILURES[error])
+    client.place(SILVER, BRONZE, 0.9)
+    a = entity_aligner(client)
+    bronze = align_entity(a, client, BRONZE)
+    silver = a.align(SILVER, "OTHER", "", client.vector(SILVER))
+    assert silver.key != bronze and silver.route == "judge:error"
+    assert len(client.calls) == JUDGE_ATTEMPTS and a.stats["judge_errors"] == 1
+
+
+def test_a_judgment_that_fails_once_is_asked_again():
+    client = FakeClient(answers(FAILURES["length"], JudgeDecision(match_key=None, reason="-")))
+    client.place(SILVER, BRONZE, 0.9)
+    a = entity_aligner(client)
+    align_entity(a, client, BRONZE)
+    assert a.align(SILVER, "OTHER", "", client.vector(SILVER)).route == "judge:new"
+    assert a.stats["judge_errors"] == 0
+
+
+@pytest.mark.parametrize("error", FAILURES)
+def test_a_failed_predicate_judgment_creates_a_new_predicate_and_says_so(error):
+    client = FakeClient(lambda response_format, messages: FAILURES[error])
+    client.place("es nombrado", "fue nombrado", 0.9)
+    p = predicate_aligner(client)
+    first = p.align("fue nombrado", client.vector("fue nombrado"))
+    second = p.align("es nombrado", client.vector("es nombrado"))
+    assert second.key != first.key and second.route == "judge:error"
+    assert p.stats["judge_errors"] == 1
+
+
+def test_a_failed_redefinition_keeps_the_label_and_stays_pending():
+    def answer(response_format, messages):
+        if response_format is CanonicalDef:
+            return FAILURES["length"]
+        return PredJudgeDecision(relation="same", match_key=first.key, reason="-")
+
+    client = FakeClient(answer)
+    client.place("es nombrado", "fue nombrado", 0.9)
+    conn = FakeConn({"size(p.members) > 1": lambda params: [
+        {"key": k, "members": ["fue nombrado", "es nombrado"]} for k in params["keys"]]})
+    p = predicate_aligner(client, conn)
+    first = p.align("fue nombrado", client.vector("fue nombrado"))
+    p.align("es nombrado", client.vector("es nombrado"))
+    assert p.redefine() == []
+    assert p.dirty == {first.key} and p.stats["redefine_errors"] == 1
+    assert p.labels[p.index[first.key]] == "fue nombrado"
