@@ -23,6 +23,7 @@ import sys
 from pathlib import Path
 
 from env import load_env
+from extraction.models import endpoint_problem, request_params
 from extraction.schema import DocumentExtraction
 from extraction.sources import published_source
 from extraction.tracing import document_trace, flush
@@ -60,6 +61,27 @@ def assert_uniform_mode(conn: Neo4jConnection, aligned: bool) -> None:
         )
 
 
+def assert_embedding_dim(conn: Neo4jConnection, embed_model: str, dim: int) -> None:
+    """Refuse an aligned load onto embeddings made by a model of another dimension.
+
+    Alignment compares each new mention against the stored embeddings, which only means
+    something within one embedding model. Nothing in the graph names the model, but a
+    different dimension is proof of a different one (build-01 and build-02 hold 1536-dim
+    vectors from the model used before the move to open-weight models).
+    """
+    stored = [r["dim"] for r in conn.run(
+        "MATCH (n) WHERE (n:Entity OR n:Predicate) AND n.embedding IS NOT NULL "
+        "RETURN DISTINCT size(n.embedding) AS dim")]
+    if any(d != dim for d in stored):
+        sys.exit(
+            f"Refusing to run an aligned load: the graph holds "
+            f"{'/'.join(str(d) for d in stored)}-dimensional embeddings, and "
+            f"EMBED_MODEL={embed_model} produces {dim}. They come from different models "
+            "and cannot be compared. "
+            "Use --reset, or point NEO4J_DATABASE at a fresh database."
+        )
+
+
 def _delta(before: dict, after: dict) -> dict:
     return {k: after[k] - before.get(k, 0) for k in after if after[k] != before.get(k, 0)}
 
@@ -81,7 +103,9 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
                "n_triples": len(doc.triples), "extraction_method": doc.run.method,
                "extraction_model": doc.run.model,
                "extraction_trace_id": doc.run.trace_id},
-        metadata={"judge_model": judge_model, "embed_model": embed_model},
+        metadata={"judge_model": judge_model, "embed_model": embed_model,
+                  **({"judge_params": request_params(judge_model)}
+                     if request_params(judge_model) else {})},
         tags=["graph-load", judge_model],
         session_id=session_id,
     ) as trace:
@@ -171,9 +195,10 @@ def main() -> None:
     judge_model = embed_model = embed_dim = None
     if args.align:
         from graph.embeddings import DEFAULT_EMBED_MODEL, EMBED_DIMS
-        if not os.environ.get("OPENAI_API_KEY"):
-            sys.exit("OPENAI_API_KEY must be set for --align (embeddings + judge).")
-        # Its own setting, not OPENAI_MODEL (that one is the extraction model), and with no
+        if endpoint_problem():
+            sys.exit(f"--align needs the model endpoint (embeddings + judge). "
+                     f"{endpoint_problem()}")
+        # Its own setting, not EXTRACT_MODEL (that one is the extraction model), and with no
         # hardcoded fallback: a silently substituted judge changes every merge in the graph.
         judge_model = args.judge_model or os.environ.get("JUDGE_MODEL")
         if not judge_model:
@@ -201,6 +226,8 @@ def main() -> None:
 
     if args.inputs:
         assert_uniform_mode(conn, aligned=args.align)
+        if args.align:
+            assert_embedding_dim(conn, embed_model, embed_dim)
 
     aligner = pred_aligner = client = None
     traced = False

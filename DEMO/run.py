@@ -6,7 +6,7 @@ Examples:
 
     # Full extraction -> JSON in data/output/:
     python run.py data/input/sample_synthetic.txt
-    python run.py data/input/sample_synthetic.txt --model gpt-5.6-luna
+    python run.py data/input/sample_synthetic.txt --model Qwen/Qwen3.6-35B-A3B
 """
 
 from __future__ import annotations
@@ -60,19 +60,13 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
                  f"to extract it as narrative text on purpose.")
 
     load_env()
-    if not os.environ.get("OPENAI_API_KEY"):
-        sys.exit(
-            "OPENAI_API_KEY is not set. Create a .env file (see .env.example) with:\n"
-            "    OPENAI_API_KEY=sk-..."
-        )
-
-    # One source of truth: --model for a one-off, otherwise OPENAI_MODEL from .env. No
+    # One source of truth: --model for a one-off, otherwise EXTRACT_MODEL from .env. No
     # hardcoded fallback -- a stale default silently running the wrong model is worse than
     # a clear failure, and the model is recorded on every run for comparison.
-    model = args.model or os.environ.get("OPENAI_MODEL")
+    model = args.model or os.environ.get("EXTRACT_MODEL")
     if not model:
         sys.exit(
-            "No model set. Pass --model, or set OPENAI_MODEL in .env (see .env.example)."
+            "No model set. Pass --model, or set EXTRACT_MODEL in .env (see .env.example)."
         )
 
     # Chronology mode: process the input as blank-line-separated blocks (each entry keeps
@@ -86,13 +80,16 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
         context_text = ctx_path.read_text(encoding="utf-8")
         block_units = True
 
-    # Imported lazily so --segment-only works without the openai package installed.
+    # Imported lazily so --segment-only works without the model client installed.
     from extraction.extract import extract_document
+    from extraction.models import endpoint_problem, request_params
     from extraction.sequential import extract_document_sequential
     from extraction.tracing import build_client, tracing_available
 
     from extraction.whole import extract_document_whole
 
+    if endpoint_problem():
+        sys.exit(endpoint_problem())
     client, traced = build_client()
     if traced:
         print(f"Langfuse tracing: ON (session {args.session or '-'})")
@@ -215,6 +212,12 @@ def cmd_extract(args: argparse.Namespace, text: str, doc_id: str) -> None:
             session_id=args.session,
         )
 
+    # Per-model request parameters (models.json) change what the model returns, so a run
+    # records them next to the model name.
+    params = request_params(model)
+    if params:
+        doc.run.params["request_params"] = params
+
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{doc_id}.json"
@@ -263,7 +266,7 @@ def main() -> None:
     parser.add_argument("--segment-only", action="store_true",
                         help="Print sentence segmentation and exit (no API calls)")
     parser.add_argument("--model", default=None,
-                        help="Override the model for this run; otherwise OPENAI_MODEL from .env")
+                        help="Override the model for this run; otherwise EXTRACT_MODEL from .env")
     parser.add_argument("--method", default="unit-context",
                         choices=["unit-context", "sequential-state", "whole-article"],
                         help="unit-context: one call per unit with the document as context "

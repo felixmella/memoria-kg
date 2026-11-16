@@ -1,0 +1,12 @@
+{
+  "_comment": "Extra request parameters sent with every chat call (extraction, judges, redefinition): `defaults` for every model, overridden by the model's own entry under `models`. max_tokens stops a runaway generation and replaces the endpoint's own default, which may be too low for an extraction answer. reasoning_effort=none turns off a reasoning model's thinking, which otherwise multiplies time and output tokens per call; it is per model because a server may reject it for a model that cannot think. Names are the endpoint's: org/name on DeepInfra, tags on a local Ollama.",
+  "defaults": {"max_tokens": 8192},
+  "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"reasoning_effort": "none"},
+    "Qwen/Qwen3.6-35B-A3B": {"reasoning_effort": "none"},
+    "Qwen/Qwen3.5-397B-A17B": {"reasoning_effort": "none"},
+    "qwen3.5:4b": {"reasoning_effort": "none"},
+    "qwen3.5:9b": {"reasoning_effort": "none"},
+    "qwen3.5-text:9b": {"reasoning_effort": "none"}
+  }
+}

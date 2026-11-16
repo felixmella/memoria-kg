@@ -6,12 +6,13 @@ shape — one trace per document, one generation per model call, the same metada
 the grouping lives here rather than being re-invented per caller.
 
 Tracing degrades gracefully. With no Langfuse keys, or without the package installed, this
-returns a plain OpenAI client and no-op spans, so `--segment-only`, offline work and a
+returns an untraced client and no-op spans, so `--segment-only`, offline work and a
 first run without credentials all behave exactly as before.
 
 Langfuse Python SDK v4:
     from langfuse import get_client, propagate_attributes
-    from langfuse.openai import OpenAI      # drop-in; wraps chat.completions.parse too
+    from langfuse.openai import OpenAI      # the `openai` client, traced; wraps
+                                            # chat.completions.parse too
 
 Environment:
     LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY
@@ -41,12 +42,20 @@ def tracing_available() -> Tuple[bool, str]:
 
 
 def build_client(max_retries: int = 5) -> Tuple[Any, bool]:
-    """Return `(openai_client, traced)`.
+    """Return `(client, traced)`: a client for the model endpoint (`extraction.models`).
 
-    `max_retries` is handled by the OpenAI SDK itself, which retries connection errors,
-    429s and 5xx with backoff. A document is one long sequence of calls, and losing the
-    whole run to a single transient failure would waste everything already paid for.
+    The client is the `openai` package's, used as a generic client for the endpoint's
+    protocol. Base URL and key are always passed explicitly, so the package's own defaults
+    (api.openai.com, OPENAI_API_KEY) never apply.
+
+    `max_retries` is handled by the client itself, which retries connection errors, 429s
+    (DeepInfra answers one when a model is busy) and 5xx with backoff. A document is one long
+    sequence of calls, and losing the whole run to a single transient failure would waste
+    everything already paid for.
     """
+    from .models import endpoint
+
+    base_url, api_key = endpoint()
     traced, _ = tracing_available()
     if traced:
         # v4 renamed LANGFUSE_HOST to LANGFUSE_BASE_URL; some docs still show the old name.
@@ -55,10 +64,10 @@ def build_client(max_retries: int = 5) -> Tuple[Any, bool]:
             os.environ["LANGFUSE_BASE_URL"] = os.environ["LANGFUSE_HOST"]
         from langfuse.openai import OpenAI  # type: ignore
 
-        return OpenAI(max_retries=max_retries), True
+        return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries), True
     from openai import OpenAI
 
-    return OpenAI(max_retries=max_retries), False
+    return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries), False
 
 
 class _NoTrace:
@@ -139,7 +148,7 @@ def observation(
 def call_kwargs(traced: bool, name: str, **metadata: Any) -> Dict[str, Any]:
     """Extra kwargs naming one model call in the trace.
 
-    Only for the Langfuse-wrapped client, which strips them; the plain OpenAI client would
+    Only for the Langfuse-wrapped client, which strips them; the untraced client would
     reject them as unknown arguments.
     """
     if not traced:

@@ -51,7 +51,7 @@ CONTEXTO
 SYSTEM_PROMPT = system_prompt(ENTRADA_UNIT, CONTEXTO_UNIT)
 
 # The document context is placed FIRST and identically on every call so it forms a stable
-# prefix that OpenAI prompt caching can reuse across all sentences of a document; only the
+# prefix that provider-side prompt caching can reuse across all sentences of a document; only the
 # target sentence (the suffix) varies. Do not move {context} below {sentence}.
 USER_TEMPLATE = """\
 CONTEXTO DEL DOCUMENTO (úsalo solo para resolver información implícita de la oración

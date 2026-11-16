@@ -1,4 +1,4 @@
-"""The aligned load against a real Neo4j, with the fake OpenAI client.
+"""The aligned load against a real Neo4j, with the fake model client.
 
 What the fakes cannot check: that the Cypher does what the Python around it assumes. Runs
 only when the throwaway test database is up, and is skipped otherwise:

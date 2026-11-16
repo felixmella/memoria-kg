@@ -1,4 +1,4 @@
-"""Test doubles for the OpenAI client and the Neo4j connection.
+"""Test doubles for the model client and the Neo4j connection.
 
 Nothing here touches the network. The fake client answers each structured call through a
 function the test supplies, and embeds text deterministically: unrelated texts come out
@@ -16,7 +16,7 @@ from typing import Callable, Dict, List, Optional
 
 import numpy as np
 
-DIM = 1536
+DIM = 1024
 
 
 def _seeded(text: str) -> np.ndarray:
