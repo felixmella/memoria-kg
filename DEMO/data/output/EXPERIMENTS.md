@@ -1,5 +1,8 @@
 # Extraction runs
 
+The runs up to build-02 used OpenAI models (`gpt-*`), which the project no longer uses; they
+stay as the record of that stage. Runs from `local-test-4b` on use open-weight models.
+
 One folder per named run (`python run.py ... --output-dir data/output/<name>`). Every JSON
 records its own method, model, parameters and Langfuse trace id; this table is the index.
 Costs are the Langfuse totals of each run's trace. Prompt `v1` means the run predates
@@ -58,8 +61,9 @@ What these runs established:
 | Folder | Contents | Extraction | Graph |
 |---|---|---|---|
 | `build-01` (2026-09-22) | Pedro Aguirre Cerda, González Videla, Juan Antonio Ríos (narrative + chronology), El boxeo en Chile (narrative) | gpt-5.4, prompt v2; narratives sequential-state (chunk 2000), chronologies unit-context with the narrative as context | snapshot `data/snapshots/build-01.json.gz`; judge gpt-5.4 |
-
-| build-02 (2026-10-08) | the same seven files, re-aligned (no re-extraction; graph only) | build-01's | snapshot `data/snapshots/build-02.json.gz`; judge **gpt-5.4-mini**; aligner after the review fixes |
+| `build-02` (2026-10-08) | the same seven files, re-aligned (no re-extraction; graph only; no folder of its own) | build-01's | snapshot `data/snapshots/build-02.json.gz`; judge **gpt-5.4-mini**; aligner after the review fixes |
+| `build-deepinfra-01` (2026-11-16) | build-01's seven files | deepseek-ai/DeepSeek-V4.1-Flash-1017 on DeepInfra, thinking off, prompt v2; same methods as build-01 | two graphs from the same extractions, same judge (the extraction model): snapshot `data/snapshots/build-deepinfra-01.json.gz` with embeddings Qwen/Qwen3-Embedding-8B, and `build-deepinfra-01-bge.json.gz` with BAAI/bge-m3 |
+| `build-local-01` (2026-10-20) | build-01's seven files plus Carlos Ibáñez del Campo (narrative + chronology) | qwen3.5-text:9b on a local Ollama, thinking off, prompt v2; same methods as build-01 | snapshot `data/snapshots/build-local-01.json.gz`; judge qwen3.5-text:9b; embeddings bge-m3 |
 
 build-01 cost USD 1.72 in Langfuse session `build-01`: extraction 0.83, alignment 0.84,
 predicate redefinition 0.06. Its alignment contradictions (the silver medal merged into the
@@ -84,3 +88,105 @@ either alone. Observed:
   Melbourne". The pattern is an entity merged with something about it.
 - Labelling sheets: `data/audit/build-01-alignment.csv` (gpt-5.4) and
   `data/audit/build-02-alignment.csv` (gpt-5.4-mini) measure judge precision per tier.
+
+## Open-weight models
+
+build-local-01 is the first build without OpenAI: extraction, judge and embeddings all ran on
+a local GPU through Ollama, at no cost (Langfuse session `build-local-01-9b`). Its graph has
+161 entities, 152 predicates and 279 statements from 280 triples. It was a test that the
+pipeline runs end to end on an open-weight model, not a quality build, and it has not been
+audited. What the saved files show without reading the triples:
+
+- **Temporal grounding is much weaker than gpt-5.4's.** 52% of the triples are unanchored
+  (per file, 23% to 86%).
+- **The contract is violated often.** 365 anomalies are recorded over the 280 triples; no call
+  failed.
+- **The judge sometimes answers with a key it was not shown.** 12 decisions took the
+  `judge:invalid-key` route, which creates a new node instead of merging.
+
+`local-test-4b` is the same nine files extracted with qwen3.5:4b (thinking off), extraction
+only, as a first check of the local setup: 265 triples, 27% unanchored, 308 anomalies
+(Langfuse session `build-local-01`, despite the name).
+
+These graphs embed with bge-m3 (1024 dimensions). The same model is served by DeepInfra as
+`BAAI/bge-m3`, the embedding model from here on; build-01 and build-02 hold 1536-dimension
+embeddings and cannot be extended.
+
+### build-deepinfra-01: the pipeline end to end on DeepInfra
+
+The first build on a hosted open-weight model, made to check that every stage works through
+the new endpoint: extraction, embeddings, both judges, redefinition, snapshot. It is not a
+quality build and has not been audited. Everything cost about USD 0.20, failed attempts
+included (computed from token counts at USD 0.098 and 0.294 per million input and output
+tokens; Langfuse does not price these models).
+
+Langfuse sessions: extraction `build-deepinfra-01`; loads `build-deepinfra-01-load-qwen` and
+`build-deepinfra-01-load-bge`. The first attempts at loading aborted (see below) and left
+partial load traces in `build-deepinfra-01`, `build-deepinfra-01-bge` and
+`build-deepinfra-01-bge-m3`; ignore the `graph-load` traces of those three.
+
+**Extraction against build-01** (same files, methods and prompt; the model is the only
+change):
+
+| | build-01 (gpt-5.4) | build-deepinfra-01 (DeepSeek V4.1 Flash) |
+|---|---|---|
+| Triples | 363 | 292 |
+| Units with at least one triple | 143 | 140 |
+| Unanchored | 4% | 16% |
+| Contract anomalies | 16 | 44 |
+| Mentions typed OTHER | 16% | 7% |
+| Predicates ending in a preposition | 65% | 53% |
+| Failed calls | 0 | 0 |
+| Cost USD | 0.83 | about 0.03 |
+
+- Schema-constrained output works: every call returned a valid answer.
+- The provider's prompt cache works for this model: 51% of the input of the Pedro Aguirre
+  Cerda narrative and 61 to 85% of the chronologies' was served from cache.
+- Fewer triples per unit, not fewer units. Two files carry most of the difference: the Pedro
+  Aguirre Cerda narrative (41% unanchored against 0%) and *El boxeo en Chile* (24 triples
+  against 62).
+- **The model misspells names it copies**: "Gabrel Gonzales Videla", "Gabril González
+  Videla", "Juen Antonio Ríos", "Persida Aguirre Cerda", and a surname the text does not
+  contain ("Juan Antonio Ríos Emparter"). The judge merged them back, but each is a judge
+  call and a chance to split an entity.
+- It also joins coordinated entities into one name ("Juan Ríos Ide; Carlos Ríos Ide;
+  Fernando Ríos Ide", "Arauco; Malleco; Cautín"), which prompt v2 forbids.
+
+**Alignment.** The first loads aborted: about one predicate-judge call in seven never finished
+its answer and ran to the output limit, and judge calls were not guarded. Under
+schema-constrained output the model, right after copying a candidate's hexadecimal key,
+sometimes emits whitespace without end or keeps extending the key. Judge and redefinition
+calls are now capped at 1,024 output tokens, asked a second time when they fail, and a
+judgment that still fails creates a new node with route `judge:error` instead of aborting.
+With that, both loads completed. The underlying defect remains: runaways were about half of
+the judge's output tokens, and an over-long key that does terminate is read as
+`judge:invalid-key`.
+
+| | build-02 (gpt-5.4-mini judge) | Qwen3-Embedding-8B | bge-m3 |
+|---|---|---|---|
+| Statements | 363 | 292 | 292 |
+| Entities | 216 | 199 | 192 |
+| Predicates (used once) | 153 (82) | 163 (114) | 175 (116) |
+| Decisions that reached the judge | 340 | 443 | 392 |
+| Created below the similarity floor | 222 | 36 | 87 |
+| Names merged into another entity | 87 | 36 | 43 |
+| Entities in more than one minisite | 26 | 16 | 19 |
+| Self-loops (by merging) | 14 (12) | 7 (1) | 7 (1) |
+| Type-crossing merges | 31 | 21 | 22 |
+| `judge:error` / `judge:invalid-key` | 0 / 1 | 6 / 2 | 8 / 2 |
+| Snapshot size | 2.6 MB | 6.9 MB | 3.4 MB |
+
+build-02 is not a like-for-like column: its extractions and judge are different.
+
+- **The two embedding models give graphs of similar quality.** Each has a few questionable
+  merges the other avoids (Qwen: "Premio Nobel de Literatura" into "otorgamiento del Premio
+  Nobel de Literatura a Gabriela Mistral"; bge-m3: "Congreso Nacional de Chile" into
+  "Congreso Pleno de Chile", "radicalismo" into "Partido Radical").
+- **Qwen3-Embedding-8B scores unrelated names high** (median similarity between any two of
+  build-01's 303 names is 0.52, against 0.31 for bge-m3; "Pedro Aguirre Cerda" against
+  "Gabriel González Videla" is 0.98 against 0.49). The 0.50 floor therefore filters almost
+  nothing, and 13% more decisions go to the judge. Its vectors are 4096-dimensional, the
+  most a Neo4j vector index accepts, and double the snapshot.
+- **This judge merges much less than gpt-5.4-mini did**, and both graphs avoid most of
+  build-02's catalogued wrong merges. Whether it under-merges has not been measured.
+- The floors (0.50, 0.55) were not recalibrated for either model.

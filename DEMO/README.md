@@ -13,9 +13,37 @@ copy .env.example .env                 # then fill it in; .env is gitignored
 docker compose up -d                   # local Neo4j: http://localhost:7474, bolt :7687
 ```
 
-`.env` holds the OpenAI key, the extraction model (`OPENAI_MODEL`), the alignment judge
-(`JUDGE_MODEL`), the local and Aura Neo4j credentials, and optionally Langfuse keys (without
-them nothing is traced and everything else works the same).
+`.env` holds the model endpoint's key, the extraction model (`EXTRACT_MODEL`), the alignment
+judge (`JUDGE_MODEL`), the embedding model (`EMBED_MODEL`), the local and Aura Neo4j
+credentials, and optionally Langfuse keys (without them nothing is traced and everything else
+works the same).
+
+## Models
+
+The pipeline runs on open-weight models only. Every model call (extraction, alignment judges,
+embeddings) goes to one endpoint (`extraction/models.py`):
+
+- **DeepInfra**, the default: set `DEEPINFRA_API_KEY`. Model names are DeepInfra's
+  (`Qwen/Qwen3.6-35B-A3B`, `BAAI/bge-m3`).
+- **A local server** such as Ollama: set `LLM_BASE_URL=http://localhost:11434/v1`. Model names
+  are its tags (`qwen3.5:9b`, `bge-m3`). build-local-01 was made this way.
+
+The `openai` Python package is only the HTTP client for that endpoint's protocol; the client
+is always built with an explicit base URL, so nothing is sent to OpenAI.
+
+What the pipeline needs from a model: chat completions with a JSON-schema `response_format`
+(every call asks for a structured answer), and for embeddings an entry in
+`graph/embeddings.py:EMBED_DIMS`. `models.json` holds the request parameters sent with each
+chat call: `defaults` for every model (`max_tokens`), plus per-model entries
+(`reasoning_effort: none` turns off a reasoning model's thinking). Give a new model an entry
+there; the parameters used are recorded on each run (`run.params.request_params`). The
+alignment judges cap their own short answers at 1,024 output tokens, whatever the model's
+entry says.
+
+A graph can only be extended with the embedding model it was built with: `load.py --align`
+refuses a graph whose stored embeddings have another dimension. build-01 and build-02 were
+embedded with a 1536-dimension model that is no longer used, so their snapshots can be
+imported and queried but not aligned onto.
 
 ## Extract: `run.py`
 
@@ -25,12 +53,12 @@ python run.py data/input/sample_synthetic.txt --segment-only
 
 # A narrative, into a named run folder (named runs are committed; see below).
 python run.py "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
-  --method sequential-state --output-dir data/output/build-02 --session build-02
+  --method sequential-state --output-dir data/output/build-03 --session build-03
 
 # Its chronology: blank-line entries, the narrative as context for each.
 python run.py "data/input/Pedro Aguirre Cerda (1879-1941)_Chronology.txt" \
   --chronology-context "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
-  --output-dir data/output/build-02 --session build-02
+  --output-dir data/output/build-03 --session build-03
 ```
 
 Methods, all writing the same `DocumentExtraction` contract (`extraction/schema.py`):
@@ -52,7 +80,7 @@ triple in `anomalies`, never raised.
 ## Load: `load.py`
 
 ```bash
-python load.py --align --session build-02 data/output/build-02/*.json   # into local
+python load.py --align --session build-03 data/output/build-03/*.json   # into local
 python load.py                                                          # graph stats only
 ```
 
@@ -60,6 +88,10 @@ python load.py                                                          # graph 
 judge above the similarity floor; never similarity alone). Without it, entities and
 predicates are deduplicated by exact string only; the two modes refuse to share a database.
 `--reset` wipes the graph first; `--target aura` writes to Aura instead of local.
+
+A judge call that fails (a truncated or invalid answer, an API error) is asked once more.
+If it fails again the mention becomes a new node with route `judge:error`: a failed judgment
+never merges and never aborts the load. The counts are printed with the aligner statistics.
 
 Each `Statement` carries its source span, its time as a queryable interval, the extraction
 run and trace, the mention names and types as extracted, and how each of subject, object and
@@ -103,5 +135,5 @@ in memory), wiping it on every test; they are skipped when it is down and refuse
   (`<title>.txt`, `<title>_Chronology.txt`); `sources.json` gives each article's URL.
 - `data/output/<run>/` — named runs, committed; `EXPERIMENTS.md` indexes them. Files written
   directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
-- `data/snapshots/` — graph snapshots; `build-01.json.gz` is the current build.
+- `data/snapshots/` — graph snapshots, one per build (`EXPERIMENTS.md` describes each).
 - `data/audit/` — alignment labelling sheets, one per build.

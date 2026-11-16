@@ -3,13 +3,21 @@
 The code is in `DEMO/`; run everything from there with `DEMO/.venv` (Python 3.13). Prose
 (report, proposal) is Spanish; code, comments and commits are English.
 
+The current work is the document-graph extraction (schema version 3). `IMPLEMENTATION_PLAN.md`
+is the plan: what exists, the design, the order of work and the open decisions. Read it
+before starting a session on that work.
+
 ## Never spend tokens unasked
 
-No OpenAI call (extraction, judge, embeddings) without the user's explicit go-ahead for that
-run: the project is budget-constrained. Verify offline instead:
+No paid model call (extraction, judge, embeddings) without the user's explicit go-ahead for
+that run: the project is budget-constrained. Models are open-weight only, served by DeepInfra
+(`DEEPINFRA_API_KEY`) or, with `LLM_BASE_URL` set, by a local server such as Ollama;
+`extraction/models.py` is the one place that decides where calls go. The `openai` package is
+just the HTTP client for that protocol: OpenAI itself is not used, and its models and
+`OPENAI_*` variables must not come back. Verify offline instead:
 
 - `python -m pytest` (from `DEMO/`): offline, ~2 s. The fakes in `tests/support.py` stand
-  in for OpenAI (scripted judge, deterministic embeddings, `place()` to set a cosine) and for
+  in for the model client (scripted judge, deterministic embeddings, `place()` to set a cosine) and for
   Neo4j.
 - `docker compose --profile test up -d neo4j-test` enables `tests/test_integration_neo4j.py`
   (port 7688, in-memory). Never point a test or experiment at the local graph (7687): it is
@@ -31,6 +39,10 @@ run: the project is budget-constrained. Verify offline instead:
   fine; anything that makes existing files unreadable bumps `SCHEMA_VERSION`, and
   `tests/test_data.py` loads every saved run to catch it.
 - Model contract violations are recorded (`anomalies`, `run.failures`), never raised.
+- `models.json` holds the request parameters per model (`defaults` plus per-model entries);
+  a model tried for the first time gets an entry there, not a special case in code.
+- A graph is tied to its embedding model. build-01 and build-02 hold 1536-dim embeddings from
+  the OpenAI period and cannot be aligned onto; `BAAI/bge-m3` (1024) is the model now.
 - Similarity alone never merges in alignment; everything above the `low` threshold goes to
   the judge. Known regression cases from build-01 are in `tests/test_aligner.py`.
 - Branches: work on `dev`, pushed to the `private` remote; `origin` is the public repo

@@ -111,7 +111,8 @@ DEMO/
     sequential.py  method sequential-state: chunks in order, bounded carried state
     whole.py       method whole-article: one call, optional gleaning passes
     calls.py       one structured call; a failure is recorded, not raised
-    tracing.py     Langfuse tracing (optional)
+    models.py      the model endpoint (DeepInfra, or a local server) and per-model parameters
+    tracing.py     the model client, and Langfuse tracing (optional)
     sources.py     published URL and attribution of each article
   graph/
     connection.py  Neo4j driver wrapper (local or Aura)
@@ -119,6 +120,7 @@ DEMO/
     loader.py      insertion, plain and aligned
     aligner.py     entity alignment and predicate canonicalization
     embeddings.py  embedding helpers
+  models.json      request parameters per model
   run.py           CLI: text -> JSON extraction
   load.py          CLI: JSON -> Neo4j, with optional semantic alignment
   snapshot.py      CLI: copy the graph between databases through a file
@@ -151,7 +153,13 @@ python load.py --align "data/output/Pedro Aguirre Cerda (1879-1941).json" \
 The pipeline above is first-stage work, presented and approved by the department. Since then:
 three extraction methods sharing one versioned output contract (one of them linear in cost),
 call-level tracing in Langfuse, a local Neo4j as the source of truth with portable snapshots,
-and alignment that records on every statement how it was resolved. The remaining work is to
+and alignment that records on every statement how it was resolved.
+
+The first stage and the first two builds used OpenAI's models, which is where the figures
+above come from. The pipeline now runs on open-weight models only, served by
+[DeepInfra](https://deepinfra.com) or by a local server; a first build with a small model on
+a local GPU exists (`build-local-01`), and no build with a hosted open-weight model has been
+made yet. The remaining work is to
 scale from a handful of articles to the corpus, add graph refinement and correction passes,
 evaluate extraction faithfulness and alignment precision systematically, and build a public
 query and visualization interface.
