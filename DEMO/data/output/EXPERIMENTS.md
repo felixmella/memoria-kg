@@ -401,3 +401,32 @@ What they show:
   statement. Normalization halves the vocabulary (126 distinct predicates extracted against
   217) but the judge merges few of them (13 statements).
 - 27 statements of `pilot-v3-01` are not in D because no entity takes part in them.
+
+### pilot-v2-01-first: the same triples with the first aligner
+
+Build C's 296 triples aligned again with `load.py --align --aligner first` into an empty
+database (same judge, bge-m3, same floors; Langfuse session `pilot-v2-01-load-first`; snapshot
+`data/snapshots/pilot-v2-01-first.json.gz`), so that the first and corrected aligners can be
+compared on identical input. It replaces `build-deepinfra-01-bge` as the first column of the
+report's table 5.2, which came from another extraction.
+
+| | First aligner | Corrected (build C) |
+|---|---|---|
+| Entities | 193 | 209 |
+| Names merged into another entity | 33 | 21 |
+| Type-crossing merges | 21 | 10 |
+| Entity decisions sent to the judge | 171 | 151 |
+| Canonical predicates (used once) | 194 (146) | 168 (114) |
+| Statements whose predicate judge failed | 43 | 0 |
+| Statements that name one entity twice | 0 | 1 |
+| Alignment cost, from the tokens | about USD 0.06 | about USD 0.03 |
+
+- The predicate judge ran away after copying a hex key 96 times (1,024-token answers); 42
+  decisions still failed after the retry and one returned an invalid key. Those answers are
+  about half of the build's cost.
+- The one self-referring statement of build C is a quantity extracted as an entity ("663.777
+  a 722.170 matriculados") that the judge merged into "matrícula total en todos los niveles
+  educativos"; the number veto needs numbers on both sides.
+- With bge-m3 the judge rarely merges below a similarity of 0.70 with either aligner: 5 of 91
+  entity judgments between 0.50 and 0.70 here, 2 of 128 in builds C and D together, against
+  27 of 109 in build-02 (OpenAI embeddings).
