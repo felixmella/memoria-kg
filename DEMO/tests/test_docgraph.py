@@ -299,7 +299,8 @@ def test_a_normalized_predicate_that_ends_in_a_marker(predicate):
     assert anomalies(appointment(predicate=predicate)) == ["predicate_ends_with_marker"]
 
 
-@pytest.mark.parametrize("predicate", ["es nombrado", "nombrado ministro", "nombrarlo", ""])
+@pytest.mark.parametrize("predicate", ["es nombrado", "nombrado ministro", "nombrarlo", "",
+                                       "no", "no nombrado"])
 def test_a_normalized_predicate_that_is_not_an_infinitive(predicate):
     assert anomalies(appointment(predicate=predicate)) == ["predicate_not_infinitive"]
 
@@ -310,7 +311,8 @@ def test_a_predicate_that_is_only_a_connective_fails_both_predicate_checks():
         "predicate_not_infinitive", "predicate_ends_with_marker"]
 
 
-@pytest.mark.parametrize("predicate", ["ir", "ser", "irse", "reír", "titularse", "dar a luz"])
+@pytest.mark.parametrize("predicate", ["ir", "ser", "irse", "reír", "titularse", "dar a luz",
+                                       "no aceptar"])
 def test_infinitives(predicate):
     assert anomalies(appointment(predicate=predicate)) == []
 
@@ -324,6 +326,14 @@ def test_time_is_normalized_and_its_violations_recorded_as_in_version_2():
     result = stored(appointment(time=when("1941/", kind="period")), INTERIOR)
     assert result.time.value == "1941/.." and result.anomalies == []
     assert anomalies(appointment(time=when("unknown", kind="year"))) == ["time"]
+
+
+def test_entities_named_inside_a_literal_are_listed():
+    whole = appointment(args=[("objeto", "pac"),
+                              ("atributo", '"ministro del Interior por el Presidente Arturo '
+                                           'Alessandri Palma"')])
+    assert stored(whole, INTERIOR).literal_entities == ["aap", "interior"]
+    assert stored(CASES["3a degree with como"][1], TITULARSE).literal_entities == []
 
 
 # ---- the inventory ----

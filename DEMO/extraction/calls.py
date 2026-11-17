@@ -7,8 +7,8 @@ every call already paid for, and a refusal was silently read as "asserts nothing
 failed call becomes a `UnitFailure` on the run, carrying whatever the model did return, and
 the method goes on to the next unit.
 
-`temperature` is not sent: every model applies its own default. What is sent besides the
-messages and the answer's JSON schema are the model's parameters from models.json.
+Nothing is sent besides the messages, the answer's JSON schema and the model's parameters
+from models.json. `temperature` is one of those: a model without it applies its own default.
 
 The exception classes are the `openai` package's because it is the HTTP client for the
 endpoint (see `extraction.models`); they are raised for any server it talks to.

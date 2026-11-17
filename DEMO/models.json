@@ -1,8 +1,8 @@
 {
-  "_comment": "Extra request parameters sent with every chat call (extraction, judges, redefinition): `defaults` for every model, overridden by the model's own entry under `models`. max_tokens stops a runaway generation and replaces the endpoint's own default, which may be too low for an extraction answer. reasoning_effort=none turns off a reasoning model's thinking, which otherwise multiplies time and output tokens per call; it is per model because a server may reject it for a model that cannot think. Names are the endpoint's: org/name on DeepInfra, tags on a local Ollama.",
+  "_comment": "Extra request parameters sent with every chat call (extraction, judges, redefinition): `defaults` for every model, overridden by the model's own entry under `models`. max_tokens stops a runaway generation and replaces the endpoint's own default, which may be too low for an extraction answer. reasoning_effort=none turns off a reasoning model's thinking, which otherwise multiplies time and output tokens per call; it is per model because a server may reject it for a model that cannot think. temperature=0 makes a model's answers as repeatable as the endpoint allows. It does not stop DeepSeek V4.1 Flash from sometimes misspelling what it copies: that happens in some calls and not in others with identical requests, so the document-graph method detects it and asks again (extraction/two_step.py). Its max_tokens is DeepInfra's limit, for the long answers of that method. Names are the endpoint's: org/name on DeepInfra, tags on a local Ollama.",
   "defaults": {"max_tokens": 8192},
   "models": {
-    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"reasoning_effort": "none"},
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {"reasoning_effort": "none", "max_tokens": 16384, "temperature": 0},
     "Qwen/Qwen3.6-35B-A3B": {"reasoning_effort": "none"},
     "Qwen/Qwen3.5-397B-A17B": {"reasoning_effort": "none"},
     "qwen3.5:4b": {"reasoning_effort": "none"},

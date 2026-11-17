@@ -198,6 +198,12 @@ class StoredStatement(Statement):
     pass_index: int = Field(
         default=0, ge=0, description="0 for the first answer about the unit; n for gleaning pass n."
     )
+    literal_entities: List[str] = Field(
+        default_factory=list,
+        description="Ids of the inventory entities named inside a literal of this statement. "
+                    "An indicator, not an anomaly: a clause given as content names entities "
+                    "rightly, but any other literal that does should have been split.",
+    )
     anomalies: List[str] = Field(default_factory=list)
 
 
@@ -232,6 +238,8 @@ class CallRecord(BaseModel):
     prompt_tokens: int = 0
     cached_tokens: int = 0
     completion_tokens: int = 0
+    cost: Optional[float] = Field(
+        default=None, description="USD, as the endpoint reports it for the call, if it does.")
     entities: int = Field(default=0, description="Entries this call added to the inventory.")
     statements: int = Field(default=0, description="Statements kept from this call.")
     error: Optional[str] = None
@@ -330,7 +338,8 @@ MARKER_WORDS = frozenset(
 # The text writes "al" and "del" where the marker is "a" and "de".
 _CONTRACTED = {"a": ("a", "al"), "de": ("de", "del")}
 
-# First word of a normalized predicate: an infinitive, with the "se" of a pronominal verb.
+# First word of a normalized predicate (after "no", if the fact is negated): an infinitive,
+# with the "se" of a pronominal verb.
 _INFINITIVE = re.compile(r"[a-záéíóúüñ]*(?:ar|er|ir|ír)(?:se)?")
 
 
@@ -391,7 +400,8 @@ def check_statement(st: Statement, unit_text: str,
         else:
             anomalies.append(f"predicate_text_not_in_unit: {st.predicate_text!r}")
     words = _flat(st.predicate).split()
-    if not words or not _INFINITIVE.fullmatch(words[0]):
+    verb = words[1:2] if words[:1] == ["no"] else words[:1]  # a negated fact keeps its "no"
+    if not verb or not _INFINITIVE.fullmatch(verb[0]):
         anomalies.append(f"predicate_not_infinitive: {st.predicate!r}")
     if words and words[-1] in MARKER_WORDS:
         anomalies.append(f"predicate_ends_with_marker: {st.predicate!r}")
@@ -401,6 +411,14 @@ def check_statement(st: Statement, unit_text: str,
         anomalies.append("no_anchor_in_unit: the unit has no form of the cited entities, "
                          "nor the predicate, nor a literal")
     return anomalies
+
+
+def entities_in_literals(st: Statement, entries: Mapping[str, EntityEntry]) -> List[str]:
+    """Ids of the entries whose name or a form is written inside a literal of the statement."""
+    literals = [a.literal for a in st.args if a.literal and a.literal.strip()]
+    return [e.id for e in entries.values()
+            if any(appears_in(form, literal) for literal in literals
+                   for form in [e.name, *e.forms])]
 
 
 def build_statement(st: Statement, provenance: UnitProvenance,
@@ -422,6 +440,7 @@ def build_statement(st: Statement, provenance: UnitProvenance,
         notes=st.notes,
         provenance=provenance,
         pass_index=pass_index,
+        literal_entities=entities_in_literals(st, entries),
         anomalies=anomalies,
     )
 
@@ -468,8 +487,7 @@ class Inventory(Mapping[str, InventoryEntry]):
             anomalies.append(f"name_not_in_document: {name!r}")
         if not named and not any(in_document):
             anomalies.append("entity_not_in_document: no form of the entry is written in it")
-        twin = next((e for e in self._entries.values()
-                     if _flat(e.name) == _flat(name) and e.type == entry.type), None)
+        twin = self.twin(entry)
         if twin is not None:
             anomalies.append(f"duplicate_entity: same name and type as {twin.id}")
         time = entry.time
@@ -482,6 +500,23 @@ class Inventory(Mapping[str, InventoryEntry]):
         )
         self._entries[entity_id] = stored
         return stored
+
+    def writes(self, expression: str) -> bool:
+        """Whether the document writes the expression, as the checks compare text."""
+        return appears_in(expression.strip(), self._text)
+
+    def twin(self, entry: EntityEntry) -> Optional[InventoryEntry]:
+        """The stored entry with the same normalized name and type, if any."""
+        return next((e for e in self._entries.values()
+                     if _flat(e.name) == _flat(entry.name) and e.type == entry.type), None)
+
+    def add_forms(self, stored: InventoryEntry, forms: Iterable[str]) -> None:
+        """Add to a stored entry the forms it does not have yet, checked like its own."""
+        for form in (f.strip() for f in forms):
+            if _flat(form) not in {_flat(f) for f in stored.forms}:
+                stored.forms.append(form)
+                if not appears_in(form, self._text):
+                    stored.anomalies.append(f"form_not_in_document: {form!r}")
 
     def add(self, entry: EntityEntry) -> InventoryEntry:
         """Store an entry of step 1."""

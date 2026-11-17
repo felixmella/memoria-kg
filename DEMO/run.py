@@ -143,10 +143,12 @@ def print_graph_summary(doc, out_path: Path) -> None:
             totals[step, "prompt"] += c.prompt_tokens
             totals[step, "cached"] += c.cached_tokens
             totals[step, "completion"] += c.completion_tokens
+            totals[step, "cost"] += c.cost or 0
     print(f"Tokens (model {doc.run.model}):")
     for step in [*dict.fromkeys(c.step for c in doc.run.calls), "total"]:
+        cost = f"  USD {totals[step, 'cost']:.4f}" if totals[step, "cost"] else ""
         print(f"  {step:<10} calls={totals[step, 'calls']:<3} prompt={totals[step, 'prompt']}"
-              f"  cached={totals[step, 'cached']}  completion={totals[step, 'completion']}")
+              f"  cached={totals[step, 'cached']}  completion={totals[step, 'completion']}{cost}")
 
 
 def cmd_document_graph(args: argparse.Namespace, in_path: Path, text: str, doc_id: str) -> None:
@@ -182,7 +184,8 @@ def cmd_document_graph(args: argparse.Namespace, in_path: Path, text: str, doc_i
     print(f"Extracting {doc_id!r} ({' + '.join(p.part for p in parts)}) with model {model} "
           f"[method document-graph] ...")
     doc = extract_document_graph(
-        parts, source, client, model, range_chars=args.range_chars, gleanings=args.gleanings,
+        parts, source, client, model, range_chars=args.range_chars,
+        inventory_chars=args.inventory_chars, gleanings=args.gleanings,
         retries=args.retries, progress=progress, traced=traced, session_id=args.session,
     )
     params = request_params(model)
@@ -419,6 +422,9 @@ def main() -> None:
     parser.add_argument("--range-chars", type=int, default=2000,
                         help="document-graph only: source characters of units per "
                              "statements call")
+    parser.add_argument("--inventory-chars", type=int, default=8000,
+                        help="document-graph only: source characters of units per inventory "
+                             "call; a longer minisite is inventoried in several calls")
     parser.add_argument("--retries", type=int, default=1, metavar="N",
                         help="document-graph only: rounds asking again for the units left "
                              "without an answer")

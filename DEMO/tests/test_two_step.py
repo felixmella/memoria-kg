@@ -58,6 +58,8 @@ def model(respond=None, entities=(PAC,)):
 
     def answer(response_format, messages):
         if response_format is InventoryAnswer:
+            if callable(entities):
+                return InventoryAnswer(entities=entities(messages[-1]["content"]))
             return entities if not isinstance(entities, tuple) \
                 else InventoryAnswer(entities=list(entities))
         return respond(asked_units(messages[-1]["content"]), messages[-1]["content"])
@@ -113,7 +115,8 @@ def test_a_range_holds_whole_units_of_one_part():
 def test_an_inventory_call_then_one_statements_call_per_range():
     client = model()
     doc = extract(client)
-    assert steps(doc) == [("inventory", []), ("statements", [0, 1, 2]), ("statements", [3, 4, 5])]
+    assert steps(doc) == [("inventory", [0, 1, 2, 3, 4, 5]), ("statements", [0, 1, 2]),
+                          ("statements", [3, 4, 5])]
     assert [c["response_format"] for c in client.calls] == [
         InventoryAnswer, StatementsAnswer, StatementsAnswer]
     assert [s.provenance.unit_index for s in doc.statements] == [0, 1, 2, 3, 4, 5]
@@ -203,10 +206,69 @@ def test_a_failed_statements_call_is_recorded_and_its_units_asked_again_in_small
 
 def test_without_an_inventory_no_statements_are_asked_for():
     doc = extract(model(entities=FAILURES["length"]))
-    assert steps(doc) == [("inventory", [])]
-    [failure] = doc.run.failures
-    assert (failure.step, failure.error, failure.units) == ("inventory", "length", [])
+    assert steps(doc) == [("inventory", [0, 1, 2, 3, 4, 5])] * 2   # asked once more
+    assert [(f.step, f.error) for f in doc.run.failures] == [("inventory", "length")] * 2
     assert doc.statements == [] and doc.coverage.unit_missing == [0, 1, 2, 3, 4, 5]
+
+
+def test_a_long_document_is_inventoried_by_stretches_that_see_the_inventory_so_far():
+    def entities(user):
+        if "INVENTARIO HASTA AHORA" not in user:
+            return [PAC]
+        # The second stretch repeats an entity, with a new form, and declares a new one.
+        return [{**PAC, "id": "e2", "forms": ["Presidente de la República"]},
+                {**POCURO, "id": "e2"}]
+    client = model(entities=entities)
+    doc = extract(client, inventory_chars=110)
+    assert steps(doc)[:2] == [("inventory", [0, 1, 2]), ("inventory", [3, 4, 5])]
+    first, second = client.prompts()[:2]
+    assert first.endswith("UNIDADES A INVENTARIAR: de la 0 a la 2")
+    assert second.endswith("UNIDADES A INVENTARIAR: de la 3 a la 5")
+    assert 'e1 · PERSON · Pedro Aguirre Cerda' in second.split("INVENTARIO HASTA AHORA")[1]
+    assert second.startswith(first.split("\nUNIDADES A INVENTARIAR")[0])
+    assert [(e.id, e.name, e.forms) for e in doc.inventory] == [
+        ("e1", "Pedro Aguirre Cerda", ["Pedro Aguirre Cerda", "Presidente de la República"]),
+        ("e2", "Pocuro", ["Pocuro"])]
+    assert doc.run.params["inventory_redeclared"] == 1
+    assert [c.entities for c in doc.run.calls[:2]] == [1, 1]
+
+
+MISSPELLED = [{"id": f"e{i}", "name": name, "type": "PLACE", "forms": [name]}
+              for i, name in enumerate(["Pocurro", "Santiado", "Chille"], start=2)]
+
+
+def test_a_miscopied_inventory_is_asked_again_and_the_second_answer_is_kept():
+    answers = iter([[PAC, *MISSPELLED], [PAC, {**POCURO, "id": "e2"}]])
+    doc = extract(model(entities=lambda user: next(answers)))
+    assert [(c.step, c.error) for c in doc.run.calls[:2]] == [
+        ("inventory", "miscopied"), ("inventory", None)]
+    assert [e.name for e in doc.inventory] == ["Pedro Aguirre Cerda", "Pocuro"]
+    [failure] = doc.run.failures
+    assert failure.error == "miscopied" and "Pocurro; Santiado; Chille" in failure.detail
+
+    # A second miscopied answer is kept, with what is wrong with each entry.
+    doc = extract(model(entities=(PAC, *MISSPELLED)))
+    assert len(doc.inventory) == 4 and len(doc.run.failures) == 1
+    assert sum("name_not_in_document" in " ".join(e.anomalies) for e in doc.inventory) == 3
+    # And without retries the first answer is the last one.
+    assert len(extract(model(entities=(PAC, *MISSPELLED)), retries=0).run.failures) == 0
+
+
+def test_a_unit_with_miscopied_statements_is_asked_again_and_then_kept_as_it_comes():
+    garbled = stated("nacer", [("sujeto", "e1"), ("en", '"Pocurro"')], predicate_text="nasió")
+
+    def respond(asked, user):
+        return StatementsAnswer(units=[result(u, garbled if u == 0 else stated()) for u in asked])
+    doc = extract(model(respond))
+    assert steps(doc)[1:] == [("statements", [0, 1, 2]), ("statements", [3, 4, 5]),
+                              ("retry", [0])]
+    [failure] = doc.run.failures
+    assert (failure.units, failure.error) == ([0], "miscopied")
+    assert "literal_not_in_unit: 'Pocurro'" in failure.detail
+    [kept] = [s for s in doc.statements if s.provenance.unit_index == 0]
+    assert [a.split(":")[0] for a in kept.anomalies] == [
+        "literal_not_in_unit", "predicate_text_not_in_unit"]
+    assert doc.coverage.unit_missing == []
 
 
 def test_an_invalid_inventory_entry_costs_only_itself():

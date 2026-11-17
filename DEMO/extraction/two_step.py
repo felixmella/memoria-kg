@@ -3,7 +3,10 @@
 The document is a whole minisite. Its narrative is split into sentences and its chronology
 into entries, numbered consecutively, and the model works on it in two steps:
 
-*Step 1, inventory.* One call reads the document and declares each of its entities once.
+*Step 1, inventory.* The model reads the document and declares each of its entities once. A
+long document is inventoried by stretches, because its inventory does not fit one answer: each
+call gets the whole document and what the earlier calls declared, and adds the entities of
+its stretch.
 
 *Step 2, statements.* Each call gets the document and the inventory and answers for a range of
 units, one result per unit. Ranges are needed, not an optimization: a long chronology would
@@ -19,6 +22,14 @@ An answer is validated item by item. Units left without an answer, because the m
 them, their result was invalid or their call failed, are asked again in smaller ranges
 (`retries` rounds). `gleanings` adds passes that show what was found and ask only for what is
 missing, as in `whole.py`.
+
+*Miscopied answers.* The model served by DeepInfra sometimes derails inside an answer and
+misspells what it copies from then on ("Unibersidad de Florencia", "Pabro Neruda"), whatever
+the sampling parameters. The copy checks see it, so such an answer is treated as a failed one
+while a retry is left: an inventory call where many names are not written in the document, and
+a unit whose statements copy a predicate or a literal the unit does not contain, are recorded
+as failures with error `miscopied` and asked again. The last attempt is kept whatever it
+copies, with its anomalies, so a unit is never lost to this.
 
 The user message of every step-2 call of a document starts with the same text (topic,
 document, inventory), so the provider's prompt cache serves it after the first call.
@@ -51,13 +62,15 @@ from .docgraph import (
     UnitStatements,
     build_statement,
     compact,
+    entities_in_literals,
 )
 from .prompts_v3 import (
+    INVENTORY_PREFIX,
     INVENTORY_SYSTEM,
-    INVENTORY_USER,
     PROMPT_VERSION,
     STATEMENTS_PREFIX,
     STATEMENTS_SYSTEM,
+    inventory_user,
     render_document,
     render_inventory,
     statements_user,
@@ -67,6 +80,13 @@ from .segment import split_blocks, split_sentences
 from .tracing import call_kwargs, document_trace, flush
 
 METHOD = "document-graph"
+
+# An inventory call is taken as miscopied when this many of its names, and this share of them,
+# are not written in the document.
+MISCOPY_MIN = 3
+MISCOPY_SHARE = 0.10
+# The statement anomalies that mean a copied fragment is not in its unit.
+COPY_ANOMALIES = ("literal_not_in_unit", "predicate_text_not_in_unit")
 
 NARRATIVE = "presentacion"
 CHRONOLOGY = "cronologia"
@@ -100,14 +120,16 @@ def segment_document(parts: List[DocumentPart]) -> Tuple[List[UnitProvenance], L
     return units, sources
 
 
-def build_ranges(units: List[UnitProvenance], range_chars: int) -> List[List[UnitProvenance]]:
+def build_ranges(units: List[UnitProvenance], range_chars: int,
+                 within_parts: bool = True) -> List[List[UnitProvenance]]:
     """Group units, in order, into ranges of at most `range_chars` of source text. A unit is
-    never split and a range never holds units of two parts."""
+    never split, and with `within_parts` a range never holds units of two parts."""
     ranges: List[List[UnitProvenance]] = []
     current: List[UnitProvenance] = []
     size = 0
     for u in units:
-        if current and (u.part != current[-1].part or size + len(u.text) > range_chars):
+        crosses = within_parts and current and u.part != current[-1].part
+        if current and (crosses or size + len(u.text) > range_chars):
             ranges.append(current)
             current, size = [], 0
         current.append(u)
@@ -117,12 +139,13 @@ def build_ranges(units: List[UnitProvenance], range_chars: int) -> List[List[Uni
     return ranges
 
 
-def _tokens(usage: Any) -> Dict[str, int]:
+def _tokens(usage: Any) -> Dict[str, Any]:
     details = getattr(usage, "prompt_tokens_details", None)
     return {
         "prompt_tokens": getattr(usage, "prompt_tokens", 0) or 0,
         "completion_tokens": getattr(usage, "completion_tokens", 0) or 0,
         "cached_tokens": getattr(details, "cached_tokens", 0) or 0,
+        "cost": getattr(usage, "estimated_cost", None),  # DeepInfra reports it per call
     }
 
 
@@ -138,6 +161,7 @@ def extract_document_graph(
     client,
     model: str,
     range_chars: int = 2000,
+    inventory_chars: int = 8000,
     gleanings: int = 0,
     retries: int = 1,
     progress: Optional[Callable[[CallRecord], None]] = None,
@@ -164,6 +188,7 @@ def extract_document_graph(
         "prompt_version": PROMPT_VERSION,
         "n_units": len(units),
         "range_chars": range_chars,
+        "inventory_chars": inventory_chars,
         "gleanings": gleanings,
         "retries": retries,
         "topic": topic,
@@ -206,8 +231,9 @@ def extract_document_graph(
             return None
 
     def take(answer: StatementsAnswer, asked: List[int], step: str, pass_index: int,
-             record: CallRecord) -> None:
-        """Store what one step-2 answer says about the units it was asked about."""
+             record: CallRecord, final: bool) -> None:
+        """Store what one step-2 answer says about the units it was asked about. Unless the
+        answer is `final`, a unit with miscopied statements is left to be asked again."""
         nonlocal repeats_dropped
         declared = [e for e in (validated(EntityEntry, raw, step, pass_index, [])
                                 for raw in answer.new_entities) if e is not None]
@@ -228,15 +254,26 @@ def extract_document_graph(
                 coverage.unit_duplicated += 1
                 continue
             seen.add(result.unit)
-            if step != "gleaning":
-                answered.add(result.unit)
-                if result.has_statements != bool(result.statements):
-                    coverage.flag_mismatch.append(result.unit)
+            built = []
             for st in result.statements:
                 for arg in st.args:
                     if arg.entity and arg.entity.strip() in stored_ids:
                         arg.entity = stored_ids[arg.entity.strip()]
-                stored = build_statement(st, by_index[result.unit], inventory, pass_index)
+                built.append(build_statement(st, by_index[result.unit], inventory, pass_index))
+            miscopied = [a for s in built for a in s.anomalies
+                         if a.split(":")[0] in COPY_ANOMALIES]
+            if miscopied and not final:
+                run.failures.append(UnitFailure(
+                    units=[result.unit], pass_index=pass_index, step=step, error="miscopied",
+                    detail="; ".join(miscopied) + "\n"
+                           + json.dumps(raw, ensure_ascii=False, default=str)[:2000],
+                ))
+                continue
+            if step != "gleaning":
+                answered.add(result.unit)
+                if result.has_statements != bool(result.statements):
+                    coverage.flag_mismatch.append(result.unit)
+            for stored in built:
                 if _statement_key(stored) in known:
                     repeats_dropped += 1
                     continue
@@ -254,25 +291,58 @@ def extract_document_graph(
     ) as trace:
         run.trace_id = trace.id
 
-        # Step 1: the inventory.
-        answer, record = call("inventory", INVENTORY_SYSTEM,
-                              INVENTORY_USER.format(topic=topic, document=document),
-                              InventoryAnswer, [])
-        if answer is not None:
-            for raw in answer.entities:
-                entry = validated(EntityEntry, raw, "inventory", 0, [])
-                if entry is not None:
-                    inventory.add(entry)
-            record.entities = len(inventory)
-        if progress:
-            progress(record)
+        # Step 1: the inventory, one call per stretch of the document.
+        inventoried = False
+        redeclared = 0
+        inventory_prefix = INVENTORY_PREFIX.format(topic=topic, document=document)
+        attempts = 2 if retries > 0 else 1
+        for stretch in build_ranges(units, inventory_chars, within_parts=False):
+            asked = [u.unit_index for u in stretch]
+            user = inventory_user(inventory_prefix, asked[0], asked[-1],
+                                  so_far=render_inventory(inventory.entries) if inventory else "")
+            for attempt in range(1, attempts + 1):
+                answer, record = call("inventory", INVENTORY_SYSTEM, user, InventoryAnswer, asked)
+                entries = [] if answer is None else [
+                    e for e in (validated(EntityEntry, raw, "inventory", 0, [])
+                                for raw in answer.entities) if e is not None]
+                unwritten = [e.name for e in entries if not inventory.writes(e.name)]
+                if attempt < attempts and len(unwritten) >= max(
+                        MISCOPY_MIN, MISCOPY_SHARE * len(entries)):
+                    run.failures.append(UnitFailure(
+                        units=asked, step="inventory", error="miscopied",
+                        detail=f"{len(unwritten)} of {len(entries)} names are not written in "
+                               f"the document: " + "; ".join(unwritten[:30]),
+                    ))
+                    record.error = "miscopied"
+                    answer = None
+                if answer is not None or attempt == attempts:
+                    break
+                if progress:
+                    progress(record)
+            if answer is not None:
+                inventoried = True
+                before = len(inventory)
+                for entry in entries:
+                    twin = inventory.twin(entry) if before else None
+                    if twin is not None:
+                        # An entity an earlier stretch declared: it is one entry, and what
+                        # this call adds to it are the forms it had not been given.
+                        inventory.add_forms(twin, entry.forms)
+                        redeclared += 1
+                    else:
+                        inventory.add(entry)
+                record.entities = len(inventory) - before
+            if progress:
+                progress(record)
+        run.params["inventory_redeclared"] = redeclared
 
         # Step 2: the statements. Without an inventory there is nothing to state them about.
-        if answer is not None:
+        if inventoried:
             prefix = STATEMENTS_PREFIX.format(
                 topic=topic, document=document, inventory=render_inventory(inventory.entries))
 
-            def ask(asked_units: List[UnitProvenance], step: str, pass_index: int = 0) -> None:
+            def ask(asked_units: List[UnitProvenance], step: str, pass_index: int = 0,
+                    final: bool = True) -> None:
                 asked = [u.unit_index for u in asked_units]
                 added = [e for e in inventory.entries if e.origin == ORIGIN_STATEMENTS]
                 found = ""
@@ -286,14 +356,14 @@ def extract_document_graph(
                 answer, record = call(step, STATEMENTS_SYSTEM, user, StatementsAnswer, asked,
                                       pass_index)
                 if answer is not None:
-                    take(answer, asked, step, pass_index, record)
+                    take(answer, asked, step, pass_index, record, final)
                 if progress:
                     progress(record)
 
             ranges = build_ranges(units, range_chars)
             run.params["n_ranges"] = len(ranges)
             for asked_units in ranges:
-                ask(asked_units, "statements")
+                ask(asked_units, "statements", final=retries <= 0)
             for attempt in range(1, max(0, retries) + 1):
                 missing = [u for u in units if u.unit_index not in answered]
                 if not missing:
@@ -301,12 +371,14 @@ def extract_document_graph(
                 # Smaller ranges each round: a truncated answer needs less to write, and a
                 # skipped unit is harder to skip in a short list.
                 for asked_units in build_ranges(missing, max(1, range_chars // 2 ** attempt)):
-                    ask(asked_units, "retry")
+                    ask(asked_units, "retry", final=attempt >= retries)
             for pass_index in range(1, max(0, gleanings) + 1):
                 for asked_units in ranges:
                     ask(asked_units, "gleaning", pass_index)
 
         statements.sort(key=lambda s: s.provenance.unit_index)  # stable: call order within a unit
+        for s in statements:  # against the final inventory, which later calls may have extended
+            s.literal_entities = entities_in_literals(s, inventory)
         coverage.answered = len(answered)
         coverage.unit_missing = [u.unit_index for u in units if u.unit_index not in answered]
         doc = DocumentGraph(source=source, run=run, units=units,

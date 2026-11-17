@@ -90,12 +90,17 @@ statements with any number of arguments. An argument has a role (`sujeto`, `obje
 `atributo`, or the preposition the text introduces it with) and a value, which is an
 inventory entity or a literal copied from the text. `IMPLEMENTATION_PLAN.md` has the design.
 
-It takes two steps (prompt `v3`, `extraction/prompts_v3.py`): one call for the inventory,
-then one call per range of `--range-chars` source characters for the statements, each with
-the whole document and the inventory as context. Units the model leaves unanswered are asked
-again (`--retries`), and `--gleanings N` adds passes asking for what was missed. Python then
-checks every entry and statement against the text; what fails is recorded in its
-`anomalies` as `<name>: <detail>`.
+It takes two steps (prompt `v3`, `extraction/prompts_v3.py`): the inventory, in one call per
+`--inventory-chars` source characters (one call for most minisites), then one call per range
+of `--range-chars` for the statements. Every call gets the whole document, so the calls of a
+minisite share a cached prefix. Units the model leaves unanswered are asked again
+(`--retries`), and `--gleanings N` adds passes asking for what was missed. Python then checks
+every entry and statement against the text; what fails is recorded in its `anomalies` as
+`<name>: <detail>`.
+
+The model on DeepInfra sometimes misspells what it copies for the rest of an answer. Such an
+answer is recorded as a failure with error `miscopied` and asked again while a retry is left;
+the last attempt is kept as it comes, with its anomalies.
 
 `extraction/reader.py` opens a saved file of either version. `load.py` loads version 2 only:
 the loader for document graphs is not built yet.
@@ -104,6 +109,18 @@ A call that fails (truncated output, content filter, refusal, invalid output, AP
 recorded in `run.failures` with whatever the model returned, and the run goes on; a run where
 every call failed writes nothing. Contract violations the model makes are recorded per
 triple in `anomalies`, never raised.
+
+## Compare runs: `metrics.py`
+
+```bash
+python metrics.py data/output/build-deepinfra-01 data/output/dev-v3-01    # one column per run
+python metrics.py data/output/dev-v3-01 --statements                      # and every statement
+```
+
+Offline. It computes the same indicators for triple runs and document-graph runs (units
+covered, predicates ending in a preposition, entity names, output per source character,
+anomalies by kind), and for document graphs the inventory and argument counts and the tokens
+and cost of the run. Its docstring defines each indicator.
 
 ## Load: `load.py`
 

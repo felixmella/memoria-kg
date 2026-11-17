@@ -117,7 +117,8 @@ PRESENTACIÓN
 CRONOLOGÍA
 [7] 1910 Viaja a Lima y Buenos Aires.
 [8] 1915 Se casa con el médico Julio Barros. Dona su biblioteca a la Escuela Normal de Preceptoras.
-[9] 1934 Es sepultada en el Cementerio General."""
+[9] 1920 Es elegida presidenta de la Sociedad de Maestras de Aconcagua.
+[10] 1934 Es sepultada en el Cementerio General."""
 
 EJEMPLO_INVENTARIO = """\
 e1 · PERSON · Elena Marchant Rivas · formas: "Elena Marchant Rivas"
@@ -135,13 +136,15 @@ e12 · ORG · Biblioteca Popular de Quillota · formas: "Biblioteca Popular de Q
 e13 · PLACE · Lima · formas: "Lima"
 e14 · PLACE · Buenos Aires · formas: "Buenos Aires"
 e15 · PERSON · Julio Barros · formas: "el médico Julio Barros"
-e16 · PLACE · Cementerio General · formas: "Cementerio General"
+e16 · ORG · Sociedad de Maestras de Aconcagua · formas: "Sociedad de Maestras de Aconcagua"
+e17 · PLACE · Cementerio General · formas: "Cementerio General"
 """.rstrip()
 
 EJEMPLO_FUERA = """\
-Quedan fuera: "educadora", "escritora", "inspectora" y "directora" (ocupaciones genéricas), "su
-prosa", "la escuela" (no tiene nombre), "su biblioteca", "la apertura de la Biblioteca Popular
-de Quillota" (nominalización de un hecho: la entidad es la biblioteca) y todas las fechas."""
+Quedan fuera: "educadora", "escritora", "inspectora", "directora" y "presidenta" (ocupaciones
+genéricas), "su prosa", "la escuela" (no tiene nombre), "su biblioteca", "la apertura de la
+Biblioteca Popular de Quillota" (nominalización de un hecho: la entidad es la biblioteca) y
+todas las fechas."""
 
 # --------------------------------------------------------------------------------------
 # Step 1: inventory
@@ -151,21 +154,26 @@ ENTRADA_INVENTARIO = """\
 ENTRADA
 Este es el paso 1. Recibes el TEMA y el DOCUMENTO completo con sus unidades numeradas: las
 oraciones de la PRESENTACIÓN y las entradas de la CRONOLOGÍA (cada entrada empieza con su
-fecha). Devuelves el inventario en "entities".
+fecha). Devuelves en "entities" las entidades de las UNIDADES A INVENTARIAR. Un documento
+largo se inventaría por tramos: entonces recibes también el INVENTARIO HASTA AHORA.
 
 """
 
 INVENTARIO = """\
 INVENTARIO
-- Recorre todo el documento, presentación y cronología, y declara cada entidad UNA sola vez,
-  aunque el documento la nombre de varias maneras.
-- id: e1, e2, e3, ... en el orden en que aparecen.
+- Recorre las UNIDADES A INVENTARIAR y declara cada entidad UNA sola vez, aunque el
+  documento la nombre de varias maneras o escriba su nombre de dos formas ("Ministro de
+  Marina" y "ministro de la Marina" son una entidad con dos formas).
+- Si recibes un INVENTARIO HASTA AHORA, declara solo las entidades que faltan en él y no
+  repitas ninguna de las que ya están, aunque vuelvan a aparecer en tus unidades.
+- id: e1, e2, e3, ... en el orden en que aparecen; con un INVENTARIO HASTA AHORA, continúa su
+  numeración.
 - name: la forma más completa del nombre que está ESCRITA en el documento, sin el artículo
   inicial. No la completes con lo que sabes: si el documento solo dice "Partido Liberal", el
   nombre no es "Partido Liberal de Chile".
 - type: uno de los tipos de arriba.
-- forms: todas las expresiones con que el documento nombra a la entidad, copiadas tal como
-  están escritas: el nombre completo, las formas cortas ("Marchant") y las descripciones que
+- forms: todas las expresiones con que el documento, en cualquiera de sus unidades, nombra a
+  la entidad, copiadas tal como están escritas: el nombre completo, las formas cortas ("Marchant") y las descripciones que
   la refieren ("ese establecimiento", "la educadora"). Sin pronombres ("ella", "lo", "su").
 - description: una frase breve que identifique a la entidad (quién o qué es, de dónde, de
   cuándo). Aquí sí puedes usar lo que sabes. null si no tienes nada que agregar.
@@ -179,11 +187,30 @@ INVENTORY_SYSTEM = (
     + "\n" + EJEMPLO_FUERA + "\n"
 )
 
-INVENTORY_USER = """\
+# Identical in every inventory call of one document.
+INVENTORY_PREFIX = """\
 TEMA: {topic}
 
 DOCUMENTO
-{document}"""
+{document}
+"""
+
+SO_FAR = """\
+
+INVENTARIO HASTA AHORA
+{inventory}
+"""
+
+INVENTORY_REQUEST = """\
+
+UNIDADES A INVENTARIAR: de la {first} a la {last}"""
+
+
+def inventory_user(prefix: str, first: int, last: int, so_far: str = "") -> str:
+    """The user message of one inventory call: the document, what earlier calls declared,
+    and the stretch of units this call inventories."""
+    return (prefix + (SO_FAR.format(inventory=so_far) if so_far else "")
+            + INVENTORY_REQUEST.format(first=first, last=last))
 
 # --------------------------------------------------------------------------------------
 # Step 2: statements
@@ -211,6 +238,9 @@ AFIRMACIÓN
   afirmaciones separadas.
 - No afirmes como hecho lo que el texto solo presenta como propuesto, intentado, prometido o
   promovido: el verbo o el sustantivo que lo dice se conserva en el predicado.
+- Toda afirmación tiene al menos un participante que es una entidad. Un hecho en que no
+  participa ninguna ("la inflación iba en aumento", "los estudiantes iniciaron una huelga") no
+  se extrae; tampoco declares como entidad algo que no lo es para poder extraerlo.
 - Las valoraciones, las metáforas y la retórica no se extraen. Ignora las referencias
   bibliográficas y sus años.
 - Fidelidad: nada que el texto no respalde. Ante la duda, baja confidence o no lo extraigas.
@@ -227,11 +257,18 @@ PREDICADO
   También la pasiva con "se": "se inauguró el puente" => inaugurar.
 - El "se" de un verbo pronominal se conserva: casarse, trasladarse, graduarse.
 - Se normaliza la forma, no el vocabulario: no cambies una palabra por un sinónimo.
-- El auxiliar que no cambia lo afirmado se omite ("logró ingresar" => ingresar). El verbo que
-  sí lo cambia se conserva: intentar, prometer, proponer, promover.
+- El auxiliar que no cambia lo afirmado se omite: "logró ingresar" => ingresar; "debió
+  renunciar", "se vio obligado a renunciar" => renunciar; "acabó por apoyar" => apoyar. El
+  verbo que sí lo cambia se conserva: intentar, prometer, proponer, promover.
+- Es el infinitivo del verbo aunque su participio sea irregular: "fue electo" => elegir, "fue
+  impreso" => imprimir.
+- Si el texto niega el hecho, el predicado conserva la negación: "no aceptó el cargo" => no
+  aceptar. Nunca escribas como ocurrido lo que el texto niega.
 - Si el hecho no tiene verbo, porque va en una convención como "(Quillota, 1871 - Santiago,
   1934)" o en una entrada sin verbo, usa un infinitivo breve (nacer, morir) y
   predicate_text=null.
+- Copia con exactitud: predicate_text y los literales deben poder encontrarse letra por letra
+  en la unidad.
 
 """
 
@@ -244,8 +281,10 @@ Cada argumento tiene un role y un valor. Los roles se deciden leyendo el hecho e
   role es ese marcador, copiado de la unidad en minúsculas y con las contracciones deshechas
   ("al" => a, "del" => de). Una locución se copia completa: "junto a", "a través de".
 - atributo: un argumento sin marcador que no es sujeto ni objeto ("la designaron Visitadora").
-- El agente de una pasiva es el sujeto, y su "por" no se copia. Una pasiva sin agente no tiene
-  sujeto: no lo inventes.
+- El agente de una pasiva es el sujeto, y su "por" no se copia: "fue designada por el
+  presidente Ramón Cifuentes" => sujeto: e9, nunca por: e9. En una pasiva sin agente nadie es
+  sujeto, y la persona o cosa afectada es el objeto: en "fue elegida presidenta", "es
+  ascendido a capitán" y "se creó la escuela", ella, él y la escuela son objeto.
 - La "a" que acompaña a un objeto directo de persona no es un marcador: en "designó a Elena
   Marchant", ella es el objeto. La "a" de un destinatario sí lo es: "donó su biblioteca a la
   escuela" => a.
@@ -269,7 +308,17 @@ Para cada expresión que participa en el hecho vale la primera regla que calce:
    propio marcador: "fue directora de ese establecimiento" => ser directora {de: e5};
    "gestionó la apertura de la Biblioteca Popular" => gestionar la apertura {de: e12}.
 5. Cualquier otra cosa => literal.
-- Un literal es un fragmento continuo copiado de la unidad, sin comillas.
+- Un literal es un fragmento continuo copiado de la unidad, sin comillas y sin la preposición
+  que lo introduce ("reprimió a la oposición" => objeto: "la oposición").
+- Un literal no contiene entidades del inventario. Antes de escribir un literal, comprueba
+  que no incluya ningún nombre ni forma del INVENTARIO. Si incluye uno, sepáralo con la regla
+  4 en vez de copiar la expresión entera: no {objeto: "la apertura de la Biblioteca Popular de
+  Quillota"}, sino gestionar la apertura {de: e12}; no {a: "inspectora del Liceo de Niñas"},
+  sino ascender a inspectora {de: e5}. Dos entidades coordinadas tampoco van juntas en un
+  literal: "entre Lima y Buenos Aires" => entre: e13, entre: e14. La única excepción es la
+  subordinada de la regla 3.
+- Un pronombre o un relativo ("que", "quien", "ella", "lo") nunca es un valor: escribe
+  aquello a lo que se refiere.
 - La regla 4 vale igual después de "ser" o "estar". Si lo que sigue al verbo no contiene
   ninguna entidad, es un literal con role atributo: "fue una educadora" => ser {atributo:
   "educadora"}.
@@ -333,8 +382,10 @@ entre comillas es un literal; un id es una entidad.
     (el marcador omitido por la coordinación se repite)
 [8] casarse {sujeto: e1, con: e15}, 1915
     donar {sujeto: e1, objeto: "su biblioteca", a: e4}, 1915
-[9] sepultar {objeto: e1, en: e16}, 1934
-    (pasiva sin agente: no hay sujeto)
+[9] elegir presidenta {objeto: e1, de: e16}, 1920
+    (pasiva sin agente: nadie es sujeto y la elegida es el objeto; regla 4)
+[10] sepultar {objeto: e1, en: e17}, 1934
+    (pasiva sin agente)
 
 El resultado de la unidad 4 completo, como va en "units":
 {"unit": 4, "has_statements": true, "statements": [{"predicate_text": "fue designada",
