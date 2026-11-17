@@ -379,13 +379,19 @@ def test_the_prompts_take_nothing_from_the_pilot_documents():
 
 # ---- run.py and load.py ----
 
-def test_load_refuses_a_document_graph_until_its_loader_exists(tmp_path):
+def test_load_takes_one_contract_version_at_a_time_and_document_graphs_only_aligned(tmp_path):
     import load
+    from tests.support import document
 
-    path = tmp_path / "Doc.json"
-    path.write_text(extract(model()).model_dump_json(), encoding="utf-8")
-    with pytest.raises(SystemExit, match="schema version 3"):
-        load.read_triples(path)
+    graph, triples = tmp_path / "Doc.json", tmp_path / "Triples.json"
+    graph.write_text(extract(model()).model_dump_json(), encoding="utf-8")
+    triples.write_text(document([[(("A", "PERSON"), "ser", None)]]).model_dump_json(),
+                       encoding="utf-8")
+    assert len(load.read_inputs([str(graph)], align=True)) == 1
+    with pytest.raises(SystemExit, match="loaded with --align"):
+        load.read_inputs([str(graph)], align=False)
+    with pytest.raises(SystemExit, match="mix contract versions"):
+        load.read_inputs([str(graph), str(triples)], align=True)
 
 
 def arguments(tmp_path, **changes):

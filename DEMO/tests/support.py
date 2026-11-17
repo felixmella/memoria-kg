@@ -149,3 +149,46 @@ def document(units: List[list], doc_id: str = "Doc (1900-1950)"):
         run=ExtractionRun(method="test", model="test", started_at="2026-01-01T00:00:00+00:00"),
         triples=triples,
     )
+
+
+def document_graph(entities: List[tuple], units: List[list], doc_id: str = "Doc (1900-1950)"):
+    """A DocumentGraph whose unit i is one sentence with the statements in `units[i]`.
+
+    An entity is `(id, name, type)`, optionally followed by its forms. A statement is
+    `(predicate, [(role, value), ...])`, where a value is an entity id or, in double quotes,
+    a literal. Built without the checks: provenance spans are exact, anomalies empty.
+    """
+    from extraction.docgraph import (
+        Argument, DocumentGraph, GraphRun, InventoryEntry, MinisiteSource, PartSource,
+        StoredStatement, UnitProvenance,
+    )
+    from extraction.schema import EntityType, TemporalInfo, TemporalKind, UnitKind
+
+    sentences = [f"Oración número {i}." for i in range(len(units))]
+    text = " ".join(sentences)
+    provenance, statements, pos = [], [], 0
+    for i, (sentence, spec) in enumerate(zip(sentences, units)):
+        unit = UnitProvenance(unit_index=i, unit_kind=UnitKind.SENTENCE, char_start=pos,
+                              char_end=pos + len(sentence), text=sentence, part="presentacion")
+        provenance.append(unit)
+        for predicate, args in spec:
+            statements.append(StoredStatement(
+                predicate_text=None, predicate=predicate,
+                args=[Argument(role=role, literal=value.strip('"')) if value.startswith('"')
+                      else Argument(role=role, entity=value) for role, value in args],
+                time=TemporalInfo(value=None, kind=TemporalKind.UNKNOWN, explicit=False,
+                                  raw_mention=None),
+                confidence=0.9, provenance=unit,
+            ))
+        pos += len(sentence) + 1
+    part = PartSource(part="presentacion", doc_id=doc_id, unit_kind=UnitKind.SENTENCE,
+                      first_unit=0, n_units=len(units), n_chars=len(text),
+                      text_sha1=hashlib.sha1(text.encode("utf-8")).hexdigest())
+    return DocumentGraph(
+        source=MinisiteSource(doc_id=doc_id, article_id=doc_id, title=doc_id, parts=[part]),
+        run=GraphRun(method="test", model="test", started_at="2026-01-01T00:00:00+00:00"),
+        units=provenance,
+        inventory=[InventoryEntry(id=e[0], name=e[1], type=EntityType(e[2]),
+                                  forms=list(e[3]) if len(e) > 3 else [e[1]]) for e in entities],
+        statements=statements,
+    )

@@ -54,8 +54,8 @@ def rows_from(observations: List[dict], document: str,
         if o.get("name") not in ("align-entity", "align-predicate"):
             continue
         given, out = _json(o.get("input")), _json(o.get("output"))
-        route = out.get("route")
-        if route not in JUDGED:
+        route = out.get("route") or ""
+        if route not in JUDGED and not route.startswith("veto:"):
             continue
         candidates = out.get("candidates") or []
         by_key = {c["key"]: c for c in candidates}
@@ -76,7 +76,7 @@ def rows_from(observations: List[dict], document: str,
             "route": route,
             "incoming": incoming,
             "incoming_type": given.get("type") or "",
-            "decision": DECISION[route],
+            "decision": DECISION.get(route, f"kept apart from ({route})"),
             "candidate": target.get("name") or target.get("key") or "",
             "candidate_type": target.get("type") or "",
             "score": target.get("score", ""),

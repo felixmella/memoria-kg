@@ -23,11 +23,14 @@ from pathlib import Path
 
 from env import load_env
 from extraction.models import endpoint_problem, request_params
+from extraction.docgraph import DocumentGraph
 from extraction.reader import read_extraction
 from extraction.schema import DocumentExtraction
 from extraction.sources import published_source
 from extraction.tracing import document_trace, flush
 from graph.connection import Neo4jConnection
+from graph.doc_aligner import ALIGN_PROMPT_VERSION
+from graph.doc_loader import load_document_graph
 from graph.loader import LoadResult, derive_article_id, load_document, load_document_aligned
 from graph.model import ensure_constraints, ensure_vector_indexes
 
@@ -95,22 +98,26 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
     went down each route. Its id is written onto every Statement as `load_trace_id`, next to
     the `extraction_trace_id` of the call that extracted it.
     """
+    document_graph = isinstance(doc, DocumentGraph)
     before_e, before_p = dict(aligner.stats), dict(pred_aligner.stats)
     with document_trace(
         name=f"graph-load:{doc.source.doc_id}",
         traced=traced,
         input={"doc_id": doc.source.doc_id, "article_id": article_id,
-               "n_triples": len(doc.triples), "extraction_method": doc.run.method,
+               "n_items": len(doc.statements if document_graph else doc.triples),
+               "extraction_method": doc.run.method,
                "extraction_model": doc.run.model,
                "extraction_trace_id": doc.run.trace_id},
         metadata={"judge_model": judge_model, "embed_model": embed_model,
+                  **({"align_prompt_version": ALIGN_PROMPT_VERSION} if document_graph else {}),
                   **({"judge_params": request_params(judge_model)}
                      if request_params(judge_model) else {})},
         tags=["graph-load", judge_model],
         session_id=session_id,
     ) as trace:
-        result = load_document_aligned(conn, doc, article_id, aligner, pred_aligner, client,
-                                       embed_model, load_trace_id=trace.id, traced=traced)
+        load = load_document_graph if document_graph else load_document_aligned
+        result = load(conn, doc, article_id, aligner, pred_aligner, client, embed_model,
+                      load_trace_id=trace.id, traced=traced)
         trace.update(output={**result._asdict(),
                              "entities": _delta(before_e, aligner.stats),
                              "predicates": _delta(before_p, pred_aligner.stats)})
@@ -124,10 +131,14 @@ def print_stats(conn: Neo4jConnection) -> None:
     )
     for r in counts:
         print(f"  {r['label']:<12} {r['n']}")
-    unary = conn.run(
-        "MATCH (st:Statement) WHERE NOT (st)-[:OBJECT]->() RETURN count(st) AS n"
-    )[0]["n"]
-    print(f"  (intransitive Statements without object: {unary})")
+    arg_edges = conn.run("MATCH (:Statement)-[r:ARG]->() RETURN count(r) AS n")[0]["n"]
+    if arg_edges:
+        print(f"  (document graph: {arg_edges} ARG edges)")
+    else:
+        unary = conn.run(
+            "MATCH (st:Statement) WHERE NOT (st)-[:OBJECT]->() RETURN count(st) AS n"
+        )[0]["n"]
+        print(f"  (intransitive Statements without object: {unary})")
     flagged = conn.run(
         "MATCH (st:Statement) WHERE st.alignment_anomalies IS NOT NULL RETURN count(st) AS n"
     )[0]["n"]
@@ -137,8 +148,8 @@ def print_stats(conn: Neo4jConnection) -> None:
     print("\nTop entities by statement degree:")
     top = conn.run(
         """
-        MATCH (e:Entity)<-[:SUBJECT|OBJECT]-(s:Statement)
-        RETURN e.canonical_name AS name, e.type AS type, count(s) AS deg
+        MATCH (e:Entity)<-[:SUBJECT|OBJECT|ARG]-(s:Statement)
+        RETURN e.canonical_name AS name, e.type AS type, count(DISTINCT s) AS deg
         ORDER BY deg DESC LIMIT 10
         """
     )
@@ -148,7 +159,7 @@ def print_stats(conn: Neo4jConnection) -> None:
     print("\nEntities appearing across multiple files:")
     cross = conn.run(
         """
-        MATCH (e:Entity)<-[:SUBJECT|OBJECT]-(s:Statement)
+        MATCH (e:Entity)<-[:SUBJECT|OBJECT|ARG]-(s:Statement)
         WITH e, count(DISTINCT s.doc_id) AS docs, collect(DISTINCT s.doc_id) AS ids
         WHERE docs > 1
         RETURN e.canonical_name AS name, docs, ids ORDER BY docs DESC, name LIMIT 15
@@ -171,18 +182,43 @@ def print_stats(conn: Neo4jConnection) -> None:
             print(f"  '{r['label']}'  <-  {r['members']}")
 
 
-def read_triples(path: Path) -> DocumentExtraction:
-    """A saved triple extraction, or exit saying why the file cannot be loaded."""
-    if not path.exists():
-        sys.exit(f"Input not found: {path}")
-    doc = read_extraction(path)
-    if not isinstance(doc, DocumentExtraction):
-        # A document graph has no SUBJECT and OBJECT to write; its loader (ARG edges, one
-        # alignment per inventory entry) is not built yet.
-        sys.exit(f"{path} is a document-graph extraction (schema version "
-                 f"{doc.run.schema_version}); load.py only loads triple extractions "
-                 f"(version 2) so far.")
-    return doc
+def read_inputs(paths: list, align: bool) -> list:
+    """The saved extractions to load, or exit saying why they cannot be loaded together.
+
+    Triples (version 2) and document graphs (version 3) are written as different graph models
+    and never share a load; a document graph is only loaded aligned.
+    """
+    docs = []
+    for path in map(Path, paths):
+        if not path.exists():
+            sys.exit(f"Input not found: {path}")
+        docs.append(read_extraction(path))
+    versions = sorted({d.run.schema_version for d in docs})
+    if len(versions) > 1:
+        sys.exit(f"The inputs mix contract versions {versions}: triples and document graphs "
+                 f"are different graph models. Load them into separate databases.")
+    if docs and isinstance(docs[0], DocumentGraph) and not align:
+        sys.exit("Document-graph extractions (schema version 3) are loaded with --align: "
+                 "there is no exact-string load for them.")
+    return docs
+
+
+def assert_graph_model(conn: Neo4jConnection, document_graph: bool) -> None:
+    """Refuse to write one graph model onto the other.
+
+    A triple graph links statements with SUBJECT and OBJECT, a document graph with ARG. The
+    aligners' sample queries, the statistics and the audit read one or the other, so a mixed
+    graph would be half invisible to each.
+    """
+    found = {r["type"] for r in conn.run(
+        "MATCH (:Statement)-[r]->(:Entity) RETURN DISTINCT type(r) AS type")}
+    other = found & ({"SUBJECT", "OBJECT"} if document_graph else {"ARG"})
+    if other:
+        held, incoming = (("triples", "document graphs") if document_graph
+                          else ("document graphs", "triples"))
+        sys.exit(f"Refusing to load {incoming}: the graph already holds {held} "
+                 f"({', '.join(sorted(other))} relationships). "
+                 "Use --reset, or point NEO4J_LOCAL_URI at a fresh database.")
 
 
 def main() -> None:
@@ -205,8 +241,8 @@ def main() -> None:
                              "a whole build, extraction through graph, in one place.")
     args = parser.parse_args()
 
-    for inp in args.inputs:  # refuse an unloadable file before touching any database
-        read_triples(Path(inp))
+    docs = read_inputs(args.inputs, args.align)   # before touching any database
+    document_graph = bool(docs) and isinstance(docs[0], DocumentGraph)
 
     load_env()
     judge_model = embed_model = embed_dim = None
@@ -242,6 +278,7 @@ def main() -> None:
         print("Graph wiped (--reset).")
 
     if args.inputs:
+        assert_graph_model(conn, document_graph)
         assert_uniform_mode(conn, aligned=args.align)
         if args.align:
             assert_embedding_dim(conn, embed_model, embed_dim)
@@ -257,13 +294,19 @@ def main() -> None:
             print(f"Langfuse tracing: ON (session {args.session or '-'})")
         else:
             print(f"Langfuse tracing: OFF ({tracing_available()[1]})")
-        aligner = EntityAligner(conn, client, judge_model, traced=traced)
-        pred_aligner = PredicateAligner(conn, client, judge_model, embed_model, traced=traced)
+        if document_graph:
+            from graph.doc_aligner import EntryAligner, NormalizedPredicateAligner
+            aligner = EntryAligner(conn, client, judge_model, traced=traced)
+            pred_aligner = NormalizedPredicateAligner(conn, client, judge_model, embed_model,
+                                                      traced=traced)
+        else:
+            aligner = EntityAligner(conn, client, judge_model, traced=traced)
+            pred_aligner = PredicateAligner(conn, client, judge_model, embed_model,
+                                            traced=traced)
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}")
 
-    for inp in args.inputs:
+    for inp, doc in zip(args.inputs, docs):
         path = Path(inp)
-        doc = read_triples(path)
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
         # Documents extracted before data/input/sources.json existed carry no URL.
@@ -275,7 +318,12 @@ def main() -> None:
             r = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
                             embed_model, judge_model, traced, args.session)
             notes = [f"{r.existing} already in the graph"] if r.existing else []
-            notes += [f"{r.duplicates} duplicate triple(s) folded"] if r.duplicates else []
+            notes += [f"{r.duplicates} duplicate(s) folded"] if r.duplicates else []
+            if document_graph:
+                notes += [f"{r.skipped} without an entity, not loaded"] if r.skipped else []
+                notes += [f"{r.entries} entries aligned"]
+                notes += ([f"{r.merged_entries} entries share an entity with another"]
+                          if r.merged_entries else [])
             print(f"Loaded {r.statements} statement(s) from {path.name} -> article "
                   f"'{article_id}'" + (f" ({'; '.join(notes)})" if notes else ""))
         else:

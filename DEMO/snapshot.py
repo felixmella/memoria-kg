@@ -40,6 +40,10 @@ FORMAT = 1
 # label makes export fail, rather than silently leaving part of the graph out of the file.
 KEYS = {"Source": "article_id", "Entity": "key", "Predicate": "key", "Statement": "id"}
 BATCH = 500
+# Relationship types that can hold several edges between the same two nodes, and the
+# properties that tell them apart: a statement can name one entity in two arguments, and an
+# entity can come from two inventory entries of one document.
+REL_KEYS = {"ARG": ("order",), "MENTIONED_IN": ("doc_id", "entry_id")}
 
 
 def _encode(value):
@@ -133,11 +137,14 @@ def import_graph(conn: Neo4jConnection, snap: dict) -> None:
     for (rtype, sl, el), rows in groups.items():
         if sl not in KEYS or el not in KEYS or not rtype.replace("_", "").isalnum():
             raise SystemExit(f"Refusing unexpected relationship {rtype} ({sl} -> {el}).")
+        # Merged on its distinguishing properties: merging on the type alone would collapse
+        # two ARG edges between a statement and an entity into one.
+        identity = ", ".join(f"{k}: r.p.{k}" for k in REL_KEYS.get(rtype, ()))
         for batch in _batches(rows):
             conn.write(
                 f"UNWIND $rows AS r "
                 f"MATCH (a:{sl} {{{KEYS[sl]}: r.s}}) MATCH (b:{el} {{{KEYS[el]}: r.e}}) "
-                f"MERGE (a)-[x:{rtype}]->(b) SET x = r.p",
+                f"MERGE (a)-[x:{rtype} {{{identity}}}]->(b) SET x = r.p",
                 rows=[{"s": r["start"][1], "e": r["end"][1],
                        "p": {k: _decode(v) for k, v in r["props"].items()}} for r in batch],
             )
