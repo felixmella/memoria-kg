@@ -3,9 +3,16 @@
     python metrics.py data/output/build-01
     python metrics.py data/output/build-deepinfra-01 data/output/pilot-v3-01     # side by side
     python metrics.py data/output/pilot-v3-01 --statements                       # also list them
+    python metrics.py data/snapshots/build-02.json.gz data/snapshots/build-d.json.gz   # graphs
 
-Each argument is a run folder (or single files); each becomes a column. Offline: it reads the
-saved JSON only. The indicators are the ones the plan uses to compare the triple extraction
+Each argument is a run folder (or single files) or a graph snapshot (`.json.gz`, written by
+`snapshot.py`); each becomes a column. Offline: it reads the saved files only.
+
+The graph indicators read either graph model. A triple graph records one entity decision per
+mention (on its statements) and a document graph one per inventory entry (on `MENTIONED_IN`),
+so their route counts are not on the same unit. A *type-crossing merge* is a name that landed
+on an entity of another type; a statement *names one entity twice* when two of its
+participants are the same node. The indicators are the ones the plan uses to compare the triple extraction
 with the document graph (IMPLEMENTATION_PLAN.md, section 3), defined here once:
 
 - *items*: triples of a version 2 run, statements of a version 3 run. One statement can stand
@@ -23,6 +30,7 @@ with the document graph (IMPLEMENTATION_PLAN.md, section 3), defined here once:
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import sys
 from collections import Counter
@@ -198,6 +206,84 @@ def _graph_rows(docs: List[DocumentGraph]) -> Dict[str, str]:
     return rows
 
 
+def _routes(counter: Counter) -> str:
+    return ", ".join(f"{route} {n}" for route, n in counter.most_common()) or "-"
+
+
+def graph_indicators(snapshot: dict) -> Dict[str, str]:
+    """The indicator table of one graph snapshot, for either graph model."""
+    nodes, rels = snapshot["nodes"], snapshot["relationships"]
+    entities = {e["key"]: e for e in nodes.get("Entity", [])}
+    statements = {s["id"]: s for s in nodes.get("Statement", [])}
+    predicates = nodes.get("Predicate", [])
+    document_graph = any(r["type"] == "ARG" for r in rels)
+
+    source_of = {r["start"][1]: r["end"][1] for r in rels if r["type"] == "FROM"}
+    participants: Dict[str, List[str]] = {}
+    for r in rels:
+        if r["type"] in ("SUBJECT", "OBJECT", "ARG"):
+            participants.setdefault(r["start"][1], []).append(r["end"][1])
+    sources_of: Dict[str, set] = {}
+    for st, keys in participants.items():
+        for key in keys:
+            sources_of.setdefault(key, set()).add(source_of.get(st))
+    uses = Counter(r["end"][1] for r in rels if r["type"] == "HAS_PREDICATE")
+
+    if document_graph:
+        entity_routes = Counter(r["props"].get("route") for r in rels
+                                if r["type"] == "MENTIONED_IN")
+        unit = "entries"
+    else:
+        entity_routes = Counter(s[f] for s in statements.values()
+                                for f in ("subject_route", "object_route") if s.get(f))
+        unit = "mentions"
+    crossing = sum(1 for e in entities.values() for typed in e.get("typed_aliases") or []
+                   if typed.partition("|")[0] != e["type"])
+    # Entries of a document graph that joined an entity on the exact route: equal names from
+    # different minisites merge without the judge (plan, decision 4), so they are listed.
+    exact = sorted({entities[r["start"][1]]["canonical_name"] for r in rels
+                    if r["type"] == "MENTIONED_IN" and r["props"].get("route") == "exact"})
+    rows = _snapshot_rows(nodes, rels, entities, statements, predicates, document_graph,
+                       sources_of, participants, uses, entity_routes, unit, crossing)
+    if document_graph:
+        rows["Entities joined by an exact name"] = f"{len(exact)}: {', '.join(exact)}" if exact else "0"
+    return rows
+
+
+def _snapshot_rows(nodes, rels, entities, statements, predicates, document_graph, sources_of,
+                participants, uses, entity_routes, unit, crossing) -> Dict[str, str]:
+    return {
+        "Graph model": "document graph (ARG)" if document_graph else "triples (SUBJECT, OBJECT)",
+        "Sources": str(len(nodes.get("Source", []))),
+        "Statements": str(len(statements)),
+        "Entities": str(len(entities)),
+        "  typed OTHER": _share(sum(1 for e in entities.values() if e["type"] == "OTHER"),
+                                len(entities)),
+        "  in more than one minisite": str(sum(1 for s in sources_of.values() if len(s) > 1)),
+        "  without any statement": str(sum(1 for k in entities if k not in sources_of)),
+        "Names merged into another entity": str(
+            sum(len(e.get("aliases") or [None]) - 1 for e in entities.values())),
+        "Type-crossing merges": str(crossing),
+        f"Entity decisions by route ({unit})": _routes(entity_routes),
+        "  that reached the judge": str(
+            sum(n for route, n in entity_routes.items() if (route or "").startswith("judge:"))),
+        "  stopped by a veto": str(
+            sum(n for route, n in entity_routes.items() if (route or "").startswith("veto:"))),
+        "Predicates": str(len(predicates)),
+        "  with several members": str(sum(1 for p in predicates if len(p.get("members") or []) > 1)),
+        "  used by one statement": str(sum(1 for p in predicates if uses.get(p["key"]) == 1)),
+        "Statements by predicate route": _routes(
+            Counter(s.get("predicate_route") for s in statements.values())),
+        "Statements that name one entity twice": str(
+            sum(1 for keys in participants.values() if len(set(keys)) < len(keys))),
+        "Statements flagged by alignment": str(
+            sum(1 for s in statements.values() if s.get("alignment_anomalies"))),
+        "Relationships": ", ".join(
+            f"{t} {n}" for t, n in sorted(Counter(r["type"] for r in rels).items()))
+                         + f" ({len(rels)})",
+    }
+
+
 def print_table(columns: Dict[str, Dict[str, str]]) -> None:
     labels: List[str] = []
     for rows in columns.values():
@@ -246,8 +332,15 @@ def main() -> None:
     args = parser.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    snapshots = [r for r in args.runs if r.endswith(".json.gz")]
+    if snapshots:
+        print_table({Path(r).name[:-len(".json.gz")]: graph_indicators(
+            json.load(gzip.open(r, "rt", encoding="utf-8"))) for r in snapshots})
+        print()
     runs = {(f"{Path(r).parent.name}/{Path(r).stem}" if Path(r).is_file() else Path(r).name):
-            load_run(r) for r in args.runs}
+            load_run(r) for r in args.runs if r not in snapshots}
+    if not runs:
+        return
     print_table({name: indicators(docs) for name, docs in runs.items()})
     if args.statements:
         for docs in runs.values():
