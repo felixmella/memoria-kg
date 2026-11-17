@@ -3,7 +3,7 @@
 Written 2026-11-16 against commit `957ea0b` plus the uncommitted move to open-weight models
 (branch `dev`), and updated the same day after the first build on DeepInfra
 (`build-deepinfra-01`; what it showed is in section 12 and in `EXPERIMENTS.md`) and after
-steps 3 to 5 of section 14 were implemented (section 1.5). This is the single work document
+steps 3 to 6 of section 14 were implemented (section 1.5). This is the single work document
 for the next sessions. It merges two earlier
 ones and checks both against the code:
 
@@ -26,7 +26,7 @@ Read `CLAUDE.md` first. The rules that matter most here:
 - **No paid model call without the author's go-ahead for that run.** Before asking, estimate
   the cost of the run in tokens and dollars. Every step in section 14 is marked
   **Tokens: none** or **Tokens: yes**. Everything else is verified offline: `python -m pytest`
-  from `DEMO/` (291 tests pass, 5 Neo4j tests skipped when the test database is down), the
+  from `DEMO/` (305 tests pass, 5 Neo4j tests skipped when the test database is down), the
   saved runs, the snapshots, and Langfuse, which is free to read.
 - **Models are open-weight only**, served by DeepInfra or a local server
   (`DEMO/README.md`, "Models"). OpenAI is not used. The saved gpt-5.4 runs remain as the
@@ -134,8 +134,8 @@ interface, the corpus collection.
 
 ### 1.5 The document-graph extraction, as built (2026-11-16)
 
-Steps 3, 4 and 5 of section 14 are done. Where the names below differ from sections 4, 7
-and 8, the code holds.
+Steps 3 to 6 of section 14 are done, and the extraction side of step 1. Where the names
+below differ from sections 4, 7 and 8, the code holds.
 
 | Component | Where | Notes |
 |---|---|---|
@@ -147,7 +147,8 @@ and 8, the code holds.
 | Method | `extraction/two_step.py`: `extract_document_graph`, `segment_document`, `build_ranges` | Inventory call, then one statements call per range; retry rounds for unanswered units, in ranges half the size each round; gleaning passes |
 | CLI | `run.py --method document-graph` | Takes the narrative and reads `<stem>_Chronology.txt` next to it (`--chronology`, `--no-chronology`). `--range-chars`, `--retries`, `--gleanings`. `--force` is now required to overwrite an output, for every method |
 | Tests | `tests/test_docgraph.py`, `tests/test_two_step.py` | The reference cases of section 6 written by hand, one violation per anomaly, and the method against `FakeClient` |
-| First outputs | `data/output/dev-v3-smoke/` | The synthetic sample and Carlos Ibáñez del Campo; findings in `EXPERIMENTS.md` |
+| First outputs | `data/output/dev-v3-smoke/`, `data/output/dev-v3-01/` | The untuned prompt on the synthetic sample and Carlos Ibáñez del Campo; then both development minisites with the adjusted prompt. Findings in `EXPERIMENTS.md` |
+| Metrics tool, extraction side | `metrics.py`, `tests/test_metrics.py` | One column per run, the same indicators for both contract versions. Reproduces the baseline of section 3 from `build-01` exactly, except "names that contain another name": the tool counts any containment as whole words and gets 135, not the 59 of the throwaway script, whose rule could not be recovered. The graph side (from a snapshot) is not built |
 
 Choices made while implementing, beyond what sections 4 to 8 say:
 
@@ -181,8 +182,33 @@ Choices made while implementing, beyond what sections 4 to 8 say:
   nickname as an apposition («Antonio Fernández, "Fernandito"»); the test uses the fragment
   as section 6 words it.
 
-Not done from sections 4 to 8: the predicate signature of 9.3 (step 8), and what to do at
-load time with an entry whose name is not in the document (section 12).
+- **The inventory is asked for by stretches** (`--inventory-chars`, 8,000 by default), each
+  call with the whole document and the inventory so far. One answer cannot hold the
+  inventory of a long minisite: Gabriela Mistral's did not fit 16,384 output tokens. An
+  entity a later stretch declares again is folded into its entry, which gains the new forms
+  (`run.params.inventory_redeclared` counts them).
+- **A miscopied answer is treated as a failed one while a retry is left.** The model
+  sometimes misspells everything it copies from some point of an answer on, in one or two
+  calls of most runs and regardless of the sampling parameters. An inventory call with at
+  least 3 names, and 10% of its names, not written in the document, and a unit whose
+  statements fail `literal_not_in_unit` or `predicate_text_not_in_unit`, are recorded as
+  failures with error `miscopied` and asked again; the last attempt is kept as it comes.
+  This answers section 12's question about misspelled inventory entries on the extraction
+  side.
+- **`models.json` sets `temperature: 0` and `max_tokens: 16384` for the extraction model.**
+  `build-deepinfra-01` was extracted with the endpoint's default sampling, so the v2 side of
+  the comparison (build C) has to be extracted again with these parameters.
+- **A negated fact keeps "no" in its normalized predicate** (`no aceptar`), and the
+  infinitive check allows it. Decision 8 defaulted to what prompt v2 does, which is nothing:
+  the first Mistral output turned «cargo que ella no acepta» into `aceptar`.
+- **A fact in which no entity takes part is not extracted**, by the prompt. Decision 9 still
+  holds for those that slip through: recorded as `no_entity_argument` and not loaded.
+- **`StoredStatement.literal_entities`** lists the inventory entities named inside a literal
+  of the statement: an indicator of row 4 of 5.5 not being applied.
+- **`CallRecord.cost`** keeps the cost DeepInfra reports per call. Cached input is billed at
+  about 3% of the input price, so the cost of a minisite is almost all output.
+
+Not done from sections 4 to 8: the predicate signature of 9.3 (step 8).
 
 ## 2. Vocabulary
 
@@ -1166,16 +1192,12 @@ One step per session where possible, each ending in small commits the author rev
    Ibáñez del Campo, USD 0.011 together (`data/output/dev-v3-smoke/`, `EXPERIMENTS.md`). The
    schemas are accepted, no call or item failed, and the prompt cache served 87% of the
    Ibáñez input.
-6. **Prompt adjustment on the development set.** Read outputs against the rules, adjust,
-   repeat. Try the alternative of decision 1 here. Freeze the prompt.
-   **Tokens: yes** per iteration (about USD 0.01 per run of Ibáñez; Gabriela Mistral is three
-   times as long). Where the first output breaks the rules, in order of weight: a noun phrase
-   that contains an entity is kept whole as a literal instead of being split (row 4 of 5.5),
-   which leaves 13 of 42 inventory entries unused; a passive without an agent gets its
-   patient as `sujeto` ("fue elegido"); a quarter of the statements have no entity, from
-   narrative sentences about unnamed groups; and a literal object keeps its preposition
-   ("a la oposición"). A check that flags a literal containing a form of an inventory entity
-   would measure the first one mechanically; it is not implemented.
+6. **Done (2026-11-16).** Prompt adjustment on the development set: four runs of Ibáñez and
+   three of Gabriela Mistral, about USD 0.10 in all. The prompt is frozen as `v3`
+   (`data/output/dev-v3-01/`; what changed and what is still wrong are in `EXPERIMENTS.md`).
+   **Not done: the alternative of decision 1.** The outputs give evidence for it without
+   running it: where the rule moves a noun into the predicate, the model often keeps the noun
+   as a literal and raises its complement, which is the alternative.
 7. **Pilot extraction.** v3 and v2 (build C's extraction) of the four pilot minisites with
    the chosen model; indicators and comparison; the acceptance criteria. This is the
    decision point: if v3 does not hold on the chosen model, stop before the graph work.

@@ -202,6 +202,8 @@ load them yet.
 |---|---|---|---|---|---|---|---|
 | `dev-v3-smoke` (2026-11-16) | synthetic sample (narrative only) | DeepSeek V4.1 Flash, thinking off | range 2000 | 16 | 22 | 16 of 17 | 0.002 |
 | `dev-v3-smoke` | Carlos Ibáñez del Campo (narrative + chronology) | same | range 2000, 1 retry round | 42 | 99 | 46 of 46 | 0.009 |
+| `dev-v3-01` (2026-11-16) | Carlos Ibáñez del Campo | same, temperature 0 | range 2000, inventory 8000, 1 retry round | 44 | 86 | 44 of 46 | 0.005 |
+| `dev-v3-01` | Gabriela Mistral (narrative + chronology) | same | same | 225 | 214 | 117 of 119 | 0.016 |
 
 Costs are computed from the token counts in `run.calls` at USD 0.098 and 0.294 per million
 input and output tokens (Langfuse session `dev-v3-smoke`).
@@ -233,3 +235,53 @@ del Campo is a development document, not a pilot one. What it shows:
   "Ministro de Interior" and "Ministro del Interior".
 - Other mechanical anomalies are rare: one literal not in its unit, one copied predicate not
   in its unit, one normalized predicate ending in a marker (`llevar a`).
+
+### dev-v3-01: the development set with the adjusted prompt
+
+The two development minisites after adjusting prompt v3 on Carlos Ibáñez del Campo (four
+runs, Langfuse session `dev-v3-tuning`, outputs not kept) and checking it on Gabriela
+Mistral. `python metrics.py data/output/dev-v3-smoke data/output/dev-v3-01` compares them.
+The prompt is frozen here for the pilot; a change after reading pilot outputs is a new
+prompt version.
+
+What changed in the prompt, each for a defect read in `dev-v3-smoke`:
+
+- A passive without an agent has no `sujeto` and its patient is the `objeto`, with an
+  example. "Fue elegido" and "es electo" are now `elegir {objeto: ...}` every time.
+- A fact in which no entity takes part is not extracted. Statements without any entity went
+  from 25% to 14% in Ibáñez (9% over both documents).
+- A literal does not contain an inventory entity, drops the preposition that introduces it,
+  and is never a pronoun or a relative.
+- Auxiliaries that do not change the fact are dropped ("debió renunciar" is `renunciar`); a
+  negated fact keeps its "no" in the predicate.
+- An entity the text spells two ways is one entry with both forms.
+
+What the runs showed about the method:
+
+- **A long minisite's inventory does not fit one answer.** Gabriela Mistral's reached
+  DeepInfra's limit of 16,384 output tokens unfinished. The inventory is now asked for by
+  stretches of 8,000 source characters, each call seeing what the earlier ones declared;
+  shorter minisites still take one call.
+- **The model sometimes misspells what it copies, from some point of an answer to its end**:
+  "Unibersidad de Florencia", "Pabro Neruda", "Santiado", `fayeser` for "Fallece". It happened
+  in one or two calls of most runs, in different calls of otherwise identical runs, with and without
+  temperature 0 and with the repetition penalties set to neutral, so it is not something the
+  request controls. The checks catch it (`name_not_in_document`, `literal_not_in_unit`,
+  `predicate_text_not_in_unit`), and the method now treats such an answer as failed and asks
+  again. In this run it happened once (unit 36 of Ibáñez) and the retry was clean. This is the
+  same defect `build-deepinfra-01` showed in triples, where nothing detected it.
+- **Cost is output.** DeepInfra bills cached input at about 3% of the input price, and 96% of
+  the input of these runs was cached, so the two minisites cost USD 0.021 together, of which
+  0.019 is output tokens.
+
+What is still wrong after the adjustment, measured over both documents:
+
+- 40 of 300 statements (13%) keep an inventory entity inside a literal ("la expropiación
+  del periódico La Nación"), and 62 of 269 entries (23%) are cited by no statement. The model
+  often writes the noun as a literal and raises its complement (`ascender {a: "capitán", de:
+  Ejército}`) where the rule moves the noun into the predicate: it follows the alternative
+  of the plan's open decision 1 more readily than the rule.
+- Markers are sometimes invented where the text has none: `en` for an apposition ("Nueva
+  York, Estados Unidos"), `a` for an indirect object the text gives as a pronoun ("se le
+  otorga"). `marker_not_in_unit` catches these (5 in Mistral).
+- A fact is sometimes split in two statements that share the verb, each with one complement.
