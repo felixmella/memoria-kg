@@ -142,13 +142,15 @@ below differ from sections 4, 7 and 8, the code holds.
 | Contract v3 | `extraction/docgraph.py` | Model answer: `EntityEntry`, `Argument`, `Statement`, `UnitStatements`, `InventoryResponse`, `StatementsResponse`. Stored: `InventoryEntry`, `StoredStatement`, `DocumentGraph` with `MinisiteSource` (one `PartSource` per text), `GraphRun` (`calls`: tokens per call and step), `units` and `Coverage`. `UnitProvenance` is the `Provenance` of version 2 plus `part` |
 | Checks | `docgraph.py`: `Inventory` (`add`, `add_new`, `close`), `check_statement`, `build_statement` | Every anomaly of section 8, written `<name>: <detail>`. Time anomalies are those of version 2, prefixed `time:` |
 | Compact notation | `docgraph.py`: `compact(statement, names, group=False)` | |
-| Reader | `extraction/reader.py`: `read_extraction`, `parse_extraction` | Dispatches on `run.schema_version`. Used by `tests/test_data.py` and `load.py`, which refuses version 3 until the loader exists |
+| Reader | `extraction/reader.py`: `read_extraction`, `parse_extraction` | Dispatches on `run.schema_version`. Used by `tests/test_data.py` and `load.py` |
 | Prompt v3 | `extraction/prompts_v3.py` | Two system prompts sharing the entity definition and one invented example minisite. The rules of section 5 are there without their illustrations, which come from the pilot; a test checks no pilot name or sentence is in the prompts |
 | Method | `extraction/two_step.py`: `extract_document_graph`, `segment_document`, `build_ranges` | Inventory call, then one statements call per range; retry rounds for unanswered units, in ranges half the size each round; gleaning passes |
 | CLI | `run.py --method document-graph` | Takes the narrative and reads `<stem>_Chronology.txt` next to it (`--chronology`, `--no-chronology`). `--range-chars`, `--retries`, `--gleanings`. `--force` is now required to overwrite an output, for every method |
 | Tests | `tests/test_docgraph.py`, `tests/test_two_step.py` | The reference cases of section 6 written by hand, one violation per anomaly, and the method against `FakeClient` |
 | First outputs | `data/output/dev-v3-smoke/`, `data/output/dev-v3-01/` | The untuned prompt on the synthetic sample and Carlos Ibáñez del Campo; then both development minisites with the adjusted prompt. Findings in `EXPERIMENTS.md` |
-| Metrics tool, extraction side | `metrics.py`, `tests/test_metrics.py` | One column per run, the same indicators for both contract versions. Reproduces the baseline of section 3 from `build-01` exactly, except "names that contain another name": the tool counts any containment as whole words and gets 135, not the 59 of the throwaway script, whose rule could not be recovered. The graph side (from a snapshot) is not built |
+| Metrics tool, extraction side | `metrics.py`, `tests/test_metrics.py` | One column per run, the same indicators for both contract versions. Reproduces the baseline of section 3 from `build-01` exactly, except "names that contain another name": the tool counts any containment as whole words and gets 135, not the 59 of the throwaway script, whose rule could not be recovered. Given a snapshot (`.json.gz`) it prints the graph indicators for either graph model, with the exact-name joins across minisites of decision 4. Not built: `--compare` and the most similar unmerged pairs |
+| Graph loader | `graph/doc_loader.py`, `graph/doc_aligner.py`, `load.py` | Section 9 except 9.4: `ARG` edges, literals on the statement, `MENTIONED_IN` per entry with its decision, one alignment per inventory entry, vetoes, numbered judges, predicates matched through member embeddings with signatures, the mixed-graph guard, the snapshot fix. `ALIGN_PROMPT_VERSION = "v3"` goes into the load trace |
+| Aligner corrections for triples | `graph/doc_aligner.py`: `MentionAligner`, `RawPredicateAligner`; `load.py --aligner corrected` (default) | Section 10.2 to 10.5 by reusing the document-graph aligners, one decision per mention. 10.6 is covered only as far as the judge is shown the subject and object types; no signature filter. `--aligner first` reproduces the earlier builds |
 
 Choices made while implementing, beyond what sections 4 to 8 say:
 
@@ -208,7 +210,22 @@ Choices made while implementing, beyond what sections 4 to 8 say:
 - **`CallRecord.cost`** keeps the cost DeepInfra reports per call. Cached input is billed at
   about 3% of the input price, so the cost of a minisite is almost all output.
 
-Not done from sections 4 to 8: the predicate signature of 9.3 (step 8).
+**Steps 7 to 9 (2026-11-17).** The pilot was extracted both ways and loaded into two
+graphs, each in a container of its own (`pilot-v3-01` is build D, `pilot-v2-01` with the
+corrected aligner is build C). Numbers and the acceptance criteria one by one are in
+`EXPERIMENTS.md`. In short: the structure holds on the chosen model (no connective-only
+predicate, 1 predicate ending in a marker against 182, 78 statements with three or more
+participants, names that contain another name from 64 to 5), at the same cost in output.
+Not met: covered units drop from 141 to 137, reference cases 3b and 5 are not obtained, and
+the model keeps an office or a degree as a literal where the design wants an entity or a
+longer predicate (decision 1). Builds A and B were skipped, as section 12 allows. The floors
+(0.50 and 0.55) were not recalibrated: in build D every one of the 40 entity judgments (of 44) with
+a best candidate under 0.80 answered "new", and the two matches scored 0.84 and 0.97, so a higher entity floor would save most judge
+calls; the evidence is in the `MENTIONED_IN` scores of the snapshot.
+
+Not done: role descriptions (9.4, step 10), the hand reviews of section 13 (markers, entity
+and literal sample, the 15 multi-participant units), the prompt variant of decision 1, the
+threshold recalibration, and the report (step 11).
 
 ## 2. Vocabulary
 
@@ -1179,7 +1196,7 @@ One step per session where possible, each ending in small commits the author rev
    unmerged pairs, entities spanning several minisites. It must reproduce the baseline
    numbers of section 3 and read both contract versions as they appear. Test with a
    hand-built snapshot. **Tokens: none.**
-2. **Aligner corrections** (10.2, 10.3 with the numbered candidates of 10.4, and 10.5; each
+2. **Done (2026-11-17) by reuse, see section 1.5.** **Aligner corrections** (10.2, 10.3 with the numbered candidates of 10.4, and 10.5; each
    its own commit), validated against the audit sheets. The guard of 10.4 is done.
    Independent of steps 3 to 6 and can run in parallel with them. **Tokens: none.**
 3. **Done (2026-11-16).** Schema v3, checks and compact notation (sections 4 and 8), with
@@ -1198,11 +1215,11 @@ One step per session where possible, each ending in small commits the author rev
    **Not done: the alternative of decision 1.** The outputs give evidence for it without
    running it: where the rule moves a noun into the predicate, the model often keeps the noun
    as a literal and raises its complement, which is the alternative.
-7. **Pilot extraction.** v3 and v2 (build C's extraction) of the four pilot minisites with
+7. **Done (2026-11-17), see section 1.5.** **Pilot extraction.** v3 and v2 (build C's extraction) of the four pilot minisites with
    the chosen model; indicators and comparison; the acceptance criteria. This is the
    decision point: if v3 does not hold on the chosen model, stop before the graph work.
    **Tokens: yes.**
-8. **Loader and integration for v3** (section 9, except 9.4): `ARG`, literal properties,
+8. **Done (2026-11-17).** **Loader and integration for v3** (section 9, except 9.4): `ARG`, literal properties,
    statement id, `MENTIONED_IN`, per-entry alignment, signatures, the mixed-graph guard,
    the snapshot fix, `audit_alignment.py` reading the new decisions. Unit and integration
    tests (`docker compose --profile test up -d neo4j-test`). **Tokens: none.**

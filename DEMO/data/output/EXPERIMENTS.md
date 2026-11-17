@@ -285,3 +285,119 @@ What is still wrong after the adjustment, measured over both documents:
   York, Estados Unidos"), `a` for an indirect object the text gives as a pronoun ("se le
   otorga"). `marker_not_in_unit` catches these (5 in Mistral).
 - A fact is sometimes split in two statements that share the verb, each with one complement.
+
+### pilot-v3-01 and pilot-v2-01: the pilot, extraction side
+
+The four pilot minisites (Pedro Aguirre Cerda, Gabriel González Videla, Juan Antonio Ríos,
+*El boxeo en Chile*; 21,712 source characters, 146 units) extracted twice with
+`deepseek-ai/DeepSeek-V4.1-Flash-1017` at temperature 0:
+
+- `pilot-v3-01`: `--method document-graph`, prompt v3 as frozen in `dev-v3-01`. USD 0.021 as
+  reported per call (135,628 input tokens, 79,232 of them cached; 51,155 output).
+- `pilot-v2-01`: the triple baseline with the same sampling (`build-deepinfra-01` used the
+  endpoint's defaults): narratives by `sequential-state`, chronologies by `unit-context`.
+
+`python metrics.py data/output/pilot-v2-01 data/output/pilot-v3-01`:
+
+| Indicator | Triples (v2) | Document graph (v3) |
+|---|---|---|
+| Items | 296 triples | 240 statements |
+| Units with at least one item | 141 | 137 of 146 |
+| Items with three or more participants | 0 (a triple has two) | 78 (32%) |
+| Distinct predicates | 217 | 126 |
+| Predicates that are only a connective | 4 | 0 |
+| Predicates ending in a preposition | 182 (61%) | 1 |
+| Mentions typed OTHER, narratives / chronologies | 6% / 3% | 2% / 3% |
+| Distinct entity names | 222 | 108 in statements, 142 in inventories |
+| Names that contain another name | 64 | 5 |
+| Items without a time anchor | 41 (14%) | 7 (3%) |
+| Output characters per source character | 6.2 | 6.1 |
+| Items with an anomaly | 58 (20%) | 30 statements (12%), 41 entries (26%) |
+
+Against the acceptance criteria of the plan (section 13):
+
+- **Reference cases** (section 6). Obtained: 3 (first degree), 6, 8 (`rivalizar {sujeto, con,
+  por: "el liderazgo", de: Partido Radical}`), 9 (two `nombrar` statements, Francia 1939 and
+  Portugal 1940), 10 ("Fernandito" resolved to Antonio Fernández), 11 (recorded with
+  `no_entity_argument`, not loaded). Cases 1 and 2 agree in predicate and roles, but the
+  office is a literal (`atributo: "embajador"`), not an entity. Partly: 4 ("Don Tinto" is an
+  entity typed OTHER), 7 (the degrees are one literal). Not obtained: 3b (`titularse de
+  abogado`, the noun went into the predicate) and 5 (the Nobel prize and Gabriela Mistral
+  stay inside one literal).
+- **Negative tests**: none appears. No "figura de…" or "viñas" entry, the two December dates
+  are two statements, no predicate is only a connective. One normalized predicate ends in a
+  marker.
+- **Covered units drop by four** (137 against 141), so that criterion is not met. 27
+  statements (11%) have no entity and are not loaded; the prompt now tells the model not to
+  write such facts, which also removes units the triples covered with a generic subject.
+- **Copy anomalies** after retries: none (`literal_not_in_unit`, `marker_not_in_unit`,
+  `predicate_text_not_in_unit` all 0). Seven answers were detected as miscopied and all
+  seven retries were clean.
+- **Still wrong**: 38 inventory entries (24%) cited by no statement, and 27 statements (11%)
+  keep an inventory entity inside a literal: the same two defects as the development set.
+- **Stability** (`pilot-v3-01-repeat`, *El boxeo en Chile* extracted again, USD 0.003): the
+  two inventories are identical (28 names). 16 of the 17 and 18 units with statements are
+  shared, 18 of 22 and 25 unit-and-predicate pairs, and 13 statements are written identically.
+  Temperature 0 does not make the runs equal.
+- **Not reviewed by hand**: the marker sample, the entity and literal sample, and the 15
+  multi-participant units of Pedro Aguirre Cerda one by one.
+
+Cost projected to the corpus: USD 0.005 per pilot minisite and 0.016 for a long one
+(Gabriela Mistral), so the extraction of 991 minisites is on the order of USD 5 to 10.
+
+### The pilot graphs: build C (`pilot-v2-01`) and build D (`pilot-v3-01`)
+
+Both extractions aligned with the same judge (`deepseek-ai/DeepSeek-V4.1-Flash-1017`) and
+embeddings (`BAAI/bge-m3`), floors 0.50 (entities) and 0.55 (predicates), each into an empty
+database of its own; snapshots in `data/snapshots/pilot-v2-01.json.gz` and
+`pilot-v3-01.json.gz`, Langfuse sessions `pilot-v2-01-load` and `pilot-v3-01-load`.
+
+- **Build C**: the triples of `pilot-v2-01` with `load.py --align --aligner corrected` (the
+  vetoes, numbered judges and member-embedding predicate matching, one decision per mention).
+- **Build D**: the document graphs of `pilot-v3-01` (one decision per inventory entry).
+
+`python metrics.py data/snapshots/build-deepinfra-01-bge.json.gz
+data/snapshots/pilot-v2-01.json.gz data/snapshots/pilot-v3-01.json.gz`; the first column is
+the earlier triple build with the first aligner, for the effect of the corrections alone
+(its extraction used the endpoint's default sampling, so it is not the same triples).
+
+| Indicator | build-deepinfra-01 (first aligner) | C: triples, corrected | D: document graph |
+|---|---|---|---|
+| Statements | 292 | 296 | 213 |
+| Entities | 192 | 209 | 106 |
+| typed OTHER | 23 (12%) | 21 (10%) | 5 (5%) |
+| in more than one minisite | 19 | 14 | 13 |
+| Names merged into another entity | 43 | 21 | 2 |
+| Type-crossing merges | 22 | 10 | 0 |
+| Entity decisions that reached the judge | 181 | 151 | 44 |
+| stopped by a veto | - | 20 | 4 |
+| judge matches | 55 | 25 | 2 |
+| Predicates | 175 | 168 | 96 |
+| with several members | 41 | 33 | 10 |
+| used by one statement | 116 | 114 | 57 |
+| Predicate judge errors and invalid keys | 10 | 0 | 0 |
+| Statements that name one entity twice | 7 | 1 | 0 |
+| Judge tokens, input (cached) / output | - | 283,773 (133,888) / 48,025 | 134,161 (46,208) / 20,567 |
+| Alignment cost, from the tokens | - | about USD 0.03 | about USD 0.015 |
+
+What they show:
+
+- **The document graph needs far less alignment.** The inventory already resolves a
+  document's own references, so D asks the entity judge 44 times against 151, and merges
+  almost nothing afterwards (2 names) where C still merges 21. Entities shared between
+  minisites are found about as often (13 against 14), 11 of them by an identical name
+  without the judge; all 11 are right (people, parties, cities).
+- **The corrections work on triples too.** Against the first aligner: no judge error or
+  invalid key (the numbered answer), 20 mentions stopped by a veto, type-crossing merges from
+  22 to 10 and self-referring statements from 7 to 1.
+- **D's two judge matches are both right** ("Corporación de Fomento a la Producción" into
+  "… de la Producción", "Presidente de la República" into "Presidencia de la República"),
+  and its vetoes stopped "gobierno de Pedro Aguirre Cerda" and "gobierno de Arturo
+  Alessandri Palma" from joining the person. Not audited: whether it under-merges.
+- **The entity floor is too low for bge-m3.** In D the 40 judgments whose best candidate
+  scored under 0.80 all answered "new"; the two matches scored 0.84 and 0.97. The floors were
+  not recalibrated.
+- **Predicates stay fragmented in both**: 57 of D's 96 canonical predicates serve one
+  statement. Normalization halves the vocabulary (126 distinct predicates extracted against
+  217) but the judge merges few of them (13 statements).
+- 27 statements of `pilot-v3-01` are not in D because no entity takes part in them.
