@@ -109,7 +109,9 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
                "extraction_model": doc.run.model,
                "extraction_trace_id": doc.run.trace_id},
         metadata={"judge_model": judge_model, "embed_model": embed_model,
-                  **({"align_prompt_version": ALIGN_PROMPT_VERSION} if document_graph else {}),
+                  "aligner": type(aligner).__name__,
+                  **({"align_prompt_version": ALIGN_PROMPT_VERSION}
+                     if hasattr(aligner, "align_entry") else {}),
                   **({"judge_params": request_params(judge_model)}
                      if request_params(judge_model) else {})},
         tags=["graph-load", judge_model],
@@ -234,6 +236,11 @@ def main() -> None:
     parser.add_argument("--align", action="store_true",
                         help="Step 2b: resolve entities and predicates with the semantic "
                              "aligners (embeddings + LLM judge) instead of exact-string dedup")
+    parser.add_argument("--aligner", choices=["corrected", "first"], default="corrected",
+                        help="For triples: 'corrected' (default) runs the vetoes, the numbered "
+                             "judges and member-embedding predicate matching of "
+                             "graph/doc_aligner.py; 'first' is the aligner of the builds up to "
+                             "build-deepinfra-01. Document graphs always use the corrected one.")
     parser.add_argument("--judge-model", default=None,
                         help="Model for the alignment judges; otherwise JUDGE_MODEL from .env")
     parser.add_argument("--session", default=None, metavar="ID",
@@ -299,11 +306,17 @@ def main() -> None:
             aligner = EntryAligner(conn, client, judge_model, traced=traced)
             pred_aligner = NormalizedPredicateAligner(conn, client, judge_model, embed_model,
                                                       traced=traced)
+        elif args.aligner == "corrected":
+            from graph.doc_aligner import MentionAligner, RawPredicateAligner
+            aligner = MentionAligner(conn, client, judge_model, traced=traced)
+            pred_aligner = RawPredicateAligner(conn, client, judge_model, embed_model,
+                                               traced=traced)
         else:
             aligner = EntityAligner(conn, client, judge_model, traced=traced)
             pred_aligner = PredicateAligner(conn, client, judge_model, embed_model,
                                             traced=traced)
-        print(f"Aligned load: judge={judge_model}, embeddings={embed_model}")
+        print(f"Aligned load: judge={judge_model}, embeddings={embed_model}"
+              + ("" if document_graph else f", aligner={args.aligner}"))
 
     for inp, doc in zip(args.inputs, docs):
         path = Path(inp)

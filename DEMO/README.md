@@ -102,8 +102,8 @@ The model on DeepInfra sometimes misspells what it copies for the rest of an ans
 answer is recorded as a failure with error `miscopied` and asked again while a retry is left;
 the last attempt is kept as it comes, with its anomalies.
 
-`extraction/reader.py` opens a saved file of either version. `load.py` loads version 2 only:
-the loader for document graphs is not built yet.
+`extraction/reader.py` opens a saved file of either version, and `load.py --align` loads
+either (see below).
 
 A call that fails (truncated output, content filter, refusal, invalid output, API error) is
 recorded in `run.failures` with whatever the model returned, and the run goes on; a run where
@@ -120,7 +120,9 @@ python metrics.py data/output/dev-v3-01 --statements                      # and 
 Offline. It computes the same indicators for triple runs and document-graph runs (units
 covered, predicates ending in a preposition, entity names, output per source character,
 anomalies by kind), and for document graphs the inventory and argument counts and the tokens
-and cost of the run. Its docstring defines each indicator.
+and cost of the run. Given graph snapshots (`data/snapshots/*.json.gz`) it prints the graph
+indicators instead: entities, merges, alignment routes, predicates, for either graph model.
+Its docstring defines each indicator.
 
 ## Load: `load.py`
 
@@ -142,6 +144,56 @@ Each `Statement` carries its source span, its time as a queryable interval, the 
 run and trace, the mention names and types as extracted, and how each of subject, object and
 predicate was aligned (`*_route`, `*_score`). A statement whose subject and object were merged
 into one entity is flagged in `alignment_anomalies`. Re-loading the same file adds nothing.
+
+### Loading document graphs
+
+```bash
+python load.py --align --session build-04 data/output/build-04/*.json
+```
+
+`load.py` reads the contract version of its inputs. Document graphs (version 3) are written
+as another graph model, so they need a database of their own: `load.py` refuses to mix them
+with triples.
+
+    (Statement)-[:ARG {role, order}]->(Entity)        one edge per entity that takes part
+    (Statement)-[:HAS_PREDICATE]->(Predicate)
+    (Statement)-[:FROM]->(Source)
+    (Entity)-[:MENTIONED_IN {name, forms, route, score, reason, ...}]->(Source)
+
+Literal arguments, time and the source unit stay on the `Statement` (`literal_roles`,
+`literal_values`, `args_json`, `compact`). `MENTIONED_IN` is the record of an alignment
+decision: the inventory entry as its document declared it, and how it was resolved.
+
+Alignment differs from the triple load (`graph/doc_aligner.py`):
+
+- Each inventory entry is resolved once per document, and never against an entity another
+  entry of the same document created.
+- Deterministic vetoes run before the judge: two names with different numbers, a person
+  against anything that is not one, and a name that contains the other after a preposition
+  ("gobierno de X" against X). An entry whose near candidates are all vetoed becomes a new
+  entity with route `veto:<rule>`.
+- Predicates are compared in normalized form and matched through the embeddings of a
+  canonical predicate's members; its label is for display. The judge sees each predicate's
+  signature (roles and argument types).
+- Both judges answer with a candidate number.
+
+Not loaded, and counted: statements without any entity, and inventory entries no statement
+cites.
+
+Triples get the same corrections by default (`--aligner corrected`: `MentionAligner` and
+`RawPredicateAligner`, the same vetoes, judge rules, numbered answers and member-embedding
+predicate matching, with one decision per mention). `--aligner first` is the aligner of the
+builds up to `build-deepinfra-01`, kept to reproduce them.
+
+To query, the reserved roles work directly; for a marker, ask for the role and the type:
+
+```cypher
+MATCH (s:Statement)-[:HAS_PREDICATE]->(:Predicate {label: 'nombrar'})
+OPTIONAL MATCH (s)-[:ARG {role: 'sujeto'}]->(quien:Entity)
+OPTIONAL MATCH (s)-[:ARG {role: 'objeto'}]->(nombrado:Entity)
+OPTIONAL MATCH (s)-[:ARG {role: 'atributo'}]->(cargo:Entity)
+RETURN s.time_start, quien.canonical_name, nombrado.canonical_name, cargo.canonical_name;
+```
 
 ## Copy the graph: `snapshot.py`
 
@@ -171,8 +223,9 @@ python -m pytest                                  # offline, a few seconds, no A
 docker compose --profile test up -d neo4j-test    # optional: enables the Neo4j tests
 ```
 
-The integration tests run the aligned load against a throwaway database on port 7688 (data
-in memory), wiping it on every test; they are skipped when it is down and refuse any other.
+The integration tests run both aligned loads (triples and document graphs) against a
+throwaway database on port 7688 (data in memory), wiping it on every test; they are skipped
+when it is down and refuse any other.
 
 ## Data
 

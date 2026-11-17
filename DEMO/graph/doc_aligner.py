@@ -39,11 +39,13 @@ from extraction.tracing import call_kwargs, observation
 from .aligner import (
     EntityAligner,
     PredicateAligner,
+    Resolution,
     _ask,
     _failed_judgment,
     _key,
     _norm_key,
     _now,
+    _render_example,
     _summary,
 )
 
@@ -366,6 +368,8 @@ con "o"."""
 class NormalizedPredicateAligner(PredicateAligner):
     """`PredicateAligner` over normalized predicates, matching through member embeddings."""
 
+    judge_system = NORMALIZED_JUDGE_SYSTEM
+
     def __init__(self, conn, client, judge_model: str, embed_model: str,
                  low: float = 0.55, k: int = 5, traced: bool = False):
         self._row_keys: List[str] = []   # predicate key of each vector row (one per member)
@@ -449,7 +453,7 @@ class NormalizedPredicateAligner(PredicateAligner):
                   "candidate)?")
         answer, error = _ask(
             self.client, self.judge_model,
-            [{"role": "system", "content": NORMALIZED_JUDGE_SYSTEM},
+            [{"role": "system", "content": self.judge_system},
              {"role": "user", "content": user}],
             PredicateJudgment,
             call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
@@ -566,3 +570,53 @@ class NormalizedPredicateAligner(PredicateAligner):
             done.append(key)
         self.dirty.difference_update(done)
         return done
+
+
+# --------------------------------------------------------------------------------------
+# The same corrections for triples (plan, section 10)
+# --------------------------------------------------------------------------------------
+
+RAW_JUDGE_SYSTEM = NORMALIZED_JUDGE_SYSTEM.replace(
+    """Todos están normalizados: en infinitivo y en
+voz activa.""",
+    """Están escritos como en el
+texto, con su tiempo verbal y su preposición: una variante de redacción o de tiempo no cambia
+la relación ("asumió como" = "asume como").""").replace(
+    """por ser conversas
+  ("suceder" / "preceder").""",
+    """por voz activa frente a
+  pasiva ("derrotó a" / "fue derrotado por") o por ser conversas ("suceder" / "preceder").""")
+assert RAW_JUDGE_SYSTEM.count("asumió como") == 1 and "fue derrotado por" in RAW_JUDGE_SYSTEM
+
+
+class MentionAligner(EntryAligner):
+    """`EntityAligner` for the mentions of triples, with the corrections of the entry
+    aligner: the vetoes, the judge's rules on what is not the same entity, and a numbered
+    answer. A mention is resolved each time it appears, as in `EntityAligner`."""
+
+    def _samples(self, keys: List[str]) -> dict:
+        return {key: {"statements": examples}
+                for key, examples in EntityAligner._samples(self, keys).items()}
+
+    def align(self, name: str, etype: str, surface: str, vec,
+              sentence: str = "", notes: Optional[str] = None) -> Resolution:
+        r = self.align_entry(name, etype, vec,
+                             forms=[surface] if surface and surface != name else None,
+                             description=notes, statements=[sentence] if sentence else None)
+        return Resolution(r.key, r.route, r.score)
+
+
+class RawPredicateAligner(NormalizedPredicateAligner):
+    """`PredicateAligner` for the raw predicates of triples, with the corrections of the
+    normalized one: matching through member embeddings, a label that is display only, a
+    numbered answer, and the signature (subject and object types) shown to the judge."""
+
+    judge_system = RAW_JUDGE_SYSTEM
+    _samples = PredicateAligner._samples
+
+    def align(self, raw: str, vec, subject: Optional[tuple] = None,
+              obj: Optional[tuple] = None, sentence: str = "") -> Resolution:
+        signature = [f"sujeto→{subject[1]}"] if subject else []
+        signature += [f"objeto→{obj[1]}"] if subject and obj else []
+        examples = [_render_example(subject, raw, obj)] if subject else []
+        return NormalizedPredicateAligner.align(self, raw, vec, signature, examples)

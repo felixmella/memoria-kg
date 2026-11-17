@@ -566,7 +566,9 @@ class UnitFailure(BaseModel):
         description="Document-graph runs only: inventory | statements | retry | gleaning.",
     )
     error: str = Field(
-        description="length | content_filter | refusal | invalid_output | api_error"
+        description="length | content_filter | refusal | invalid_output | api_error; "
+                    "document-graph runs also: miscopied (an answer whose copied text is "
+                    "not in the source, asked again)."
     )
     detail: Optional[str] = Field(
         default=None,

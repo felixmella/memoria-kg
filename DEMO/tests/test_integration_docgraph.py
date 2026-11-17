@@ -137,3 +137,35 @@ def test_a_graph_holds_one_model_or_the_other(graph):
                                                   ("Pocuro", "PLACE"))]]))
     with pytest.raises(SystemExit, match="already holds triples"):
         load_cli.assert_graph_model(graph, document_graph=True)
+
+
+def test_the_corrected_aligners_load_triples_and_reload_them(graph):
+    from graph.doc_aligner import MentionAligner, RawPredicateAligner
+    from graph.loader import load_document_aligned
+
+    def corrected(client, doc):
+        entities = MentionAligner(graph, client, judge_model="judge")
+        predicates = RawPredicateAligner(graph, client, judge_model="judge", embed_model="embed")
+        return load_document_aligned(graph, doc, doc.source.article_id, entities, predicates,
+                                     client, embed_model="embed")
+
+    client = FakeClient(lambda fmt, messages: EntryJudgment(reason="la misma", candidate=1))
+    client.place("gobierno de Pedro Aguirre Cerda", PAC, 0.9)
+    client.place("Aguirre Cerda", PAC, 0.9)
+    doc = document([[((PAC, "PERSON"), "nació en", ("Pocuro", "PLACE"))],
+                    [(("gobierno de Pedro Aguirre Cerda", "EVENT"), "creó", ("CORFO", "ORG")),
+                     (("Aguirre Cerda", "PERSON"), "murió", None)]])
+    assert corrected(client, doc).statements == 3
+    again = corrected(client, doc)
+    assert (again.statements, again.existing) == (0, 3)
+    rows = graph.run("MATCH (st:Statement)-[:SUBJECT]->(e:Entity) "
+                     "RETURN e.canonical_name AS name, st.subject_route AS route "
+                     "ORDER BY st.predicate_raw DESC")
+    assert rows == [{"name": PAC, "route": "new:empty-graph"},
+                    {"name": PAC, "route": "judge:match"},
+                    {"name": "gobierno de Pedro Aguirre Cerda", "route": "veto:type"}]
+    # In a later document the judge is shown the candidate's statements, read back from the
+    # triples of the graph.
+    client.place("Pedro Aguirre", PAC, 0.9)
+    corrected(client, document([[(("Pedro Aguirre", "PERSON"), "viajó", None)]], doc_id="Otro"))
+    assert "   - Pedro Aguirre Cerda — nació en — Pocuro" in client.prompts()[-1]

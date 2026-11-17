@@ -358,3 +358,64 @@ def test_a_load_that_loses_an_edge_fails_loudly():
     conn = FakeConn({"CREATE (st:Statement": lambda p: [{"written": 1, "edges": 1}]})
     with pytest.raises(RuntimeError, match="1 ARG edges created, 2 expected"):
         load(document_graph(ENTITIES, [[DEGREE]]), conn=conn)
+
+
+# ---- the same corrections on the triple path ----
+
+def corrected_load(doc, client, conn=None):
+    from graph.doc_aligner import MentionAligner, RawPredicateAligner
+    from graph.loader import load_document_aligned
+
+    conn = conn or FakeConn({
+        "WHERE st.id IN $ids": [{"n": 0}],
+        "CREATE (st:Statement": lambda p: [{"written": len(p["rows"])}]})
+    entities = MentionAligner(conn, client, judge_model="judge")
+    predicates = RawPredicateAligner(conn, client, judge_model="judge", embed_model="embed")
+    result = load_document_aligned(conn, doc, doc.source.article_id, entities, predicates,
+                                   client, embed_model="embed")
+    [params] = conn.params_of("CREATE (st:Statement")
+    return result, params["rows"], entities, predicates
+
+
+def test_a_vetoed_mention_of_a_triple_never_reaches_the_judge():
+    from tests.support import document
+
+    client = FakeClient()
+    client.place("gobierno de Juan Antonio Ríos", JAR, 0.9)
+    doc = document([[((JAR, "PERSON"), "asumió", None),
+                     (("gobierno de Juan Antonio Ríos", "EVENT"), "terminó", None)]])
+    result, rows, entities, _ = corrected_load(doc, client)
+    assert result.statements == 2
+    assert [r["st"]["subject_route"] for r in rows] == ["new:empty-graph", "veto:type"]
+    assert rows[0]["subj_key"] != rows[1]["subj_key"]
+    assert entities.stats["judged"] == 0 and entities.stats["vetoed"] == 1
+
+
+def test_the_judges_of_the_triple_path_answer_with_a_number():
+    from tests.support import document
+
+    def judge(fmt, messages):
+        if fmt is EntryJudgment:
+            return EntryJudgment(reason="la misma", candidate=1)
+        return PredicateJudgment(reason="sinónimos", relation="same", candidate=1)
+
+    client = FakeClient(judge)
+    client.place("Corporación de Fomento a la Producción",
+                 "Corporación de Fomento de la Producción", 0.95)
+    client.place("fue designado", "fue nombrado", 0.8)
+    doc = document([[((PAC, "PERSON"), "fue nombrado",
+                      ("Corporación de Fomento de la Producción", "ORG"))],
+                    [((PAC, "PERSON"), "fue designado",
+                      ("Corporación de Fomento a la Producción", "ORG"))]])
+    _, rows, _, predicates = corrected_load(doc, client)
+    assert rows[0]["obj_key"] == rows[1]["obj_key"]
+    assert rows[1]["st"]["object_route"] == "judge:match"
+    assert rows[0]["pred_key"] == rows[1]["pred_key"]
+    assert rows[1]["st"]["predicate_route"] == "judge:match"
+    # One vector per member: the label can change without moving what is matched.
+    assert len(predicates._row_keys) == 2
+    entity_prompt, predicate_prompt = client.prompts()
+    assert "1. Corporación de Fomento de la Producción · ORG" in entity_prompt
+    assert "key=" not in entity_prompt + predicate_prompt
+    assert "firma: sujeto→PERSON, objeto→ORG" in predicate_prompt
+    assert "ej: Pedro Aguirre Cerda (PERSON) — fue nombrado — " in predicate_prompt
