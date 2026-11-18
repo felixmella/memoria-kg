@@ -147,10 +147,17 @@ typeSel.innerHTML = `<option value="">Todos los tipos</option>` +
 let current = null;
 const state = {from: "", to: "", undated: true};
 
+// A corpus graph has thousands of entities: the list shows the first ones (by statements)
+// and searching narrows it.
+const LIST_MAX = 300;
+
 function renderList() {
   const q = fold($("#q").value.trim()), t = typeSel.value;
-  const shown = entities.filter((e) => (!t || e.t === t) && (!q || e.hay.includes(q)));
-  $("#count").textContent = `${shown.length} de ${entities.length}`;
+  const found = entities.filter((e) => (!t || e.t === t) && (!q || e.hay.includes(q)));
+  const shown = found.slice(0, LIST_MAX);
+  $("#count").textContent = found.length > shown.length
+    ? `${found.length} de ${entities.length}; se muestran las ${shown.length} con más afirmaciones`
+    : `${found.length} de ${entities.length}`;
   $("#list").innerHTML = shown.map((e) =>
     `<li><button data-key="${e.key}" aria-current="${e.key === current}"><span class="nm">${esc(e.n)}</span>` +
     `<span class="ct" title="afirmaciones">${e.k}</span></button></li>`).join("");

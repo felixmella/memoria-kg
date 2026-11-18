@@ -8,3 +8,6 @@ __pycache__/
 data/output/*.json
 # Raw pages of the corpus collector, a ~120 MB cache; corpus.py parse rebuilds the texts from it.
 data/corpus/html/
+# Full snapshots of graphs too large for one git file (snapshot.py export without
+# --no-embeddings); the committed snapshot of such a build is the one without vectors.
+data/snapshots/*-full.json.gz
