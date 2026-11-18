@@ -240,11 +240,33 @@ bge-m3): entities under 0.70, 2 matches in 89 judgments in build C and none in 3
 predicates under 0.60, no match in 30. Proposed for a corpus build: `--entity-floor 0.70
 --predicate-floor 0.60`, which in build D would have cut entity judgments from 44 to 5.
 
-Measured on the first 209 minisites collected: segmentation holds (2 sentences over 700
-characters, 1 missed boundary before a year); BCE dates in 1 minisite and three-digit years in
-none, so 16.3's temporal gap is marginal; inline bibliographic citations, «(Apellido, Nombre.
-*Título*…)», in 15% of minisites, about 5% of their text, which may yield entries for authors
-and titles of secondary sources.
+Measured on the whole corpus (991 minisites, 5.6 million characters): segmentation holds (31
+of 18,423 narrative sentences over 700 characters, 1 missed boundary before a year); BCE
+dates in 7 minisites and a three-digit year in 1, so 16.3's temporal gap is marginal; inline
+bibliographic citations, «(Apellido, Nombre. *Título*…)», in 137 minisites (14%), about 5% of
+their text, which may yield entries for authors and titles of secondary sources. Opening
+epigraphs (209) and the site's notes about a minisite (42) are kept out of the texts.
+
+**The first corpus build (2026-11-18), `corpus-v3-01`.** 60 minisites grown along the editors'
+links from the pilot and development sets, extracted with `batch.py` (USD 0.29, 15 minutes)
+and loaded with floors 0.70 and 0.60 (USD 0.13, 61 minutes sequential); results in
+`EXPERIMENTS.md`. What it established and changed:
+
+- Cost of the whole corpus: extraction USD 0.77 per million characters, about USD 4.3; the
+  sample's alignment cost USD 0.002 per minisite, likely more as the graph grows.
+- Against the editors' links, 89% of pairs of mentions in different minisites linked to one
+  page land on one entity (80% of such pages whole). This is the alignment figure for the
+  report; the hand-labelled sheets give the statement precision.
+- A quarter of the statements name no entity and are not loaded (thematic minisites).
+- Decision 4 is now concrete: 247 entities joined minisites by an identical name, among
+  them generic ones («Golpe de Estado», «Junta Militar»). Sending exact matches whose
+  descriptions disagree to the judge is the default remedy still to evaluate.
+- Fixed because of it: an inventory retry that comes back worse no longer replaces the
+  first answer (`two_step.py`); a load resumes by a document's statements and keeps the
+  first decision on `MENTIONED_IN`; predicates left without a redefinition are picked up
+  by the next load; `load.py --judge-workers` sends a document's judge calls ahead with the
+  decisions of a sequential load (alignment was a minute per document, about 16 hours for
+  the corpus).
 
 ## 2. Vocabulary
 

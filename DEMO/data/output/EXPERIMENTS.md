@@ -430,3 +430,123 @@ report's table 5.2, which came from another extraction.
 - With bge-m3 the judge rarely merges below a similarity of 0.70 with either aligner: 5 of 91
   entity judgments between 0.50 and 0.70 here, 2 of 128 in builds C and D together, against
   27 of 109 in build-02 (OpenAI embeddings).
+
+## The corpus
+
+`corpus.py` (2026-11-18) collected the 991 minisites of the site's listing by format into
+`data/corpus/`: 5,617,803 characters (3.60 million of presentations, 2.02 million of
+chronologies), 17,533 chronology entries and 16,081 links written by the site's editors.
+A minisite has a median of 5,174 characters (p90 8,011, longest 38,214).
+
+### corpus-v3-01: a connected sample of 60 minisites
+
+The first build from the corpus texts: the 60 minisites of `batch.py --around 3647 3430
+3486 100580 3429 3323 --size 60`, the four pilot and two development minisites grown along
+the editors' links. That makes one region of the site, Chilean political history from the
+1830s to the 2000s (presidents, parties, Congress, labour and social movements, the Central
+Bank, CORFO, the agrarian reform); the list is in `batch.jsonl`.
+
+**Extraction.** `batch.py --run corpus-v3-01 --around ... --size 60 --budget 0.60 --workers 6
+--model deepseek-ai/DeepSeek-V4.1-Flash-1017`: the method, prompt (v3), model and parameters
+of `pilot-v3-01`. 60 of 60 written, none failed, USD 0.288 as reported per call (2,614,561
+input tokens, 2,289,920 of them cached; 849,713 output), that is USD 0.77 per million source
+characters. A minisite took a median of 77 s (p90 148 s, longest 328 s); the 60 took 15.5
+minutes, 6 at a time. DeepInfra's prices fitted exactly to the per-call costs: USD 0.098 per
+million uncached input tokens, 0.0029 cached, 0.294 output.
+
+`python metrics.py data/output/pilot-v3-01 data/output/corpus-v3-01`:
+
+| Indicator | pilot-v3-01 | corpus-v3-01 |
+|---|---|---|
+| Minisites, source characters | 4, 21,712 | 60, 372,814 |
+| Units with at least one statement | 137 of 146 (94%) | 2,247 of 2,334 (96%) |
+| Statements | 240 | 4,007 |
+| with three or more participants | 78 (32%) | 1,052 (26%) |
+| Distinct normalized predicates | 126 | 953 |
+| only a connective / ending in a marker | 0 / 1 | 0 / 20 |
+| Without a time anchor | 7 (3%) | 464 (12%) |
+| Without any entity (not loaded) | 27 (11%) | 953 (24%) |
+| With an inventory entity inside a literal | 27 (11%) | 691 (17%) |
+| Inventory entries cited by no statement | 38 (24%) | 455 (18%) |
+| Output characters per source character | 6.1 | 5.9 |
+| Failed calls or items (miscopied, cut at the token limit) | 7 (7, 0) | 92 (90, 2) |
+
+- **A quarter of the statements name no entity**, against a tenth in the pilot. They gather
+  in thematic minisites (Inflación en Chile 24 of 41, La Reforma Agraria 30 of 54, Banco
+  Central de Chile 43 of 78); biographies have almost none (Luis Emilio Recabarren 0 of 63,
+  Juan Antonio Ríos 1 of 81). A fact about a process or an institution without a proper name
+  has no entity to attach to, and is not loaded.
+- **One minisite lost its inventory to a retry.** For «Elecciones, sufragio y democracia en
+  Chile» the first inventory answer had 35 names written in the text and 4 the text writes
+  another way (completed names such as «Partido Comunista», from «partidos Comunista y
+  Socialista»), so it counted as miscopied and was asked again; the retry returned one entity
+  and was kept. 91 of the minisite's 103 statements have no entity. 9 of the 60 inventories
+  had a retry and this was the only one that came back worse. Fixed after this run (commit
+  a40133c keeps the attempt with the most names written in the document); this run keeps
+  its output as extracted.
+- **Two answers were cut at 16,384 tokens** (a statements call of the MIR and of the
+  Partido Comunista); their units were asked again in smaller ranges and none was left
+  unanswered.
+- **Stability.** Four minisites have the same text here and in `pilot-v3-01` or `dev-v3-01`
+  (Aguirre Cerda, González Videla, Ríos, Mistral), so they were extracted twice with the same
+  model, prompt and parameters. The same units have statements (35 of 36, 42 of 42, 41 of 42,
+  117 of 117), about 90% of the pairs of unit and normalized predicate recur, 58% to 76% of
+  the statements are written identically, and the inventories share 85% to 98% of their
+  names.
+
+**Graph.** `load.py --align --judge-model deepseek-ai/DeepSeek-V4.1-Flash-1017 --entity-floor
+0.70 --predicate-floor 0.60 --session corpus-v3-01-load data/output/corpus-v3-01`, bge-m3,
+into an empty database of its own (container `memoria-neo4j-corpus-v3-01`, Bolt on 7694),
+sequentially (the judge look-ahead came after it); snapshot
+`data/snapshots/corpus-v3-01.json.gz` (19.8 MB). 61 minutes for the 60 documents, about one
+minute each, almost all of it waiting on the judge. Judge tokens: entities 450,858 input
+(157,824 cached) and 61,942 output; predicates, with the redefinition of 80, 689,301
+(183,168) and 106,102: about USD 0.13 at the fitted prices, so the sample cost USD 0.42 in
+all, extraction included.
+
+`python metrics.py data/snapshots/pilot-v3-01.json.gz data/snapshots/corpus-v3-01.json.gz`:
+
+| Indicator | D: pilot-v3-01 | corpus-v3-01 |
+|---|---|---|
+| Sources, statements | 4, 213 | 60, 3,051 |
+| Entities | 106 | 1,264 |
+| in more than one minisite | 13 | 287 (23%) |
+| typed OTHER | 5 (5%) | 27 (2%) |
+| Names merged into another entity | 2 | 117 |
+| Type-crossing merges | 0 | 6 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 13 / 44 (2) / 42 / 4 | 725 / 412 (121) / 891 / 50 |
+| Predicates (several members, used once) | 96 (10, 57) | 591 (80, 298) |
+| Statements by predicate route: exact / judge:match / judge:new | 65 / 13 / 131 | 2,180 / 167 / 676 |
+| Statements that name one entity twice | 0 | 3 |
+| Entities joined by an identical name across minisites | 11 | 247 |
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01.json.gz`, the
+editors' links as reference (`pilot-v3-01`: 13 of 13 pairs):
+
+| | |
+|---|---|
+| Links followed (minisite, article, object) / reaching an inventory entry / a graph entity | 677 / 492 / 370; 555 / 284 / 248; 14 / 7 / 7 |
+| Pairs of mentions in different minisites linked to the same page, on one entity | 1,196 of 1,340 (89%) |
+| Pages linked from several minisites whose mentions all reached one entity | 82 of 102 (80%) |
+| Entities reached from different pages in different minisites (to read) | 34 |
+
+- **Alignment across minisites works mostly by identical names**: 725 entity decisions took
+  the exact route against 121 judge matches, and 247 entities joined minisites that way.
+  Most are right (people, places, parties, laws), but the list holds the case of decision
+  4: generic short names merge without the judge, «Golpe de Estado», «Junta Militar»,
+  «reforma educacional», «Ministro del Interior», so different coups or juntas can be one
+  node. Not yet measured how many.
+- **The misses against the editors' links are few and specific**: «Presidente de la
+  República» is split between «Presidencia de la República» and «Presidente de la República
+  de Chile», «Congreso» between «Congreso Nacional» and «Congreso Pleno», and some minisites
+  inventoried «Escuela de Derecho de la Universidad de Chile» where the editor linked the
+  university. The 34 entities reached from two pages are mostly a minisite and an article
+  inside another about the same subject (Arturo Alessandri Palma, 3307 and 91957).
+- **The floors.** Entity judgments match more often the higher the similarity: 18% between
+  0.70 and 0.75, 31% between 0.80 and 0.85, 77% from 0.95. The 0.70 floor spared 729 judge
+  calls between 0.50 and 0.70 (412 were made); at the pilot's rate there (about 2%) that is
+  some 15 merges missed. Predicate matches stay between 12% and 25% in every band from 0.60
+  up, so the similarity does not separate them and the 0.60 floor stays.
+- **Speed is the judge's.** At a minute per document the full corpus would take some 16
+  hours to align; `load.py --judge-workers` (commit 04e3d9a) sends a document's judge calls
+  ahead and keeps the sequential decisions.
