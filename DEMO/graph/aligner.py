@@ -50,6 +50,10 @@ from extraction.tracing import call_kwargs, observation
 # judges do produce (in build-deepinfra-01, about one predicate-judge call in seven filled
 # the model-wide 8192-token limit). Each failed call is asked once more before giving up.
 JUDGE_MAX_TOKENS = 1024
+# A judge answers a few hundred tokens in seconds. A request left hanging by a dropped
+# connection would otherwise wait the client's default 600 s before its retry; in one
+# load on an unsteady network that made single documents take 15 minutes.
+JUDGE_TIMEOUT = 120
 JUDGE_ATTEMPTS = 2
 
 
@@ -138,7 +142,7 @@ def _ask_detached(client, model: str, messages: list, response_format: type,
     for _ in range(JUDGE_ATTEMPTS):
         answer, usage, failure = structured_call(
             client, model, messages, response_format, units=[],
-            extra={"max_tokens": JUDGE_MAX_TOKENS, **extra})
+            extra={"max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT, **extra})
         _add_usage(tokens, usage)
         if failure is None:
             return answer, None, tokens

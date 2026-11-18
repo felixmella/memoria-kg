@@ -16,6 +16,11 @@ EMBED_DIMS = {
 EMBED_DIM = EMBED_DIMS[DEFAULT_EMBED_MODEL]
 
 
+# Seconds: an embedding batch comes back in a few, and a request hanging on a dropped
+# connection should fail and be retried, not wait the client's default 600 s.
+EMBED_TIMEOUT = 60
+
+
 def embed_texts(client, texts: List[str], model: str = DEFAULT_EMBED_MODEL,
                 extra: Optional[dict] = None) -> List[List[float]]:
     """Batch-embed texts; returns vectors in input order.
@@ -28,5 +33,5 @@ def embed_texts(client, texts: List[str], model: str = DEFAULT_EMBED_MODEL,
     # Plain floats, asked for explicitly: the client otherwise requests base64, which not
     # every server implements.
     resp = client.embeddings.create(model=model, input=texts, encoding_format="float",
-                                    **(extra or {}))
+                                    timeout=EMBED_TIMEOUT, **(extra or {}))
     return [d.embedding for d in resp.data]
