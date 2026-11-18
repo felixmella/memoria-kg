@@ -154,7 +154,8 @@ python load.py                                                          # graph 
 `--align` resolves entities and predicates with embeddings plus an LLM judge (always the
 judge above the similarity floor; never similarity alone). Without it, entities and
 predicates are deduplicated by exact string only; the two modes refuse to share a database.
-`--reset` wipes the graph first; `--target aura` writes to Aura instead of local.
+`--reset` wipes the graph first; `--target aura` writes to Aura instead of local. An input
+can be a run folder, which stands for its `*.json`.
 
 A judge call that fails (a truncated or invalid answer, an API error) is asked once more.
 If it fails again the mention becomes a new node with route `judge:error`: a failed judgment
@@ -199,6 +200,10 @@ Alignment differs from the triple load (`graph/doc_aligner.py`):
 
 Not loaded, and counted: statements without any entity, and inventory entries no statement
 cites.
+
+A document graph already in the graph (it has `MENTIONED_IN` decisions) is skipped, so an
+interrupted load resumes by running the same command. Loading it again would align its
+entries again and replace its recorded decisions.
 
 Triples get the same corrections by default (`--aligner corrected`: `MentionAligner` and
 `RawPredicateAligner`, the same vetoes, judge rules, numbered answers and member-embedding

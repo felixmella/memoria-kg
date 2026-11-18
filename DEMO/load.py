@@ -184,6 +184,23 @@ def print_stats(conn: Neo4jConnection) -> None:
             print(f"  '{r['label']}'  <-  {r['members']}")
 
 
+def expand_inputs(paths: list) -> list:
+    """The files to load: a folder stands for its `*.json`, in name order. A corpus run has
+    hundreds of files, more than a Windows command line can hold."""
+    files = []
+    for path in map(Path, paths):
+        files += sorted(path.glob("*.json")) if path.is_dir() else [path]
+    return files
+
+
+def already_loaded(conn: Neo4jConnection, doc: DocumentGraph) -> int:
+    """How many alignment decisions the graph holds for this document graph. Loading it again
+    would align its entries again, and the new decisions (now mostly `exact`, against the
+    entities its first load created) would replace the recorded ones."""
+    return conn.run("MATCH ()-[m:MENTIONED_IN {doc_id: $doc_id}]->() RETURN count(m) AS n",
+                    doc_id=doc.source.doc_id)[0]["n"]
+
+
 def read_inputs(paths: list, align: bool) -> list:
     """The saved extractions to load, or exit saying why they cannot be loaded together.
 
@@ -191,7 +208,7 @@ def read_inputs(paths: list, align: bool) -> list:
     and never share a load; a document graph is only loaded aligned.
     """
     docs = []
-    for path in map(Path, paths):
+    for path in expand_inputs(paths):
         if not path.exists():
             sys.exit(f"Input not found: {path}")
         docs.append(read_extraction(path))
@@ -318,8 +335,14 @@ def main() -> None:
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}"
               + ("" if document_graph else f", aligner={args.aligner}"))
 
-    for inp, doc in zip(args.inputs, docs):
-        path = Path(inp)
+    skipped_loaded = 0
+    for path, doc in zip(expand_inputs(args.inputs), docs):
+        if document_graph and already_loaded(conn, doc):
+            # An interrupted load resumes by running the same command again.
+            skipped_loaded += 1
+            print(f"Skipped {path.name}: already loaded (its alignment decisions are in the "
+                  f"graph and are kept as they are).")
+            continue
         article_id = (args.article_id or doc.source.article_id
                       or derive_article_id(doc.source.doc_id))
         # Documents extracted before data/input/sources.json existed carry no URL.
@@ -342,6 +365,9 @@ def main() -> None:
         else:
             n = load_document(conn, doc, article_id)
             print(f"Loaded {n} triple(s) from {path.name} -> article '{article_id}'")
+
+    if skipped_loaded:
+        print(f"{skipped_loaded} document(s) already in the graph were skipped.")
 
     if aligner is not None:
         print("Normalizing predicates (redefinition pass)...")

@@ -419,3 +419,22 @@ def test_the_judges_of_the_triple_path_answer_with_a_number():
     assert "key=" not in entity_prompt + predicate_prompt
     assert "firma: sujeto→PERSON, objeto→ORG" in predicate_prompt
     assert "ej: Pedro Aguirre Cerda (PERSON) — fue nombrado — " in predicate_prompt
+
+
+def test_a_document_graph_already_in_the_graph_is_recognized_for_resuming(tmp_path):
+    # load.py skips it: aligning it again would overwrite its recorded decisions.
+    from load import already_loaded, expand_inputs
+
+    doc = document_graph([("e1", "Ana Pérez", "PERSON")],
+                         [[("nacer", [("sujeto", "e1")])]])
+    conn = FakeConn({"MENTIONED_IN {doc_id: $doc_id}": lambda p: [
+        {"n": 3 if p["doc_id"] == doc.source.doc_id else 0}]})
+    assert already_loaded(conn, doc) == 3
+    assert already_loaded(FakeConn({"MENTIONED_IN": [{"n": 0}]}), doc) == 0
+
+    (tmp_path / "b.json").write_text("{}")
+    (tmp_path / "a.json").write_text("{}")
+    (tmp_path / "batch.jsonl").write_text("")
+    single = tmp_path / "c.json"
+    assert [p.name for p in expand_inputs([str(tmp_path), str(single)])] == [
+        "a.json", "b.json", "c.json"]
