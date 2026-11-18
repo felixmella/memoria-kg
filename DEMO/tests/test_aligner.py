@@ -225,7 +225,11 @@ def test_redefinition_relabels_a_merged_predicate_and_its_vector():
 # In build-deepinfra-01 one predicate-judge call in about seven ran to the output limit, and
 # each one aborted the load of its document.
 
-@pytest.mark.parametrize("error", FAILURES)
+# A connection error is the endpoint's, not the judgment's: see the tests below.
+JUDGMENT_FAILURES = [e for e in FAILURES if e != "api_error"]
+
+
+@pytest.mark.parametrize("error", JUDGMENT_FAILURES)
 def test_a_failed_entity_judgment_creates_a_new_entity_and_says_so(error):
     client = FakeClient(lambda response_format, messages: FAILURES[error])
     client.place(SILVER, BRONZE, 0.9)
@@ -245,7 +249,7 @@ def test_a_judgment_that_fails_once_is_asked_again():
     assert a.stats["judge_errors"] == 0
 
 
-@pytest.mark.parametrize("error", FAILURES)
+@pytest.mark.parametrize("error", JUDGMENT_FAILURES)
 def test_a_failed_predicate_judgment_creates_a_new_predicate_and_says_so(error):
     client = FakeClient(lambda response_format, messages: FAILURES[error])
     client.place("es nombrado", "fue nombrado", 0.9)
@@ -272,3 +276,33 @@ def test_a_failed_redefinition_keeps_the_label_and_stays_pending():
     assert p.redefine() == []
     assert p.dirty == {first.key} and p.stats["redefine_errors"] == 1
     assert p.labels[p.index[first.key]] == "fue nombrado"
+
+
+def test_an_endpoint_that_cannot_be_reached_stops_the_decision_instead_of_recording_one():
+    from graph.aligner import EndpointUnreachable
+
+    client = FakeClient(lambda response_format, messages: FAILURES["api_error"])
+    client.place(SILVER, BRONZE, 0.9)
+    a = entity_aligner(client)
+    align_entity(a, client, BRONZE)
+    with pytest.raises(EndpointUnreachable, match="APIConnectionError"):
+        a.align(SILVER, "OTHER", "", client.vector(SILVER))
+    assert len(client.calls) == JUDGE_ATTEMPTS and a.stats["judge_errors"] == 0
+
+
+@pytest.mark.parametrize("detail, endpoint", [
+    ("APIConnectionError: Connection error.", True),
+    ("APITimeoutError: Request timed out.", True),
+    ("RateLimitError: Error code: 429", True),
+    ("InternalServerError: Error code: 503", True),
+    ("APIStatusError: Error code: 402 - insufficient balance", True),
+    ("BadRequestError: Error code: 400 - schema", False),
+    ("UnprocessableEntityError: Error code: 422", False),
+])
+def test_which_api_failures_are_the_endpoints(detail, endpoint):
+    from types import SimpleNamespace
+
+    from graph.aligner import _endpoint_failure
+
+    assert _endpoint_failure(SimpleNamespace(error="api_error", detail=detail)) is endpoint
+    assert not _endpoint_failure(SimpleNamespace(error="length", detail=detail))

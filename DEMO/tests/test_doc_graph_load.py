@@ -536,3 +536,39 @@ def test_predicates_an_interrupted_load_left_undefined_are_found_by_the_next_one
     assert aligner.pending_redefinitions() == {"p_1", "p_2"}
     [(query, _)] = [q for q in conn.queries if "p.definition IS NULL" in q[0]]
     assert "size(p.members) > 1" in query and "p.defined_members <> size(p.members)" in query
+    assert "p.defined_members IS NULL" in query   # defined before the count was kept
+
+
+def test_a_document_is_tried_again_while_the_endpoint_cannot_be_reached():
+    from graph.aligner import EndpointUnreachable
+    from load import with_network_retries
+
+    attempts, waits, settled = [], [], []
+
+    def load_one():
+        attempts.append(1)
+        if len(attempts) < 3:
+            raise EndpointUnreachable("api_error: APIConnectionError: Connection error.")
+        return "loaded"
+
+    assert with_network_retries(load_one, waits=(30, 120, 300), sleep=waits.append,
+                                before_retry=lambda: settled.append(1)) == "loaded"
+    assert (len(attempts), waits, len(settled)) == (3, [30, 120], 2)
+    with pytest.raises(EndpointUnreachable):
+        with_network_retries(lambda: (_ for _ in ()).throw(EndpointUnreachable("x")),
+                             waits=(1,), sleep=lambda s: None)
+    with pytest.raises(ValueError):   # anything else is not retried
+        with_network_retries(lambda: (_ for _ in ()).throw(ValueError("x")), waits=(1,),
+                             sleep=lambda s: None)
+
+
+def test_an_answer_sent_ahead_that_failed_is_dropped_when_settled():
+    from graph.aligner import JudgeLookahead
+
+    client = FakeClient(lambda response_format, messages: FAILURES["api_error"])
+    ahead = JudgeLookahead(2)
+    ahead.send(client, "judge", [{"role": "user", "content": "uno"}], EntryJudgment, {})
+    tokens = {}
+    ahead.settle(tokens)
+    assert (ahead.unused, ahead.pending) == (1, {})
+    ahead.close()

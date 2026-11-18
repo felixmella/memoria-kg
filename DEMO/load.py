@@ -188,6 +188,44 @@ def print_stats(conn: Neo4jConnection) -> None:
             print(f"  '{r['label']}'  <-  {r['members']}")
 
 
+# A network outage of a few minutes should not end a load of hours. A document whose calls
+# cannot reach the endpoint is tried again after each wait; what an attempt wrote (alignment
+# decisions, never half its statements) is resumed as an interrupted document's is.
+NETWORK_WAITS = (30, 120, 300)
+
+
+def with_network_retries(load_one, waits=NETWORK_WAITS, sleep=time.sleep,
+                         before_retry=lambda: None):
+    """`load_one()`, tried again after each of `waits` (seconds) while the endpoint cannot
+    be reached; the last failure is raised."""
+    from openai import APIConnectionError, APITimeoutError
+
+    from graph.aligner import EndpointUnreachable
+
+    for wait in (*waits, None):
+        try:
+            return load_one()
+        except (APIConnectionError, APITimeoutError, EndpointUnreachable) as exc:
+            if wait is None:
+                raise
+            print(f"  ! the model endpoint cannot be reached ({type(exc).__name__}: "
+                  f"{str(exc)[:120]}); trying this document again in {wait} s")
+            before_retry()
+            sleep(wait)
+
+
+def print_alignment_usage(aligner, pred_aligner) -> None:
+    print(f"\nEntity aligner:    {aligner.stats}")
+    print(f"  judge tokens:    {aligner.tokens}")
+    print(f"Predicate aligner: {pred_aligner.stats}")
+    print(f"  judge tokens:    {pred_aligner.tokens}")
+    for name, a in (("entities", aligner), ("predicates", pred_aligner)):
+        ahead = getattr(a, "lookahead", None)
+        if ahead is not None:
+            print(f"  look-ahead, {name}: {ahead.sent} sent, {ahead.taken} taken, "
+                  f"{ahead.unused} unused ({ahead.workers} at a time)")
+
+
 def expand_inputs(paths: list) -> list:
     """The files to load: a folder stands for its `*.json`, in name order. A corpus run has
     hundreds of files, more than a Windows command line can hold."""
@@ -382,9 +420,23 @@ def main() -> None:
         if missing:
             doc = doc.model_copy(update={"source": doc.source.model_copy(update=missing)})
         if aligner is not None:
+            def settle_lookahead():
+                for a in (aligner, pred_aligner):
+                    if getattr(a, "lookahead", None) is not None:
+                        a.lookahead.settle(a.tokens)
+
             started = time.monotonic()
-            r = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
-                            embed_model, judge_model, traced, args.session)
+            try:
+                r = with_network_retries(
+                    lambda: load_traced(conn, doc, article_id, aligner, pred_aligner, client,
+                                        embed_model, judge_model, traced, args.session),
+                    before_retry=settle_lookahead)
+            except BaseException:
+                # What the judges spent is printed at the end of a load; a load that stops
+                # here prints it now, or the cost of what it did is lost.
+                print(f"\nThe load stopped at {path.name}. Alignment so far:")
+                print_alignment_usage(aligner, pred_aligner)
+                raise
             seconds = time.monotonic() - started
             notes = [f"{r.existing} already in the graph"] if r.existing else []
             notes += [f"{r.duplicates} duplicate(s) folded"] if r.duplicates else []
@@ -423,16 +475,10 @@ def main() -> None:
             conn.run("MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate) "
                      "WHERE p.key IN $keys SET st.predicate_canonical = p.label",
                      keys=list(pred_aligner.touched))
-        print(f"\nEntity aligner:    {aligner.stats}")
-        print(f"  judge tokens:    {aligner.tokens}")
-        print(f"Predicate aligner: {pred_aligner.stats}")
-        print(f"  judge tokens:    {pred_aligner.tokens}")
-        for name, a in (("entities", aligner), ("predicates", pred_aligner)):
-            ahead = getattr(a, "lookahead", None)
-            if ahead is not None:
-                print(f"  look-ahead, {name}: {ahead.sent} sent, {ahead.taken} taken, "
-                      f"{ahead.unused} unused ({ahead.workers} at a time)")
-                ahead.close()
+        print_alignment_usage(aligner, pred_aligner)
+        for a in (aligner, pred_aligner):
+            if getattr(a, "lookahead", None) is not None:
+                a.lookahead.close()
         flush(traced)
 
     print_stats(conn)

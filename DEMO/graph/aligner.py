@@ -110,11 +110,31 @@ def _add_usage(tokens: dict, u) -> None:
         tokens["cached"] += getattr(det, "cached_tokens", 0) or 0
 
 
+class EndpointUnreachable(RuntimeError):
+    """The model endpoint did not serve a judge call: no connection, a timeout, rate limits
+    or server errors past the client's retries, or the key or balance refused. That is not a
+    judgment, and recording it as one (`judge:error`, a new node) during an outage would
+    quietly split entities; it stops the document instead, and load.py tries it again."""
+
+
+# How `structured_call` names the exception of an API failure that is the endpoint's, not
+# the call's (a 400 or 422 is the call's: the judgment fails and is recorded).
+_ENDPOINT_FAILURES = ("APIConnectionError", "APITimeoutError", "AuthenticationError",
+                      "PermissionDeniedError", "RateLimitError", "InternalServerError")
+
+
+def _endpoint_failure(failure) -> bool:
+    detail = failure.detail or ""
+    return failure.error == "api_error" and (detail.startswith(_ENDPOINT_FAILURES)
+                                             or "Error code: 402" in detail)
+
+
 def _ask_detached(client, model: str, messages: list, response_format: type,
                   extra: dict) -> tuple:
-    """`_ask` with its own token count: `(answer, error, tokens)`. Safe to run in a thread."""
+    """`_ask` with its own token count: `(answer, error, tokens)`. Safe to run in a thread.
+    Raises `EndpointUnreachable` when the last attempt failed for the endpoint's reasons."""
     tokens = {"prompt": 0, "completion": 0, "cached": 0}
-    error = "no attempt made"
+    error, failure = "no attempt made", None
     for _ in range(JUDGE_ATTEMPTS):
         answer, usage, failure = structured_call(
             client, model, messages, response_format, units=[],
@@ -123,6 +143,8 @@ def _ask_detached(client, model: str, messages: list, response_format: type,
         if failure is None:
             return answer, None, tokens
         error = f"{failure.error}: {' '.join((failure.detail or '').split())[:300]}"
+    if failure is not None and _endpoint_failure(failure):
+        raise EndpointUnreachable(error)
     return None, error, tokens
 
 
@@ -191,9 +213,14 @@ class JudgeLookahead:
         return future.result()
 
     def settle(self, tokens: dict) -> None:
-        """Wait for the answers sent ahead and never taken, and count their tokens."""
+        """Wait for the answers sent ahead and never taken, and count their tokens. One whose
+        call failed is dropped: nothing took it, so nothing was decided on it."""
         for future in self.pending.values():
-            for k, v in future.result()[2].items():
+            try:
+                used = future.result()[2]
+            except Exception:
+                used = {}
+            for k, v in used.items():
                 tokens[k] = tokens.get(k, 0) + v
             self.unused += 1
         self.pending.clear()
@@ -799,11 +826,12 @@ class PredicateAligner:
 
     def pending_redefinitions(self) -> set:
         """Canonical predicates whose label no redefinition covers: several members and no
-        definition, or more members than when it was defined. A load interrupted before its
+        definition, or other members than when it was defined (or no record of how many: a
+        definition written before `defined_members` existed). A load interrupted before its
         redefinition pass leaves them; the next load adds them to `self.dirty`."""
         rows = self.conn.run(
             "MATCH (p:Predicate) WHERE size(p.members) > 1 AND (p.definition IS NULL OR "
-            "(p.defined_members IS NOT NULL AND p.defined_members <> size(p.members))) "
+            "p.defined_members IS NULL OR p.defined_members <> size(p.members)) "
             "RETURN p.key AS key")
         return {r["key"] for r in rows}
 
