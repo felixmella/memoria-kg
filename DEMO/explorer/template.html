@@ -268,10 +268,13 @@ function start() {
     if (!e) return;
     const all = [...(byEntity[key] || [])];
     const shown = all.filter(inRange);
-    const mentions = e.src.map((s) => {
+    // Santiago is mentioned in hundreds of minisites: the card names the first ones.
+    const MENTIONS_MAX = 20;
+    const mentions = e.src.slice(0, MENTIONS_MAX).map((s) => {
       const src = G.sources[s] || {title: s};
       return src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.title)}</a>` : esc(src.title);
-    }).join(" · ");
+    }).join(" · ") + (e.src.length > MENTIONS_MAX
+      ? ` y ${e.src.length - MENTIONS_MAX} minisitios más` : "");
     const hood = neighbours(key);
     const vers = versions(key);
     $("#main").innerHTML = `
