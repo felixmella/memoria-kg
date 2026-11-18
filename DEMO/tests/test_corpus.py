@@ -98,3 +98,12 @@ def test_stems_are_valid_windows_filenames_and_keep_plain_titles():
     assert stem_for("Pedro Aguirre Cerda (1879-1941)") == "Pedro Aguirre Cerda (1879-1941)"
     assert stem_for("Yolando Pino: Cuentos folclóricos") == "Yolando Pino - Cuentos folclóricos"
     assert stem_for('¿Qué es "esto"? A/B.') == "¿Qué es 'esto' A-B"
+
+
+def test_invisible_characters_are_dropped_from_texts_and_titles():
+    page = PAGE.replace("Ana Pérez nació", "Ana Pe\u00adrez na\u200bció").replace(
+        "<h1 class=\"titulo aid-1 cid-502\">Ana Pérez", "<h1 class=\"titulo aid-1 cid-502\">Ana Pe\u00adrez")
+    site = parse_minisite(page, 1)
+    assert site.narrative.startswith("Ana Perez nació en Los Andes")
+    assert site.title == "Ana Perez (1900-1980)"
+    assert all(site.narrative[l.start:l.end] == l.text for l in site.narrative_links)

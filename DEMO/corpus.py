@@ -59,6 +59,10 @@ NOT_MINISITES = {123834, 123836, 123837, 123838, 123897, 124676}
 
 _LINK_CLASSES = {"mark_ut": "ut", "mark_ui": "ui", "mark_od": "od"}
 _ARTICLE_HREF = re.compile(r"w3-article-(\d+)\.html")
+# Invisible characters the site's texts carry now and then (a soft hyphen inside "Larraín", a
+# zero-width space). A model copying a name never writes them, so every copy check against
+# the text would fail on that word.
+_INVISIBLE = re.compile("[\u00ad\u200b\u200c\u200d\u2060\ufeff]")
 _BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "ul", "ol", "blockquote",
           "table", "tr", "hr", "dl", "dt", "dd", "section", "article"}
 _SKIP = {"script", "style"}
@@ -137,7 +141,7 @@ class _TextParser(HTMLParser):
     def handle_data(self, data):
         if self.skip:
             return
-        s = re.sub(r"\s+", " ", data.replace("\xa0", " "))
+        s = re.sub(r"\s+", " ", _INVISIBLE.sub("", data).replace("\xa0", " "))
         if not s:
             return
         if not s.strip():
@@ -225,7 +229,7 @@ def parse_title(page: str) -> Optional[str]:
         m = re.search(r"<title>(.*?)</title>", page, re.S)
     if not m:
         return None
-    title = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
+    title = _INVISIBLE.sub("", html.unescape(re.sub(r"<[^>]+>", "", m.group(1))))
     title = re.sub(r"\s+", " ", title).strip()
     return re.sub(r"\s*-\s*Memoria Chilena.*$", "", title)
 
@@ -275,7 +279,8 @@ def parse_listing(page: str) -> Dict[int, str]:
     found: Dict[int, str] = {}
     for m in re.finditer(r'<a[^>]*href="w3-article-(\d+)\.html"[^>]*>(.*?)</a>', page, re.S):
         aid = int(m.group(1))
-        label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", m.group(2)))).strip()
+        label = re.sub(r"\s+", " ", _INVISIBLE.sub("", html.unescape(
+            re.sub(r"<[^>]+>", "", m.group(2))))).strip()
         if aid not in NOT_MINISITES and aid not in found and label:
             found[aid] = label
     return found
