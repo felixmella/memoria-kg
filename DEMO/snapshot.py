@@ -81,7 +81,16 @@ def _counts(conn: Neo4jConnection) -> Dict[str, int]:
     return {**nodes, "relationships": rels}
 
 
-def export_graph(conn: Neo4jConnection) -> dict:
+# The vectors of entities and predicates: most of a snapshot's size, and needed only to align
+# more documents onto the graph.
+VECTOR_PROPERTIES = ("embedding", "member_embeddings")
+
+
+def export_graph(conn: Neo4jConnection, embeddings: bool = True) -> dict:
+    """The whole graph as a snapshot. Without `embeddings` it leaves out the vectors: such a
+    snapshot reads, measures and imports like any other (metrics.py, eval_links.py, the
+    explorer), but an aligned load cannot continue on the graph it restores, and load.py
+    refuses to try (entities without embeddings)."""
     labels = {r["l"] for r in conn.run("MATCH (n) UNWIND labels(n) AS l RETURN DISTINCT l")}
     unknown = labels - set(KEYS)
     if unknown:
@@ -91,7 +100,8 @@ def export_graph(conn: Neo4jConnection) -> dict:
     with conn._driver.session(database=conn.database) as session:
         for label, key in KEYS.items():
             result = session.run(f"MATCH (n:{label}) RETURN properties(n) AS p")
-            nodes[label] = [{k: _encode(v) for k, v in rec["p"].items()} for rec in result]
+            nodes[label] = [{k: _encode(v) for k, v in rec["p"].items()
+                             if embeddings or k not in VECTOR_PROPERTIES} for rec in result]
 
         rels = []
         for rec in session.run(
@@ -107,6 +117,7 @@ def export_graph(conn: Neo4jConnection) -> dict:
         "format": FORMAT,
         "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "source": conn.target,
+        "embeddings": embeddings,
         "keys": KEYS,
         "counts": {**{l: len(n) for l, n in nodes.items() if n},
                    "relationships": len(rels)},
@@ -156,6 +167,9 @@ def main() -> None:
     exp = sub.add_parser("export", help="write the graph to a snapshot file")
     exp.add_argument("--from", dest="source", choices=["local", "aura"], default="local")
     exp.add_argument("--out", default=None, help="default: data/snapshots/<timestamp>.json.gz")
+    exp.add_argument("--no-embeddings", action="store_true",
+                     help="leave out the vectors: a fraction of the size, enough to read and "
+                          "measure the graph, not to align more documents onto it")
     imp = sub.add_parser("import", help="load a snapshot file into a database")
     imp.add_argument("file")
     imp.add_argument("--to", dest="target", choices=["local", "aura"], default="aura")
@@ -172,7 +186,7 @@ def main() -> None:
         sys.exit(f"Could not connect to Neo4j ({target}): {exc}")
 
     if args.cmd == "export":
-        snap = export_graph(conn)
+        snap = export_graph(conn, embeddings=not args.no_embeddings)
         out = Path(args.out) if args.out else (
             SNAPSHOT_DIR / f"{dt.datetime.now():%Y%m%d-%H%M}.json.gz")
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -190,6 +204,9 @@ def main() -> None:
         if args.reset:
             conn.run("MATCH (n) DETACH DELETE n")
         import_graph(conn, snap)
+        if snap.get("embeddings") is False:
+            print("This snapshot has no embeddings: the graph can be read and measured, but "
+                  "no aligned load can continue on it.")
         now = _counts(conn)
         match = all(now.get(k, 0) == v for k, v in snap["counts"].items())
         print(f"Imported into {args.target}: {now}")

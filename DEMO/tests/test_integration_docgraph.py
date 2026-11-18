@@ -126,6 +126,23 @@ def test_a_snapshot_round_trip_keeps_two_edges_between_the_same_nodes(graph):
     assert [r["role"] for r in roles] == ["de", "a"]
 
 
+def test_a_snapshot_without_embeddings_restores_the_graph_but_not_its_vectors(graph):
+    from snapshot import VECTOR_PROPERTIES, export_graph, import_graph
+
+    load(graph, FakeClient(), document_graph(ENTITIES, [[TRANSFER]]))
+    full = export_graph(graph)
+    slim = export_graph(graph, embeddings=False)
+    assert slim["embeddings"] is False and slim["counts"] == full["counts"]
+    assert not any(k in node for nodes in slim["nodes"].values() for node in nodes
+                   for k in VECTOR_PROPERTIES)
+    graph.run("MATCH (n) DETACH DELETE n")
+    import_graph(graph, slim)
+    assert export_graph(graph)["counts"] == full["counts"]
+    # An aligned load would duplicate every entity it cannot see: load.py refuses.
+    with pytest.raises(SystemExit, match="naive load"):
+        load_cli.assert_uniform_mode(graph, aligned=True)
+
+
 def test_a_graph_holds_one_model_or_the_other(graph):
     load(graph, FakeClient(), document_graph(ENTITIES, [[DEGREE]]))
     load_cli.assert_graph_model(graph, document_graph=True)

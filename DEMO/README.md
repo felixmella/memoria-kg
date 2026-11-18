@@ -261,6 +261,12 @@ python snapshot.py import data/snapshots/build-01.json.gz --to aura --reset
 The graph is built once, on local, and copied from there: rebuilding would not reproduce it,
 since alignment asks a model.
 
+`export --no-embeddings` leaves out the vectors of entities and predicates, most of a
+snapshot's size (a 400-minisite graph is about 100 MB with them, more than GitHub takes in
+one file). Such a snapshot reads, measures and imports like any other, but no aligned load
+can continue on the graph it restores; `load.py` refuses to try. Keep the full snapshot, or
+the database, for that.
+
 ## Audit alignment: `audit_alignment.py`
 
 ```bash
