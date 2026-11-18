@@ -130,6 +130,21 @@ differ (Carlos Ibáñez del Campo's chronology), which is why `data/input/` stay
 a mention linked to the minisite about it (`ut`), to an article inside a minisite (`ui`) or
 to a digitized object (`od`). They are a reference for alignment (`eval_links.py`, below).
 
+## Extract many minisites: `batch.py`
+
+```bash
+python batch.py --run corpus-v3-01 --sample 50 --seed 1 --dry-run         # selection and cost
+python batch.py --run corpus-v3-01 --sample 50 --seed 1 --budget 0.50     # paid
+python batch.py --run corpus-v3-01 --status                               # spent, projection
+```
+
+The document-graph extraction of `run.py` over minisites of the manifest, into
+`data/output/<run>/<stem>.json`. It resumes (a minisite with an output is skipped), runs
+`--workers` minisites at once, and needs `--budget`: a minisite starts only if what the run
+has spent plus a reservation for those in progress stays within it. Three minisites in a row
+whose every call failed (a key, quota or balance problem) stop it. `batch.jsonl` in the run
+folder has one line per minisite.
+
 ## Compare runs: `metrics.py`
 
 ```bash
