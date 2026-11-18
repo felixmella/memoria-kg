@@ -262,6 +262,19 @@ per judged decision (merged into / kept apart from / inverse of), with the candi
 similarity, the judge's reason and the sentence, and empty `correct` and `note` columns to
 fill in by hand. Semicolon-separated, for Excel under es-CL.
 
+## Label statements: `audit_statements.py`
+
+```bash
+python audit_statements.py sample data/output/pilot-v3-01 --n 100 --seed 1   # -> data/audit/
+python audit_statements.py score data/audit/pilot-v3-01-statements.csv
+```
+
+A reproducible sample of a run's statements (or triples), stratified by document, as a sheet
+in the format of the alignment audit: sentence, statement in compact notation, time, and the
+columns `faithful`, `roles`, `complete` (si / no), `time` (si / no / vago) and `note`. `score`
+gives the share of "si" per column with a Wilson 95% interval. `data/audit/pilot-v3-01-` and
+`pilot-v2-01-statements.csv` hold 100 statements of each pilot extraction, seed 1.
+
 ## Score alignment against the editors' links: `eval_links.py`
 
 ```bash
