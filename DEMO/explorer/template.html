@@ -112,207 +112,226 @@ footer { margin-top: 28px; color: var(--muted); font-size: .8rem; border-top: 1p
       <div class="count" id="count"></div>
       <ul class="list" id="list"></ul>
     </aside>
-    <main id="main"></main>
+    <main id="main"><p class="empty">Cargando el grafo…</p></main>
   </div>
   <footer>Cada afirmación conserva la oración de la que se extrajo y enlaza a su minisitio. Textos: Memoria Chilena, Biblioteca Nacional de Chile, CC BY-SA 3.0. <span id="snap"></span></footer>
 </div>
 
 <script>
-const G = /*GRAPH_DATA*/null;
-const TYPES = {PERSON: "Persona", ORG: "Organización", PLACE: "Lugar", EVENT: "Acontecimiento",
-  WORK: "Obra", ROLE: "Cargo", OTHER: "Otro"};
-const PART = {presentacion: "presentación", cronologia: "cronología"};
-const $ = (s) => document.querySelector(s);
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const anchor = (key) => "e-" + key.replace(/^e_/, "");
-const keyOf = (hash) => hash.startsWith("#e-") ? "e_" + hash.slice(3) : null;
+// The graph as JSON, or, for one too large for a page, gzipped and base64-encoded
+// (explorer/build.py). The page starts once it has read it.
+const GRAPH_JSON = /*GRAPH_DATA*/null;
+const GRAPH_GZIP = /*GRAPH_GZIP*/"";
+let G = null;
 
-// Index: statements per entity, entity pairs.
-const byEntity = {};
-for (const st of G.statements) for (const [, e] of st.a) if (e) (byEntity[e] ||= new Set()).add(st);
-const entities = Object.entries(G.entities)
-  .map(([key, e]) => ({key, ...e, k: (byEntity[key] || new Set()).size,
-                       hay: fold([e.n, ...e.f].join(" | "))}))
-  .filter((e) => e.k > 0)
-  .sort((a, b) => b.k - a.k || a.n.localeCompare(b.n, "es"));
+function start() {
+  const TYPES = {PERSON: "Persona", ORG: "Organización", PLACE: "Lugar", EVENT: "Acontecimiento",
+    WORK: "Obra", ROLE: "Cargo", OTHER: "Otro"};
+  const PART = {presentacion: "presentación", cronologia: "cronología"};
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const anchor = (key) => "e-" + key.replace(/^e_/, "");
+  const keyOf = (hash) => hash.startsWith("#e-") ? "e_" + hash.slice(3) : null;
 
-$("#summary").textContent = `${Object.keys(G.sources).length} minisitios · ${entities.length} entidades · ${G.statements.length} afirmaciones`;
-$("#snap").textContent = `Construido desde ${G.snapshot}.`;
-const typeSel = $("#type");
-typeSel.innerHTML = `<option value="">Todos los tipos</option>` +
-  Object.entries(TYPES).filter(([t]) => entities.some((e) => e.t === t))
-    .map(([t, l]) => `<option value="${t}">${l}</option>`).join("");
+  // Index: statements per entity, entity pairs.
+  const byEntity = {};
+  for (const st of G.statements) for (const [, e] of st.a) if (e) (byEntity[e] ||= new Set()).add(st);
+  const entities = Object.entries(G.entities)
+    .map(([key, e]) => ({key, ...e, k: (byEntity[key] || new Set()).size,
+                         hay: fold([e.n, ...e.f].join(" | "))}))
+    .filter((e) => e.k > 0)
+    .sort((a, b) => b.k - a.k || a.n.localeCompare(b.n, "es"));
 
-let current = null;
-const state = {from: "", to: "", undated: true};
+  $("#summary").textContent = `${Object.keys(G.sources).length} minisitios · ${entities.length} entidades · ${G.statements.length} afirmaciones`;
+  $("#snap").textContent = `Construido desde ${G.snapshot}.`;
+  const typeSel = $("#type");
+  typeSel.innerHTML = `<option value="">Todos los tipos</option>` +
+    Object.entries(TYPES).filter(([t]) => entities.some((e) => e.t === t))
+      .map(([t, l]) => `<option value="${t}">${l}</option>`).join("");
 
-// A corpus graph has thousands of entities: the list shows the first ones (by statements)
-// and searching narrows it.
-const LIST_MAX = 300;
+  let current = null;
+  const state = {from: "", to: "", undated: true};
 
-function renderList() {
-  const q = fold($("#q").value.trim()), t = typeSel.value;
-  const found = entities.filter((e) => (!t || e.t === t) && (!q || e.hay.includes(q)));
-  const shown = found.slice(0, LIST_MAX);
-  $("#count").textContent = found.length > shown.length
-    ? `${found.length} de ${entities.length}; se muestran las ${shown.length} con más afirmaciones`
-    : `${found.length} de ${entities.length}`;
-  $("#list").innerHTML = shown.map((e) =>
-    `<li><button data-key="${e.key}" aria-current="${e.key === current}"><span class="nm">${esc(e.n)}</span>` +
-    `<span class="ct" title="afirmaciones">${e.k}</span></button></li>`).join("");
-}
+  // A corpus graph has thousands of entities: the list shows the first ones (by statements)
+  // and searching narrows it.
+  const LIST_MAX = 300;
 
-function when(st) {
-  if (!st.tv) return "sin fecha";
-  return esc(st.tv.replace("/..", " →").replace("../", "← ").replace("/", "–"));
-}
-
-function sourceLine(st) {
-  const s = G.sources[st.src] || {title: st.src};
-  const part = PART[st.part] || st.part || "";
-  return `<div class="src">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}` +
-    `${part ? " · " + part : ""}${st.u != null ? ` · unidad ${st.u}` : ""}</div>`;
-}
-
-function argsHtml(st, me) {
-  return st.a.map(([role, e, lit]) => {
-    if (e) {
-      const ent = G.entities[e];
-      const name = esc(ent ? ent.n : e);
-      return e === me
-        ? `<span class="arg me"><span class="role">${esc(role)}</span><b>${name}</b></span>`
-        : `<span class="arg"><span class="role">${esc(role)}</span><a href="#${anchor(e)}">${name}</a></span>`;
-    }
-    return `<span class="arg"><span class="role">${esc(role)}</span><span class="lit">«${esc(lit)}»</span></span>`;
-  }).join("");
-}
-
-function statementHtml(st, me) {
-  const pt = st.pt && st.pt.toLowerCase() !== st.p ? ` <small>«${esc(st.pt)}»</small>` : "";
-  return `<li class="st"><div class="when">${when(st)}</div><div class="what">` +
-    `<div class="pred">${esc(st.p)}${pt}</div><div class="args">${argsHtml(st, me)}</div>` +
-    `<blockquote>${esc(st.s)}</blockquote>${sourceLine(st)}</div></li>`;
-}
-
-function inRange(st) {
-  const from = parseInt(state.from, 10), to = parseInt(state.to, 10);
-  if (st.ts == null) return state.undated;
-  if (!isNaN(from) && (st.te ?? st.ts) < from) return false;
-  if (!isNaN(to) && st.ts > to) return false;
-  return true;
-}
-
-function neighbours(key) {
-  const counts = new Map();
-  for (const st of byEntity[key] || []) {
-    const others = new Set(st.a.map(([, e]) => e).filter((e) => e && e !== key));
-    for (const o of others) counts.set(o, (counts.get(o) || 0) + 1);
+  function renderList() {
+    const q = fold($("#q").value.trim()), t = typeSel.value;
+    const found = entities.filter((e) => (!t || e.t === t) && (!q || e.hay.includes(q)));
+    const shown = found.slice(0, LIST_MAX);
+    $("#count").textContent = found.length > shown.length
+      ? `${found.length} de ${entities.length}; se muestran las ${shown.length} con más afirmaciones`
+      : `${found.length} de ${entities.length}`;
+    $("#list").innerHTML = shown.map((e) =>
+      `<li><button data-key="${e.key}" aria-current="${e.key === current}"><span class="nm">${esc(e.n)}</span>` +
+      `<span class="ct" title="afirmaciones">${e.k}</span></button></li>`).join("");
   }
-  return [...counts.entries()].sort((a, b) => b[1] - a[1] || G.entities[a[0]].n.localeCompare(G.entities[b[0]].n, "es"));
-}
 
-function hoodSvg(key, list) {
-  const top = list.slice(0, 14), W = 520, H = 360, cx = W / 2, cy = H / 2, R = 128;
-  const max = Math.max(1, ...top.map(([, c]) => c));
-  const pts = top.map(([e, c], i) => {
-    const ang = -Math.PI / 2 + (2 * Math.PI * i) / Math.max(1, top.length);
-    return {e, c, x: cx + R * Math.cos(ang), y: cy + R * Math.sin(ang), ang};
-  });
-  const short = (s) => s.length > 26 ? s.slice(0, 25) + "…" : s;
-  const lines = pts.map((p) => `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="var(--accent)" stroke-opacity=".45" stroke-width="${(1 + 3 * p.c / max).toFixed(1)}"/>`).join("");
-  const dots = pts.map((p) => {
-    const right = Math.cos(p.ang) >= -0.01, lx = p.x + (right ? 8 : -8);
-    return `<a href="#${anchor(p.e)}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>` +
-      `<text x="${lx.toFixed(1)}" y="${(p.y + 4).toFixed(1)}" text-anchor="${right ? "start" : "end"}">${esc(short(G.entities[p.e].n))}</text>` +
-      `<title>${esc(G.entities[p.e].n)}: ${p.c} afirmación(es) en común</title></a>`;
-  }).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Vecindario de ${esc(G.entities[key].n)}">${lines}` +
-    `<circle cx="${cx}" cy="${cy}" r="8" fill="var(--accent)"/>` +
-    `<text class="center" x="${cx}" y="${cy + 24}" text-anchor="middle">${esc(short(G.entities[key].n))}</text>${dots}</svg>`;
-}
-
-// Versions of one fact: same canonical predicate, two or more entities in the same roles,
-// stated by different sentences.
-function versions(key) {
-  const sts = [...(byEntity[key] || [])];
-  const groups = [], used = new Set();
-  // Each statement's (role, entity) pairs, computed once: an entity like Santiago has
-  // hundreds of statements, and the pairs are compared for every two of them.
-  const roles = new Map(sts.map((st) => [st.id,
-    new Set(st.a.filter(([, e]) => e).map(([r, e]) => r + "|" + e))]));
-  for (let i = 0; i < sts.length; i++) {
-    if (used.has(sts[i].id)) continue;
-    const a = roles.get(sts[i].id), group = [sts[i]];
-    for (let j = i + 1; j < sts.length; j++) {
-      const b = sts[j];
-      if (b.p !== sts[i].p || used.has(b.id) || (b.src === sts[i].src && b.u === sts[i].u)) continue;
-      let shared = 0;
-      for (const x of roles.get(b.id)) if (a.has(x)) shared++;
-      if (shared >= 2) { group.push(b); used.add(b.id); }
-    }
-    if (group.length > 1) { used.add(sts[i].id); groups.push(group); }
+  function when(st) {
+    if (!st.tv) return "sin fecha";
+    return esc(st.tv.replace("/..", " →").replace("../", "← ").replace("/", "–"));
   }
-  return groups;
-}
 
-function renderEntity(key) {
-  current = key;
-  const e = G.entities[key];
-  if (!e) return;
-  const all = [...(byEntity[key] || [])];
-  const shown = all.filter(inRange);
-  const mentions = e.src.map((s) => {
-    const src = G.sources[s] || {title: s};
-    return src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.title)}</a>` : esc(src.title);
-  }).join(" · ");
-  const hood = neighbours(key);
-  const vers = versions(key);
-  $("#main").innerHTML = `
-    <div class="card">
-      <span class="label">${TYPES[e.t] || e.t}</span>
-      <h2>${esc(e.n)}</h2>
-      ${e.f.length ? `<span class="label">También nombrada como</span><ul class="forms">${e.f.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
-      <p class="mentions">Mencionada en ${mentions || "—"}</p>
-    </div>
-    <section aria-labelledby="h-tl">
-      <h3 id="h-tl">Línea de tiempo <span class="count">${shown.length} de ${all.length} afirmaciones</span></h3>
-      <div class="filters">
-        <label>Desde <input type="number" id="from" inputmode="numeric" placeholder="año" value="${esc(state.from)}"></label>
-        <label>Hasta <input type="number" id="to" inputmode="numeric" placeholder="año" value="${esc(state.to)}"></label>
-        <label><input type="checkbox" id="undated" ${state.undated ? "checked" : ""}> Incluir sin fecha</label>
+  function sourceLine(st) {
+    const s = G.sources[st.src] || {title: st.src};
+    const part = PART[st.part] || st.part || "";
+    return `<div class="src">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}` +
+      `${part ? " · " + part : ""}${st.u != null ? ` · unidad ${st.u}` : ""}</div>`;
+  }
+
+  function argsHtml(st, me) {
+    return st.a.map(([role, e, lit]) => {
+      if (e) {
+        const ent = G.entities[e];
+        const name = esc(ent ? ent.n : e);
+        return e === me
+          ? `<span class="arg me"><span class="role">${esc(role)}</span><b>${name}</b></span>`
+          : `<span class="arg"><span class="role">${esc(role)}</span><a href="#${anchor(e)}">${name}</a></span>`;
+      }
+      return `<span class="arg"><span class="role">${esc(role)}</span><span class="lit">«${esc(lit)}»</span></span>`;
+    }).join("");
+  }
+
+  function statementHtml(st, me) {
+    const pt = st.pt && st.pt.toLowerCase() !== st.p ? ` <small>«${esc(st.pt)}»</small>` : "";
+    return `<li class="st"><div class="when">${when(st)}</div><div class="what">` +
+      `<div class="pred">${esc(st.p)}${pt}</div><div class="args">${argsHtml(st, me)}</div>` +
+      `<blockquote>${esc(st.s)}</blockquote>${sourceLine(st)}</div></li>`;
+  }
+
+  function inRange(st) {
+    const from = parseInt(state.from, 10), to = parseInt(state.to, 10);
+    if (st.ts == null) return state.undated;
+    if (!isNaN(from) && (st.te ?? st.ts) < from) return false;
+    if (!isNaN(to) && st.ts > to) return false;
+    return true;
+  }
+
+  function neighbours(key) {
+    const counts = new Map();
+    for (const st of byEntity[key] || []) {
+      const others = new Set(st.a.map(([, e]) => e).filter((e) => e && e !== key));
+      for (const o of others) counts.set(o, (counts.get(o) || 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1] || G.entities[a[0]].n.localeCompare(G.entities[b[0]].n, "es"));
+  }
+
+  function hoodSvg(key, list) {
+    const top = list.slice(0, 14), W = 520, H = 360, cx = W / 2, cy = H / 2, R = 128;
+    const max = Math.max(1, ...top.map(([, c]) => c));
+    const pts = top.map(([e, c], i) => {
+      const ang = -Math.PI / 2 + (2 * Math.PI * i) / Math.max(1, top.length);
+      return {e, c, x: cx + R * Math.cos(ang), y: cy + R * Math.sin(ang), ang};
+    });
+    const short = (s) => s.length > 26 ? s.slice(0, 25) + "…" : s;
+    const lines = pts.map((p) => `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="var(--accent)" stroke-opacity=".45" stroke-width="${(1 + 3 * p.c / max).toFixed(1)}"/>`).join("");
+    const dots = pts.map((p) => {
+      const right = Math.cos(p.ang) >= -0.01, lx = p.x + (right ? 8 : -8);
+      return `<a href="#${anchor(p.e)}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>` +
+        `<text x="${lx.toFixed(1)}" y="${(p.y + 4).toFixed(1)}" text-anchor="${right ? "start" : "end"}">${esc(short(G.entities[p.e].n))}</text>` +
+        `<title>${esc(G.entities[p.e].n)}: ${p.c} afirmación(es) en común</title></a>`;
+    }).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Vecindario de ${esc(G.entities[key].n)}">${lines}` +
+      `<circle cx="${cx}" cy="${cy}" r="8" fill="var(--accent)"/>` +
+      `<text class="center" x="${cx}" y="${cy + 24}" text-anchor="middle">${esc(short(G.entities[key].n))}</text>${dots}</svg>`;
+  }
+
+  // Versions of one fact: same canonical predicate, two or more entities in the same roles,
+  // stated by different sentences.
+  function versions(key) {
+    const sts = [...(byEntity[key] || [])];
+    const groups = [], used = new Set();
+    // Each statement's (role, entity) pairs, computed once: an entity like Santiago has
+    // hundreds of statements, and the pairs are compared for every two of them.
+    const roles = new Map(sts.map((st) => [st.id,
+      new Set(st.a.filter(([, e]) => e).map(([r, e]) => r + "|" + e))]));
+    for (let i = 0; i < sts.length; i++) {
+      if (used.has(sts[i].id)) continue;
+      const a = roles.get(sts[i].id), group = [sts[i]];
+      for (let j = i + 1; j < sts.length; j++) {
+        const b = sts[j];
+        if (b.p !== sts[i].p || used.has(b.id) || (b.src === sts[i].src && b.u === sts[i].u)) continue;
+        let shared = 0;
+        for (const x of roles.get(b.id)) if (a.has(x)) shared++;
+        if (shared >= 2) { group.push(b); used.add(b.id); }
+      }
+      if (group.length > 1) { used.add(sts[i].id); groups.push(group); }
+    }
+    return groups;
+  }
+
+  function renderEntity(key) {
+    current = key;
+    const e = G.entities[key];
+    if (!e) return;
+    const all = [...(byEntity[key] || [])];
+    const shown = all.filter(inRange);
+    const mentions = e.src.map((s) => {
+      const src = G.sources[s] || {title: s};
+      return src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.title)}</a>` : esc(src.title);
+    }).join(" · ");
+    const hood = neighbours(key);
+    const vers = versions(key);
+    $("#main").innerHTML = `
+      <div class="card">
+        <span class="label">${TYPES[e.t] || e.t}</span>
+        <h2>${esc(e.n)}</h2>
+        ${e.f.length ? `<span class="label">También nombrada como</span><ul class="forms">${e.f.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+        <p class="mentions">Mencionada en ${mentions || "—"}</p>
       </div>
-      ${shown.length ? `<ol class="timeline">${shown.map((st) => statementHtml(st, key)).join("")}</ol>` : `<p class="empty">Ninguna afirmación en ese rango de fechas.</p>`}
-    </section>
-    <section aria-labelledby="h-vs">
-      <h3 id="h-vs">Versiones de un mismo hecho <span class="count">mismo predicado y al menos dos participantes en el mismo rol, en oraciones distintas</span></h3>
-      ${vers.length ? vers.map((g) => {
-        const dates = new Set(g.map((st) => st.tv || "sin fecha"));
-        return `<div class="version">${dates.size > 1 ? `<span class="flag">Las fuentes difieren en la fecha</span>` : ""}` +
-          `<ol>${g.map((st) => `<li><span class="when">${when(st)}</span> · ${esc(st.p)} — <q>${esc(st.s)}</q> ${sourceLine(st)}</li>`).join("")}</ol></div>`;
-      }).join("") : `<p class="empty">Ningún hecho de esta entidad aparece en más de una oración.</p>`}
-    </section>
-    <section aria-labelledby="h-hd">
-      <h3 id="h-hd">Vecindario <span class="count">entidades con las que comparte afirmaciones</span></h3>
-      ${hood.length ? `<div class="hood">${hoodSvg(key, hood)}<ul class="neigh">${hood.slice(0, 20).map(([o, c]) =>
-        `<li><a href="#${anchor(o)}">${esc(G.entities[o].n)}</a><span>${c}</span></li>`).join("")}</ul></div>` : `<p class="empty">Sin vecinos.</p>`}
-    </section>`;
-  for (const id of ["from", "to"]) $("#" + id).addEventListener("change", (ev) => { state[id] = ev.target.value; renderEntity(current); });
-  $("#undated").addEventListener("change", (ev) => { state.undated = ev.target.checked; renderEntity(current); });
-  renderList();
+      <section aria-labelledby="h-tl">
+        <h3 id="h-tl">Línea de tiempo <span class="count">${shown.length} de ${all.length} afirmaciones</span></h3>
+        <div class="filters">
+          <label>Desde <input type="number" id="from" inputmode="numeric" placeholder="año" value="${esc(state.from)}"></label>
+          <label>Hasta <input type="number" id="to" inputmode="numeric" placeholder="año" value="${esc(state.to)}"></label>
+          <label><input type="checkbox" id="undated" ${state.undated ? "checked" : ""}> Incluir sin fecha</label>
+        </div>
+        ${shown.length ? `<ol class="timeline">${shown.map((st) => statementHtml(st, key)).join("")}</ol>` : `<p class="empty">Ninguna afirmación en ese rango de fechas.</p>`}
+      </section>
+      <section aria-labelledby="h-vs">
+        <h3 id="h-vs">Versiones de un mismo hecho <span class="count">mismo predicado y al menos dos participantes en el mismo rol, en oraciones distintas</span></h3>
+        ${vers.length ? vers.map((g) => {
+          const dates = new Set(g.map((st) => st.tv || "sin fecha"));
+          return `<div class="version">${dates.size > 1 ? `<span class="flag">Las fuentes difieren en la fecha</span>` : ""}` +
+            `<ol>${g.map((st) => `<li><span class="when">${when(st)}</span> · ${esc(st.p)} — <q>${esc(st.s)}</q> ${sourceLine(st)}</li>`).join("")}</ol></div>`;
+        }).join("") : `<p class="empty">Ningún hecho de esta entidad aparece en más de una oración.</p>`}
+      </section>
+      <section aria-labelledby="h-hd">
+        <h3 id="h-hd">Vecindario <span class="count">entidades con las que comparte afirmaciones</span></h3>
+        ${hood.length ? `<div class="hood">${hoodSvg(key, hood)}<ul class="neigh">${hood.slice(0, 20).map(([o, c]) =>
+          `<li><a href="#${anchor(o)}">${esc(G.entities[o].n)}</a><span>${c}</span></li>`).join("")}</ul></div>` : `<p class="empty">Sin vecinos.</p>`}
+      </section>`;
+    for (const id of ["from", "to"]) $("#" + id).addEventListener("change", (ev) => { state[id] = ev.target.value; renderEntity(current); });
+    $("#undated").addEventListener("change", (ev) => { state.undated = ev.target.checked; renderEntity(current); });
+    renderList();
+  }
+
+  function route() {
+    const key = keyOf(location.hash) || (entities[0] && entities[0].key);
+    if (key && G.entities[key]) { renderEntity(key); window.scrollTo({top: 0}); }
+  }
+
+  $("#q").addEventListener("input", renderList);
+  typeSel.addEventListener("change", renderList);
+  $("#list").addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-key]");
+    if (b) location.hash = anchor(b.dataset.key);
+  });
+  window.addEventListener("hashchange", route);
+  route();
 }
 
-function route() {
-  const key = keyOf(location.hash) || (entities[0] && entities[0].key);
-  if (key && G.entities[key]) { renderEntity(key); window.scrollTo({top: 0}); }
+async function readGraph() {
+  if (GRAPH_JSON) return GRAPH_JSON;
+  const bytes = Uint8Array.from(atob(GRAPH_GZIP), (c) => c.charCodeAt(0));
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(stream).text());
 }
 
-$("#q").addEventListener("input", renderList);
-typeSel.addEventListener("change", renderList);
-$("#list").addEventListener("click", (ev) => {
-  const b = ev.target.closest("button[data-key]");
-  if (b) location.hash = anchor(b.dataset.key);
+readGraph().then((graph) => { G = graph; start(); }).catch((err) => {
+  document.getElementById("main").innerHTML =
+    `<p class="empty">No se pudo leer el grafo: ${String(err).replace(/</g, "&lt;")}</p>`;
 });
-window.addEventListener("hashchange", route);
-route();
 </script>

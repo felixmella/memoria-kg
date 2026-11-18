@@ -16,11 +16,13 @@ filter, its neighbourhood, and the versions of one fact across sentences.
 from __future__ import annotations
 
 import argparse
+import base64
 import gzip
 import json
 import re
 from collections import defaultdict
 from pathlib import Path
+from typing import Optional
 
 HERE = Path(__file__).resolve().parent
 
@@ -75,15 +77,31 @@ def export(snapshot: Path) -> dict:
             "snapshot": snapshot.name, "counts": snap.get("counts", {})}
 
 
+# A published page holds at most 16 MB. Past this much JSON the graph is embedded gzipped and
+# base64-encoded (about a quarter of the size), and the browser unpacks it as the page opens.
+COMPRESS_ABOVE = 8_000_000
+
+
+def build(snapshot: Path, compress: Optional[bool] = None) -> str:
+    data = json.dumps(export(snapshot), ensure_ascii=False, separators=(",", ":"))
+    page = (HERE / "template.html").read_text(encoding="utf-8")
+    if compress is None:
+        compress = len(data.encode("utf-8")) > COMPRESS_ABOVE
+    if compress:
+        packed = base64.b64encode(gzip.compress(data.encode("utf-8"), compresslevel=9))
+        return page.replace('/*GRAPH_GZIP*/""', '"' + packed.decode("ascii") + '"')
+    # "</" inside the JSON would end the script element early.
+    return page.replace("/*GRAPH_DATA*/null", data.replace("</", "<\\/"))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--compress", action="store_true",
+                        help="embed the graph gzipped even when it is small")
     args = parser.parse_args()
-    data = json.dumps(export(args.snapshot), ensure_ascii=False, separators=(",", ":"))
-    page = (HERE / "template.html").read_text(encoding="utf-8")
-    # "</" inside the JSON would end the script element early.
-    page = page.replace("/*GRAPH_DATA*/null", data.replace("</", "<\\/"))
+    page = build(args.snapshot, compress=True if args.compress else None)
     args.out.write_text(page, encoding="utf-8")
     print(f"{args.out}: {len(page) / 1024:.0f} KB")
 
