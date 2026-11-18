@@ -128,9 +128,8 @@ document graph.
 
 ### 1.4 Not implemented
 
-The graph model with `ARG`, the loader for document graphs, the per-document alignment, the
-aligner corrections, a versioned metrics tool, any measurement of correctness, the query
-interface, the corpus collection.
+As of 2026-11-18 (sections 1.5): any measurement of correctness by hand, the query interface,
+the role descriptions.
 
 ### 1.5 The document-graph extraction, as built (2026-11-16)
 
@@ -226,6 +225,26 @@ calls; the evidence is in the `MENTIONED_IN` scores of the snapshot.
 Not done: role descriptions (9.4, step 10), the hand reviews of section 13 (markers, entity
 and literal sample, the 15 multi-participant units), the prompt variant of decision 1, the
 threshold recalibration, and the report (step 11).
+
+**Toward the corpus (2026-11-18). Tokens: none.**
+
+| Component | Where | Notes |
+|---|---|---|
+| Corpus collection | `corpus.py` (`fetch`, `parse`, `stats`), `tests/test_corpus.py` | The site's listing by format (991 minisites) and one page per minisite, 2 s apart as robots.txt asks; raw pages cached in `data/corpus/html/` (gitignored). Texts in the format of `data/input/` under `data/corpus/text/`, with `manifest.json`. Reproduces the hand-collected Pedro Aguirre Cerda, Carlos Ibáñez del Campo and *El boxeo* narratives byte for byte once the opening epigraph is set apart (kept in the manifest). The site edits its texts: Ibáñez's chronology lost an entry since the pilot was collected, so `data/input/` stays as it is and `tests/test_data.py` picks a run's input by its recorded `text_sha1` |
+| Editors' links | `data/corpus/links.json`, `eval_links.py`, `tests/test_eval_links.py` | Each link with its span, target page and kind (`ut` minisite, `ui` article, `od` digitized object). `eval_links.py` follows each link to the inventory entry over its span and to its graph entity, and scores alignment: pairs of mentions in different minisites linked to the same page that reached one entity, and entities reached from different pages. A reference for 16.2 that needs no labelling |
+| Batch extraction | `batch.py`, `tests/test_batch.py` | Minisites of the manifest into one run folder; resumable; `--budget` required and checked before each minisite starts; concurrent workers; stops after three minisites in a row fail entirely; `batch.jsonl` journal; `--dry-run`, `--status`; `--sample`, `--ids`, and `--around ... --size N` for a set grown along the editors' links |
+| Load at corpus scale | `load.py` | A run folder as input. A document graph already loaded is skipped (re-loading it would re-align it and overwrite its `MENTIONED_IN` decisions), so an interrupted load resumes. `--entity-floor`, `--predicate-floor`, recorded in each load trace |
+
+The thresholds, from the pilot snapshots (judge outcome by similarity of the best candidate,
+bge-m3): entities under 0.70, 2 matches in 89 judgments in build C and none in 39 in build D;
+predicates under 0.60, no match in 30. Proposed for a corpus build: `--entity-floor 0.70
+--predicate-floor 0.60`, which in build D would have cut entity judgments from 44 to 5.
+
+Measured on the first 209 minisites collected: segmentation holds (2 sentences over 700
+characters, 1 missed boundary before a year); BCE dates in 1 minisite and three-digit years in
+none, so 16.3's temporal gap is marginal; inline bibliographic citations, «(Apellido, Nombre.
+*Título*…)», in 15% of minisites, about 5% of their text, which may yield entries for authors
+and titles of secondary sources.
 
 ## 2. Vocabulary
 
@@ -1340,8 +1359,9 @@ unlabelled.
 
 ### 16.3 Before running on the corpus
 
-- **Corpus collection**: the minisites themselves, with a URL per article in
-  `data/input/sources.json` (a test enforces it), and the count reconciled (991 or 1,423).
+- **Corpus collection**: done (2026-11-18, `corpus.py`, section 1.5). The listing by format
+  has 991 minisites, the number the report uses; the root `README.md`'s 1,423 is outdated.
+  URLs live in `data/corpus/manifest.json`, not `sources.json`, which stays the pilot's.
 - **Temporal coverage.** `schema.py`'s date pattern is four digits: BCE dates, three-digit
   years and "circa" all fail ("3000 a.C.", "-3000", "800", "c. 1850"), and the corpus has
   pre-Hispanic and colonial minisites. `datetime.date` cannot hold BCE years, so this needs
