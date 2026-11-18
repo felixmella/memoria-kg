@@ -32,8 +32,9 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Dict, Iterable, List
 
@@ -69,8 +70,28 @@ def _share(n: int, total: int) -> str:
 
 
 def _containing(names: Iterable[str]) -> int:
+    """How many distinct names contain another name of the set as whole words.
+
+    Only a name all of whose words are words of `n` can occur in `n` that way, so each name
+    is tried against the names filed under their rarest word, not against all of them: the
+    count is the same, and 10,000 names take seconds instead of hours."""
     flat = sorted({_flat(n) for n in names})
-    return sum(1 for n in flat if any(o != n and _contains(o, n) for o in flat))
+    words = {n: set(re.findall(r"\w+", n)) for n in flat}
+    frequency = Counter(w for ws in words.values() for w in ws)
+    filed: Dict[str, List[str]] = defaultdict(list)
+    wordless = []
+    for name, ws in words.items():
+        if ws:
+            filed[min(ws, key=lambda w: (frequency[w], w))].append(name)
+        else:
+            wordless.append(name)
+    count = 0
+    for n in flat:
+        ws = words[n]
+        candidates = wordless + [o for w in ws for o in filed.get(w, ()) if words[o] <= ws]
+        if any(o != n and _contains(o, n) for o in candidates):
+            count += 1
+    return count
 
 
 def _predicate_rows(predicates: List[str]) -> Dict[str, str]:
