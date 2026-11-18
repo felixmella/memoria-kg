@@ -42,7 +42,7 @@ import numpy as np
 from pydantic import BaseModel, Field
 from langgraph.graph import END, START, StateGraph
 
-from extraction.calls import structured_call
+from extraction.calls import is_endpoint_failure, structured_call
 from extraction.tracing import call_kwargs, observation
 
 # A judge or redefinition answer is a key and a sentence: around 100 tokens, 150 at most in
@@ -121,16 +121,9 @@ class EndpointUnreachable(RuntimeError):
     quietly split entities; it stops the document instead, and load.py tries it again."""
 
 
-# How `structured_call` names the exception of an API failure that is the endpoint's, not
-# the call's (a 400 or 422 is the call's: the judgment fails and is recorded).
-_ENDPOINT_FAILURES = ("APIConnectionError", "APITimeoutError", "AuthenticationError",
-                      "PermissionDeniedError", "RateLimitError", "InternalServerError")
-
-
-def _endpoint_failure(failure) -> bool:
-    detail = failure.detail or ""
-    return failure.error == "api_error" and (detail.startswith(_ENDPOINT_FAILURES)
-                                             or "Error code: 402" in detail)
+# An API failure that is the endpoint's, not the call's (extraction/calls.py); a 400 or a
+# 422 is the call's: the judgment fails and is recorded.
+_endpoint_failure = is_endpoint_failure
 
 
 def _ask_detached(client, model: str, messages: list, response_format: type,

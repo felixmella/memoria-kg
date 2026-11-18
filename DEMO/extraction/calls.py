@@ -64,3 +64,19 @@ def structured_call(
             return failed("refusal", message.refusal, completion.usage)
         return failed("invalid_output", message.content, completion.usage)
     return message.parsed, completion.usage, None
+
+
+# How `structured_call` names the exception of an API failure that is the endpoint's, not the
+# call's: no connection, a timeout, rate limits or server errors past the client's retries,
+# or the key or the balance refused (402). A 400 or 422 is the call's.
+ENDPOINT_ERRORS = ("APIConnectionError", "APITimeoutError", "AuthenticationError",
+                   "PermissionDeniedError", "RateLimitError", "InternalServerError")
+
+
+def is_endpoint_failure(failure) -> bool:
+    """Whether a recorded failure says nothing about the call, only that the endpoint did not
+    serve it. Such a failure is not a result: an extraction with one is asked again whole
+    (batch.py), and a judgment is not recorded (graph/aligner.py)."""
+    detail = failure.detail or ""
+    return failure.error == "api_error" and (detail.startswith(ENDPOINT_ERRORS)
+                                             or "Error code: 402" in detail)

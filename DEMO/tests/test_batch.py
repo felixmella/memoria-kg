@@ -100,3 +100,19 @@ def test_a_connected_set_grows_along_the_editors_links():
     # From 1: 2 and 3 tie at one link each (2 first by id); then 3 has two links to the set.
     assert [s["article_id"] for s in connected(sites, links, [1], 3)] == [1, 2, 3]
     assert [s["article_id"] for s in connected(sites, links, [1], 5)] == [1, 2, 3]
+
+
+def test_a_minisite_the_endpoint_stopped_serving_is_not_written(tmp_path):
+    # Its first calls answered, then the balance ran out: what it has is not its extraction.
+    def extract(record):
+        doc = FakeDoc(statements=5)
+        doc.run.failures = [SimpleNamespace(
+            step="statements", error="api_error",
+            detail="APIStatusError: Error code: 402 - insufficient balance")]
+        return doc
+
+    counts = run_batch([site(1)], extract, tmp_path, Ledger(budget=1.0), log=quiet)
+    assert counts["written"] == 0 and counts["failed"] == 1
+    assert existing_outputs(tmp_path) == {}
+    [entry] = [json.loads(l) for l in (tmp_path / "batch.jsonl").read_text().splitlines()]
+    assert "402" in entry["error"] and entry["statements"] == 5

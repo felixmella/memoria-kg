@@ -41,6 +41,7 @@ from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
 from corpus import CORPUS_DIR, load_manifest
+from extraction.calls import is_endpoint_failure
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT_DIR = ROOT / "data" / "output"
@@ -208,11 +209,15 @@ def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledge
                  "cost": round(cost, 6), "statements": len(doc.statements),
                  "entities": len(doc.inventory), "failures": len(doc.run.failures),
                  "seconds": round(time.time() - started, 1)}
-        if not doc.statements and doc.run.failures:
+        # A call the endpoint did not serve (an outage, the balance) leaves a minisite with
+        # holes that say nothing about the text: it is not written, so a later run
+        # extracts it whole.
+        unserved = [f for f in doc.run.failures if is_endpoint_failure(f)]
+        if unserved or (not doc.statements and doc.run.failures):
             with jlock:
                 counts["failed"] += 1
                 state["systemic"] += 1
-            first = doc.run.failures[0]
+            first = (unserved or doc.run.failures)[0]
             entry["error"] = f"{first.step}: {first.error}: {(first.detail or '')[:300]}"
             note(entry)
             log(f"  ! {stem}: nothing written ({entry['error'][:200]})")
