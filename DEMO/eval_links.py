@@ -69,21 +69,27 @@ def _spans(unit_text: str, needle: str) -> List[Tuple[int, int]]:
 
 def entry_at(units: List[dict], inventory: List[dict], part: str, start: int,
              end: int) -> Optional[dict]:
-    """The inventory entry written over [start, end) of `part`, by name or form. The form
-    must cover at least half of the link: a link on "fallecimiento de Aguirre Cerda" is about
-    the death, not the person whose name it contains."""
+    """The inventory entry written over [start, end) of `part`, by name or form: the one
+    whose written span is closest to the link's (the fewest characters in one and not the
+    other; then the most in common). It must cover at least half of the link: a link on
+    "fallecimiento de Aguirre Cerda" is about the death, not the person it names. A link on
+    "Salvador Allende Gossens (1908-1973)" inside "el gobierno de Salvador Allende Gossens
+    (1908-1973)" reaches "Salvador Allende", not "gobierno de Salvador Allende Gossens"."""
     unit = next((u for u in units if u["part"] == part
                  and u["char_start"] <= start < u["char_end"]), None)
     if unit is None:
         return None
     s, e = start - unit["char_start"], end - unit["char_start"]
-    best, best_overlap = None, 0
+    best, best_rank = None, None
     for entry in inventory:
         for form in [entry["name"], *(entry.get("forms") or [])]:
             for a, b in _spans(unit["text"], form):
                 overlap = min(b, e) - max(a, s)
-                if overlap > best_overlap and 2 * overlap >= e - s:
-                    best, best_overlap = entry, overlap
+                if overlap <= 0 or 2 * overlap < e - s:
+                    continue
+                rank = (max(b, e) - min(a, s) - overlap, -overlap)
+                if best_rank is None or rank < best_rank:
+                    best, best_rank = entry, rank
     return best
 
 
@@ -194,7 +200,12 @@ def pair_scores(reached: List[Reached]) -> dict:
         docs = {d for _, d, _ in items}
         if len(targets) > 1 and len(docs) > 1:
             conflicts[entity] = items
+    # Per page: a page linked from several minisites counts once, however often it is
+    # linked, and is whole when all its mentions reached one entity.
+    shared = {t: g for t, g in by_target.items() if len({r.doc_id for r in g}) > 1}
+    whole = sum(1 for g in shared.values() if len({r.entity for r in g}) == 1)
     return {"pairs_same_target": same_t, "pairs_same_target_same_entity": same_t_same_e,
+            "pages_shared": len(shared), "pages_whole": whole,
             "missed": missed, "conflicts": conflicts}
 
 
@@ -208,6 +219,9 @@ def report(reached: List[Reached], scores: dict, names: Dict[str, str], show: in
     n, k = scores["pairs_same_target"], scores["pairs_same_target_same_entity"]
     print(f"\nPairs of mentions in different minisites linked to the same page: {n}; "
           f"on the same entity: {k}" + (f" ({k / n:.0%})" if n else ""))
+    pages, whole = scores["pages_shared"], scores["pages_whole"]
+    print(f"Pages linked from mentions in several minisites: {pages}; all their mentions on one "
+          f"entity: {whole}" + (f" ({whole / pages:.0%})" if pages else ""))
     print(f"Entities reached from different pages in different minisites (to read): "
           f"{len(scores['conflicts'])}")
     if scores["missed"]:

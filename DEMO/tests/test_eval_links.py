@@ -60,6 +60,8 @@ def test_pairs_score_recall_on_shared_targets_and_list_entities_with_two_targets
     # 3395: A-B same, A-C and B-C apart; 3429: A-B same. 801 pairs are within one document.
     assert (s["pairs_same_target"], s["pairs_same_target_same_entity"]) == (4, 2)
     assert set(s["conflicts"]) == {"mistral"}
+    # Pages in several documents: 3395 (split) and 3429 (whole).
+    assert (s["pages_shared"], s["pages_whole"]) == (2, 1)
 
 
 def test_a_link_mostly_outside_an_entry_reaches_nothing():
@@ -69,3 +71,18 @@ def test_a_link_mostly_outside_an_entry_reaches_nothing():
     # The link covers "fallecimiento de Aguirre Cerda" (8-38): the name is 13 of its 30.
     assert entry_at(units, inventory, "presentacion", 8, 38) is None
     assert entry_at(units, inventory, "presentacion", 25, 38)["id"] == "e1"
+
+
+def test_the_entry_closest_to_the_link_wins_over_a_longer_one_that_contains_it():
+    text = "Estudió en la Escuela de Derecho de la Universidad de Chile y en el gobierno de Salvador Allende Gossens (1908-1973)."
+    units = [{"part": "presentacion", "char_start": 0, "char_end": len(text), "text": text}]
+    inventory = [
+        {"id": "e1", "name": "Escuela de Derecho de la Universidad de Chile", "forms": []},
+        {"id": "e2", "name": "Universidad de Chile", "forms": []},
+        {"id": "e3", "name": "gobierno de Salvador Allende Gossens", "forms": []},
+        {"id": "e4", "name": "Salvador Allende", "forms": ["Salvador Allende Gossens"]},
+    ]
+    s = text.index("Universidad de Chile")
+    assert entry_at(units, inventory, "presentacion", s, s + 20)["id"] == "e2"
+    s = text.index("Salvador Allende Gossens (1908-1973)")
+    assert entry_at(units, inventory, "presentacion", s, s + 36)["id"] == "e4"
