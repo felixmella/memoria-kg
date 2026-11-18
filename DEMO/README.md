@@ -157,6 +157,12 @@ predicates are deduplicated by exact string only; the two modes refuse to share 
 `--reset` wipes the graph first; `--target aura` writes to Aura instead of local. An input
 can be a run folder, which stands for its `*.json`.
 
+`--entity-floor` and `--predicate-floor` set the similarity below which an entity or
+predicate is new without asking the judge (defaults 0.50 and 0.55, chosen with OpenAI
+embeddings). With `BAAI/bge-m3` the judge merged 2 of 128 entity pairs scored under 0.70 in
+the pilot builds, and no predicate pair under 0.60, so a corpus build can raise them and save
+most judge calls. The floors are recorded in each load's trace metadata.
+
 A judge call that fails (a truncated or invalid answer, an API error) is asked once more.
 If it fails again the mention becomes a new node with route `judge:error`: a failed judgment
 never merges and never aborts the load. The counts are printed with the aligner statistics.

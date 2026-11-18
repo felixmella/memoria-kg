@@ -110,6 +110,7 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
                "extraction_trace_id": doc.run.trace_id},
         metadata={"judge_model": judge_model, "embed_model": embed_model,
                   "aligner": type(aligner).__name__,
+                  "floors": {"entity": aligner.low, "predicate": pred_aligner.low},
                   **({"align_prompt_version": ALIGN_PROMPT_VERSION}
                      if hasattr(aligner, "align_entry") else {}),
                   **({"judge_params": request_params(judge_model)}
@@ -260,6 +261,12 @@ def main() -> None:
                              "build-deepinfra-01. Document graphs always use the corrected one.")
     parser.add_argument("--judge-model", default=None,
                         help="Model for the alignment judges; otherwise JUDGE_MODEL from .env")
+    parser.add_argument("--entity-floor", type=float, default=None, metavar="COSINE",
+                        help="With --align: below this similarity an entity is new without "
+                             "asking the judge (default 0.50, chosen with OpenAI embeddings; "
+                             "with bge-m3 the judge almost never merged below 0.70)")
+    parser.add_argument("--predicate-floor", type=float, default=None, metavar="COSINE",
+                        help="With --align: the same for predicates (default 0.55)")
     parser.add_argument("--session", default=None, metavar="ID",
                         help="Langfuse session. Reuse the extraction run's session id to see "
                              "a whole build, extraction through graph, in one place.")
@@ -313,6 +320,9 @@ def main() -> None:
         from extraction.tracing import build_client, tracing_available
         from graph.aligner import EntityAligner, PredicateAligner
         ensure_vector_indexes(conn, dim=embed_dim)
+        entity_floor = {"low": args.entity_floor} if args.entity_floor is not None else {}
+        predicate_floor = ({"low": args.predicate_floor}
+                           if args.predicate_floor is not None else {})
         client, traced = build_client()
         if traced:
             print(f"Langfuse tracing: ON (session {args.session or '-'})")
@@ -320,19 +330,20 @@ def main() -> None:
             print(f"Langfuse tracing: OFF ({tracing_available()[1]})")
         if document_graph:
             from graph.doc_aligner import EntryAligner, NormalizedPredicateAligner
-            aligner = EntryAligner(conn, client, judge_model, traced=traced)
+            aligner = EntryAligner(conn, client, judge_model, traced=traced, **entity_floor)
             pred_aligner = NormalizedPredicateAligner(conn, client, judge_model, embed_model,
-                                                      traced=traced)
+                                                      traced=traced, **predicate_floor)
         elif args.aligner == "corrected":
             from graph.doc_aligner import MentionAligner, RawPredicateAligner
-            aligner = MentionAligner(conn, client, judge_model, traced=traced)
+            aligner = MentionAligner(conn, client, judge_model, traced=traced, **entity_floor)
             pred_aligner = RawPredicateAligner(conn, client, judge_model, embed_model,
-                                               traced=traced)
+                                               traced=traced, **predicate_floor)
         else:
-            aligner = EntityAligner(conn, client, judge_model, traced=traced)
+            aligner = EntityAligner(conn, client, judge_model, traced=traced, **entity_floor)
             pred_aligner = PredicateAligner(conn, client, judge_model, embed_model,
-                                            traced=traced)
-        print(f"Aligned load: judge={judge_model}, embeddings={embed_model}"
+                                            traced=traced, **predicate_floor)
+        print(f"Aligned load: judge={judge_model}, embeddings={embed_model}, floors "
+              f"{aligner.low:g} (entities) and {pred_aligner.low:g} (predicates)"
               + ("" if document_graph else f", aligner={args.aligner}"))
 
     skipped_loaded = 0
