@@ -286,6 +286,17 @@ entry's graph entity. Mentions in different minisites linked to the same page sh
 entity (the share that is, is a recall of alignment), and one entity reached from different
 pages is listed for reading. A minisite in the graph also counts as a mention of its own page.
 
+## Explore a graph: `explorer/build.py` (prototype)
+
+```bash
+python explorer/build.py data/snapshots/pilot-v3-01.json.gz --out explorer.html
+```
+
+One page with a document-graph snapshot embedded in it, so it needs no database: find an
+entity by any name the texts give it, its statements in time with the role it plays in each,
+from a statement to its sentence and minisite, a date filter, its neighbourhood, and the
+versions of one fact stated by different sentences. A prototype for the query chapter.
+
 ## Tests
 
 ```bash
