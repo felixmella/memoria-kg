@@ -237,14 +237,18 @@ function hoodSvg(key, list) {
 function versions(key) {
   const sts = [...(byEntity[key] || [])];
   const groups = [], used = new Set();
+  // Each statement's (role, entity) pairs, computed once: an entity like Santiago has
+  // hundreds of statements, and the pairs are compared for every two of them.
+  const roles = new Map(sts.map((st) => [st.id,
+    new Set(st.a.filter(([, e]) => e).map(([r, e]) => r + "|" + e))]));
   for (let i = 0; i < sts.length; i++) {
     if (used.has(sts[i].id)) continue;
-    const roleSet = (st) => new Set(st.a.filter(([, e]) => e).map(([r, e]) => r + "|" + e));
-    const a = roleSet(sts[i]), group = [sts[i]];
+    const a = roles.get(sts[i].id), group = [sts[i]];
     for (let j = i + 1; j < sts.length; j++) {
       const b = sts[j];
       if (b.p !== sts[i].p || used.has(b.id) || (b.src === sts[i].src && b.u === sts[i].u)) continue;
-      const shared = [...roleSet(b)].filter((x) => a.has(x)).length;
+      let shared = 0;
+      for (const x of roles.get(b.id)) if (a.has(x)) shared++;
       if (shared >= 2) { group.push(b); used.add(b.id); }
     }
     if (group.length > 1) { used.add(sts[i].id); groups.push(group); }
