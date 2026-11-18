@@ -9,7 +9,7 @@ import load
 from extraction import models, tracing
 from extraction.extract import extract_document
 from extraction.schema import SourceMeta, UnitExtraction
-from graph.aligner import JUDGE_MAX_TOKENS, EntityAligner, JudgeDecision
+from graph.aligner import JUDGE_MAX_TOKENS, JUDGE_TIMEOUT, EntityAligner, JudgeDecision
 
 from tests.support import FakeClient, FakeConn
 
@@ -99,5 +99,6 @@ def test_judge_calls_carry_the_judge_models_parameters(profiles):
     for name in ("Corporación de Fomento de la Producción", "CORFO"):
         aligner.align(name, "ORG", "", client.vector(name))
     [call] = client.calls
-    # The judge's own, tighter cap on its short answer replaces the model's.
-    assert call["extra"] == {**LOCAL, "max_tokens": JUDGE_MAX_TOKENS}
+    # The judge's own, tighter cap on its short answer replaces the model's, and a hung
+    # request gives up after JUDGE_TIMEOUT seconds (a client option, not sent to the model).
+    assert call["extra"] == {**LOCAL, "max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT}
