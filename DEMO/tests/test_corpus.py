@@ -119,3 +119,12 @@ def test_the_sites_notes_about_the_minisite_are_set_apart():
     assert "este minisitio" not in site.narrative
     assert site.narrative.endswith("(1930).\n\nVer también este enlace.")
     assert all(site.narrative[l.start:l.end] == l.text for l in site.narrative_links)
+
+
+def test_a_long_title_gives_a_short_stem_that_keeps_its_id():
+    title = ("Antonio de Herrera y Tordesillas: Historia General de los hechos de los "
+             "castellanos en las Islas y tierra firme del mar Océano")
+    stem = stem_for(title, 643)
+    assert len(stem) <= 100 and stem.endswith(" [643]")
+    assert stem.startswith("Antonio de Herrera y Tordesillas - Historia General")
+    assert stem_for("Pedro Aguirre Cerda (1879-1941)", 3647) == "Pedro Aguirre Cerda (1879-1941)"

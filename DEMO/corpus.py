@@ -316,11 +316,22 @@ _FILENAME_SWAPS = {":": " -", "/": "-", "\\": "-", "?": "", "*": "", "\"": "'", 
                    ">": "", "|": "-"}
 
 
-def stem_for(title: str) -> str:
-    """A filename stem for a title: the title, with what Windows cannot hold replaced."""
+# Windows refuses paths over 260 characters (git included). A stem this long still leaves a
+# checkout room for a deep folder and the "_Chronology.txt" suffix.
+MAX_STEM = 100
+
+
+def stem_for(title: str, article_id: Optional[int] = None) -> str:
+    """A filename stem for a title: the title, with what Windows cannot hold replaced. A
+    title longer than MAX_STEM is cut at a word and given its article id, to stay unique."""
     s = "".join(_FILENAME_SWAPS.get(c, c) for c in title)
     s = re.sub(r"[\x00-\x1f]", "", s)
-    return re.sub(r"\s+", " ", s).strip().rstrip(". ") or "untitled"
+    s = re.sub(r"\s+", " ", s).strip().rstrip(". ") or "untitled"
+    if len(s) > MAX_STEM:
+        tail = f" [{article_id}]" if article_id is not None else ""
+        cut = s[:MAX_STEM - len(tail) + 1].rsplit(" ", 1)[0].rstrip(" .,-")
+        s = cut + tail
+    return s
 
 
 # ---------------------------------------------------------------------------------------------
@@ -395,7 +406,7 @@ def cmd_parse(args: argparse.Namespace) -> None:
             missing.append(aid)
             continue
         site = parse_minisite(path.read_text(encoding="utf-8"), aid)
-        stem = stem_for(site.title)
+        stem = stem_for(site.title, aid)
         if stem in stems:  # two titles that sanitize alike
             stem = f"{stem} [{aid}]"
         stems[stem] = aid
@@ -429,6 +440,14 @@ def cmd_parse(args: argparse.Namespace) -> None:
             for part, links in (("narrative", site.narrative_links),
                                 ("chronology", site.chronology_links)) if links
         }
+    # text/ is this command's output alone: a text no minisite was written to this time (a
+    # stem that changed, a minisite gone from the listing) is removed, not left stale.
+    written = {name for r in records for name in r["files"].values()}
+    stale = [p for p in text_dir.glob("*.txt") if p.name not in written]
+    for p in stale:
+        p.unlink()
+    if stale:
+        print(f"{len(stale)} text file(s) no minisite was written to were removed.")
     manifest = {
         "source": "Memoria Chilena, Biblioteca Nacional de Chile",
         "license": "CC BY-SA 3.0",
