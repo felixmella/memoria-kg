@@ -12,8 +12,10 @@ listing by format. `fetch` downloads the listing and every page into `data/corpu
     data/corpus/links.json                   the links the site's editors put in the texts
 
 in the format of `data/input/`, so `run.py --method document-graph` reads a minisite as it
-reads the pilot. A stem is the title with the characters a Windows filename cannot hold
-replaced; `title` in the manifest is the title as published.
+reads the pilot. An opening epigraph and the site's notes about the minisite itself ("La
+actualización de este minisitio se publicó...") are not narrative: they are left out of the
+text and kept in the manifest. A stem is the title with the characters a Windows filename
+cannot hold replaced; `title` in the manifest is the title as published.
 
 The links are a by-product worth keeping. The editors link a mention in one minisite to the
 minisite about it (class `mark_ut`), to a short article inside a minisite (`mark_ui`) or to
@@ -212,6 +214,27 @@ def split_epigraph(fragment: str) -> Tuple[str, str]:
     return fragment[:end], fragment[end:]
 
 
+# A paragraph about the minisite itself, not its subject: "La actualización de este minisitio
+# se publicó durante julio de 2023." (about 40 minisites), or where its chronology's data came
+# from. The hand-collected pilot texts leave it out.
+_SITE_NOTE = re.compile(r"\W*La (?:actualización|cronología) de este minisitio\b", re.I)
+_PARAGRAPH = re.compile(r"<p\b[^>]*>.*?</p>", re.S | re.I)
+
+
+def split_site_notes(fragment: str) -> Tuple[List[str], str]:
+    """(the notes as text, the fragment without them)."""
+    notes = []
+
+    def drop(m: re.Match) -> str:
+        text = html_to_text(m.group(0))[0]
+        if _SITE_NOTE.match(text):
+            notes.append(text)
+            return ""
+        return m.group(0)
+
+    return notes, _PARAGRAPH.sub(drop, fragment)
+
+
 class Minisite(NamedTuple):
     article_id: int
     title: str
@@ -221,6 +244,7 @@ class Minisite(NamedTuple):
     chronology_links: List[Link]
     chronology_entries: int
     epigraph: str = ""
+    site_notes: Tuple[str, ...] = ()
 
 
 def parse_title(page: str) -> Optional[str]:
@@ -264,6 +288,7 @@ def parse_chronology(box: str) -> Tuple[str, List[Link], int]:
 def parse_minisite(page: str, article_id: int) -> Minisite:
     title = parse_title(page) or str(article_id)
     pres = _box(page, '<div id="UT_texto_presentacion"') or ""
+    notes, pres = split_site_notes(pres)
     epigraph, body = split_epigraph(pres)
     narrative, narrative_links = html_to_text(body)
     if not narrative:  # nothing but centred paragraphs: then they are the text
@@ -271,7 +296,8 @@ def parse_minisite(page: str, article_id: int) -> Minisite:
     cron = _box(page, '<div id="ut_cronologia_simple"')
     chronology, chronology_links, entries = parse_chronology(cron) if cron else ("", [], 0)
     return Minisite(article_id, title, narrative, narrative_links, chronology,
-                    chronology_links, entries, html_to_text(epigraph)[0] if epigraph else "")
+                    chronology_links, entries, html_to_text(epigraph)[0] if epigraph else "",
+                    tuple(notes))
 
 
 def parse_listing(page: str) -> Dict[int, str]:
@@ -394,6 +420,7 @@ def cmd_parse(args: argparse.Namespace) -> None:
             "chronology_entries": site.chronology_entries,
             "links": len(site.narrative_links) + len(site.chronology_links),
             "epigraph": site.epigraph or None,
+            "site_notes": list(site.site_notes) or None,
             "sha1": hashlib.sha1((site.narrative + "\x00" + site.chronology)
                                  .encode("utf-8")).hexdigest(),
         })

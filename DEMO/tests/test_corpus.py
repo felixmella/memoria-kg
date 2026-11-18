@@ -107,3 +107,15 @@ def test_invisible_characters_are_dropped_from_texts_and_titles():
     assert site.narrative.startswith("Ana Perez nació en Los Andes")
     assert site.title == "Ana Perez (1900-1980)"
     assert all(site.narrative[l.start:l.end] == l.text for l in site.narrative_links)
+
+
+def test_the_sites_notes_about_the_minisite_are_set_apart():
+    page = PAGE.replace(
+        "<p>Ver también",
+        "<p><em>La actualización de este minisitio se publicó durante julio de 2023.</em></p>"
+        "<p>Ver también")
+    site = parse_minisite(page, 1)
+    assert site.site_notes == ("La actualización de este minisitio se publicó durante julio de 2023.",)
+    assert "este minisitio" not in site.narrative
+    assert site.narrative.endswith("(1930).\n\nVer también este enlace.")
+    assert all(site.narrative[l.start:l.end] == l.text for l in site.narrative_links)

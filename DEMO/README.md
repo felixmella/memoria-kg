@@ -121,10 +121,13 @@ python corpus.py stats      # sizes, for a cost projection
 Memoria Chilena publishes each minisite as one page holding both texts the pipeline reads.
 `fetch` caches the pages in `data/corpus/html/` (gitignored, ~120 MB; a cached page is not
 fetched again) and `parse` writes the presentation and the chronology in the format of
-`data/input/`, plus a manifest (id, title as published, URL, sizes, the epigraph the
-presentation opens with, which is left out of the text as in the pilot files). The parser
-reproduces the hand-collected pilot narratives exactly; texts edited on the site since then
-differ (Carlos Ibáñez del Campo's chronology), which is why `data/input/` stays as it is.
+`data/input/`, plus a manifest (id, title as published, URL, sizes). What is not narrative
+is left out of the text, as in the pilot files, and kept in the manifest: the epigraph a
+presentation may open with (209 minisites) and the site's notes about the minisite itself,
+«La actualización de este minisitio se publicó…» (42). Invisible characters (soft hyphens,
+zero-width spaces) are dropped. The parser reproduces the hand-collected pilot and
+development texts except one the site has edited since (Carlos Ibáñez del Campo's
+chronology), which is why `data/input/` stays as it is.
 
 `links.json` keeps the links the site's editors put in the texts, with their exact spans:
 a mention linked to the minisite about it (`ut`), to an article inside a minisite (`ui`) or
