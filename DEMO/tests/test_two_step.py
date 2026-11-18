@@ -59,7 +59,8 @@ def model(respond=None, entities=(PAC,)):
     def answer(response_format, messages):
         if response_format is InventoryAnswer:
             if callable(entities):
-                return InventoryAnswer(entities=entities(messages[-1]["content"]))
+                got = entities(messages[-1]["content"])   # a list, or a failure to raise
+                return InventoryAnswer(entities=got) if isinstance(got, list) else got
             return entities if not isinstance(entities, tuple) \
                 else InventoryAnswer(entities=list(entities))
         return respond(asked_units(messages[-1]["content"]), messages[-1]["content"])
@@ -252,6 +253,20 @@ def test_a_miscopied_inventory_is_asked_again_and_the_second_answer_is_kept():
     assert sum("name_not_in_document" in " ".join(e.anomalies) for e in doc.inventory) == 3
     # And without retries the first answer is the last one.
     assert len(extract(model(entities=(PAC, *MISSPELLED)), retries=0).run.failures) == 0
+
+
+@pytest.mark.parametrize("retry", [[], FAILURES["api_error"]], ids=["nearly empty", "failed"])
+def test_a_retry_worse_than_the_miscopied_answer_does_not_replace_it(retry):
+    # The first answer has two names written in the document and three that are not; the
+    # retry has none. Keeping the retry would leave the document without entities.
+    answers = iter([[PAC, {**POCURO, "id": "e2"}, *MISSPELLED], retry])
+    doc = extract(model(entities=lambda user: next(answers)))
+    assert [(c.step, c.error) for c in doc.run.calls[:1]] == [("inventory", "miscopied")]
+    assert [e.name for e in doc.inventory][:2] == ["Pedro Aguirre Cerda", "Pocuro"]
+    assert len(doc.inventory) == 5
+    assert sum("name_not_in_document" in " ".join(e.anomalies) for e in doc.inventory) == 3
+    assert doc.run.params["inventory_kept_earlier"] == 1
+    assert doc.statements   # step 2 ran on that inventory
 
 
 def test_a_unit_with_miscopied_statements_is_asked_again_and_then_kept_as_it_comes():

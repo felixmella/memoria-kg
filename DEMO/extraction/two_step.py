@@ -28,8 +28,11 @@ misspells what it copies from then on ("Unibersidad de Florencia", "Pabro Neruda
 the sampling parameters. The copy checks see it, so such an answer is treated as a failed one
 while a retry is left: an inventory call where many names are not written in the document, and
 a unit whose statements copy a predicate or a literal the unit does not contain, are recorded
-as failures with error `miscopied` and asked again. The last attempt is kept whatever it
-copies, with its anomalies, so a unit is never lost to this.
+as failures with error `miscopied` and asked again. For a unit the last attempt is kept
+whatever it copies, with its anomalies, so a unit is never lost to this. For the inventory the
+attempt with the most names written in the document is kept (ties to the later one), since a
+retry can come back nearly empty; `run.params["inventory_kept_earlier"]` counts the stretches
+where that was an earlier, miscopied answer.
 
 The user message of every step-2 call of a document starts with the same text (topic,
 document, inventory), so the provider's prompt cache serves it after the first call.
@@ -293,19 +296,28 @@ def extract_document_graph(
 
         # Step 1: the inventory, one call per stretch of the document.
         inventoried = False
-        redeclared = 0
+        redeclared = kept_earlier = 0
         inventory_prefix = INVENTORY_PREFIX.format(topic=topic, document=document)
         attempts = 2 if retries > 0 else 1
         for stretch in build_ranges(units, inventory_chars, within_parts=False):
             asked = [u.unit_index for u in stretch]
             user = inventory_user(inventory_prefix, asked[0], asked[-1],
                                   so_far=render_inventory(inventory.entries) if inventory else "")
+            # The answer kept is the attempt with the most names written in the document (ties
+            # to the later one). A retry can come back worse than the answer it replaces --
+            # one returned a single entity for a minisite whose first answer had 35 good names
+            # and 4 names the text writes another way -- and keeping it would leave the
+            # document without entities to state anything about.
+            best: Optional[Tuple[int, int, list]] = None   # (written, attempt, entries)
             for attempt in range(1, attempts + 1):
                 answer, record = call("inventory", INVENTORY_SYSTEM, user, InventoryAnswer, asked)
                 entries = [] if answer is None else [
                     e for e in (validated(EntityEntry, raw, "inventory", 0, [])
                                 for raw in answer.entities) if e is not None]
                 unwritten = [e.name for e in entries if not inventory.writes(e.name)]
+                if answer is not None and (best is None
+                                           or len(entries) - len(unwritten) >= best[0]):
+                    best = (len(entries) - len(unwritten), attempt, entries)
                 if attempt < attempts and len(unwritten) >= max(
                         MISCOPY_MIN, MISCOPY_SHARE * len(entries)):
                     run.failures.append(UnitFailure(
@@ -319,7 +331,10 @@ def extract_document_graph(
                     break
                 if progress:
                     progress(record)
-            if answer is not None:
+            if best is not None and best[1] < attempt:
+                kept_earlier += 1
+            entries = best[2] if best is not None else []
+            if best is not None:
                 inventoried = True
                 before = len(inventory)
                 for entry in entries:
@@ -335,6 +350,7 @@ def extract_document_graph(
             if progress:
                 progress(record)
         run.params["inventory_redeclared"] = redeclared
+        run.params["inventory_kept_earlier"] = kept_earlier
 
         # Step 2: the statements. Without an inventory there is nothing to state them about.
         if inventoried:
