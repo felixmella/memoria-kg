@@ -219,11 +219,17 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     resolved: Dict[str, str] = {}
     created_here: set = set()
     mentions = []
+    own_statements = {e.id: [compact(st, names) for st, args in loadable
+                             if any(a.get("entry") is e for a in args)] for e in cited}
+    # With a `JudgeLookahead`, the judge calls the entries will need are sent at once; the
+    # loop below takes their answers in order (graph/aligner.py explains why that keeps the
+    # decisions of a sequential load).
+    aligner.look_ahead([aligner.entry_state(
+        e.name, e.type.value, entry_vectors[e.id], e.forms, e.description, own_statements[e.id],
+        src.title or src.doc_id) for e in cited])
     for e in cited:
-        own = [compact(st, names) for st, args in loadable
-               if any(a.get("entry") is e for a in args)]
         r = aligner.align_entry(e.name, e.type.value, entry_vectors[e.id], forms=e.forms,
-                                description=e.description, statements=own,
+                                description=e.description, statements=own_statements[e.id],
                                 document=src.title or src.doc_id, exclude=created_here)
         if r.route not in ("exact", "judge:match"):   # every other route creates the entity
             created_here.add(r.key)
@@ -235,6 +241,8 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
             "route": r.route, "score": r.score, "candidate": r.candidate, "reason": r.reason,
             "anomalies": e.anomalies or None, "load_trace_id": load_trace_id,
         }})
+    if aligner.lookahead is not None:
+        aligner.lookahead.settle(aligner.tokens)
     by_key: Dict[str, List[dict]] = {}
     for m in mentions:
         by_key.setdefault(m["key"], []).append(m)
@@ -250,15 +258,22 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     conn.write(MENTION_QUERY, rows=mentions, article_id=article_id, doc_id=src.doc_id)
 
     # Predicates: one decision per normalized predicate, with its signature in this document.
-    pred_resolved = {}
+    pred_items = {}
     for predicate in predicates:
         using = [(st, args) for st, args in loadable if st.predicate == predicate]
         signature: List[str] = []
         for _, args in using:
             signature += [s for s in signature_of(args) if s not in signature]
+        pred_items[predicate] = pred_aligner.predicate_state(
+            predicate, predicate_vectors[predicate], signature,
+            [compact(st, names) for st, _ in using[:2]])
+    pred_aligner.look_ahead(list(pred_items.values()))
+    pred_resolved = {}
+    for predicate, item in pred_items.items():
         pred_resolved[predicate] = pred_aligner.align(
-            predicate, predicate_vectors[predicate], signature=signature,
-            examples=[compact(st, names) for st, _ in using[:2]])
+            predicate, item["vec"], signature=item["signature"], examples=item["examples"])
+    if pred_aligner.lookahead is not None:
+        pred_aligner.lookahead.settle(pred_aligner.tokens)
 
     rows, seen = [], set()
     for st, args in loadable:

@@ -38,6 +38,7 @@ from extraction.tracing import call_kwargs, observation
 
 from .aligner import (
     EntityAligner,
+    JudgeLookahead,
     PredicateAligner,
     Resolution,
     _ask,
@@ -219,7 +220,35 @@ class EntryAligner(EntityAligner):
                     "decision": {"action": "create", "route": f"veto:{vetoed[0]['veto']}"}}
         return {"candidates": kept, "vetoed": vetoed, "decision": None}
 
-    def _judge(self, state: EntryState) -> dict:
+    lookahead: Optional[JudgeLookahead] = None
+
+    @staticmethod
+    def entry_state(name: str, etype: str, vec, forms: Optional[List[str]] = None,
+                    description: Optional[str] = None, statements: Optional[List[str]] = None,
+                    document: str = "", exclude: Iterable[str] = ()) -> dict:
+        """What the flow starts from for one entry (see `align_entry`)."""
+        return {"name": name, "etype": etype, "vec": vec, "forms": forms or [],
+                "description": description or "", "statements": statements or [],
+                "document": document, "exclude": frozenset(exclude)}
+
+    def look_ahead(self, items: List[dict]) -> None:
+        """Send ahead the judge calls these entries (`entry_state`) would make against the
+        graph as it stands (`JudgeLookahead`). Nothing is decided or written here."""
+        if self.lookahead is None:
+            return
+        counted, self.stats = self.stats, dict(self.stats)   # retrieval counts its routes
+        try:
+            for item in items:
+                state = {**item, **self._retrieve(item)}
+                if state.get("decision") is None:
+                    messages, extra = self._judge_request(state)
+                    self.lookahead.send(self.client, self.judge_model, messages, EntryJudgment,
+                                        extra)
+        finally:
+            self.stats = counted
+
+    def _judge_request(self, state: EntryState) -> tuple:
+        """The judge's messages for an entry and its candidates, and the call's extras."""
         cands = state["candidates"]
         known = self._samples([c["key"] for c in cands])
         lines = []
@@ -243,13 +272,16 @@ class EntryAligner(EntityAligner):
             entry += [f"   - {s}" for s in state["statements"][:5]]
         user = ("ENTRADA\n" + "\n".join(entry) + "\n\nCANDIDATOS\n" + "\n".join(lines)
                 + "\n\n¿Cuál candidato es la misma entidad, si alguno (reason, candidate)?")
-        answer, error = _ask(
-            self.client, self.judge_model,
-            [{"role": "system", "content": ENTRY_JUDGE_SYSTEM}, {"role": "user", "content": user}],
-            EntryJudgment,
-            call_kwargs(self.traced, "entity-judge", incoming=state["name"],
-                        type=state["etype"], top_score=round(cands[0]["score"], 3)),
-            self.tokens)
+        messages = [{"role": "system", "content": ENTRY_JUDGE_SYSTEM},
+                    {"role": "user", "content": user}]
+        return messages, call_kwargs(self.traced, "entity-judge", incoming=state["name"],
+                                     type=state["etype"], top_score=round(cands[0]["score"], 3))
+
+    def _judge(self, state: EntryState) -> dict:
+        cands = state["candidates"]
+        messages, extra = self._judge_request(state)
+        answer, error = _ask(self.client, self.judge_model, messages, EntryJudgment, extra,
+                             self.tokens, self.lookahead)
         self.stats["judged"] += 1
         if error:
             self.stats["judge_errors"] += 1
@@ -285,11 +317,8 @@ class EntryAligner(EntityAligner):
                          input={"name": name, "type": etype, "forms": forms or [],
                                 "description": description, "document": document,
                                 "sentence": " | ".join((statements or [])[:3])}) as obs:
-            out = self.graph.invoke({
-                "name": name, "etype": etype, "vec": vec, "forms": forms or [],
-                "description": description or "", "statements": statements or [],
-                "document": document, "exclude": frozenset(exclude),
-            })
+            out = self.graph.invoke(self.entry_state(name, etype, vec, forms, description,
+                                                     statements, document, exclude))
             summary = _summary(out, "entity_key")
             if out.get("vetoed"):
                 summary["vetoed"] = [{"name": c["name"], "type": c["type"], "rule": c["veto"],
@@ -433,7 +462,33 @@ class NormalizedPredicateAligner(PredicateAligner):
             out.update({r["key"]: r["ex"] for r in rows})
         return out
 
-    def _judge(self, state: NormalizedPredicateState) -> dict:
+    lookahead: Optional[JudgeLookahead] = None
+
+    @staticmethod
+    def predicate_state(raw: str, vec, signature: Optional[List[str]] = None,
+                        examples: Optional[List[str]] = None) -> dict:
+        """What the flow starts from for one normalized predicate (see `align`)."""
+        return {"raw": raw, "vec": vec, "signature": signature or [],
+                "examples": examples or []}
+
+    def look_ahead(self, items: List[dict]) -> None:
+        """Send ahead the judge calls these predicates (`predicate_state`) would make against
+        the graph as it stands (`JudgeLookahead`). Nothing is decided or written here."""
+        if self.lookahead is None:
+            return
+        counted, self.stats = self.stats, dict(self.stats)   # retrieval counts its routes
+        try:
+            for item in items:
+                state = {**item, **self._retrieve(item)}
+                if state.get("decision") is None:
+                    messages, extra = self._judge_request(state)
+                    self.lookahead.send(self.client, self.judge_model, messages,
+                                        PredicateJudgment, extra)
+        finally:
+            self.stats = counted
+
+    def _judge_request(self, state: NormalizedPredicateState) -> tuple:
+        """The judge's messages for a predicate and its candidates, and the call's extras."""
         cands = state["candidates"]
         samples = self._samples([c["key"] for c in cands])
         lines = []
@@ -451,14 +506,16 @@ class NormalizedPredicateAligner(PredicateAligner):
         user = ("\n".join(incoming) + "\n\nPREDICADOS CANÓNICOS\n" + "\n".join(lines)
                 + "\n\n¿Expresa la misma relación que algún candidato (reason, relation, "
                   "candidate)?")
-        answer, error = _ask(
-            self.client, self.judge_model,
-            [{"role": "system", "content": self.judge_system},
-             {"role": "user", "content": user}],
-            PredicateJudgment,
-            call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
-                        top_score=round(cands[0]["score"], 3)),
-            self.tokens)
+        messages = [{"role": "system", "content": self.judge_system},
+                    {"role": "user", "content": user}]
+        return messages, call_kwargs(self.traced, "predicate-judge", incoming=state["raw"],
+                                     top_score=round(cands[0]["score"], 3))
+
+    def _judge(self, state: NormalizedPredicateState) -> dict:
+        cands = state["candidates"]
+        messages, extra = self._judge_request(state)
+        answer, error = _ask(self.client, self.judge_model, messages, PredicateJudgment, extra,
+                             self.tokens, self.lookahead)
         self.stats["judged"] += 1
         if error:
             self.stats["judge_errors"] += 1
@@ -537,8 +594,7 @@ class NormalizedPredicateAligner(PredicateAligner):
         with observation("align-predicate", self.traced,
                          input={"raw": raw, "signature": signature or [],
                                 "example": " | ".join((examples or [])[:2]) or None}) as obs:
-            out = self.graph.invoke({"raw": raw, "vec": vec, "signature": signature or [],
-                                     "examples": examples or []})
+            out = self.graph.invoke(self.predicate_state(raw, vec, signature, examples))
             obs.update(output=_summary(out, "pred_key"))
         return _resolution(out, "pred_key")
 

@@ -230,6 +230,12 @@ resumes by running the same command. Statements are written last, in one transac
 document interrupted before them is loaded again, and the alignment decisions its first
 attempt recorded on `MENTIONED_IN` are kept (the record is written once).
 
+`--judge-workers N` sends each document's judge calls ahead, N at a time, before its entries
+(then its predicates) are decided one by one; a decision takes the answer sent ahead when its
+prompt is identical, and asks again when an earlier decision of the same document changed
+what it is shown. The decisions are those of a sequential load, several times faster; the
+answers never taken are counted in the judge tokens (`graph/aligner.py`, `JudgeLookahead`).
+
 Triples get the same corrections by default (`--aligner corrected`: `MentionAligner` and
 `RawPredicateAligner`, the same vetoes, judge rules, numbered answers and member-embedding
 predicate matching, with one decision per mention). `--aligner first` is the aligner of the

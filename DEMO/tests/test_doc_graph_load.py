@@ -2,6 +2,8 @@
 build-02, alignment per inventory entry, predicates matched through their members, and what
 the loader writes."""
 
+import re
+
 import pytest
 
 from graph.doc_aligner import (
@@ -438,6 +440,94 @@ def test_a_document_graph_already_in_the_graph_is_recognized_for_resuming(tmp_pa
     single = tmp_path / "c.json"
     assert [p.name for p in expand_inputs([str(tmp_path), str(single)])] == [
         "a.json", "b.json", "c.json"]
+
+
+# ---- judge calls sent ahead (load.py --judge-workers) ----
+
+def prompt_judge(response_format, messages):
+    """A judge whose answer depends on its prompt alone, so the order of calls does not
+    matter: an entity is the first candidate when they share their first word; a predicate
+    is the same as the first candidate only for "designar"."""
+    user = messages[-1]["content"]
+    if response_format is EntryJudgment:
+        incoming = re.search(r"nombre: (.+)", user).group(1).split()[0]
+        first = re.search(r"\n1\. (\S+)", user).group(1)
+        return EntryJudgment(reason="-", candidate=1 if incoming == first else None)
+    if response_format is PredicateJudgment:
+        same = 'ENTRANTE: "designar"' in user
+        return PredicateJudgment(reason="-", relation="same" if same else "none",
+                                 candidate=1 if same else None)
+    return CanonicalLabel(label="nombrar", definition="-")
+
+
+FIRST = document_graph(
+    [("e1", "Partido Radical", "ORG"), ("e2", "Santiago", "PLACE"), ("e3", PAC, "PERSON")],
+    [[("nombrar", [("sujeto", "e1"), ("objeto", "e3")]),
+      ("fundar", [("sujeto", "e1"), ("en", "e2")])]], doc_id="Uno (1900-1950)")
+SECOND = document_graph(
+    [("e1", "Partido Radical de Chile", "ORG"), ("e2", "Santiago de Chile", "PLACE"),
+     ("e3", "Valparaíso", "PLACE")],
+    [[("designar", [("sujeto", "e1"), ("en", "e2")]),
+      ("elegir", [("sujeto", "e1"), ("en", "e3")])]], doc_id="Dos (1900-1950)")
+
+
+def load_both(workers):
+    from graph.aligner import JudgeLookahead
+
+    client = FakeClient(prompt_judge)
+    client.place("Partido Radical de Chile", "Partido Radical", 0.9)
+    client.place("Santiago de Chile", "Santiago", 0.85)
+    client.place("Valparaíso", "Santiago", 0.6)
+    client.place("designar", "nombrar", 0.8)
+    client.place("elegir", "nombrar", 0.75)
+    conn = writing_conn()
+    entities, predicates = entry_aligner(client, conn), predicate_aligner(client, conn)
+    if workers:
+        entities.lookahead, predicates.lookahead = JudgeLookahead(workers), JudgeLookahead(workers)
+    for doc in (FIRST, SECOND):
+        load_document_graph(conn, doc, doc.source.article_id, entities, predicates, client,
+                            embed_model="embed")
+    mentions = [(r["entry_id"], r["key"], r["props"]["route"])
+                for p in conn.params_of("MERGE (e)-[m:MENTIONED_IN") for r in p["rows"]]
+    statements = [(r["stmt_id"], r["pred_key"], r["st"]["predicate_route"])
+                  for p in conn.params_of("CREATE (st:Statement") for r in p["rows"]]
+    judged = [c for c in client.calls if c["response_format"] in (EntryJudgment, PredicateJudgment)]
+    return mentions, statements, judged, entities, predicates
+
+
+def test_judge_calls_sent_ahead_leave_every_decision_as_a_sequential_load_takes_it():
+    seq_mentions, seq_statements, seq_judged, *_ = load_both(workers=0)
+    mentions, statements, judged, entities, predicates = load_both(workers=4)
+    assert mentions == seq_mentions and statements == seq_statements
+    routes = {route for _, _, route in mentions} | {route for _, _, route in statements}
+    assert {"judge:match", "judge:new"} <= routes
+    # Every entity judgment was taken from the calls sent ahead: none was asked twice.
+    assert entities.lookahead.taken == entities.stats["judged"] and entities.lookahead.unused == 0
+    # "designar" joined "nombrar", so "elegir", asked ahead against "nombrar" alone, saw a
+    # different candidate in its turn: that answer went unused and it was asked again.
+    assert predicates.lookahead.unused == 1
+    assert len(judged) == len(seq_judged) + 1
+    assert predicates.tokens["prompt"] >= 0   # unused answers are counted (FakeClient: 0)
+
+
+def test_a_call_sent_ahead_is_taken_only_by_an_identical_request():
+    from graph.aligner import JudgeLookahead, _ask
+
+    client = FakeClient(lambda response_format, messages: EntryJudgment(reason="-", candidate=1))
+    ahead = JudgeLookahead(2)
+    messages = [{"role": "user", "content": "uno"}]
+    ahead.send(client, "judge", messages, EntryJudgment, {})
+    ahead.send(client, "judge", messages, EntryJudgment, {})   # the same request: sent once
+    tokens = {}
+    answer, error = _ask(client, "judge", messages, EntryJudgment, {}, tokens, ahead)
+    assert (answer.candidate, error, ahead.sent, ahead.taken) == (1, None, 1, 1)
+    assert len(client.calls) == 1
+    _ask(client, "judge", [{"role": "user", "content": "dos"}], EntryJudgment, {}, tokens, ahead)
+    assert (ahead.taken, len(client.calls)) == (1, 2)
+    ahead.send(client, "judge", [{"role": "user", "content": "tres"}], EntryJudgment, {})
+    ahead.settle(tokens)
+    assert (ahead.unused, ahead.pending) == (1, {})
+    ahead.close()
 
 
 def test_predicates_an_interrupted_load_left_undefined_are_found_by_the_next_one():

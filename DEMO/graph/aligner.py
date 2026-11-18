@@ -31,9 +31,12 @@ stored on the nodes and a native Neo4j vector index is created for ad-hoc querie
 
 from __future__ import annotations
 
+import contextvars
 import hashlib
+import json
+from concurrent.futures import Future, ThreadPoolExecutor
 from datetime import datetime, timezone
-from typing import Iterable, List, Literal, NamedTuple, Optional, TypedDict
+from typing import Dict, Iterable, List, Literal, NamedTuple, Optional, TypedDict
 
 import numpy as np
 from pydantic import BaseModel, Field
@@ -107,15 +110,10 @@ def _add_usage(tokens: dict, u) -> None:
         tokens["cached"] += getattr(det, "cached_tokens", 0) or 0
 
 
-def _ask(client, model: str, messages: list, response_format: type, extra: dict,
-         tokens: dict) -> tuple:
-    """One judge or redefinition call that cannot take the load down with it.
-
-    Returns `(answer, error)`, exactly one of them set. These calls used to go straight to
-    the client, so a truncated answer or an API error raised out of the load in the middle
-    of a document: its entities were already written, its statements were not, and the
-    predicates waiting for redefinition were forgotten.
-    """
+def _ask_detached(client, model: str, messages: list, response_format: type,
+                  extra: dict) -> tuple:
+    """`_ask` with its own token count: `(answer, error, tokens)`. Safe to run in a thread."""
+    tokens = {"prompt": 0, "completion": 0, "cached": 0}
     error = "no attempt made"
     for _ in range(JUDGE_ATTEMPTS):
         answer, usage, failure = structured_call(
@@ -123,9 +121,85 @@ def _ask(client, model: str, messages: list, response_format: type, extra: dict,
             extra={"max_tokens": JUDGE_MAX_TOKENS, **extra})
         _add_usage(tokens, usage)
         if failure is None:
-            return answer, None
+            return answer, None, tokens
         error = f"{failure.error}: {' '.join((failure.detail or '').split())[:300]}"
-    return None, error
+    return None, error, tokens
+
+
+def _ask(client, model: str, messages: list, response_format: type, extra: dict,
+         tokens: dict, ahead: Optional["JudgeLookahead"] = None) -> tuple:
+    """One judge or redefinition call that cannot take the load down with it.
+
+    Returns `(answer, error)`, exactly one of them set. These calls used to go straight to
+    the client, so a truncated answer or an API error raised out of the load in the middle
+    of a document: its entities were already written, its statements were not, and the
+    predicates waiting for redefinition were forgotten.
+
+    With `ahead`, a call identical to one sent ahead takes that answer (`JudgeLookahead`).
+    """
+    taken = ahead.take(model, messages, response_format) if ahead is not None else None
+    answer, error, used = taken or _ask_detached(client, model, messages, response_format,
+                                                 extra)
+    for k, v in used.items():
+        tokens[k] = tokens.get(k, 0) + v
+    return answer, error
+
+
+class JudgeLookahead:
+    """Judge calls sent ahead of an aligner's sequential flow, so that they run concurrently.
+
+    Alignment is sequential: each decision is taken against the graph as the earlier ones
+    left it, and the judge's answer is most of the time a load takes. Before going through a
+    document's entries (or predicates) one by one, the loader has the aligner compute each
+    one's retrieval and judge prompt against the graph as it stands, and send those calls
+    together. The flow then runs as before, and a judge call identical to one sent ahead
+    (same model, messages and answer format) takes that answer instead of asking again. When
+    an earlier item of the document changed what a later one is shown -- a candidate gained
+    an alias or a member -- the later prompt differs and is asked anew, so the decisions are
+    those of the sequential load. Answers sent ahead and never taken are counted in the
+    tokens all the same (`settle`).
+    """
+
+    def __init__(self, workers: int):
+        self.workers = max(1, workers)
+        self.pool = ThreadPoolExecutor(max_workers=self.workers)
+        self.pending: Dict[str, Future] = {}
+        self.sent = self.taken = self.unused = 0
+
+    @staticmethod
+    def _key(model: str, messages: list, response_format: type) -> str:
+        text = json.dumps([model, messages, response_format.__name__], ensure_ascii=False,
+                          sort_keys=True)
+        return hashlib.sha1(text.encode("utf-8")).hexdigest()
+
+    def send(self, client, model: str, messages: list, response_format: type,
+             extra: dict) -> None:
+        key = self._key(model, messages, response_format)
+        if key not in self.pending:
+            # Each call runs in a copy of the caller's context, so a traced generation is
+            # recorded under the document being loaded.
+            context = contextvars.copy_context()
+            self.pending[key] = self.pool.submit(context.run, _ask_detached, client, model,
+                                                 messages, response_format, extra)
+            self.sent += 1
+
+    def take(self, model: str, messages: list, response_format: type) -> Optional[tuple]:
+        future = self.pending.pop(self._key(model, messages, response_format), None)
+        if future is None:
+            return None
+        self.taken += 1
+        return future.result()
+
+    def settle(self, tokens: dict) -> None:
+        """Wait for the answers sent ahead and never taken, and count their tokens."""
+        for future in self.pending.values():
+            for k, v in future.result()[2].items():
+                tokens[k] = tokens.get(k, 0) + v
+            self.unused += 1
+        self.pending.clear()
+
+    def close(self) -> None:
+        self.pool.shutdown(wait=True)
 
 
 def _failed_judgment(error: str) -> dict:

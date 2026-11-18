@@ -111,6 +111,8 @@ def load_traced(conn, doc, article_id, aligner, pred_aligner, client, embed_mode
         metadata={"judge_model": judge_model, "embed_model": embed_model,
                   "aligner": type(aligner).__name__,
                   "floors": {"entity": aligner.low, "predicate": pred_aligner.low},
+                  "judge_workers": aligner.lookahead.workers if getattr(
+                      aligner, "lookahead", None) else 1,
                   **({"align_prompt_version": ALIGN_PROMPT_VERSION}
                      if hasattr(aligner, "align_entry") else {}),
                   **({"judge_params": request_params(judge_model)}
@@ -269,6 +271,11 @@ def main() -> None:
                              "with bge-m3 the judge almost never merged below 0.70)")
     parser.add_argument("--predicate-floor", type=float, default=None, metavar="COSINE",
                         help="With --align: the same for predicates (default 0.55)")
+    parser.add_argument("--judge-workers", type=int, default=1, metavar="N",
+                        help="With --align, for document graphs: send each document's judge "
+                             "calls ahead, N at a time, and take their answers in order; the "
+                             "decisions are those of a sequential load (default 1: one call "
+                             "after another)")
     parser.add_argument("--session", default=None, metavar="ID",
                         help="Langfuse session. Reuse the extraction run's session id to see "
                              "a whole build, extraction through graph, in one place.")
@@ -350,6 +357,10 @@ def main() -> None:
             pred_aligner.dirty |= pending
             print(f"{len(pending)} predicate(s) left without a redefinition by an earlier "
                   f"load will be redefined at the end of this one.")
+        if document_graph and args.judge_workers > 1:
+            from graph.aligner import JudgeLookahead
+            aligner.lookahead = JudgeLookahead(args.judge_workers)
+            pred_aligner.lookahead = JudgeLookahead(args.judge_workers)
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}, floors "
               f"{aligner.low:g} (entities) and {pred_aligner.low:g} (predicates)"
               + ("" if document_graph else f", aligner={args.aligner}"))
@@ -412,6 +423,12 @@ def main() -> None:
         print(f"  judge tokens:    {aligner.tokens}")
         print(f"Predicate aligner: {pred_aligner.stats}")
         print(f"  judge tokens:    {pred_aligner.tokens}")
+        for name, a in (("entities", aligner), ("predicates", pred_aligner)):
+            ahead = getattr(a, "lookahead", None)
+            if ahead is not None:
+                print(f"  look-ahead, {name}: {ahead.sent} sent, {ahead.taken} taken, "
+                      f"{ahead.unused} unused ({ahead.workers} at a time)")
+                ahead.close()
         flush(traced)
 
     print_stats(conn)
