@@ -550,3 +550,103 @@ editors' links as reference (`pilot-v3-01`: 13 of 13 pairs):
 - **Speed is the judge's.** At a minute per document the full corpus would take some 16
   hours to align; `load.py --judge-workers` (commit 04e3d9a) sends a document's judge calls
   ahead and keeps the sequential decisions.
+
+### corpus-v3-01 extended to 400 minisites
+
+The same run continued: `batch.py --run corpus-v3-01 --around 3647 3430 3486 100580 3429
+3323 --size 400 --budget 2.15 --workers 8 --model deepseek-ai/DeepSeek-V4.1-Flash-1017`. The
+greedy selection is the same at any size, so its first 60 are the sample above and the batch
+skipped them; 983 of the 991 minisites are reachable this way, so a full run continues the
+same command with `--size 991` (and the 8 unreachable with no `--around`). Beyond political
+history the 400 reach literature, the arts, education, the colonial period and regions.
+
+**Extraction of the 340 new minisites**: 340 of 340 written, none failed, USD 1.572 (2,056,701
+characters, USD 0.76 per million), median 73 s each (p90 132 s), 62 minutes 8 at a time. They
+ran with the fixed inventory retry (commit a40133c): 29 of their inventory answers counted as
+miscopied, and in 6 minisites the retry came back worse and the earlier answer was kept
+(`run.params.inventory_kept_earlier`), each of which would otherwise have lost most of its
+entities. The first 60 keep the outputs of the earlier code, «Elecciones, sufragio y
+democracia en Chile» among them.
+
+`python metrics.py data/output/pilot-v3-01 data/output/corpus-v3-01`, all 400:
+
+| Indicator | pilot-v3-01 | corpus-v3-01 (400) |
+|---|---|---|
+| Source characters | 21,712 | 2,430,195 |
+| Units with at least one statement | 137 of 146 (94%) | 14,411 of 15,140 (95%) |
+| Statements | 240 | 25,689 |
+| with three or more participants | 78 (32%) | 7,816 (30%) |
+| Distinct normalized predicates | 126 | 2,578 |
+| only a connective / ending in a preposition | 0 / 1 | 4 / 167 (1%) |
+| Without a time anchor | 7 (3%) | 4,720 (18%) |
+| Without any entity (not loaded) | 27 (11%) | 4,275 (17%) |
+| With an inventory entity inside a literal | 27 (11%) | 3,836 (15%) |
+| Inventory entries (cited by no statement) | 159 (38) | 18,892 (3,155) |
+| Units left unanswered after retries | 0 | 22 |
+| Failed calls or items (miscopied, cut at the token limit) | 7 (7, 0) | 495 (487, 8) |
+| Cost USD | 0.021 | 1.860 |
+
+The structure holds over the wider sample; what changes with the kind of minisite is the
+time anchor (18% unanchored, against 12% in the 60 political ones: essays on literature and
+the arts date fewer of their facts) and the share of statements without an entity (17%,
+against 24%: the 340 include more biographies).
+
+**Graph of the 400.** The load continued in the same database (`load.py --align ...
+--entity-floor 0.70 --predicate-floor 0.60 --judge-workers 8 --session corpus-v3-01-load
+data/output/corpus-v3-01`), skipping the 60 documents already loaded. It took three
+processes: the network dropped after 278 documents (an embedding call failed past the
+client's retries, and the process's judge tokens were lost with it), and the second was
+stopped after 17 to add request timeouts (commits a527797, ce659ba). Each resumed where the
+last stopped; a document caught between its decisions and its statements finished keeping
+its first decisions. The 340 took a median of 17 s each (p90 83 s, network trouble
+included), against about 60 s for the 60 loaded sequentially: 206 minutes in all. The judge
+look-ahead used 591 of the 611 calls it sent ahead. The last process (45 documents and the
+redefinition of 265 predicates) spent USD 0.077 on the judges (entities 550,449 input tokens,
+216,192 cached, 76,753 output; predicates 167,173, 37,888 and 29,003). The two earlier ones
+did not print their tokens (load.py now does however a load ends); at the per-document cost
+of the last process and of the 60-minisite load (USD 0.0015 to 0.0021), aligning the 340
+cost about USD 0.5 to 0.7, and the 400-minisite build about USD 2.5 in all.
+
+Snapshot without vectors: `data/snapshots/corpus-v3-01-400.json.gz` (6.3 MB). The full one,
+`corpus-v3-01-400-full.json.gz` (100.8 MB, over GitHub's limit for one file), stays outside
+git with the database; continuing to align onto this graph needs one of the two.
+
+`python metrics.py data/snapshots/pilot-v3-01.json.gz data/snapshots/corpus-v3-01.json.gz
+data/snapshots/corpus-v3-01-400.json.gz`:
+
+| Indicator | D: pilot | 60 | 400 |
+|---|---|---|---|
+| Sources, statements | 4, 213 | 60, 3,051 | 400, 21,404 |
+| Entities | 106 | 1,264 | 8,047 |
+| in more than one minisite | 13 | 287 (23%) | 2,018 (25%) |
+| typed OTHER | 5% | 2% | 2% |
+| Names merged into another entity | 2 | 117 | 856 |
+| Type-crossing merges | 0 | 6 | 91 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 13 / 44 (2) / 42 / 4 | 725 / 412 (121) / 891 / 50 | 6,745 / 3,655 (910) / 4,981 / 288 |
+| Canonical predicates (several members, used once) | 96 (10, 57) | 591 (80, 298) | 1,535 (265, 676) |
+| Statements whose predicate matched exactly | 65 (31%) | 2,180 (71%) | 19,049 (89%) |
+| Statements that name one entity twice | 0 | 3 | 25 |
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01-400.json.gz`:
+
+| | 60 | 400 |
+|---|---|---|
+| Pairs of mentions in different minisites linked to the same page, on one entity | 1,196 of 1,340 (89%) | 18,986 of 21,073 (90%) |
+| Pages linked from several minisites whose mentions all reached one entity | 82 of 102 (80%) | 502 of 632 (79%) |
+| Entities reached from different pages in different minisites (to read) | 34 | 218 |
+
+- **The agreement with the editors holds at seven times the size**, and the predicate
+  vocabulary converges: nine statements in ten find their canonical predicate by the exact
+  normalized form, and the judge is asked about fewer and fewer.
+- **Identical names keep joining different things**: «Revista de Santiago» of 1848-1855,
+  of 1872-1873 and of 1899 are one entity, three journals of one name. 91 type-crossing
+  merges are to be read. Decision 4's remedy (exact matches whose descriptions or dates
+  disagree go to the judge) is what this calls for.
+- **The floors.** Entity judgments match more often the higher the similarity: 8% between
+  0.70 and 0.75, 27% between 0.80 and 0.85, 75% from 0.95. The 0.70 floor spared 4,701 judge
+  calls between 0.50 and 0.70; at the pilot's rate below 0.70 (about 2%) that is on the order
+  of a hundred merges missed.
+- **The rest of the corpus** (591 minisites, 3.19 million characters) would cost about USD
+  2.4 to extract (some 90 minutes, 8 at a time) and USD 0.9 to 1.2 to align (3 to 4 hours
+  with the look-ahead): the same two commands with `--size 991`, then once without
+  `--around` for the 8 minisites no link reaches.

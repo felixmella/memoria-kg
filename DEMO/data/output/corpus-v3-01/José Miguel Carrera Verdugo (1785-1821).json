@@ -1,0 +1,3287 @@
+{
+  "source": {
+    "doc_id": "José Miguel Carrera Verdugo (1785-1821)",
+    "article_id": "José Miguel Carrera Verdugo (1785-1821)",
+    "title": "José Miguel Carrera Verdugo (1785-1821)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3480.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "José Miguel Carrera Verdugo (1785-1821)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 13,
+        "n_chars": 2651,
+        "text_sha1": "df3e33e44e507df5b750507e11bb9f3c0294b8c7"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "José Miguel Carrera Verdugo (1785-1821)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 13,
+        "n_units": 18,
+        "n_chars": 2539,
+        "text_sha1": "25e180c27efac150ca4068d1ce1839131c2a016a"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "started_at": "2026-11-18T18:33:51+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "v3",
+      "n_units": 31,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "José Miguel Carrera Verdugo (1785-1821)",
+      "document_digest": "babf8862efc5",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "44865e4d04ac40b70d004f9550e694d3",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'las familias más aristocráticas de Santiago'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Nieto de\", \"predicate\": \"ser nieto\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"de\", \"entity\": \"e3\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"El parentesco se predica de José Miguel Carrera, sujeto elidido en la unidad.\"}, {\"predicate_text\": \"hijo de\", \"predicate\": \"ser hijo\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"de\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: José Miguel Carrera.\"}, {\"predicate_text\": \"vinculado con\", \"predicate\": \"vincularse\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"con\", \"entity\": null, \"literal\": \"las familias más aristocráticas de Santiago\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"El literal contiene 'Santiago', forma de e6; se deja como literal por ser un grupo nominal sin entidad como núcleo, pero podría separarse con 'de': e6.\"}]}"
+      },
+      {
+        "units": [
+          20
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: \"un triunvitaro formado por Gaspar Marín, Bernardo O'Higgins y él mismo\"; predicate_text_not_in_unit: 'establese'; literal_not_in_unit: \"suplente de O'Higgins\"; predicate_text_not_in_unit: 'partisipa'; literal_not_in_unit: \"las visiones políticas entre Carrera y la alianza O'Higgins-Rozas\"\n{\"unit\": 20, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"da\", \"predicate\": \"dar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"un segundo golpe de Estado\"}], \"time\": {\"value\": \"1811-11-15\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1811 15 de noviembre\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"establese\", \"predicate\": \"estableser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"un triunvitaro formado por Gaspar Marín, Bernardo O'Higgins y él mismo\"}], \"time\": {\"value\": \"1811-11-15\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1811 15 de noviembre\"}, \"confidence\": 0.9, \"notes\": \"El triunvitaro está formado por e20, e7 y e1; se separa: estableser un triunvitaro {por: e20, por: e7, por: e1}.\"}, {\"predicate_text\": \"partisipa\", \"predicate\": \"partisipar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e21\", \"literal\": null}, {\"role\": \"como\", \"entity\": null, \"literal\": \"suplente de O'Higgins\"}], \"time\": {\"value\": \"1811-11-15\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1811 15 de noviembre\"}, \"confidence\": 0.9, \"notes\": \"'O'Higgins' es e7; se separa: como suplente {de: e7}.\"}, {\"predicate_text\": \"entra en conflicto\", \"predicate\": \"entrar en conflicto\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"El nuevo gobierno de Santiago\"}, {\"role\": \"con\", \"entity\": null, \"literal\": \"las provincias\"}], \"time\": {\"value\": \"1811-11-15\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1811 15 de noviembre\"}, \"confidence\": 0.8, \"notes\": \"'las provincias' incluye a Concepción (e22); se separa: con las provincias {principalmente: e22}.\"}, {\"predicate_text\": \"Se separan\", \"predicate\": \"separarse\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"las visiones políticas entre Carrera y la alianza O'Higgins-Rozas\"}], \"time\": {\"value\": \"1811-11-15\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1811 15 de"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'ejerse'; predicate_text_not_in_unit: 'reconosía'; predicate_text_not_in_unit: 'se publicase'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"ejerse\", \"predicate\": \"ejerser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una dictadura\"}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"se crean\", \"predicate\": \"crear\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e10\", \"literal\": null}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.9, \"notes\": \"Pasiba con 'se' sin agente; el Reglamento es el objeto.\"}, {\"predicate_text\": \"reconosía\", \"predicate\": \"reconoser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e10\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"los derechos de Fernando VII\"}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.85, \"notes\": \"'Fernando VII' es e14; se separa: reconoser los derechos {de: e14}.\"}, {\"predicate_text\": \"declaraba\", \"predicate\": \"declarar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e10\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e9\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"un territorio con autonomía\"}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"se publicase\", \"predicate\": \"publicar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e24\", \"literal\": null}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.85, \"notes\": \"Pasiba con 'se' sin agente.\"}, {\"predicate_text\": \"decretarse\", \"predicate\": \"decretar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e25\", \"literal\": null}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.85, \"notes\": \"Pasiba con 'se' sin agente.\"}, {\"predicate_text\": \"fundarse\", \"predicate\": \"fundar\", \"args\": [{"
+      },
+      {
+        "units": [
+          22
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'reemplasado'\n{\"unit\": 22, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"es removido\", \"predicate\": \"remover\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1813\"}, \"confidence\": 0.9, \"notes\": \"Pasiba sin agente.\"}, {\"predicate_text\": \"reemplasado\", \"predicate\": \"reemplasar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"por\", \"entity\": \"e7\", \"literal\": null}], \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1813\"}, \"confidence\": 0.9, \"notes\": \"Pasiba con agente: Bernardo O'Higgins.\"}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'hulle'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Batalla de Rancagua\", \"predicate\": \"batalla de rancagua\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e13\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.85, \"notes\": \"Entrada sin verbo; se usa un infinitibo breve. El evento es el sujeto.\"}, {\"predicate_text\": \"hulle\", \"predicate\": \"hullir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e12\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "prompt_tokens": 3357,
+        "cached_tokens": 1792,
+        "completion_tokens": 2378,
+        "cost": 0.0008577704799999999,
+        "entities": 30,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "prompt_tokens": 6628,
+        "cached_tokens": 4352,
+        "completion_tokens": 2618,
+        "cost": 0.00100553488,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 6607,
+        "cached_tokens": 6528,
+        "completion_tokens": 739,
+        "cost": 0.00024420032,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 6637,
+        "cached_tokens": 6528,
+        "completion_tokens": 4025,
+        "cost": 0.00121322432,
+        "entities": 0,
+        "statements": 21,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "prompt_tokens": 6613,
+        "cached_tokens": 6528,
+        "completion_tokens": 783,
+        "cost": 0.00025772432,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1
+        ],
+        "prompt_tokens": 6601,
+        "cached_tokens": 6528,
+        "completion_tokens": 488,
+        "cost": 0.00016981832,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          20,
+          21,
+          22,
+          24
+        ],
+        "prompt_tokens": 6610,
+        "cached_tokens": 6528,
+        "completion_tokens": 1721,
+        "cost": 0.00053320232,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 197,
+      "text": "Intrépido, ambicioso y rebelde, José Miguel Carrera es uno de los personajes más controvertidos de la historia chilena y hasta hoy día sigue despertando intensos sentimientos de adhesión o rechazo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 199,
+      "char_end": 529,
+      "text": "Nieto de un oidor de la Real Audiencia -Juan Verdugo Castillo- hijo de un vocal de la primera Junta Nacional de Gobierno -Ignacio de la Carrera Cuevas- y vinculado con las familias más aristócráticas de Santiago, su vida conjuga el poder y la riqueza junto con un prestigio constantemente amenazado por sus osados actos polìticos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 530,
+      "char_end": 727,
+      "text": "Fue justamente su carácter individualista y trasgresor, el que muchas veces lo hizo caminar al margen de las normas políticas y enfrentarse con otros líderes patriotas, especialmente con O'Higgins.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 729,
+      "char_end": 899,
+      "text": "Empeñado en liberar a Chile de la dominación española, viajó a Estados Unidos buscando apoyo y consiguiendo aportes económicos para la realización de su plan estratégico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 900,
+      "char_end": 1171,
+      "text": "Su espíritu progresista lo llevó a ser uno de los pocos criollos abiertamente independentista, en una época en la cual la mayoría de los habitantes de Chile aún permanecían fieles al rey del España, y a decretar -una vez en el poder- la manumisión de los esclavos negros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1172,
+      "char_end": 1279,
+      "text": "A su iniciativa se debió también la proclamación del primer Reglamento Constitucional chileno del año 1812.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1281,
+      "char_end": 1373,
+      "text": "Su vida estuvo llena de peripecias y tal vez por ello, escribió tempranamente su testamento.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1374,
+      "char_end": 1567,
+      "text": "Acusado por sus contemporáneos de tirano e irreligioso, fue depuesto del mando del ejército tanto por las sucesivas derrotas sufridas frente a los realistas como por su obstinado afán de poder.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1569,
+      "char_end": 1686,
+      "text": "La historiografía posterior, en general, ha juzgado a José Miguel Carrera duramente, al igual que sus contemporáneos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1687,
+      "char_end": 1865,
+      "text": "El diario militar, que presenta su perspectiva frente a las batallas libradas, muestra también sus afanes y motivaciones, y permite comprender mejor su figura humana e histórica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1866,
+      "char_end": 2185,
+      "text": "Asimismo, otros documentos como las proclamas, con que arengaba a los ciudadanos, los manifiestos a través de los cuales se defendió de las acusaciones de rivales como O'Higgins y la libreta, que llevaba consigo durante sus últimos días, son valiosas fuentes para la comprensión del carismático y personalista caudillo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2187,
+      "char_end": 2343,
+      "text": "Escondido y desamparado después del desastre de Rancagua, traicionado y fusilado en Mendoza, su vida y obra han sido exaltadas en la literatura y la poesía.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2344,
+      "char_end": 2650,
+      "text": "Del mismo modo, muchos historiadores le atribuyen un papel preponderante en el proceso de independencia nacional, considerándolo \"el primer jefe de la Patria libre\" y un personaje cuya figura se encuentra fuertemente unida a la conciencia colectiva nacional en la forma de uno de sus héroes más apreciados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 36,
+      "text": "1785\n15 de octubre. Nace en Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 38,
+      "char_end": 57,
+      "text": "1806\nViaja a Europa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 59,
+      "char_end": 135,
+      "text": "1808\nSe incorpora al ejército español, luchando por la causa de Fernando VII",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 137,
+      "char_end": 176,
+      "text": "1811\nNoviembre. Segundo golpe de estado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 178,
+      "char_end": 523,
+      "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 525,
+      "char_end": 725,
+      "text": "1811\n26 de julio. José Miguel Carrera regresa a Santiago y se pone a disposición del bando patriota, organizando las fuerzas armadas que estaban bajo el mando de sus hermanos Juan José y Luis Carrera.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 727,
+      "char_end": 984,
+      "text": "1811\n4 de septiembre. José Miguel Carrera junto a sus hermanos organizan un golpe de Estado sobre la Junta y el Congreso, aludiendo el conservadurismo y monarquismo de la mayoría de sus miembros, proponiendo una dictadura de carácter patriota y progresista.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 986,
+      "char_end": 1377,
+      "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 1379,
+      "char_end": 1770,
+      "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 1772,
+      "char_end": 1855,
+      "text": "1813\nJosé Miguel Carrera es removido del poder y reemplazado por Bernardo O'Higgins",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 1857,
+      "char_end": 1912,
+      "text": "1814\nDerroca al Director Supremo Francisco de la Lastra",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1914,
+      "char_end": 1962,
+      "text": "1814\nBatalla de Rancagua. Carrera huye a Mendoza",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1964,
+      "char_end": 2008,
+      "text": "1815\nElabora un plan para reconquistar Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 2010,
+      "char_end": 2100,
+      "text": "1815\nNoviembre. Viaja a Estados Unidos con el fin de conseguir financiamiento para su plan",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 2102,
+      "char_end": 2368,
+      "text": "1815\nNoviembre. José Miguel Carrera se embarca a Estados Unidos para buscar financiamiento y ayuda para la causa patriótica. En diciembre es nombrado como gobernador de Chile Casimiro Marcó del Pont, mientras que Mariano Osorio queda a cargo de las tropas realistas.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 2370,
+      "char_end": 2429,
+      "text": "1820\nEs intensamente buscado por las autoridades argentinas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 2431,
+      "char_end": 2517,
+      "text": "1821\nEl 4 de Septiembre. José Miguel Carrera es fusilado en Mendoza, a las 11:15 horas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 2519,
+      "char_end": 2538,
+      "text": "1821\nCae prisionero",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "José Miguel Carrera",
+      "type": "PERSON",
+      "forms": [
+        "José Miguel Carrera",
+        "José Miguel Carrera Verdugo",
+        "Carrera",
+        "Carrrera",
+        "el carismático y personalista caudillo",
+        "el primer jefe de la Patria libre"
+      ],
+      "description": "Militar y político chileno, figura central de la independencia de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'José Miguel Carrera Verdugo'"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "Real Audiencia",
+      "type": "ORG",
+      "forms": [
+        "Real Audiencia"
+      ],
+      "description": "Tribunal superior de justicia de la América colonial española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Juan Verdugo Castillo",
+      "type": "PERSON",
+      "forms": [
+        "Juan Verdugo Castillo"
+      ],
+      "description": "Oidor de la Real Audiencia, abuelo de José Miguel Carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Junta Nacional de Gobierno",
+      "type": "ORG",
+      "forms": [
+        "Junta Nacional de Gobierno",
+        "la Junta"
+      ],
+      "description": "Primer gobierno autónomo de Chile, formado en 1810.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Ignacio de la Carrera Cuevas",
+      "type": "PERSON",
+      "forms": [
+        "Ignacio de la Carrera Cuevas"
+      ],
+      "description": "Vocal de la primera Junta Nacional de Gobierno, padre de José Miguel Carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "O'Higgins",
+        "Bernardo O'Higgins",
+        "O´Higgins"
+      ],
+      "description": "Bernardo O'Higgins, líder patriota chileno y rival político de Carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Estados Unidos",
+      "type": "PLACE",
+      "forms": [
+        "Estados Unidos"
+      ],
+      "description": "País de América del Norte.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "description": "País de América del Sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "Reglamento Constitucional",
+      "type": "WORK",
+      "forms": [
+        "Reglamento Constitucional",
+        "Reglamento Constitucional Provisorio de 1812"
+      ],
+      "description": "Primer reglamento constitucional chileno, promulgado en 1812.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "diario militar",
+      "type": "WORK",
+      "forms": [
+        "El diario militar"
+      ],
+      "description": "Diario escrito por José Miguel Carrera sobre las batallas en que participó.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Mendoza",
+      "type": "PLACE",
+      "forms": [
+        "Mendoza"
+      ],
+      "description": "Ciudad argentina, capital de la provincia homónima.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "desastre de Rancagua",
+      "type": "EVENT",
+      "forms": [
+        "el desastre de Rancagua",
+        "Batalla de Rancagua"
+      ],
+      "description": "Derrota de las fuerzas patriotas chilenas en 1814.",
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "Fernando VII",
+      "type": "PERSON",
+      "forms": [
+        "Fernando VII"
+      ],
+      "description": "Rey de España entre 1808 y 1833.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Motín de Figueroa",
+      "type": "EVENT",
+      "forms": [
+        "Motín de Figueroa"
+      ],
+      "description": "Revuelta realista de 1811 contra las elecciones al Primer Congreso Nacional.",
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Primer Congreso Nacional",
+      "type": "ORG",
+      "forms": [
+        "Primer Congreso Nacional",
+        "el Congreso"
+      ],
+      "description": "Primer congreso chileno, instalado en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Tomás de Figueroa",
+      "type": "PERSON",
+      "forms": [
+        "Tomás de Figueroa",
+        "el militar realista Tomás de Figueroa"
+      ],
+      "description": "Militar realista que lideró el Motín de Figueroa en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Juan José Carrera",
+      "type": "PERSON",
+      "forms": [
+        "Juan José",
+        "Juan José Carrera"
+      ],
+      "description": "Hermano de José Miguel Carrera y militar patriota chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Juan José Carrera'",
+        "name_not_in_document: 'Juan José Carrera'"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Luis Carrera",
+      "type": "PERSON",
+      "forms": [
+        "Luis Carrera"
+      ],
+      "description": "Hermano de José Miguel Carrera y militar patriota chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Gaspar Marín",
+      "type": "PERSON",
+      "forms": [
+        "Gaspar Marín"
+      ],
+      "description": "Político chileno, miembro del triunvirato de 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e21",
+      "name": "Juan Martínez de Rozas",
+      "type": "PERSON",
+      "forms": [
+        "Juan Martínez de Rozas",
+        "Rozas"
+      ],
+      "description": "Político chileno, líder patriota y rival de Carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción"
+      ],
+      "description": "Ciudad del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "bandera de la Patria Vieja",
+      "type": "OTHER",
+      "forms": [
+        "la bandera de la Patria Vieja"
+      ],
+      "description": "Bandera creada durante el gobierno de Carrera en 1812.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Aurora de Chile",
+      "type": "WORK",
+      "forms": [
+        "la Aurora de Chile"
+      ],
+      "description": "Primer periódico chileno, publicado desde 1812.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e9"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Libertad de Vientres",
+      "type": "EVENT",
+      "forms": [
+        "la Libertad de Vientres"
+      ],
+      "description": "Decreto de 1811 que declaró libres a los hijos de esclavos nacidos en Chile.",
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Instituto Nacional",
+      "type": "ORG",
+      "forms": [
+        "el Intituto Nacional"
+      ],
+      "description": "Institución educativa chilena fundada en 1813.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Instituto Nacional'"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "la Biblioteca Nacional"
+      ],
+      "description": "Biblioteca nacional de Chile, fundada en 1813.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Francisco de la Lastra",
+      "type": "PERSON",
+      "forms": [
+        "Francisco de la Lastra",
+        "el Director Supremo Francisco de la Lastra"
+      ],
+      "description": "Director Supremo de Chile en 1814, derrocado por Carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Casimiro Marcó del Pont",
+      "type": "PERSON",
+      "forms": [
+        "Casimiro Marcó del Pont"
+      ],
+      "description": "Último gobernador español de Chile, nombrado en 1815.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Mariano Osorio",
+      "type": "PERSON",
+      "forms": [
+        "Mariano Osorio"
+      ],
+      "description": "Militar español, comandante de las tropas realistas en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "uno de los personajes más controvertidos de la historia chilena"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El atributo contiene 'chilena', pero no una forma del inventario; se conserva como literal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 197,
+        "text": "Intrépido, ambicioso y rebelde, José Miguel Carrera es uno de los personajes más controvertidos de la historia chilena y hasta hoy día sigue despertando intensos sentimientos de adhesión o rechazo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nieto de",
+      "predicate": "ser nieto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1821",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es José Miguel Carrera, tema del documento. 'un oidor de la Real Audiencia' se concreta en Juan Verdugo Castillo, aposición de la unidad.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 199,
+        "char_end": 529,
+        "text": "Nieto de un oidor de la Real Audiencia -Juan Verdugo Castillo- hijo de un vocal de la primera Junta Nacional de Gobierno -Ignacio de la Carrera Cuevas- y vinculado con las familias más aristócráticas de Santiago, su vida conjuga el poder y la riqueza junto con un prestigio constantemente amenazado por sus osados actos polìticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de",
+      "predicate": "ser hijo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1821",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: José Miguel Carrera. 'un vocal de la primera Junta Nacional de Gobierno' se concreta en Ignacio de la Carrera Cuevas.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 199,
+        "char_end": 529,
+        "text": "Nieto de un oidor de la Real Audiencia -Juan Verdugo Castillo- hijo de un vocal de la primera Junta Nacional de Gobierno -Ignacio de la Carrera Cuevas- y vinculado con las familias más aristócráticas de Santiago, su vida conjuga el poder y la riqueza junto con un prestigio constantemente amenazado por sus osados actos polìticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vinculado con",
+      "predicate": "vincularse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "las familias más aristocráticas de Santiago"
+        }
+      ],
+      "time": {
+        "value": "1785/1821",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto elidido: José Miguel Carrera. El literal contiene 'Santiago' (e6), pero la expresión no se deja separar sin alterar el sentido; se mantiene como literal.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 199,
+        "char_end": 529,
+        "text": "Nieto de un oidor de la Real Audiencia -Juan Verdugo Castillo- hijo de un vocal de la primera Junta Nacional de Gobierno -Ignacio de la Carrera Cuevas- y vinculado con las familias más aristócráticas de Santiago, su vida conjuga el poder y la riqueza junto con un prestigio constantemente amenazado por sus osados actos polìticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": [
+        "literal_not_in_unit: 'las familias más aristocráticas de Santiago'",
+        "predicate_ends_with_marker: 'vincularse con'"
+      ]
+    },
+    {
+      "predicate_text": "lo hizo caminar",
+      "predicate": "hacer caminar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "su carácter individualista y trasgresor"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "al margen de",
+          "entity": null,
+          "literal": "las normas políticas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto es un grupo nominal sin entidad del inventario; 'lo' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 530,
+        "char_end": 727,
+        "text": "Fue justamente su carácter individualista y trasgresor, el que muchas veces lo hizo caminar al margen de las normas políticas y enfrentarse con otros líderes patriotas, especialmente con O'Higgins.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "enfrentarse",
+      "predicate": "enfrentarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "otros líderes patriotas"
+        },
+        {
+          "role": "con",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 530,
+        "char_end": 727,
+        "text": "Fue justamente su carácter individualista y trasgresor, el que muchas veces lo hizo caminar al margen de las normas políticas y enfrentarse con otros líderes patriotas, especialmente con O'Higgins.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "viajó",
+      "predicate": "viajar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 729,
+        "char_end": 899,
+        "text": "Empeñado en liberar a Chile de la dominación española, viajó a Estados Unidos buscando apoyo y consiguiendo aportes económicos para la realización de su plan estratégico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "buscando",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "apoyo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Gerundio dependiente de 'viajó'; sujeto elidido: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 729,
+        "char_end": 899,
+        "text": "Empeñado en liberar a Chile de la dominación española, viajó a Estados Unidos buscando apoyo y consiguiendo aportes económicos para la realización de su plan estratégico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consiguiendo",
+      "predicate": "conseguir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "aportes económicos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Gerundio dependiente de 'viajó'; sujeto elidido: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 729,
+        "char_end": 899,
+        "text": "Empeñado en liberar a Chile de la dominación española, viajó a Estados Unidos buscando apoyo y consiguiendo aportes económicos para la realización de su plan estratégico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo llevó",
+      "predicate": "llevar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Su espíritu progresista"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "ser uno de los pocos criollos abiertamente independentista"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto es un grupo nominal sin entidad; 'lo' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 900,
+        "char_end": 1171,
+        "text": "Su espíritu progresista lo llevó a ser uno de los pocos criollos abiertamente independentista, en una época en la cual la mayoría de los habitantes de Chile aún permanecían fieles al rey del España, y a decretar -una vez en el poder- la manumisión de los esclavos negros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decretar",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: José Miguel Carrera; 'una vez en el poder' es una acotación temporal sin fecha precisa.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 900,
+        "char_end": 1171,
+        "text": "Su espíritu progresista lo llevó a ser uno de los pocos criollos abiertamente independentista, en una época en la cual la mayoría de los habitantes de Chile aún permanecían fieles al rey del España, y a decretar -una vez en el poder- la manumisión de los esclavos negros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se debió",
+      "predicate": "deberse",
+      "args": [
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "su iniciativa"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la proclamación del primer Reglamento Constitucional chileno del año 1812"
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "del año 1812"
+      },
+      "confidence": 0.6,
+      "notes": "El literal del sujeto contiene 'Reglamento Constitucional' (e10); conviene separarlo: proclamar {objeto: e10}. Se deja como literal por fidelidad a la estructura, pero es revisable.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1172,
+        "char_end": 1279,
+        "text": "A su iniciativa se debió también la proclamación del primer Reglamento Constitucional chileno del año 1812.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su testamento"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: José Miguel Carrera; 'tempranamente' no da fecha precisa.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1281,
+        "char_end": 1373,
+        "text": "Su vida estuvo llena de peripecias y tal vez por ello, escribió tempranamente su testamento.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue depuesto",
+      "predicate": "deponer",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "el mando del ejército"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente; el depuesto es José Miguel Carrera. Las causas ('derrotas', 'afán de poder') son valoraciones y no se extraen.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1374,
+        "char_end": 1567,
+        "text": "Acusado por sus contemporáneos de tirano e irreligioso, fue depuesto del mando del ejército tanto por las sucesivas derrotas sufridas frente a los realistas como por su obstinado afán de poder.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha juzgado",
+      "predicate": "juzgar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La historiografía posterior"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "duramente"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto es un grupo nominal sin entidad del inventario.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1569,
+        "char_end": 1686,
+        "text": "La historiografía posterior, en general, ha juzgado a José Miguel Carrera duramente, al igual que sus contemporáneos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presenta",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su perspectiva frente a las batallas libradas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'su' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1687,
+        "char_end": 1865,
+        "text": "El diario militar, que presenta su perspectiva frente a las batallas libradas, muestra también sus afanes y motivaciones, y permite comprender mejor su figura humana e histórica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "muestra",
+      "predicate": "mostrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus afanes y motivaciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'sus' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1687,
+        "char_end": 1865,
+        "text": "El diario militar, que presenta su perspectiva frente a las batallas libradas, muestra también sus afanes y motivaciones, y permite comprender mejor su figura humana e histórica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permite",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "comprender mejor su figura humana e histórica"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'su' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1687,
+        "char_end": 1865,
+        "text": "El diario militar, que presenta su perspectiva frente a las batallas libradas, muestra también sus afanes y motivaciones, y permite comprender mejor su figura humana e histórica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "otros documentos como las proclamas, con que arengaba a los ciudadanos, los manifiestos a través de los cuales se defendió de las acusaciones de rivales como O'Higgins y la libreta, que llevaba consigo durante sus últimos días"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "valiosas fuentes para la comprensión del carismático y personalista caudillo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.3,
+      "notes": "El sujeto contiene entidades (O'Higgins) y no puede copiarse como literal; se extrae solo la atribución, con baja confianza.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1866,
+        "char_end": 2185,
+        "text": "Asimismo, otros documentos como las proclamas, con que arengaba a los ciudadanos, los manifiestos a través de los cuales se defendió de las acusaciones de rivales como O'Higgins y la libreta, que llevaba consigo durante sus últimos días, son valiosas fuentes para la comprensión del carismático y personalista caudillo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e7"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "traicionado y fusilado",
+      "predicate": "fusilar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Pasiva sin agente; el fusilado es José Miguel Carrera, sujeto elidido del párrafo. El lugar, Mendoza, aparece en la unidad pero sin verbo propio.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2187,
+        "char_end": 2343,
+        "text": "Escondido y desamparado después del desastre de Rancagua, traicionado y fusilado en Mendoza, su vida y obra han sido exaltadas en la literatura y la poesía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "han sido exaltadas",
+      "predicate": "exaltar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su vida y obra"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la literatura y la poesía"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Pasiva sin agente; 'su' remite a José Miguel Carrera, pero 'su vida y obra' no es entidad del inventario.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2187,
+        "char_end": 2343,
+        "text": "Escondido y desamparado después del desastre de Rancagua, traicionado y fusilado en Mendoza, su vida y obra han sido exaltadas en la literatura y la poesía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "le atribuyen",
+      "predicate": "atribuir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "muchos historiadores"
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un papel preponderante en el proceso de independencia nacional"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'le' remite a José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2344,
+        "char_end": 2650,
+        "text": "Del mismo modo, muchos historiadores le atribuyen un papel preponderante en el proceso de independencia nacional, considerándolo \"el primer jefe de la Patria libre\" y un personaje cuya figura se encuentra fuertemente unida a la conciencia colectiva nacional en la forma de uno de sus héroes más apreciados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "considerándolo",
+      "predicate": "considerar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "muchos historiadores"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el primer jefe de la Patria libre"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto se hereda de la oración anterior; 'lo' remite a José Miguel Carrera. 'el primer jefe de la Patria libre' es una forma del inventario de e1, pero aquí funciona como calificativo citado.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2344,
+        "char_end": 2650,
+        "text": "Del mismo modo, muchos historiadores le atribuyen un papel preponderante en el proceso de independencia nacional, considerándolo \"el primer jefe de la Patria libre\" y un personaje cuya figura se encuentra fuertemente unida a la conciencia colectiva nacional en la forma de uno de sus héroes más apreciados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nace",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785-10-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1785 15 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "La entrada no tiene verbo; se usa 'nacer' por conbención. El lugar va sin marcador, por eso atributo.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 36,
+        "text": "1785\n15 de octubre. Nace en Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Viaja",
+      "predicate": "viajar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "Europa"
+        }
+      ],
+      "time": {
+        "value": "1806",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1806"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: José Miguel Carrera, por el tema y la cronología.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 38,
+        "char_end": 57,
+        "text": "1806\nViaja a Europa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se incorpora",
+      "predicate": "incorporarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "el ejército español"
+        }
+      ],
+      "time": {
+        "value": "1808",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1808"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 59,
+        "char_end": 135,
+        "text": "1808\nSe incorpora al ejército español, luchando por la causa de Fernando VII",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "luchando",
+      "predicate": "luchar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "la causa de Fernando VII"
+        }
+      ],
+      "time": {
+        "value": "1808",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1808"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es José Miguel Carrera; 'Fernando VII' es entidad e14, pero la expresión 'la causa de Fernando VII' contiene una entidad, así que se separa: luchar por la causa {de: e14}.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 59,
+        "char_end": 135,
+        "text": "1808\nSe incorpora al ejército español, luchando por la causa de Fernando VII",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e14"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Segundo golpe de estado",
+      "predicate": "golpe de estado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 Noviembre"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; se usa un infinitibo breve. El sujeto se resuelve por el tema y la cronología: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 137,
+        "char_end": 176,
+        "text": "1811\nNoviembre. Segundo golpe de estado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_not_infinitive: 'golpe de estado'"
+      ]
+    },
+    {
+      "predicate_text": "Se lleva a cabo",
+      "predicate": "llevar a cabo",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiba con 'se'; el evento es el objeto.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "liderado",
+      "predicate": "liderar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto es Tomás de Figueroa, el militar realista.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en contra de",
+      "predicate": "en contra de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las elecciones para al Primer Congreso Nacional"
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.8,
+      "notes": "La expresión contiene la entidad e16; se separa: en contra de las elecciones {a: e16}.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e16"
+      ],
+      "anomalies": [
+        "predicate_not_infinitive: 'en contra de'",
+        "predicate_ends_with_marker: 'en contra de'"
+      ]
+    },
+    {
+      "predicate_text": "es desarticulado",
+      "predicate": "desarticular",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "El movimiento"
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiba con 'se' sin agente; el movimiento es el objeto.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "apresado",
+      "predicate": "apresar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiba sin agente.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "juzgado",
+      "predicate": "juzgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiba sin agente.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejecutado",
+      "predicate": "ejecutar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiba sin agente.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Este"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el primer combate frontal entre los bandos patriota y realista"
+        }
+      ],
+      "time": {
+        "value": "1811-04-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 1 de abril"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto 'Este' se refiere al Motín de Figueroa (e15).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 523,
+        "text": "1811\n1 de abril. Se lleva a cabo el \"Motín de Figueroa\" en contra de las elecciones para al Primer Congreso Nacional, liderado por el militar realista Tomás de Figueroa, contrario al independentismo. El movimiento es desarticulado y Figueroa apresado, juzgado y ejecutado. Este fue el primer combate frontal entre los bandos patriota y realista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "regresa",
+      "predicate": "regresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-07-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 26 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 525,
+        "char_end": 725,
+        "text": "1811\n26 de julio. José Miguel Carrera regresa a Santiago y se pone a disposición del bando patriota, organizando las fuerzas armadas que estaban bajo el mando de sus hermanos Juan José y Luis Carrera.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pone",
+      "predicate": "ponerse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "disposición del bando patriota"
+        }
+      ],
+      "time": {
+        "value": "1811-07-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 26 de julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 525,
+        "char_end": 725,
+        "text": "1811\n26 de julio. José Miguel Carrera regresa a Santiago y se pone a disposición del bando patriota, organizando las fuerzas armadas que estaban bajo el mando de sus hermanos Juan José y Luis Carrera.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organizando",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fuerzas armadas"
+        }
+      ],
+      "time": {
+        "value": "1811-07-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 26 de julio"
+      },
+      "confidence": 0.85,
+      "notes": "Las fuerzas armadas estaban bajo el mando de Juan José y Luis Carrera (e18, e19).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 525,
+        "char_end": 725,
+        "text": "1811\n26 de julio. José Miguel Carrera regresa a Santiago y se pone a disposición del bando patriota, organizando las fuerzas armadas que estaban bajo el mando de sus hermanos Juan José y Luis Carrera.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organizan",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un golpe de Estado"
+        }
+      ],
+      "time": {
+        "value": "1811-09-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 4 de septiembre"
+      },
+      "confidence": 0.9,
+      "notes": "Los hermanos son Juan José y Luis Carrera.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 727,
+        "char_end": 984,
+        "text": "1811\n4 de septiembre. José Miguel Carrera junto a sus hermanos organizan un golpe de Estado sobre la Junta y el Congreso, aludiendo el conservadurismo y monarquismo de la mayoría de sus miembros, proponiendo una dictadura de carácter patriota y progresista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aludiendo",
+      "predicate": "aludir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el conservadurismo y monarquismo de la mayoría de sus miembros"
+        }
+      ],
+      "time": {
+        "value": "1811-09-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 4 de septiembre"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es José Miguel Carrera y sus hermanos.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 727,
+        "char_end": 984,
+        "text": "1811\n4 de septiembre. José Miguel Carrera junto a sus hermanos organizan un golpe de Estado sobre la Junta y el Congreso, aludiendo el conservadurismo y monarquismo de la mayoría de sus miembros, proponiendo una dictadura de carácter patriota y progresista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "proponiendo",
+      "predicate": "proponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una dictadura de carácter patriota y progresista"
+        }
+      ],
+      "time": {
+        "value": "1811-09-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 4 de septiembre"
+      },
+      "confidence": 0.85,
+      "notes": "Se conserva 'proponer' porque el texto lo presenta como propuesta.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 727,
+        "char_end": 984,
+        "text": "1811\n4 de septiembre. José Miguel Carrera junto a sus hermanos organizan un golpe de Estado sobre la Junta y el Congreso, aludiendo el conservadurismo y monarquismo de la mayoría de sus miembros, proponiendo una dictadura de carácter patriota y progresista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "da",
+      "predicate": "dar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un segundo golpe de Estado"
+        }
+      ],
+      "time": {
+        "value": "1811-11-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 15 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 986,
+        "char_end": 1377,
+        "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "establece",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un triunvitaro"
+        }
+      ],
+      "time": {
+        "value": "1811-11-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 15 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": "El triunvirato está formado por Gaspar Marín, Bernardo O'Higgins y Carrera.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 986,
+        "char_end": 1377,
+        "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "participa",
+      "predicate": "participar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "suplente"
+        }
+      ],
+      "time": {
+        "value": "1811-11-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 15 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": "Es suplente de O'Higgins.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 986,
+        "char_end": 1377,
+        "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entra en conflicto",
+      "predicate": "entrar en conflicto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El nuevo gobierno de Santiago"
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "las provincias"
+        },
+        {
+          "role": "con",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-11-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 15 de noviembre"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 986,
+        "char_end": 1377,
+        "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se separan",
+      "predicate": "separarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las visiones políticas"
+        }
+      ],
+      "time": {
+        "value": "1811-11-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1811 15 de noviembre"
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto 'las visiones políticas' no es entidad; se extrae por la mención de Carrera y la alianza O'Higgins-Rozas en el complemento.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 986,
+        "char_end": 1377,
+        "text": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ejerce",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una dictadura"
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se crean",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se'; el agente es la dictadura de Carrera.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se crean",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicarse",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decretarse",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundarse",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha entre paréntesis se refiere a la fundación.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundarse",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1770,
+        "text": "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es removido",
+      "predicate": "remover",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1772,
+        "char_end": 1855,
+        "text": "1813\nJosé Miguel Carrera es removido del poder y reemplazado por Bernardo O'Higgins",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reemplazado",
+      "predicate": "reemplazar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.9,
+      "notes": "El participio elidido retoma 'es removido'; O'Higgins es quien reemplaza.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1772,
+        "char_end": 1855,
+        "text": "1813\nJosé Miguel Carrera es removido del poder y reemplazado por Bernardo O'Higgins",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Derroca",
+      "predicate": "derrocar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1857,
+        "char_end": 1912,
+        "text": "1814\nDerroca al Director Supremo Francisco de la Lastra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "huye",
+      "predicate": "huir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1914,
+        "char_end": 1962,
+        "text": "1814\nBatalla de Rancagua. Carrera huye a Mendoza",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Elabora",
+      "predicate": "elaborar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un plan para reconquistar Chile"
+        }
+      ],
+      "time": {
+        "value": "1815",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1815"
+      },
+      "confidence": 0.9,
+      "notes": "'Chile' es e9; se separa: elaborar un plan para reconquistar {objeto: e9}.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1964,
+        "char_end": 2008,
+        "text": "1815\nElabora un plan para reconquistar Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e9"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Viaja",
+      "predicate": "viajar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 Noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: José Miguel Carrera, tema del documento.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2010,
+        "char_end": 2100,
+        "text": "1815\nNoviembre. Viaja a Estados Unidos con el fin de conseguir financiamiento para su plan",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se embarca",
+      "predicate": "embarcarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 Noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 2102,
+        "char_end": 2368,
+        "text": "1815\nNoviembre. José Miguel Carrera se embarca a Estados Unidos para buscar financiamiento y ayuda para la causa patriótica. En diciembre es nombrado como gobernador de Chile Casimiro Marcó del Pont, mientras que Mariano Osorio queda a cargo de las tropas realistas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "gobernador de Chile"
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente; 'gobernador de Chile' es ocupación genérica con entidad dentro, se conserva como literal.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 2102,
+        "char_end": 2368,
+        "text": "1815\nNoviembre. José Miguel Carrera se embarca a Estados Unidos para buscar financiamiento y ayuda para la causa patriótica. En diciembre es nombrado como gobernador de Chile Casimiro Marcó del Pont, mientras que Mariano Osorio queda a cargo de las tropas realistas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e9"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "queda",
+      "predicate": "quedar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "cargo de las tropas realistas"
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "'a cargo de' se interpreta como marcador 'a' con literal.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 2102,
+        "char_end": 2368,
+        "text": "1815\nNoviembre. José Miguel Carrera se embarca a Estados Unidos para buscar financiamiento y ayuda para la causa patriótica. En diciembre es nombrado como gobernador de Chile Casimiro Marcó del Pont, mientras que Mariano Osorio queda a cargo de las tropas realistas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es intensamente buscado",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "las autoridades argentinas"
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente explícito; 'por las autoridades argentinas' se conserva como marcador por con literal.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 2370,
+        "char_end": 2429,
+        "text": "1820\nEs intensamente buscado por las autoridades argentinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es fusilado",
+      "predicate": "fusilar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1821-09-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1821 El 4 de Septiembre"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 2431,
+        "char_end": 2517,
+        "text": "1821\nEl 4 de Septiembre. José Miguel Carrera es fusilado en Mendoza, a las 11:15 horas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Cae",
+      "predicate": "caer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "prisionero"
+        }
+      ],
+      "time": {
+        "value": "1821",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1821"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: José Miguel Carrera.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 2519,
+        "char_end": 2538,
+        "text": "1821\nCae prisionero",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 31,
+    "answered": 31,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": []
+  }
+}

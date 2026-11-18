@@ -268,6 +268,26 @@ and loaded with floors 0.70 and 0.60 (USD 0.13, 61 minutes sequential); results 
   decisions of a sequential load (alignment was a minute per document, about 16 hours for
   the corpus).
 
+**The same build extended to 400 minisites (2026-11-18).** USD 1.57 of extraction and about
+0.6 of alignment; 21,404 statements, 8,047 entities (2,018 in more than one minisite), 1,535
+canonical predicates. Against the editors' links, 90% of the pairs and 79% of the pages,
+as with 60. The inventory fix kept 6 inventories the old code would have lost; the load
+survived a network outage by resuming, and gained retries per document, request timeouts
+and its usage printed however it stops. Details in `EXPERIMENTS.md`.
+
+To continue to the whole corpus, on the same database (Bolt on 7694, or restore
+`corpus-v3-01-400-full.json.gz` into an empty one):
+
+    python batch.py --run corpus-v3-01 --around 3647 3430 3486 100580 3429 3323 --size 991 \
+        --budget <run total> --workers 8 --model deepseek-ai/DeepSeek-V4.1-Flash-1017
+    python batch.py --run corpus-v3-01 --budget <run total> --workers 8 --model ...   # 8 unlinked
+    load.py --align --judge-model deepseek-ai/DeepSeek-V4.1-Flash-1017 --entity-floor 0.70 \
+        --predicate-floor 0.60 --judge-workers 8 --session corpus-v3-01-load data/output/corpus-v3-01
+
+Estimated USD 2.4 of extraction and 0.9 to 1.2 of alignment for the remaining 591. Before
+it, decision 4 deserves its remedy: identical names join different things («Revista de
+Santiago», three journals).
+
 ## 2. Vocabulary
 
 | Term | Meaning |
