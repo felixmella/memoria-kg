@@ -262,6 +262,17 @@ per judged decision (merged into / kept apart from / inverse of), with the candi
 similarity, the judge's reason and the sentence, and empty `correct` and `note` columns to
 fill in by hand. Semicolon-separated, for Excel under es-CL.
 
+## Score alignment against the editors' links: `eval_links.py`
+
+```bash
+python eval_links.py data/output/pilot-v3-01 data/snapshots/pilot-v3-01.json.gz
+```
+
+Offline. Each editor link is followed to the inventory entry written over it and to that
+entry's graph entity. Mentions in different minisites linked to the same page should be one
+entity (the share that is, is a recall of alignment), and one entity reached from different
+pages is listed for reading. A minisite in the graph also counts as a mention of its own page.
+
 ## Tests
 
 ```bash

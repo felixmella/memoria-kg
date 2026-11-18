@@ -1,0 +1,71 @@
+"""Following the editors' links to the graph, and scoring alignment against them."""
+
+from eval_links import Reached, entry_at, link_shift, pair_scores
+
+UNITS = [
+    {"part": "presentacion", "char_start": 0, "char_end": 40,
+     "text": "Ingresó al Partido Radical en su juventud."},
+    {"part": "presentacion", "char_start": 41, "char_end": 80,
+     "text": "La revista Topaze lo caricaturizó luego."},
+]
+INVENTORY = [
+    {"id": "e1", "name": "Partido Radical", "forms": ["Partido Radical", "el partido"]},
+    {"id": "e2", "name": "revista Topaze", "forms": ["La revista Topaze"]},
+    {"id": "e3", "name": "Radical", "forms": []},
+]
+
+
+def test_a_link_reaches_the_entry_written_over_its_span():
+    # "Partido Radical" at 11-26 of unit 0: the full name overlaps it more than "Radical".
+    assert entry_at(UNITS, INVENTORY, "presentacion", 11, 26)["id"] == "e1"
+    # "Topaze" inside "La revista Topaze" (unit 1 starts at 41).
+    assert entry_at(UNITS, INVENTORY, "presentacion", 41 + 11, 41 + 17)["id"] == "e2"
+
+
+def test_a_link_over_no_entry_or_outside_every_unit_reaches_nothing():
+    assert entry_at(UNITS, INVENTORY, "presentacion", 30, 39) is None   # "juventud"
+    assert entry_at(UNITS, INVENTORY, "cronologia", 11, 26) is None
+
+
+def test_offsets_shift_when_the_run_read_the_text_with_a_leading_blank_line(tmp_path):
+    import hashlib
+
+    corpus_text = "1900\nNace.\n"
+    read_text = "\n1900\nNace."
+    (tmp_path / "Doc_Chronology.txt").write_text(read_text, encoding="utf-8", newline="\n")
+    part = {"doc_id": "Doc_Chronology",
+            "text_sha1": hashlib.sha1(read_text.encode("utf-8")).hexdigest()}
+    assert link_shift(part, corpus_text, [tmp_path]) == 1
+    same = {"doc_id": "Doc_Chronology",
+            "text_sha1": hashlib.sha1(corpus_text.encode("utf-8")).hexdigest()}
+    assert link_shift(same, corpus_text, [tmp_path]) == 0
+    (tmp_path / "Doc_Chronology.txt").write_text("1901\nOtra cosa.", encoding="utf-8")
+    assert link_shift(part, corpus_text, [tmp_path]) is None
+
+
+def reached(doc, target, entity, text="x"):
+    return Reached(0, doc, "ut", target, text, "e1", "name", entity)
+
+
+def test_pairs_score_recall_on_shared_targets_and_list_entities_with_two_targets():
+    rs = [
+        reached("A", 3395, "partido"), reached("B", 3395, "partido"),   # same page, merged
+        reached("C", 3395, "partido-2"),                                  # same page, apart
+        reached("A", 3429, "mistral"), reached("B", 3429, "mistral"),
+        reached("C", 3399, "mistral"),                                    # another page
+        reached("A", 801, "andes"), reached("A", 801, "andes-2"),         # one document only
+        reached("D", 720, None),                                          # not in the graph
+    ]
+    s = pair_scores(rs)
+    # 3395: A-B same, A-C and B-C apart; 3429: A-B same. 801 pairs are within one document.
+    assert (s["pairs_same_target"], s["pairs_same_target_same_entity"]) == (4, 2)
+    assert set(s["conflicts"]) == {"mistral"}
+
+
+def test_a_link_mostly_outside_an_entry_reaches_nothing():
+    units = [{"part": "presentacion", "char_start": 0, "char_end": 41,
+              "text": "Tras el fallecimiento de Aguirre Cerda, asumió."}]
+    inventory = [{"id": "e1", "name": "Pedro Aguirre Cerda", "forms": ["Aguirre Cerda"]}]
+    # The link covers "fallecimiento de Aguirre Cerda" (8-38): the name is 13 of its 30.
+    assert entry_at(units, inventory, "presentacion", 8, 38) is None
+    assert entry_at(units, inventory, "presentacion", 25, 38)["id"] == "e1"
