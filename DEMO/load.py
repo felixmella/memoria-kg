@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import time
 from pathlib import Path
 
 from env import load_env
@@ -381,8 +382,10 @@ def main() -> None:
         if missing:
             doc = doc.model_copy(update={"source": doc.source.model_copy(update=missing)})
         if aligner is not None:
+            started = time.monotonic()
             r = load_traced(conn, doc, article_id, aligner, pred_aligner, client,
                             embed_model, judge_model, traced, args.session)
+            seconds = time.monotonic() - started
             notes = [f"{r.existing} already in the graph"] if r.existing else []
             notes += [f"{r.duplicates} duplicate(s) folded"] if r.duplicates else []
             if document_graph:
@@ -390,6 +393,7 @@ def main() -> None:
                 notes += [f"{r.entries} entries aligned"]
                 notes += ([f"{r.merged_entries} entries share an entity with another"]
                           if r.merged_entries else [])
+            notes += [f"{seconds:.0f} s"]
             print(f"Loaded {r.statements} statement(s) from {path.name} -> article "
                   f"'{article_id}'" + (f" ({'; '.join(notes)})" if notes else ""))
         else:
