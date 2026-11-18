@@ -110,6 +110,26 @@ recorded in `run.failures` with whatever the model returned, and the run goes on
 every call failed writes nothing. Contract violations the model makes are recorded per
 triple in `anomalies`, never raised.
 
+## The corpus: `corpus.py`
+
+```bash
+python corpus.py fetch      # the listing and every minisite page, one request per 2 s (robots.txt)
+python corpus.py parse      # cached pages -> data/corpus/text/, manifest.json, links.json
+python corpus.py stats      # sizes, for a cost projection
+```
+
+Memoria Chilena publishes each minisite as one page holding both texts the pipeline reads.
+`fetch` caches the pages in `data/corpus/html/` (gitignored, ~120 MB; a cached page is not
+fetched again) and `parse` writes the presentation and the chronology in the format of
+`data/input/`, plus a manifest (id, title as published, URL, sizes, the epigraph the
+presentation opens with, which is left out of the text as in the pilot files). The parser
+reproduces the hand-collected pilot narratives exactly; texts edited on the site since then
+differ (Carlos Ibáñez del Campo's chronology), which is why `data/input/` stays as it is.
+
+`links.json` keeps the links the site's editors put in the texts, with their exact spans:
+a mention linked to the minisite about it (`ut`), to an article inside a minisite (`ui`) or
+to a digitized object (`od`). They are a reference for alignment (`eval_links.py`, below).
+
 ## Compare runs: `metrics.py`
 
 ```bash
@@ -230,7 +250,10 @@ when it is down and refuse any other.
 ## Data
 
 - `data/input/` — one file per Memoria Chilena tab, named for its article
-  (`<title>.txt`, `<title>_Chronology.txt`); `sources.json` gives each article's URL.
+  (`<title>.txt`, `<title>_Chronology.txt`); `sources.json` gives each article's URL. The
+  pilot and development sets, collected by hand.
+- `data/corpus/` — the whole site as collected by `corpus.py`: `text/` in the same format,
+  `manifest.json` (URL and sizes per minisite), `links.json` (the editors' links).
 - `data/output/<run>/` — named runs, committed; `EXPERIMENTS.md` indexes them. Files written
   directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
 - `data/snapshots/` — graph snapshots, one per build (`EXPERIMENTS.md` describes each).

@@ -5,8 +5,9 @@ the contract version that wrote it and still points at the text it came from. Th
 are paid for; a contract change that breaks them should fail here, not halfway through a load.
 """
 
+import hashlib
 from pathlib import Path
-from typing import Dict
+from typing import Dict, Optional
 
 import pytest
 
@@ -22,12 +23,24 @@ INPUTS = sorted((DATA / "input").glob("*.txt"))
 OUTPUTS = sorted(p for p in (DATA / "output").glob("*/*.json") if p.parent.name != "legacy-v1")
 
 
+def _input_file(doc_id: str, sha1: Optional[str] = None) -> Path:
+    """A text of the pilot and development sets (`data/input/`), or of the collected corpus
+    (`data/corpus/text/`, written by corpus.py). The two can hold the same minisite with
+    different text, since the site changes; the one whose digest the run recorded wins."""
+    candidates = [DATA / "input" / f"{doc_id}.txt", DATA / "corpus" / "text" / f"{doc_id}.txt"]
+    present = [p for p in candidates if p.exists()]
+    for p in present:
+        if sha1 and hashlib.sha1(p.read_text(encoding="utf-8").encode("utf-8")).hexdigest() == sha1:
+            return p
+    return present[0] if present else candidates[0]
+
+
 def _inputs_of(doc: Extraction) -> Dict[str, Path]:
     """The input file of each text the extraction read: one for a version 2 document, one per
     part of the minisite for a document graph."""
     if isinstance(doc, DocumentGraph):
-        return {p.part: DATA / "input" / f"{p.doc_id}.txt" for p in doc.source.parts}
-    return {"": DATA / "input" / f"{doc.source.doc_id}.txt"}
+        return {p.part: _input_file(p.doc_id, p.text_sha1) for p in doc.source.parts}
+    return {"": _input_file(doc.source.doc_id, doc.source.text_sha1)}
 
 
 def _has_inputs(path: Path) -> bool:

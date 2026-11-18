@@ -6,3 +6,5 @@ __pycache__/
 # Ad hoc runs land directly in data/output/ and stay local. Named runs
 # (--output-dir data/output/<name>/) are experiment records and are committed.
 data/output/*.json
+# Raw pages of the corpus collector, a ~120 MB cache; corpus.py parse rebuilds the texts from it.
+data/corpus/html/
