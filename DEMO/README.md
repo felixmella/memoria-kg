@@ -225,9 +225,10 @@ Alignment differs from the triple load (`graph/doc_aligner.py`):
 Not loaded, and counted: statements without any entity, and inventory entries no statement
 cites.
 
-A document graph already in the graph (it has `MENTIONED_IN` decisions) is skipped, so an
-interrupted load resumes by running the same command. Loading it again would align its
-entries again and replace its recorded decisions.
+A document graph whose statements are in the graph is skipped, so an interrupted load
+resumes by running the same command. Statements are written last, in one transaction; a
+document interrupted before them is loaded again, and the alignment decisions its first
+attempt recorded on `MENTIONED_IN` are kept (the record is written once).
 
 Triples get the same corrections by default (`--aligner corrected`: `MentionAligner` and
 `RawPredicateAligner`, the same vetoes, judge rules, numbered answers and member-embedding

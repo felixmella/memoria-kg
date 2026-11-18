@@ -422,15 +422,15 @@ def test_the_judges_of_the_triple_path_answer_with_a_number():
 
 
 def test_a_document_graph_already_in_the_graph_is_recognized_for_resuming(tmp_path):
-    # load.py skips it: aligning it again would overwrite its recorded decisions.
+    # load.py skips a document whose statements are written: they are written last.
     from load import already_loaded, expand_inputs
 
     doc = document_graph([("e1", "Ana Pérez", "PERSON")],
                          [[("nacer", [("sujeto", "e1")])]])
-    conn = FakeConn({"MENTIONED_IN {doc_id: $doc_id}": lambda p: [
-        {"n": 3 if p["doc_id"] == doc.source.doc_id else 0}]})
+    conn = FakeConn({"WHERE st.doc_id IN $doc_ids": lambda p: [
+        {"n": 3 if doc.source.doc_id in p["doc_ids"] else 0}]})
     assert already_loaded(conn, doc) == 3
-    assert already_loaded(FakeConn({"MENTIONED_IN": [{"n": 0}]}), doc) == 0
+    assert already_loaded(FakeConn({"st.doc_id": [{"n": 0}]}), doc) == 0
 
     (tmp_path / "b.json").write_text("{}")
     (tmp_path / "a.json").write_text("{}")
@@ -438,3 +438,11 @@ def test_a_document_graph_already_in_the_graph_is_recognized_for_resuming(tmp_pa
     single = tmp_path / "c.json"
     assert [p.name for p in expand_inputs([str(tmp_path), str(single)])] == [
         "a.json", "b.json", "c.json"]
+
+
+def test_predicates_an_interrupted_load_left_undefined_are_found_by_the_next_one():
+    conn = FakeConn({"p.definition IS NULL": [{"key": "p_1"}, {"key": "p_2"}]})
+    aligner = predicate_aligner(FakeClient(), conn)
+    assert aligner.pending_redefinitions() == {"p_1", "p_2"}
+    [(query, _)] = [q for q in conn.queries if "p.definition IS NULL" in q[0]]
+    assert "size(p.members) > 1" in query and "p.defined_members <> size(p.members)" in query

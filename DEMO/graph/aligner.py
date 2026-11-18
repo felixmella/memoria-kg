@@ -723,6 +723,16 @@ class PredicateAligner:
             obs.update(output=_summary(out, "pred_key"))
         return _resolution(out, "pred_key")
 
+    def pending_redefinitions(self) -> set:
+        """Canonical predicates whose label no redefinition covers: several members and no
+        definition, or more members than when it was defined. A load interrupted before its
+        redefinition pass leaves them; the next load adds them to `self.dirty`."""
+        rows = self.conn.run(
+            "MATCH (p:Predicate) WHERE size(p.members) > 1 AND (p.definition IS NULL OR "
+            "(p.defined_members IS NOT NULL AND p.defined_members <> size(p.members))) "
+            "RETURN p.key AS key")
+        return {r["key"] for r in rows}
+
     def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
         """End-of-load: recompute a canonical's label/definition from its WHOLE member set
         (bias-minimizing), then re-embed the new label. Returns the keys redefined.
@@ -773,7 +783,8 @@ class PredicateAligner:
             label, definition = new[k]
             self.conn.run(
                 "MATCH (p:Predicate {key:$key}) "
-                "SET p.label=$label, p.definition=$definition, p.embedding=$emb",
+                "SET p.label=$label, p.definition=$definition, p.embedding=$emb, "
+                "p.defined_members=size(p.members)",
                 key=k, label=label, definition=definition, emb=list(vec),
             )
             # Keep the in-memory working set consistent with what was just written, so a

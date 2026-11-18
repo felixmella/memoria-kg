@@ -153,8 +153,11 @@ UNWIND $rows AS row
 MATCH (e:Entity {key: row.key})
 MATCH (src:Source {article_id: $article_id})
 MERGE (e)-[m:MENTIONED_IN {doc_id: $doc_id, entry_id: row.entry_id}]->(src)
-SET m += row.props
+ON CREATE SET m += row.props
 """
+# ON CREATE: the decision recorded for an entry is the first one. A document loaded again
+# after an interruption finds the entities its first attempt created by their exact names,
+# and that second, "exact" decision must not replace the one that created them.
 
 # A Statement is written once, with its edges, and never rewired (see `loader.py`).
 STATEMENT_QUERY = """

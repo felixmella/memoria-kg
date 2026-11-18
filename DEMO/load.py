@@ -195,11 +195,13 @@ def expand_inputs(paths: list) -> list:
 
 
 def already_loaded(conn: Neo4jConnection, doc: DocumentGraph) -> int:
-    """How many alignment decisions the graph holds for this document graph. Loading it again
-    would align its entries again, and the new decisions (now mostly `exact`, against the
-    entities its first load created) would replace the recorded ones."""
-    return conn.run("MATCH ()-[m:MENTIONED_IN {doc_id: $doc_id}]->() RETURN count(m) AS n",
-                    doc_id=doc.source.doc_id)[0]["n"]
+    """How many statements of this document graph the graph already holds. They are written
+    last, in one transaction, so a document with statements was loaded whole: aligning it
+    again would only repeat the judge calls. One interrupted before its statements is loaded
+    again, and keeps the alignment decisions its first attempt recorded (MENTION_QUERY)."""
+    doc_ids = [p.doc_id for p in doc.source.parts] or [doc.source.doc_id]
+    return conn.run("MATCH (st:Statement) WHERE st.doc_id IN $doc_ids RETURN count(st) AS n",
+                    doc_ids=doc_ids)[0]["n"]
 
 
 def read_inputs(paths: list, align: bool) -> list:
@@ -342,6 +344,12 @@ def main() -> None:
             aligner = EntityAligner(conn, client, judge_model, traced=traced, **entity_floor)
             pred_aligner = PredicateAligner(conn, client, judge_model, embed_model,
                                             traced=traced, **predicate_floor)
+        pending = pred_aligner.pending_redefinitions()
+        if pending:
+            # Merged by a load that stopped before its redefinition pass.
+            pred_aligner.dirty |= pending
+            print(f"{len(pending)} predicate(s) left without a redefinition by an earlier "
+                  f"load will be redefined at the end of this one.")
         print(f"Aligned load: judge={judge_model}, embeddings={embed_model}, floors "
               f"{aligner.low:g} (entities) and {pred_aligner.low:g} (predicates)"
               + ("" if document_graph else f", aligner={args.aligner}"))
