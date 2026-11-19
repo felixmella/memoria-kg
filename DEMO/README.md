@@ -262,10 +262,11 @@ The graph is built once, on local, and copied from there: rebuilding would not r
 since alignment asks a model.
 
 **Aura.** `import <file> --to aura --reset` restores a snapshot into the instance named by
-`NEO4J_URI`, `NEO4J_USERNAME` and `NEO4J_PASSWORD` in `.env`. The instance configured until
-November 2026 no longer exists (public DNS has no record of it): a free instance that goes
-unused is paused, and later deleted, so the showcase copy is restored from a snapshot onto a
-new one. A free instance holds 200,000 nodes, 400,000 relationships and 1 GB; the snapshot
+`NEO4J_URI`, `NEO4J_USERNAME` and `NEO4J_PASSWORD` in `.env`. A free instance that goes
+unused is paused, and a paused one does not even resolve in DNS ("could not connect": resume
+it from the Aura console). Since 2026-11-19 it holds the whole corpus,
+`corpus-v3-01-991.json.gz`, restored in about 7 minutes. A free instance holds 200,000
+nodes, 400,000 relationships and 1 GB, against that graph's 68,811 and 212,649; the snapshot
 without vectors is the one to restore there unless vector search is wanted.
 
 `export --no-embeddings` leaves out the vectors of entities and predicates, most of a

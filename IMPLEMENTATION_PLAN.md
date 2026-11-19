@@ -284,8 +284,9 @@ a figure half of whose misses come from one hub). On the way: a busy model (429)
 requeues and cools down; requests time out (300 s, judges 45 s, embeddings 30 s); the
 document-graph labels record their coverage. Still to do: decision 4's remedy for homonyms
 joined by name (works and events with disagreeing dates or descriptions), the hand
-labelling of `data/audit/`, and restoring the graph to a new Aura instance (the old one no
-longer exists). The commands that built it, for a rebuild or a new run:
+labelling of `data/audit/`. The graph is on Aura since 2026-11-19 (the instance had been
+paused, not deleted, and replaced build-02 there). The commands that built it, for a
+rebuild or a new run:
 
     python batch.py --run corpus-v3-01 --around 3647 3430 3486 100580 3429 3323 --size 991 \
         --budget <run total> --workers 8 --model deepseek-ai/DeepSeek-V4.1-Flash-1017

@@ -726,3 +726,10 @@ One minisite has no Source: none of its statements names an entity.
   apart, most of them long-lived things (cities, institutions, people); among the 97 works
   and 17 events flagged are true homonyms («Obras completas» of different authors, «Gaceta
   de Chile» of 1818 and of 1955, the juntas of 1924 and 1925).
+
+**On Aura (2026-11-19).** `snapshot.py import data/snapshots/corpus-v3-01-991.json.gz --to
+aura --reset`: 406 s, every count matching, replacing build-02 there. The instance had been
+paused, not deleted: a paused instance does not resolve in DNS. The role query of the plan
+(section 11) answers, e.g. Salvador Allende names Augusto Pinochet Comandante en Jefe del
+Ejército de Chile (1973-08-23); the canonical predicate is «designar», whose members also
+show the residue of the extraction («nombar», «>designar»).
