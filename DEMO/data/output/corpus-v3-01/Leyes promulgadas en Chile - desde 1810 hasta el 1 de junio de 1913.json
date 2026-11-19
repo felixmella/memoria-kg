@@ -1,0 +1,1288 @@
+{
+  "source": {
+    "doc_id": "Leyes promulgadas en Chile - desde 1810 hasta el 1 de junio de 1913",
+    "article_id": "Leyes promulgadas en Chile: desde 1810 hasta el 1 de junio de 1913",
+    "title": "Leyes promulgadas en Chile: desde 1810 hasta el 1 de junio de 1913",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3553.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Leyes promulgadas en Chile - desde 1810 hasta el 1 de junio de 1913",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 11,
+        "n_chars": 2637,
+        "text_sha1": "fa4afc8d1d9c6fe7516a45b44400186f6fb8762c"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "started_at": "2026-11-19T01:28:28+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "v3",
+      "n_units": 11,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Leyes promulgadas en Chile: desde 1810 hasta el 1 de junio de 1913",
+      "document_digest": "162f03fa7185",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 2,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "6268a5bb5737d0ab029e70bfe03ae326",
+    "failures": [
+      {
+        "units": [
+          0
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fueron promulgadas'\n{\"unit\": 0, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se dio a la tarea de compilar\", \"predicate\": \"dar a la tarea de compilar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}], \"time\": {\"value\": \"XIX/XX\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Desde fines del siglo XIX hasta la primeras décadas del siglo XX\"}, \"confidence\": 0.8, \"notes\": \"El sujeto es Ricardo Anguita Acuña. El objeto es la compilación de leyes, que corresponde a la obra e6. El tiempo se toma de la expresión inicial.\"}, {\"predicate_text\": \"fueron promulgadas\", \"predicate\": \"promulgar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"por\", \"entity\": \"e2\", \"literal\": null}], \"time\": {\"value\": \"1810/1913\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"a partir de 1810\"}, \"confidence\": 0.7, \"notes\": \"Las leyes fueron promulgadas por la República de Chile. El tiempo se acota entre 1810 y 1913 según el título de la obra.\"}, {\"predicate_text\": \"publicadas\", \"predicate\": \"publicar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e3\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e4\", \"literal\": null}], \"time\": {\"value\": \"1810/1913\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Las leyes compiladas fueron publicadas en el Boletín de Leyes y Decretos y en el Diario Oficial.\"}]}"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'las principales leyes promulgadas entre 1855 y 1886'; literal_not_in_unit: 'las principales leyes promulgadas entre 1887 y 1901'; literal_not_in_unit: 'las principales leyes promulgadas entre 1902 y 1913'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"comprende\", \"predicate\": \"comprender\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"El primer volumen\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las principales leyes promulgadas entre 1810 y 1854\"}], \"time\": {\"value\": \"1810/1854\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"entre 1810 y 1854\"}, \"confidence\": 0.8, \"notes\": \"El primer volumen comprende leyes de 1810 a 1854.\"}, {\"predicate_text\": \"comprende\", \"predicate\": \"comprender\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el segundo\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las principales leyes promulgadas entre 1855 y 1886\"}], \"time\": {\"value\": \"1855/1886\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"entre 1855 y 1886\"}, \"confidence\": 0.8, \"notes\": \"El segundo volumen comprende leyes de 1855 a 1886.\"}, {\"predicate_text\": \"comprende\", \"predicate\": \"comprender\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el tercero\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las principales leyes promulgadas entre 1887 y 1901\"}], \"time\": {\"value\": \"1887/1901\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"entre 1887 y 1901\"}, \"confidence\": 0.8, \"notes\": \"El tercer volumen comprende leyes de 1887 a 1901.\"}, {\"predicate_text\": \"comprende\", \"predicate\": \"comprender\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el cuarto\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las principales leyes promulgadas entre 1902 y 1913\"}], \"time\": {\"value\": \"1902/1913\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"entre 1902 y 1913\"}, \"confidence\": 0.8, \"notes\": \"El cuarto volumen comprende leyes de 1902 a 1913.\"}, {\"predicate_text\": \"es\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el quinto\"}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"un suplemento que abarca las leyes entre 1913-1918\"}], \"time\": {\"value\": \"1913/1918\", \"kind\": \"period\", \"ex"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 2623,
+        "cached_tokens": 1792,
+        "completion_tokens": 632,
+        "cost": 0.00027251448,
+        "entities": 7,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 5426,
+        "cached_tokens": 4352,
+        "completion_tokens": 3310,
+        "cost": 0.00109118688,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 5411,
+        "cached_tokens": 5376,
+        "completion_tokens": 1073,
+        "cost": 0.00033469744000000004,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          0,
+          5
+        ],
+        "prompt_tokens": 5408,
+        "cached_tokens": 5376,
+        "completion_tokens": 1214,
+        "cost": 0.00037585744,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 302,
+      "text": "Desde fines del siglo XIX hasta la primeras décadas del siglo XX, el abogado Ricardo Anguita Acuña se dio a la tarea de compilar, en forma ordenada y fácil, las cientos de leyes promulgadas por la República de Chile a partir de 1810, publicadas en el Boletín de Leyes y Decretos y en el Diario Oficial.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 304,
+      "char_end": 575,
+      "text": "Así, mientras se desempeñaba en diversos cargos de la administración pública e ingresaba como relator de la Corte Suprema, llevó a cabo la publicación de cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 576,
+      "char_end": 654,
+      "text": "Posteriormente agregó un volumen con las leyes comprendidas entre 1913 y 1918.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 656,
+      "char_end": 1102,
+      "text": "Al presentar su obra, el autor señaló que había \"compuesto este libro por pedido y consejo de innumerables funcionarios públicos, profesionales, estudiantes, hombres de negocios, políticos y simples particulares, quienes me han representado las dificultades con que hoy tropiezan en el estudio y consulta de las leyes, asegurándome que con realización de esta empresa llenaría yo una verdadera necesidad pública y serviría a generales intereses\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1104,
+      "char_end": 1268,
+      "text": "La compilación en los cinco volúmenes es muy completa, comprenden las principales leyes promulgadas entre 1810 y 1918, siguiendo un orden estrictamente cronológico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1269,
+      "char_end": 1509,
+      "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1510,
+      "char_end": 1558,
+      "text": "Cada uno de ellos contiene un índice alfabético.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1559,
+      "char_end": 1874,
+      "text": "Acompañando estos volúmenes, Anguita realizó un notable índice general de las leyes promulgadas, en el que presentó, en orden alfabético, no sólo el título de la ley y su año de promulgación, sino que además incluyó todas las disposiciones relativas a la mencionada ley, que fueron dictándose a lo largo del tiempo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1875,
+      "char_end": 2382,
+      "text": "En un elogioso comentario, el intelectual Enrique Matta Vial señaló que en el índice se puede buscar por ejemplo \"una ley sobre construcción de un ferrocarril, se encuentre en las voces genéricas 'construcciones públicas', 'obras públicas', 'ferrocarriles', etc. y en las voces analíticas, especificas que con el ferrocarril tienen relación, como ser el nombre del constructor, el de las ciudades extremas que él une, la fianza que el empresario o constructor debe rendir, las garantías de gobierno... etc.\"",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2384,
+      "char_end": 2495,
+      "text": "La obra tuvo varias reediciones y se transformó en un libro obligado de consulta para abogados e historiadores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2496,
+      "char_end": 2636,
+      "text": "Anguita, por su parte, juró como ministro de la Corte Suprema en 1923 y se convirtió en su Presidente en 1927, jubilando unos meses después.",
+      "part": "presentacion"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Ricardo Anguita Acuña",
+      "type": "PERSON",
+      "forms": [
+        "el abogado Ricardo Anguita Acuña",
+        "Anguita",
+        "el autor"
+      ],
+      "description": "Abogado chileno, compilador de las leyes promulgadas en Chile desde 1810; ministro y presidente de la Corte Suprema.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "República de Chile",
+      "type": "PLACE",
+      "forms": [
+        "la República de Chile"
+      ],
+      "description": "Estado chileno, cuya legislación se compila en la obra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Boletín de Leyes y Decretos",
+      "type": "WORK",
+      "forms": [
+        "el Boletín de Leyes y Decretos"
+      ],
+      "description": "Publicación oficial donde se difundían las leyes y decretos de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Diario Oficial",
+      "type": "WORK",
+      "forms": [
+        "el Diario Oficial"
+      ],
+      "description": "Periódico oficial del Estado de Chile donde se publican las leyes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Corte Suprema",
+      "type": "ORG",
+      "forms": [
+        "la Corte Suprema",
+        "ministro de la Corte Suprema",
+        "su Presidente"
+      ],
+      "description": "Tribunal superior de justicia de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Leyes promulgadas en Chile: desde 1810 hasta el 1 de junio de 1913",
+      "type": "WORK",
+      "forms": [
+        "cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913",
+        "la compilación en los cinco volúmenes",
+        "su obra",
+        "este libro",
+        "la obra"
+      ],
+      "description": "Compilación en cinco volúmenes más un índice general de las leyes chilenas promulgadas entre 1810 y 1913, realizada por Ricardo Anguita Acuña.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Leyes promulgadas en Chile: desde 1810 hasta el 1 de junio de 1913'"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "Enrique Matta Vial",
+      "type": "PERSON",
+      "forms": [
+        "el intelectual Enrique Matta Vial"
+      ],
+      "description": "Intelectual chileno que comentó elogiosamente el índice general de la compilación de Anguita.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se dio a la tarea de compilar",
+      "predicate": "dar a la tarea de compilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde fines del siglo XIX hasta la primeras décadas del siglo XX"
+      },
+      "confidence": 0.7,
+      "notes": "El objeto es la compilación descrita en la unidad, que corresponde a la obra e6; el tiempo se toma de la expresión inicial de la unidad.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 302,
+        "text": "Desde fines del siglo XIX hasta la primeras décadas del siglo XX, el abogado Ricardo Anguita Acuña se dio a la tarea de compilar, en forma ordenada y fácil, las cientos de leyes promulgadas por la República de Chile a partir de 1810, publicadas en el Boletín de Leyes y Decretos y en el Diario Oficial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron promulgadas",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810/1913",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a partir de 1810"
+      },
+      "confidence": 0.5,
+      "notes": "El sujeto de 'fueron promulgadas' son 'las cientos de leyes', que no es entidad; se interpreta como el contenido de la compilación e6. El límite final 1913 se toma del título de la obra.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 302,
+        "text": "Desde fines del siglo XIX hasta la primeras décadas del siglo XX, el abogado Ricardo Anguita Acuña se dio a la tarea de compilar, en forma ordenada y fácil, las cientos de leyes promulgadas por la República de Chile a partir de 1810, publicadas en el Boletín de Leyes y Decretos y en el Diario Oficial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fueron promulgadas'"
+      ]
+    },
+    {
+      "predicate_text": "publicadas",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810/1913",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a partir de 1810"
+      },
+      "confidence": 0.5,
+      "notes": "Participio concertado con 'las cientos de leyes', interpretado como el contenido de la compilación e6.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 302,
+        "text": "Desde fines del siglo XIX hasta la primeras décadas del siglo XX, el abogado Ricardo Anguita Acuña se dio a la tarea de compilar, en forma ordenada y fácil, las cientos de leyes promulgadas por la República de Chile a partir de 1810, publicadas en el Boletín de Leyes y Decretos y en el Diario Oficial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desempeñaba",
+      "predicate": "desempeñarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "diversos cargos de la administración pública"
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es Ricardo Anguita Acuña. El tiempo se infiere del contexto de su carrera.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 304,
+        "char_end": 575,
+        "text": "Así, mientras se desempeñaba en diversos cargos de la administración pública e ingresaba como relator de la Corte Suprema, llevó a cabo la publicación de cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresaba",
+      "predicate": "ingresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "relator"
+        },
+        {
+          "role": "de",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es Ricardo Anguita Acuña. 'Relator' es una ocupación genérica, no entidad.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 304,
+        "char_end": 575,
+        "text": "Así, mientras se desempeñaba en diversos cargos de la administración pública e ingresaba como relator de la Corte Suprema, llevó a cabo la publicación de cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevó a cabo",
+      "predicate": "llevar a cabo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la publicación de cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913"
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es Ricardo Anguita Acuña. El objeto es la publicación de la obra, que se corresponde con e6.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 304,
+        "char_end": 575,
+        "text": "Así, mientras se desempeñaba en diversos cargos de la administración pública e ingresaba como relator de la Corte Suprema, llevó a cabo la publicación de cinco volúmenes más un índice general de las leyes promulgadas en Chile desde 1810 hasta el primero de junio de 1913.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "agregó",
+      "predicate": "agregar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un volumen con las leyes comprendidas entre 1913 y 1918"
+        }
+      ],
+      "time": {
+        "value": "1913/1918",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1913 y 1918"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es Ricardo Anguita Acuña. El volumen agregado cubre las leyes de 1913 a 1918.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 576,
+        "char_end": 654,
+        "text": "Posteriormente agregó un volumen con las leyes comprendidas entre 1913 y 1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "señaló",
+      "predicate": "señalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "había compuesto este libro por pedido y consejo de innumerables funcionarios públicos, profesionales, estudiantes, hombres de negocios, políticos y simples particulares, quienes me han representado las dificultades con que hoy tropiezan en el estudio y consulta de las leyes, asegurándome que con realización de esta empresa llenaría yo una verdadera necesidad pública y serviría a generales intereses"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es Ricardo Anguita Acuña. El objeto es la cita textual de lo que señaló.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 656,
+        "char_end": 1102,
+        "text": "Al presentar su obra, el autor señaló que había \"compuesto este libro por pedido y consejo de innumerables funcionarios públicos, profesionales, estudiantes, hombres de negocios, políticos y simples particulares, quienes me han representado las dificultades con que hoy tropiezan en el estudio y consulta de las leyes, asegurándome que con realización de esta empresa llenaría yo una verdadera necesidad pública y serviría a generales intereses\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "muy completa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La compilación en los cinco volúmenes es muy completa.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1104,
+        "char_end": 1268,
+        "text": "La compilación en los cinco volúmenes es muy completa, comprenden las principales leyes promulgadas entre 1810 y 1918, siguiendo un orden estrictamente cronológico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprenden",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las principales leyes promulgadas entre 1810 y 1918"
+        }
+      ],
+      "time": {
+        "value": "1810/1918",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1810 y 1918"
+      },
+      "confidence": 0.8,
+      "notes": "Los cinco volúmenes comprenden las leyes de 1810 a 1918.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1104,
+        "char_end": 1268,
+        "text": "La compilación en los cinco volúmenes es muy completa, comprenden las principales leyes promulgadas entre 1810 y 1918, siguiendo un orden estrictamente cronológico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siguiendo",
+      "predicate": "seguir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un orden estrictamente cronológico"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La compilación sigue un orden cronológico.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1104,
+        "char_end": 1268,
+        "text": "La compilación en los cinco volúmenes es muy completa, comprenden las principales leyes promulgadas entre 1810 y 1918, siguiendo un orden estrictamente cronológico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810/1854",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1810 y 1854"
+      },
+      "confidence": 0.6,
+      "notes": "El primer volumen es parte de la obra e6; las leyes comprendidas no son entidad, se representan como el contenido de e6.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1269,
+        "char_end": 1509,
+        "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e6 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1855/1886",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1855 y 1886"
+      },
+      "confidence": 0.6,
+      "notes": "El segundo volumen, elidido, es parte de la obra e6.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1269,
+        "char_end": 1509,
+        "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e6 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887/1901",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1887 y 1901"
+      },
+      "confidence": 0.6,
+      "notes": "El tercer volumen, elidido, es parte de la obra e6.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1269,
+        "char_end": 1509,
+        "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e6 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1902/1913",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1902 y 1913"
+      },
+      "confidence": 0.6,
+      "notes": "El cuarto volumen, elidido, es parte de la obra e6.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1269,
+        "char_end": 1509,
+        "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e6 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "abarca",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1913/1918",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1913-1918"
+      },
+      "confidence": 0.6,
+      "notes": "El quinto volumen, un suplemento, es parte de la obra e6.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1269,
+        "char_end": 1509,
+        "text": "El primer volumen comprende las principales leyes promulgadas entre 1810 y 1854; el segundo, entre 1855 y 1886; el tercero, entre 1887 y 1901; el cuarto, entre 1902 y 1913; y el quinto, es un suplemento que abarca las leyes entre 1913-1918.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e6 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "contiene",
+      "predicate": "contener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Cada uno de ellos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un índice alfabético"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Cada volumen contiene un índice alfabético.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1510,
+        "char_end": 1558,
+        "text": "Cada uno de ellos contiene un índice alfabético.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "realizó",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un notable índice general de las leyes promulgadas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Anguita realizó un índice general de las leyes.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1559,
+        "char_end": 1874,
+        "text": "Acompañando estos volúmenes, Anguita realizó un notable índice general de las leyes promulgadas, en el que presentó, en orden alfabético, no sólo el título de la ley y su año de promulgación, sino que además incluyó todas las disposiciones relativas a la mencionada ley, que fueron dictándose a lo largo del tiempo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presentó",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "orden alfabético"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "no sólo el título de la ley y su año de promulgación, sino que además incluyó todas las disposiciones relativas a la mencionada ley, que fueron dictándose a lo largo del tiempo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Anguita presentó en el índice, en orden alfabético, el título de la ley y su año, y todas las disposiciones relativas.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1559,
+        "char_end": 1874,
+        "text": "Acompañando estos volúmenes, Anguita realizó un notable índice general de las leyes promulgadas, en el que presentó, en orden alfabético, no sólo el título de la ley y su año de promulgación, sino que además incluyó todas las disposiciones relativas a la mencionada ley, que fueron dictándose a lo largo del tiempo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "señaló",
+      "predicate": "señalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "en el índice se puede buscar por ejemplo \"una ley sobre construcción de un ferrocarril, se encuentre en las voces genéricas 'construcciones públicas', 'obras públicas', 'ferrocarriles', etc. y en las voces analíticas, especificas que con el ferrocarril tienen relación, como ser el nombre del constructor, el de las ciudades extremas que él une, la fianza que el empresario o constructor debe rendir, las garantías de gobierno... etc.\""
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El comentario elogioso se atribuye a Enrique Matta Vial; el contenido citado se conserva como literal.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1875,
+        "char_end": 2382,
+        "text": "En un elogioso comentario, el intelectual Enrique Matta Vial señaló que en el índice se puede buscar por ejemplo \"una ley sobre construcción de un ferrocarril, se encuentre en las voces genéricas 'construcciones públicas', 'obras públicas', 'ferrocarriles', etc. y en las voces analíticas, especificas que con el ferrocarril tienen relación, como ser el nombre del constructor, el de las ciudades extremas que él une, la fianza que el empresario o constructor debe rendir, las garantías de gobierno... etc.\"",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varias reediciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "\"La obra\" remite a la compilación de Anguita (e6).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2384,
+        "char_end": 2495,
+        "text": "La obra tuvo varias reediciones y se transformó en un libro obligado de consulta para abogados e historiadores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se transformó",
+      "predicate": "transformarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "un libro obligado de consulta"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"La obra\" remite a e6; el complemento con \"para\" se omite por ser valoración.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2384,
+        "char_end": 2495,
+        "text": "La obra tuvo varias reediciones y se transformó en un libro obligado de consulta para abogados e historiadores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "juró",
+      "predicate": "jurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "ministro"
+        }
+      ],
+      "time": {
+        "value": "1923",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1923"
+      },
+      "confidence": 0.9,
+      "notes": "\"ministro de la Corte Suprema\": el cargo genérico va como literal y la institución como argumento separado.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2636,
+        "text": "Anguita, por su parte, juró como ministro de la Corte Suprema en 1923 y se convirtió en su Presidente en 1927, jubilando unos meses después.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "juró",
+      "predicate": "jurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1923",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1923"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: \"ministro de la Corte Suprema\" se separa en el cargo literal y la institución.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2636,
+        "text": "Anguita, por su parte, juró como ministro de la Corte Suprema en 1923 y se convirtió en su Presidente en 1927, jubilando unos meses después.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convirtió",
+      "predicate": "convertirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "su Presidente"
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1927"
+      },
+      "confidence": 0.85,
+      "notes": "\"su Presidente\" se refiere a la Corte Suprema (e5); se conserva como literal por ser cargo genérico.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2636,
+        "text": "Anguita, por su parte, juró como ministro de la Corte Suprema en 1923 y se convirtió en su Presidente en 1927, jubilando unos meses después.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "jubilando",
+      "predicate": "jubilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "unos meses después"
+      },
+      "confidence": 0.8,
+      "notes": "El gerundio indica posterioridad a 1927; se acota el rango.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2636,
+        "text": "Anguita, por su parte, juró como ministro de la Corte Suprema en 1923 y se convirtió en su Presidente en 1927, jubilando unos meses después.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 11,
+    "answered": 11,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": []
+  }
+}

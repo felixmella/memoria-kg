@@ -650,3 +650,25 @@ data/snapshots/corpus-v3-01-400.json.gz`:
   2.4 to extract (some 90 minutes, 8 at a time) and USD 0.9 to 1.2 to align (3 to 4 hours
   with the look-ahead): the same two commands with `--size 991`, then once without
   `--around` for the 8 minisites no link reaches.
+
+### corpus-v3-01: the whole corpus
+
+**Extraction of the last 591 minisites**: `batch.py --run corpus-v3-01 --budget 4.60 --workers
+6 --model deepseek-ai/DeepSeek-V4.1-Flash-1017` (no `--around`: every minisite of the
+manifest, the 400 done skipped). USD 2.39 (3.2 million characters), median 63 s a minisite.
+It ran in four processes. The network hung requests for the client's default 600 s (a
+minisite in eight took over ten minutes), so the client now gives up after 300 s and retries
+8 times (commits 0295b13, 53be9bc); and DeepInfra answered «Model busy, retry later» (429)
+past those retries, at 12 workers and again at 6, so a rate-limited minisite now goes back
+in the queue and the batch pauses a minute instead of stopping. 20 attempts failed, 18 of
+them for a busy model, and none was written: each was extracted whole later.
+
+All 991, `python metrics.py data/output/corpus-v3-01`: 5,619,779 characters; 34,023 of
+35,929 units (95%) with statements, 58 left unanswered after retries; 58,354 statements,
+17,273 (30%) with three or more participants; 4,231 distinct normalized predicates, 13 only
+a connective and 401 (1%) ending in a preposition; 12,811 (22%) without a time anchor; 11,133
+(19%) without any entity and 8,854 (15%) with an inventory entity inside a literal; 42,557
+inventory entries, 7,063 cited by no statement. 90 inventory answers counted as miscopied,
+and in 15 minisites the earlier answer was kept (the fix of a40133c). USD 4.245 for the
+whole extraction (38.8 million input tokens, 86% cached; 12.3 million output), USD 0.76 per
+million source characters.
