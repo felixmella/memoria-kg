@@ -242,6 +242,8 @@ def test_redefinition_changes_the_label_and_never_what_is_matched_against():
     assert a.labels[a.index[first.key]] == "terminar la vida"
     [written] = conn.params_of("SET p.label")
     assert "emb" not in written
+    # It records how many members the definition covers, so the next load leaves it alone.
+    assert written["n"] == 2
     # The broad label attracts nothing: a predicate near it and far from every member is new.
     judged = len(client.calls)
     other = align_predicate(a, client, "terminar un mandato")

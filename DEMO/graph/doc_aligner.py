@@ -618,9 +618,12 @@ class NormalizedPredicateAligner(PredicateAligner):
             if error:
                 self.stats["redefine_errors"] += 1
                 continue
+            # defined_members: how many members the definition covers, so the next load knows
+            # this one is current (`pending_redefinitions`).
             self.conn.run(
-                "MATCH (p:Predicate {key:$key}) SET p.label=$label, p.definition=$definition",
-                key=key, label=answer.label, definition=answer.definition)
+                "MATCH (p:Predicate {key:$key}) SET p.label=$label, p.definition=$definition, "
+                "p.defined_members=$n",
+                key=key, label=answer.label, definition=answer.definition, n=len(members))
             self.labels[self.index[key]] = answer.label
             self.stats["redefined"] += 1
             done.append(key)
