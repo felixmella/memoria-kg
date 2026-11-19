@@ -275,8 +275,17 @@ as with 60. The inventory fix kept 6 inventories the old code would have lost; t
 survived a network outage by resuming, and gained retries per document, request timeouts
 and its usage printed however it stops. Details in `EXPERIMENTS.md`.
 
-To continue to the whole corpus, on the same database (Bolt on 7694, or restore
-`corpus-v3-01-400-full.json.gz` into an empty one):
+**The whole corpus (2026-11-19).** Done on the same database: all 991 minisites extracted
+(USD 4.25) and aligned (about USD 1.6), 47,199 statements, 18,216 entities (4,369 in more
+than one minisite), 2,406 canonical predicates, 68,811 nodes and 212,649 relationships;
+snapshot `corpus-v3-01-991.json.gz` (the full one, with vectors, stays local). Against the
+editors' links, 77% of the pages linked from several minisites are whole (85% of the pairs,
+a figure half of whose misses come from one hub). On the way: a busy model (429) now
+requeues and cools down; requests time out (300 s, judges 45 s, embeddings 30 s); the
+document-graph labels record their coverage. Still to do: decision 4's remedy for homonyms
+joined by name (works and events with disagreeing dates or descriptions), the hand
+labelling of `data/audit/`, and restoring the graph to a new Aura instance (the old one no
+longer exists). The commands that built it, for a rebuild or a new run:
 
     python batch.py --run corpus-v3-01 --around 3647 3430 3486 100580 3429 3323 --size 991 \
         --budget <run total> --workers 8 --model deepseek-ai/DeepSeek-V4.1-Flash-1017

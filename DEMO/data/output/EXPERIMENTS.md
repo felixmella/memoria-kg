@@ -672,3 +672,57 @@ inventory entries, 7,063 cited by no statement. 90 inventory answers counted as 
 and in 15 minisites the earlier answer was kept (the fix of a40133c). USD 4.245 for the
 whole extraction (38.8 million input tokens, 86% cached; 12.3 million output), USD 0.76 per
 million source characters.
+
+**The graph of the whole corpus.** The same database, loaded in three more passes (the first
+alongside the extraction, the last two after it; `--judge-workers` 12 and then 10). Requests
+kept hanging on the connection: a judge call waited its 120 s timeout in about one document
+of three, so the timeouts came down to 45 s for judges and 30 s for embeddings (commit
+3ea8c99) and the pass was resumed. Each pass resumed where the last stopped. The last pass
+also relabelled every merged predicate (451), and the document-graph aligner now records how
+many members a label covers (commit 6f0451f; before it, every load relabelled them all
+again). Judge tokens of the last pass, 276 documents and 451 labels: entities 3,031,841 input
+(1,102,976 cached), 416,767 output; predicates 583,191 (147,840), 92,531: USD 0.385. The
+first of these passes, 121 documents and 309 labels, USD 0.179. Three of the seven load
+processes of this build stopped before printing their tokens; at the others' per-document
+cost (USD 0.0012 to 0.0021) aligning the 991 cost about USD 1.6, and the whole build about
+USD 5.9 with the extraction.
+
+68,811 nodes and 212,649 relationships; the store takes 481 MB with the vectors and their
+indexes. Snapshots: `data/snapshots/corpus-v3-01-991.json.gz` without vectors (14.3 MB,
+committed) and `corpus-v3-01-991-full.json.gz` (214 MB, outside git).
+
+| Indicator | 400 | 991 |
+|---|---|---|
+| Sources, statements | 400, 21,404 | 990, 47,199 |
+| Entities | 8,047 | 18,216 |
+| in more than one minisite | 2,018 (25%) | 4,369 (24%) |
+| typed OTHER | 2% | 4% |
+| Names merged into another entity | 856 | 1,983 |
+| Type-crossing merges | 91 | 253 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 6,745 / 3,655 (910) / 4,981 / 288 | 15,114 / 9,308 (2,119) / 10,280 / 712 |
+| Canonical predicates (several members, used once) | 1,535 (265, 676) | 2,406 (451, 1,132) |
+| Statements whose predicate matched exactly | 19,049 (89%) | 43,442 (92%) |
+| Statements that name one entity twice | 25 | 50 |
+
+One minisite has no Source: none of its statements names an entity.
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01-991.json.gz`:
+
+| | 60 | 400 | 991 |
+|---|---|---|---|
+| Pairs of mentions in different minisites linked to one page, on one entity | 89% of 1,340 | 90% of 21,073 | 85% of 52,069 |
+| Pages linked from several minisites whose mentions all reached one entity | 80% of 102 | 79% of 632 | 77% of 1,148 |
+
+- **The pair figure is dominated by hubs**: 48% of the 7,995 missed pairs come from one
+  page, Universidad de Chile, where 150 mentions reached the university and 9 an entry
+  written around its name («Escuela de Derecho de la Universidad de Chile»). The per-page
+  figure is the one to report.
+- **The splits that are alignment's own**: «Universidad Católica», «Pontificia Universidad
+  Católica de Chile» and «Universidad Católica de Chile» are three entities; «Alone» and
+  «Hernán Díaz Arrieta», a pseudonym and its author, two; «golpe de Estado de 1973» and the
+  generic «Golpe de Estado», two.
+- **Homonyms by identical name**: 3,687 of the 4,369 entities in several minisites were
+  joined at least once by the exact route. 660 have mentions dated more than 20 years
+  apart, most of them long-lived things (cities, institutions, people); among the 97 works
+  and 17 events flagged are true homonyms («Obras completas» of different authors, «Gaceta
+  de Chile» of 1818 and of 1955, the juntas of 1924 and 1925).
