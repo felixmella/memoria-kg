@@ -188,10 +188,11 @@ def print_stats(conn: Neo4jConnection) -> None:
             print(f"  '{r['label']}'  <-  {r['members']}")
 
 
-# A network outage of a few minutes should not end a load of hours. A document whose calls
+# A network outage, or the model busy for a while (429), should not end a load of hours: a
+# load waits up to some 18 minutes in all for each document. A document whose calls
 # cannot reach the endpoint is tried again after each wait; what an attempt wrote (alignment
 # decisions, never half its statements) is resumed as an interrupted document's is.
-NETWORK_WAITS = (30, 120, 300)
+NETWORK_WAITS = (30, 60, 120, 300, 600)
 
 
 def with_network_retries(load_one, waits=NETWORK_WAITS, sleep=time.sleep,

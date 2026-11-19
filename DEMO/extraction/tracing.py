@@ -48,7 +48,7 @@ def tracing_available() -> Tuple[bool, str]:
 REQUEST_TIMEOUT = 300.0
 
 
-def build_client(max_retries: int = 5) -> Tuple[Any, bool]:
+def build_client(max_retries: int = 8) -> Tuple[Any, bool]:
     """Return `(client, traced)`: a client for the model endpoint (`extraction.models`).
 
     The client is the `openai` package's, used as a generic client for the endpoint's

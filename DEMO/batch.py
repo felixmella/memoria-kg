@@ -49,6 +49,10 @@ OUTPUT_DIR = ROOT / "data" / "output"
 # minisite (Juan Antonio Ríos, 1.14 per million) with a margin.
 DEFAULT_RATE = 1.5e-6
 SYSTEMIC_STOP = 3
+# "Model busy" (429) is the endpoint's and passes: such a minisite goes back in the queue, up to
+# this many times, and no new one starts for COOLDOWN seconds. It never counts toward the stop.
+RATE_LIMIT_RETRIES = 3
+COOLDOWN = 60.0
 
 
 def doc_cost(doc_json: dict) -> float:
@@ -175,13 +179,14 @@ Extractor = Callable[[dict], "object"]  # manifest record -> DocumentGraph
 
 
 def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledger,
-              workers: int = 1, log: Callable[[str], None] = print) -> dict:
+              workers: int = 1, log: Callable[[str], None] = print,
+              cooldown: float = COOLDOWN) -> dict:
     """Extract `todo` with `extract`, writing one file per minisite. Returns counts."""
     run_dir.mkdir(parents=True, exist_ok=True)
     journal = run_dir / "batch.jsonl"
     jlock = threading.Lock()
-    counts = {"written": 0, "failed": 0, "skipped_budget": 0}
-    state = {"systemic": 0, "stop": None}
+    counts = {"written": 0, "failed": 0, "requeued": 0, "skipped_budget": 0}
+    state = {"systemic": 0, "stop": None, "cooldown_until": 0.0}
 
     def note(entry: dict) -> None:
         entry["at"] = time.strftime("%Y-%m-%dT%H:%M:%S")
@@ -189,7 +194,7 @@ def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledge
             with journal.open("a", encoding="utf-8") as f:
                 f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
-    def one(record: dict) -> None:
+    def one(record: dict) -> str:
         stem, chars = record["stem"], doc_chars(record)
         started = time.time()
         try:
@@ -201,7 +206,7 @@ def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledge
                 state["systemic"] += 1
             note({"stem": stem, "article_id": record["article_id"], "error": repr(exc)[:500]})
             log(f"  ! {stem}: {exc!r}"[:300])
-            return
+            return "failed"
         data = doc.model_dump(mode="json")
         cost = doc_cost(data)
         ledger.settle(stem, cost, chars)
@@ -213,15 +218,18 @@ def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledge
         # holes that say nothing about the text: it is not written, so a later run
         # extracts it whole.
         unserved = [f for f in doc.run.failures if is_endpoint_failure(f)]
+        busy = bool(unserved) and all((f.detail or "").startswith("RateLimitError")
+                                      for f in unserved)
         if unserved or (not doc.statements and doc.run.failures):
-            with jlock:
-                counts["failed"] += 1
-                state["systemic"] += 1
+            if not busy:
+                with jlock:
+                    counts["failed"] += 1
+                    state["systemic"] += 1
             first = (unserved or doc.run.failures)[0]
             entry["error"] = f"{first.step}: {first.error}: {(first.detail or '')[:300]}"
             note(entry)
             log(f"  ! {stem}: nothing written ({entry['error'][:200]})")
-            return
+            return "busy" if busy else "failed"
         # Written aside and renamed, so an interrupted batch never leaves half a file.
         tmp = run_dir / f"{stem}.json.part"
         tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -232,23 +240,41 @@ def run_batch(todo: List[dict], extract: Extractor, run_dir: Path, ledger: Ledge
         note(entry)
         log(f"  {stem}: {entry['statements']} statements, {entry['entities']} entities, "
             f"USD {cost:.4f}, {entry['seconds']} s  [run total USD {ledger.spent:.3f}]")
+        return "written"
 
     queue = list(todo)
+    tries: Counter = Counter()
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        running = set()
+        running: Dict = {}   # future -> its record
         while queue or running:
-            while queue and len(running) < max(1, workers) and not state["stop"]:
+            while (queue and len(running) < max(1, workers) and not state["stop"]
+                   and time.time() >= state["cooldown_until"]):
                 record = queue[0]
                 if not ledger.reserve(record["stem"], doc_chars(record)):
                     if not running:
                         state["stop"] = "budget"
                     break
                 queue.pop(0)
-                running.add(pool.submit(one, record))
+                running[pool.submit(one, record)] = record
             if not running:
-                break
-            done, running = wait(running, return_when=FIRST_COMPLETED)
-            running = set(running)
+                if state["stop"] or not queue:
+                    break
+                time.sleep(max(0.0, min(5.0, state["cooldown_until"] - time.time())))
+                continue
+            done, _ = wait(list(running), timeout=5, return_when=FIRST_COMPLETED)
+            for future in done:
+                record = running.pop(future)
+                if future.result() != "busy":
+                    continue
+                tries[record["stem"]] += 1
+                if tries[record["stem"]] <= RATE_LIMIT_RETRIES:
+                    queue.append(record)
+                    counts["requeued"] += 1
+                else:
+                    counts["failed"] += 1
+                if time.time() >= state["cooldown_until"]:
+                    log(f"The model is busy; no new minisite starts for {cooldown:g} s.")
+                state["cooldown_until"] = time.time() + cooldown
             if state["systemic"] >= SYSTEMIC_STOP and not state["stop"]:
                 state["stop"] = "systemic"
                 log(f"Stopping: {SYSTEMIC_STOP} minisites in a row failed entirely; see "

@@ -4,6 +4,7 @@ The extractor is a stand-in that returns a fixed document; nothing calls a model
 """
 
 import json
+from collections import Counter
 from types import SimpleNamespace
 
 from batch import DEFAULT_RATE, Ledger, existing_outputs, run_batch, select
@@ -116,3 +117,36 @@ def test_a_minisite_the_endpoint_stopped_serving_is_not_written(tmp_path):
     assert existing_outputs(tmp_path) == {}
     [entry] = [json.loads(l) for l in (tmp_path / "batch.jsonl").read_text().splitlines()]
     assert "402" in entry["error"] and entry["statements"] == 5
+
+
+def test_a_busy_model_puts_the_minisite_back_and_does_not_stop_the_batch(tmp_path):
+    calls = Counter()
+
+    def extract(record):
+        calls[record["article_id"]] += 1
+        doc = FakeDoc()
+        if calls[record["article_id"]] == 1:   # every first attempt: "model busy"
+            doc.run.failures = [SimpleNamespace(
+                step="inventory", error="api_error",
+                detail="RateLimitError: Error code: 429 - Model busy, retry later")]
+        return doc
+
+    counts = run_batch([site(i) for i in range(4)], extract, tmp_path, Ledger(budget=1.0),
+                       workers=2, log=quiet, cooldown=0.0)
+    assert counts["written"] == 4 and counts["failed"] == 0 and counts["stop"] is None
+    assert counts["requeued"] == 4 and set(calls.values()) == {2}
+
+
+def test_a_minisite_busy_every_time_is_given_up_after_its_retries(tmp_path):
+    from batch import RATE_LIMIT_RETRIES
+
+    def extract(record):
+        doc = FakeDoc()
+        doc.run.failures = [SimpleNamespace(step="inventory", error="api_error",
+                                            detail="RateLimitError: Error code: 429")]
+        return doc
+
+    counts = run_batch([site(1)], extract, tmp_path, Ledger(budget=1.0), log=quiet,
+                       cooldown=0.0)
+    assert counts["requeued"] == RATE_LIMIT_RETRIES and counts["failed"] == 1
+    assert counts["written"] == 0 and counts["stop"] is None
