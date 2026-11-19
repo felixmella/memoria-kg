@@ -18,7 +18,7 @@ EMBED_DIM = EMBED_DIMS[DEFAULT_EMBED_MODEL]
 
 # Seconds: an embedding batch comes back in a few, and a request hanging on a dropped
 # connection should fail and be retried, not wait the client's default 600 s.
-EMBED_TIMEOUT = 60
+EMBED_TIMEOUT = 30
 
 
 def embed_texts(client, texts: List[str], model: str = DEFAULT_EMBED_MODEL,

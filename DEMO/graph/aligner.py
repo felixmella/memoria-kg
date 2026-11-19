@@ -53,7 +53,7 @@ JUDGE_MAX_TOKENS = 1024
 # A judge answers a few hundred tokens in seconds. A request left hanging by a dropped
 # connection would otherwise wait the client's default 600 s before its retry; in one
 # load on an unsteady network that made single documents take 15 minutes.
-JUDGE_TIMEOUT = 120
+JUDGE_TIMEOUT = 45
 JUDGE_ATTEMPTS = 2
 
 

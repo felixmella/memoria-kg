@@ -261,6 +261,13 @@ python snapshot.py import data/snapshots/build-01.json.gz --to aura --reset
 The graph is built once, on local, and copied from there: rebuilding would not reproduce it,
 since alignment asks a model.
 
+**Aura.** `import <file> --to aura --reset` restores a snapshot into the instance named by
+`NEO4J_URI`, `NEO4J_USERNAME` and `NEO4J_PASSWORD` in `.env`. The instance configured until
+November 2026 no longer exists (public DNS has no record of it): a free instance that goes
+unused is paused, and later deleted, so the showcase copy is restored from a snapshot onto a
+new one. A free instance holds 200,000 nodes, 400,000 relationships and 1 GB; the snapshot
+without vectors is the one to restore there unless vector search is wanted.
+
 `export --no-embeddings` leaves out the vectors of entities and predicates, most of a
 snapshot's size (a 400-minisite graph is about 100 MB with them, more than GitHub takes in
 one file). Such a snapshot reads, measures and imports like any other, but no aligned load
