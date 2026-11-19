@@ -41,6 +41,13 @@ def tracing_available() -> Tuple[bool, str]:
     return True, ""
 
 
+# Seconds a request may take before the client gives up on it and retries. The longest
+# legitimate call, an extraction answer of up to 16,384 tokens, takes about four minutes; the
+# client's own default (600 s) let a request left hanging by a dropped connection hold a
+# worker for ten. Judges and embeddings set shorter timeouts of their own.
+REQUEST_TIMEOUT = 300.0
+
+
 def build_client(max_retries: int = 5) -> Tuple[Any, bool]:
     """Return `(client, traced)`: a client for the model endpoint (`extraction.models`).
 
@@ -64,10 +71,12 @@ def build_client(max_retries: int = 5) -> Tuple[Any, bool]:
             os.environ["LANGFUSE_BASE_URL"] = os.environ["LANGFUSE_HOST"]
         from langfuse.openai import OpenAI  # type: ignore
 
-        return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries), True
+        return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries,
+                      timeout=REQUEST_TIMEOUT), True
     from openai import OpenAI
 
-    return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries), False
+    return OpenAI(base_url=base_url, api_key=api_key, max_retries=max_retries,
+                      timeout=REQUEST_TIMEOUT), False
 
 
 class _NoTrace:
