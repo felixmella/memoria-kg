@@ -124,7 +124,7 @@ document graph.
   does for the chosen model; check its price list and measure.
 - **Four aligner corrections "described as done in the report".** Only the guard on failed
   judge calls is implemented (10.4); the other three are not (section 10).
-- **991 minisites.** The root `README.md` says 1,423. Unreconciled.
+- **991 minisites.** Reconciled: the listing by format has 991 (`corpus.py`); the README's 1,423 is gone.
 
 ### 1.4 Not implemented
 
@@ -1441,7 +1441,6 @@ unlabelled.
   the author asks.
 - **Canonical names that improve**: the first mention's name is an entity's
   `canonical_name` forever. Low priority.
-- Docs: the root `README.md` says relations that exceed the triple "are rare", which the
-  data contradicts, and "no fabrication was observed", which holds only as an unmeasured
-  observation on the flagship OpenAI models. `EXPERIMENTS.md` still has a "(to fill ...)"
-  placeholder. `DEMO/DEMO_commands.txt` (gitignored, personal) describes the OpenAI setup.
+- Docs: done 2026-11-19. The root `README.md` describes the document graph and the corpus
+  build, and the `EXPERIMENTS.md` placeholder is filled. `DEMO/DEMO_commands.txt`
+  (gitignored, personal) still describes the OpenAI setup.

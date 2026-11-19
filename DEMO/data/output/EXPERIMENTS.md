@@ -54,7 +54,16 @@ What these runs established:
 - **On gpt-5.4, sequential-state costs 23% less than unit-context** (`ctrl-54-seq` vs
   `ctrl-54`) with similar triple count and anchoring. With prompt caching, the O(n²) input
   term is only ~$0.04 of unit-context's $0.17; output tokens are most of the bill.
-- (to fill: the chunk-size sweeps, gleaning, and the terra tier)
+- **Smaller chunks extract more and cost more.** On Gabriela Mistral with sequential-state,
+  chunks of 2,000, 1,000 and 500 characters gave 127, 139 and 154 triples for USD 0.025,
+  0.034 and 0.044 (`m3`, `m3-1000`, `m3-500`), approaching unit-context's 149 for 0.068
+  (`m1`); on *El boxeo*, 42 triples at 2,000 and 51 at 500.
+- **A gleaning pass adds a lot**: whole-article on Mistral went from 89 to 128 triples (+44%)
+  with one gleaning, for USD 0.013 against 0.022 (`m4`, `m4g`).
+- **gpt-5.6-terra was not worth its price**: on *El boxeo* it cost 6 to 12 times luna's for
+  similar counts (54, 39 and 48 triples against 60, 42 and 40) and no better time anchoring,
+  and on Pedro Aguirre Cerda it anchored less than gpt-5.4 for about the same cost
+  (`terra-seq` 20% unanchored, USD 0.140; `ctrl-54-seq` 3%, 0.133).
 
 ## Builds
 

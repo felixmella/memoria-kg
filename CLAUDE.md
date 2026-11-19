@@ -3,9 +3,18 @@
 The code is in `DEMO/`; run everything from there with `DEMO/.venv` (Python 3.13). Prose
 (report, proposal) is Spanish; code, comments and commits are English.
 
-The current work is the document-graph extraction (schema version 3). `IMPLEMENTATION_PLAN.md`
-is the plan: what exists, the design, the order of work and the open decisions. Read it
-before starting a session on that work.
+The document-graph extraction (schema version 3) is built and has been run on the whole
+corpus: build `corpus-v3-01`, 991 minisites (`data/output/EXPERIMENTS.md`, "The corpus").
+The current work is evaluating it, correcting homonyms joined by name, and writing the
+report. `IMPLEMENTATION_PLAN.md` is the plan: what exists, the design, the open decisions.
+Read it before starting a session.
+
+Where the corpus build lives: the Docker container `memoria-neo4j-corpus-v3-01` (Bolt on
+7694; point a CLI at it with `NEO4J_LOCAL_URI` and the password in the environment, which
+wins over `.env`), the full snapshot `data/snapshots/corpus-v3-01-991-full.json.gz`
+(gitignored, 214 MB, the only file an aligned load can continue from), the vector-free one
+`corpus-v3-01-991.json.gz` (committed), and the Aura instance (a showcase copy; it pauses
+when unused and then does not resolve in DNS until resumed).
 
 ## Never spend tokens unasked
 
@@ -16,9 +25,9 @@ that run: the project is budget-constrained. Models are open-weight only, served
 just the HTTP client for that protocol: OpenAI itself is not used, and its models and
 `OPENAI_*` variables must not come back. Verify offline instead:
 
-- `python -m pytest` (from `DEMO/`): offline, ~2 s. The fakes in `tests/support.py` stand
-  in for the model client (scripted judge, deterministic embeddings, `place()` to set a cosine) and for
-  Neo4j.
+- `python -m pytest` (from `DEMO/`): offline, about 30 s (it checks every saved run). The
+  fakes in `tests/support.py` stand in for the model client (scripted judge, deterministic
+  embeddings, `place()` to set a cosine) and for Neo4j.
 - `docker compose --profile test up -d neo4j-test` enables `tests/test_integration_neo4j.py`
   (port 7688, in-memory). Never point a test or experiment at the local graph (7687): it is
   the source of truth.
