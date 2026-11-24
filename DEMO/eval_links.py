@@ -23,6 +23,11 @@ Then, over pairs of links in different minisites that both reached an entity:
 - **different targets on one entity**: candidates for wrong merges, listed for reading (two
   pages can be about one thing, such as a minisite and an article inside another).
 
+The editors often link a span wider than the entity («Escuela de Derecho de la Universidad
+de Chile» to the university's page), which reads as a split that is none. The scores are
+also given over the *tight* links only: those more than half of whose content words are in
+the name of the entry they reached (`tight`).
+
 A minisite that is itself in the graph also counts as a mention of its own page, through the
 entry named like its title, so a link to "Gabriela Mistral (1889-1957)" should reach the
 entity of Gabriela Mistral's own minisite.
@@ -174,6 +179,23 @@ def follow_links(docs: Dict[str, dict], manifest: dict, links: dict,
     return reached, problems
 
 
+_FUNCTION_WORDS = frozenset("de del la las los el y e en a al o por para con".split())
+
+
+def _words(text: str) -> set:
+    return {w for w in re.findall(r"[^\W\d_]+", _flat(text)) if w not in _FUNCTION_WORDS}
+
+
+def tight(r: Reached) -> bool:
+    """Whether a link is about the entry it reached: more than half of the content words of
+    its text are in the entry's name. «Pinochet» reaching «Augusto Pinochet» is; «Escuela de
+    Derecho de la Universidad de Chile» reaching «Universidad de Chile» is not."""
+    if not r.entry_name:
+        return False
+    a = _words(r.text)
+    return bool(a) and len(a & _words(r.entry_name)) / len(a) > 0.5
+
+
 def pair_scores(reached: List[Reached]) -> dict:
     """Pairs of reached links in different minisites: same target -> same entity?, and
     different targets that share an entity."""
@@ -224,6 +246,14 @@ def report(reached: List[Reached], scores: dict, names: Dict[str, str], show: in
           f"entity: {whole}" + (f" ({whole / pages:.0%})" if pages else ""))
     print(f"Entities reached from different pages in different minisites (to read): "
           f"{len(scores['conflicts'])}")
+    close = [r for r in reached if r.entity and tight(r)]
+    t = pair_scores(close)
+    if t["pairs_same_target"]:
+        print(f"Tight links only ({len(close)} of {sum(1 for r in reached if r.entity)}): pairs "
+              f"{t['pairs_same_target_same_entity'] / t['pairs_same_target']:.0%}, pages whole "
+              f"{t['pages_whole']}/{t['pages_shared']} "
+              f"({t['pages_whole'] / max(1, t['pages_shared']):.0%}), entities reached from "
+              f"different pages {len(t['conflicts'])}")
     if scores["missed"]:
         print(f"\nSame page, different entities (first {show}):")
         for target, a, b in scores["missed"][:show]:

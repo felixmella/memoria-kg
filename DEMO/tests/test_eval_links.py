@@ -86,3 +86,15 @@ def test_the_entry_closest_to_the_link_wins_over_a_longer_one_that_contains_it()
     assert entry_at(units, inventory, "presentacion", s, s + 20)["id"] == "e2"
     s = text.index("Salvador Allende Gossens (1908-1973)")
     assert entry_at(units, inventory, "presentacion", s, s + 36)["id"] == "e4"
+
+
+def test_a_tight_link_names_the_entry_it_reached_and_a_wide_one_does_not():
+    from eval_links import Reached, tight
+
+    def reached(text, entry):
+        return Reached(1, "Doc", "ui", 720, text, "e1", entry, "e_x")
+    assert tight(reached("Universidad de Chile", "Universidad de Chile"))
+    assert tight(reached("Pinochet", "Augusto Pinochet"))           # half of the words
+    assert not tight(reached("Escuela de Derecho de la Universidad de Chile",
+                             "Universidad de Chile"))
+    assert not tight(reached("Pedro Aguirre Cerda (1879-1941)", None))
