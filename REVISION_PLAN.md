@@ -24,6 +24,9 @@ and verify offline (tests, saved runs, snapshots, Langfuse) before spending anyt
   redesigned triple method. Section 4 has the details.
 - **Deadlines are not the constraint now; the budget still is.** Every paid run needs its
   own go-ahead with an estimate. Pilot before full runs.
+- **The triple method's design (section 3) is approved** (2026-11-24): the v3 schema
+  restricted to subject and object, with the paired v3 run's inventories reused.
+- **The direction for G2 is agreed:** entity floor 0.50 plus lexical candidates.
 
 ## 1. Known gaps, with their evidence
 
@@ -67,20 +70,53 @@ or Aura). Each fix needs a regression test built from the real case, using the f
 - **Evidence.**
   - The entry «Pinochet» (in «El Partido Comunista de Chile», described as *"General y
     dictador chileno, jefe del régimen militar entre 1973 y 1990"*) became a second PERSON,
-    apart from «Augusto José Ramón Pinochet Ugarte».
-  - 10,280 decisions have route `new:below-threshold`. Most are genuinely new; how many are
-    misses is unknown.
-- **Origin.** Open decision 5: only the name is embedded, so a surname alone sits far from
-  a full name in `bge-m3`. The floor (0.70) then decides without the judge.
-- **Options.**
-  - Lexical candidates next to the embedding ones: the entry's tokens contained in a
-    candidate's name or aliases, or a shared surname. These go to the judge whatever their
-    similarity; the vetoes still apply.
-  - Embed the name with its description or forms.
-  - Lower the floor (more calls).
+    apart from «Augusto José Ramón Pinochet Ugarte». Its nearest candidate was
+    «Pinocheques», at 0.6996: it missed the 0.70 floor by a hair.
+  - 10,280 decisions have route `new:below-threshold`, by their nearest similarity:
 
-  Measure with `eval_links.py`: corpus-v3-01 has 77% of the linked pages whole, and splits
-  should drop.
+    | Band | Decisions |
+    |---|---|
+    | 0.60–0.70 | 6,695 |
+    | 0.50–0.60 | 3,261 |
+    | 0.40–0.50 | 313 |
+    | under 0.40 | 11 |
+
+  - The judge still finds matches low in the range. Of the decisions it judged:
+
+    | Band | Matched | Kept apart | Share matched |
+    |---|---|---|---|
+    | 0.90+ | 675 | 388 | 64% |
+    | 0.80–0.90 | 847 | 2,057 | 29% |
+    | 0.70–0.80 | 597 | 4,744 | 11% |
+
+    The 0.70 floor came from the 4-minisite pilot, where every best candidate under 0.80
+    was judged new; the corpus says otherwise.
+- **Origin.** The floor was raised from 0.50 to 0.70 for cost, on the pilot's evidence.
+  Open decision 5: only the name is embedded, so a surname alone sits far from a full name
+  in `bge-m3`.
+- **A lower floor is necessary but not enough.** The judge sees only the 5 nearest
+  candidates, and for short names that neighbourhood is crowded. Measured on the final
+  graph's vectors:
+  - for «Pinochet», the nearest are Tancredo Pinochet, El Caso Pinochet, El accidente
+    Pinochet, José Pinochet Lebrun and Pinocheques. Augusto Pinochet Ugarte ranks 10th
+    (0.62), so the judge would rightly answer "none";
+  - for «Bello», Andrés Bello ranks 9th, behind six other Bellos;
+  - for the pseudonym «Alone», Hernán Díaz Arrieta ranks 17,357th (0.24); the nearest are
+    works about solitude. No floor reaches it.
+- **Direction agreed with the author (2026-11-24):**
+  - lower the entity floor to 0.50: about 9,956 more judge calls, roughly USD 1–2. With
+    `bge-m3`, unrelated names have a median similarity of 0.31, so 0.50 still filters
+    noise;
+  - add lexical candidates to the 5 nearest, whatever their similarity: entities whose name
+    or aliases share the entry's surname or contain its words (this brings Augusto Pinochet
+    in). The vetoes still apply;
+  - as an experiment, embed the name with its description, which is what can reach
+    pseudonyms and epithets («Alone», «el Educador»).
+  - Keep the predicate floor at 0.60 until G3 is fixed: today a predicate judgment binds
+    its form for good, so more of them means more loose clusters.
+
+  Measure on the 60-minisite sample: judge calls, matches gained, and `eval_links.py`
+  splits (corpus-v3-01 has 77% of the linked pages whole).
 
 ### G3. A predicate form joins a cluster forever after one judgment (model or process?)
 
@@ -165,6 +201,22 @@ or Aura). Each fix needs a regression test built from the real case, using the f
   start years, so periods ("worked there 1920–1925") look like disagreements. Compare
   intervals for overlap instead, in `metrics.py` and the queries. One-time events (birth,
   death, founding; query #11) are the clean case.
+
+### G9. The same entity twice in one inventory
+
+- **Evidence.** 43 pairs in 41 minisites: two entries of the same type where one entry's
+  name is among the other's forms.
+  - In Andrés Bello's own minisite, «Bello» (forms «Bello», «el Educador») and «Andrés
+    Bello» (forms including «Bello») are both PERSON, both him.
+  - Also «Padre Hurtado» / «Alberto Hurtado Larraín», and «Samuel Glusberg» / «Enrique
+    Espinoza», his pseudonym.
+  - Some pairs are legitimately different: «Angol» and «Los Confines de Angol», successive
+    foundations.
+- **Why it stays.** By design, alignment never compares an entry with entities created by
+  its own document, so a duplicate written by the inventory is permanent.
+- **Fix.** An inventory check: same type, and a name of one among the other's names or
+  forms. Record an anomaly and ask for a merge in the existing retry. Alternatively, let the
+  aligner compare entries of one document that share a form. Small count, low priority.
 
 ## 2. Hunt for more gaps before fixing
 
