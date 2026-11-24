@@ -23,6 +23,13 @@ them, their result was invalid or their call failed, are asked again in smaller 
 (`retries` rounds). `gleanings` adds passes that show what was found and ask only for what is
 missing, as in `whole.py`.
 
+*Entities left inside literals.* A statement whose participants are all literals connects to
+nothing and is not loaded. When one of those literals names an inventory entity, the fact was
+there to be stated (finalizar {sujeto: "las obras de reconstrucción del Fuerte Bulnes"}):
+3,751 statements of corpus-v3-01 were lost that way. While a retry is left, such a unit is
+asked again with those statements shown; the retry replaces the first answer only if it has
+fewer of them and no fewer statements that connect to an entity (`entity_in_literal`).
+
 *Miscopied answers.* The model served by DeepInfra sometimes derails inside an answer and
 misspells what it copies from then on ("Unibersidad de Florencia", "Pabro Neruda"), whatever
 the sampling parameters. The copy checks see it, so such an answer is treated as a failed one
@@ -88,8 +95,13 @@ METHOD = "document-graph"
 # are not written in the document.
 MISCOPY_MIN = 3
 MISCOPY_SHARE = 0.10
-# The statement anomalies that mean a copied fragment is not in its unit.
-COPY_ANOMALIES = ("literal_not_in_unit", "predicate_text_not_in_unit")
+# The statement anomalies that mean a copied fragment is not in its unit, or that the answer
+# derailed into something that is not a predicate (JSON debris such as ":null", a noun).
+COPY_ANOMALIES = ("literal_not_in_unit", "predicate_text_not_in_unit", "predicate_not_infinitive")
+# A first inventory stretch with fewer entries than this per 1,000 characters is taken as a
+# degenerate answer while a retry is left: three thematic minisites of corpus-v3-01 got one
+# entity in some 60 tokens (the median is 7.5 per 1,000 characters).
+THIN_PER_1000 = 1.0
 
 NARRATIVE = "presentacion"
 CHRONOLOGY = "cronologia"
@@ -152,6 +164,22 @@ def _tokens(usage: Any) -> Dict[str, Any]:
     }
 
 
+def lost_to_literals(built: List[StoredStatement]) -> List[StoredStatement]:
+    """The statements that connect to no entity although a literal of theirs names one."""
+    return [s for s in built if s.literal_entities
+            and any(a.startswith("no_entity_argument") for a in s.anomalies)]
+
+
+def better_than(retry: List[StoredStatement], first: List[StoredStatement]) -> bool:
+    """Whether a unit's retry replaces its first answer: fewer statements lost to literals,
+    and no fewer that connect to an entity."""
+    def connected(built):
+        return sum(1 for s in built
+                   if not any(a.startswith("no_entity_argument") for a in s.anomalies))
+    return (len(lost_to_literals(retry)) < len(lost_to_literals(first))
+            and connected(retry) >= connected(first))
+
+
 def _statement_key(st: StoredStatement) -> tuple:
     """What makes a gleaned statement a repeat of one the unit already has."""
     return (st.provenance.unit_index, _flat(st.predicate),
@@ -184,6 +212,9 @@ def extract_document_graph(
     inventory = Inventory("\n\n".join(p.text for p in parts))
     statements: List[StoredStatement] = []
     answered: set = set()
+    # Units whose answer left an entity inside the literal of an unloadable statement, with
+    # that answer, waiting for the retry (`entity_in_literal`).
+    pending: Dict[int, Tuple[List[StoredStatement], bool]] = {}
     coverage = Coverage(n_units=len(units))
     repeats_dropped = 0
 
@@ -233,6 +264,9 @@ def extract_document_graph(
             ))
             return None
 
+    def inventory_names() -> Dict[str, str]:
+        return {e.id: e.name for e in inventory.entries}
+
     def take(answer: StatementsAnswer, asked: List[int], step: str, pass_index: int,
              record: CallRecord, final: bool) -> None:
         """Store what one step-2 answer says about the units it was asked about. Unless the
@@ -272,9 +306,22 @@ def extract_document_graph(
                            + json.dumps(raw, ensure_ascii=False, default=str)[:2000],
                 ))
                 continue
+            has_statements = result.has_statements
             if step != "gleaning":
+                lost = lost_to_literals(built)
+                if result.unit in pending:
+                    earlier, earlier_flag = pending.pop(result.unit)
+                    if not better_than(built, earlier):
+                        built, has_statements = earlier, earlier_flag
+                elif lost and not final:
+                    pending[result.unit] = (built, has_statements)
+                    run.failures.append(UnitFailure(
+                        units=[result.unit], pass_index=pass_index, step=step,
+                        error="entity_in_literal",
+                        detail="; ".join(compact(s, inventory_names()) for s in lost)))
+                    continue
                 answered.add(result.unit)
-                if result.has_statements != bool(result.statements):
+                if has_statements != bool(built):
                     coverage.flag_mismatch.append(result.unit)
             for stored in built:
                 if _statement_key(stored) in known:
@@ -318,6 +365,7 @@ def extract_document_graph(
                 if answer is not None and (best is None
                                            or len(entries) - len(unwritten) >= best[0]):
                     best = (len(entries) - len(unwritten), attempt, entries)
+                chars = sum(len(u.text) for u in stretch)
                 if attempt < attempts and len(unwritten) >= max(
                         MISCOPY_MIN, MISCOPY_SHARE * len(entries)):
                     run.failures.append(UnitFailure(
@@ -326,6 +374,13 @@ def extract_document_graph(
                                f"the document: " + "; ".join(unwritten[:30]),
                     ))
                     record.error = "miscopied"
+                    answer = None
+                elif (attempt < attempts and answer is not None and not inventory
+                      and len(entries) < THIN_PER_1000 * chars / 1000):
+                    run.failures.append(UnitFailure(
+                        units=asked, step="inventory", error="thin",
+                        detail=f"{len(entries)} entries for {chars} characters"))
+                    record.error = "thin"
                     answer = None
                 if answer is not None or attempt == attempts:
                     break
@@ -367,8 +422,13 @@ def extract_document_graph(
                     found = "\n".join(
                         f"[{s.provenance.unit_index}] {compact(s, names)}"
                         for s in statements if s.provenance.unit_index in asked) or "(nada)"
+                corrections = "\n".join(
+                    f"[{u}] {compact(s, inventory_names())} (nombra a "
+                    + ", ".join(f"{i} · {inventory[i].name}" for i in s.literal_entities) + ")"
+                    for u in asked if u in pending for s in lost_to_literals(pending[u][0]))
                 user = statements_user(prefix, asked, found=found,
-                                       added=render_inventory(added) if added else "")
+                                       added=render_inventory(added) if added else "",
+                                       correction=corrections)
                 answer, record = call(step, STATEMENTS_SYSTEM, user, StatementsAnswer, asked,
                                       pass_index)
                 if answer is not None:
@@ -392,6 +452,11 @@ def extract_document_graph(
                 for asked_units in ranges:
                     ask(asked_units, "gleaning", pass_index)
 
+        for unit, (kept, flag) in sorted(pending.items()):   # their retry never answered
+            answered.add(unit)
+            if flag != bool(kept):
+                coverage.flag_mismatch.append(unit)
+            statements.extend(kept)
         statements.sort(key=lambda s: s.provenance.unit_index)  # stable: call order within a unit
         for s in statements:  # against the final inventory, which later calls may have extended
             s.literal_entities = entities_in_literals(s, inventory)

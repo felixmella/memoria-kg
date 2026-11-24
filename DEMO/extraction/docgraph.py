@@ -68,6 +68,12 @@ class EntityEntry(BaseModel):
     forms: List[str] = Field(
         description="Every expression the document names the entity with, copied as written."
     )
+    known_as: Optional[str] = Field(
+        default=None,
+        description="The full name the entity is known by outside the text, when the document "
+                    "writes only a part of it, a pseudonym or an epithet. A hint for "
+                    "alignment, like the description; null otherwise.",
+    )
     description: Optional[str] = Field(
         default=None,
         description="What identifies the entity. A hint for alignment, not asserted knowledge.",
@@ -494,8 +500,10 @@ class Inventory(Mapping[str, InventoryEntry]):
         if time is not None:
             time, time_anomalies = normalize_temporal(time)
             anomalies += [f"time: {a}" for a in time_anomalies]
+        known_as = (entry.known_as or "").strip() or None
         stored = InventoryEntry(
             id=entity_id, name=name, type=entry.type, forms=forms,
+            known_as=None if known_as is not None and _flat(known_as) == _flat(name) else known_as,
             description=entry.description, time=time, origin=origin, anomalies=anomalies,
         )
         self._entries[entity_id] = stored

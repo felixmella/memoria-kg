@@ -123,7 +123,7 @@ def test_an_inventory_call_then_one_statements_call_per_range():
     assert [s.provenance.unit_index for s in doc.statements] == [0, 1, 2, 3, 4, 5]
     assert (doc.coverage.answered, doc.coverage.unit_missing) == (6, [])
     assert doc.run.failures == []
-    assert (doc.run.schema_version, doc.run.params["prompt_version"]) == (3, "v3")
+    assert (doc.run.schema_version, doc.run.params["prompt_version"]) == (3, "v4")
     assert doc.run.params["n_ranges"] == 2
 
 
@@ -437,3 +437,112 @@ def test_a_minisite_is_its_narrative_and_the_chronology_next_to_it(tmp_path):
     with pytest.raises(SystemExit, match="is a chronology"):
         run.minisite_parts(arguments(tmp_path), tmp_path / "Doc_Chronology.txt",
                            CHRONOLOGY_TEXT, "Doc_Chronology")
+
+
+# ---- the checks of prompt v4 (REVISION_PLAN.md, section 7) ----
+
+BULNES_TEXT = "Las obras de reconstrucción del Fuerte Bulnes terminaron en 1943."
+BULNES = {"id": "e1", "name": "Fuerte Bulnes", "type": "PLACE", "forms": ["Fuerte Bulnes"]}
+LOST = stated("finalizar", [("sujeto", '"las obras de reconstrucción del Fuerte Bulnes"')])
+SPLIT = stated("finalizar las obras de reconstrucción", [("de", "e1")])
+
+
+def bulnes(respond, **options):
+    client = model(respond, entities=(BULNES,))
+    doc = extract_document_graph([DocumentPart(NARRATIVE, "Bulnes", BULNES_TEXT)],
+                                 MinisiteSource(doc_id="Bulnes", title="El fuerte Bulnes"),
+                                 client, model="m", **options)
+    return doc, client
+
+
+def test_an_entity_left_inside_the_literal_of_an_unloadable_statement_is_asked_again():
+    # corpus-v3-01, «El fuerte Bulnes»: the fact named the fort only inside a literal, so it
+    # connected to nothing and was not loaded.
+    answers = iter([[LOST], [SPLIT]])
+    doc, client = bulnes(lambda asked, user: StatementsAnswer(
+        units=[result(0, *next(answers))]))
+    assert steps(doc)[1:] == [("statements", [0]), ("retry", [0])]
+    [failure] = doc.run.failures
+    assert failure.error == "entity_in_literal" and "Fuerte Bulnes" in failure.detail
+    retry = client.prompts()[-1]
+    assert "CORRECCIÓN" in retry and "(nombra a e1 · Fuerte Bulnes)" in retry
+    assert retry.index("CORRECCIÓN") < retry.index("UNIDADES A RESPONDER")
+    [kept] = doc.statements
+    assert (kept.predicate, kept.args[0].entity) == ("finalizar las obras de reconstrucción", "e1")
+    assert doc.coverage.unit_missing == [] and "CORRECCIÓN" not in client.prompts()[1]
+
+
+@pytest.mark.parametrize("retry", [[LOST], [], FAILURES["api_error"]],
+                         ids=["the same", "nothing", "failed"])
+def test_a_retry_no_better_than_the_first_answer_leaves_it_in_place(retry):
+    first = [LOST, stated("reconstruir", [("objeto", "e1")])]
+
+    def respond(asked, user):
+        if "CORRECCIÓN" not in user:
+            return StatementsAnswer(units=[result(0, *first)])
+        return retry if not isinstance(retry, list) else StatementsAnswer(
+            units=[result(0, *retry)])
+    doc, _ = bulnes(respond)
+    assert [s.predicate for s in doc.statements] == ["finalizar", "reconstruir"]
+    assert doc.coverage.unit_missing == []
+
+
+def test_without_retries_an_entity_inside_a_literal_stays_as_written():
+    doc, client = bulnes(lambda asked, user: StatementsAnswer(units=[result(0, LOST)]),
+                         retries=0)
+    assert [s.predicate for s in doc.statements] == ["finalizar"] and doc.run.failures == []
+    assert doc.statements[0].literal_entities == ["e1"]
+
+
+def test_a_predicate_that_is_debris_of_a_derailed_answer_is_asked_again():
+    debris = stated(":null", [("sujeto", "e1")])
+
+    def respond(asked, user):   # derails in the first call only, which asks for three units
+        return StatementsAnswer(units=[result(u, debris if u == 0 and len(asked) > 1
+                                              else stated()) for u in asked])
+    doc = extract(model(respond))
+    assert ("retry", [0]) in steps(doc)
+    [failure] = doc.run.failures
+    assert failure.error == "miscopied" and "predicate_not_infinitive: ':null'" in failure.detail
+    assert [s.predicate for s in doc.statements if s.provenance.unit_index == 0] == ["ser"]
+
+
+def test_a_thin_first_inventory_is_asked_again_and_the_fuller_answer_kept():
+    # «La energía hidráulica en Chile»: one entity for 7,569 characters.
+    names = ["Endesa", "Maipo", "Biobío", "Arica"]
+    text = " ".join(f"La central de {n} fue construida por la empresa estatal en la región."
+                    for n in names * 5)
+    places = [{"id": f"e{i}", "name": n, "type": "PLACE", "forms": [n]}
+              for i, n in enumerate(names, start=1)]
+    answers = iter([[places[0]], places])
+    client = model(entities=lambda user: next(answers))
+    doc = extract_document_graph([DocumentPart(NARRATIVE, "Hidro", text)],
+                                 MinisiteSource(doc_id="Hidro", title="La energía hidráulica"),
+                                 client, model="m")
+    assert [(c.step, c.error) for c in doc.run.calls[:2]] == [("inventory", "thin"),
+                                                               ("inventory", None)]
+    assert [e.name for e in doc.inventory] == names
+    assert "1 entries for" in doc.run.failures[0].detail
+
+
+def test_the_inventory_asks_for_known_as_and_keeps_it_unless_it_repeats_the_name():
+    from extraction.docgraph import EntityEntry, Inventory, InventoryResponse
+
+    assert "known_as" in InventoryResponse.model_json_schema()["$defs"]["EntityEntry"]["properties"]
+    assert "known_as:" in prompts_v3.INVENTORY_SYSTEM
+    inventory = Inventory("Alone elogió el libro. Bello escribió la Gramática.")
+    alone = inventory.add(EntityEntry(id="e1", name="Alone", type="PERSON", forms=["Alone"],
+                                      known_as=" Hernán Díaz Arrieta "))
+    bello = inventory.add(EntityEntry(id="e2", name="Bello", type="PERSON", forms=["Bello"],
+                                      known_as="bello"))
+    assert (alone.known_as, bello.known_as) == ("Hernán Díaz Arrieta", None)
+
+
+def test_the_v4_rules_are_in_the_prompts():
+    statements, inventory = prompts_v3.STATEMENTS_SYSTEM, prompts_v3.INVENTORY_SYSTEM
+    assert prompts_v3.PROMPT_VERSION == "v4"
+    for prompt in (statements, inventory):
+        assert "Un premio, una beca o una distinción es siempre OTHER" in prompt
+    assert "no toma la fecha de la entrada" in statements      # G4
+    assert "Una edad" in statements                            # G11
+    assert "nacer {sujeto: e15, en: e13}\n" in statements      # the example shows G4

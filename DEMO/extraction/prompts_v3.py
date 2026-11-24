@@ -15,6 +15,11 @@ Every field of the answer is described in the prompt text. The JSON schema sent 
 constrains the answer, but a server may use it only for that and never show the model its
 descriptions.
 
+Prompt v4 (the revision of 2026-11-24, REVISION_PLAN.md section 7) adds `known_as` to the
+inventory, types prizes as OTHER, and two rules of time: a fact mentioned in passing does not
+take a chronology entry's date, and an age or a dated event dates a fact. The example minisite
+shows both. The module keeps its name: "v3" is the schema version it writes.
+
 The user message is ordered for the provider's prompt cache: topic, document and inventory
 first, identical in every step-2 call of a document, and what changes (entities added since,
 the units to answer) last.
@@ -24,7 +29,7 @@ from __future__ import annotations
 
 from typing import Iterable, List
 
-PROMPT_VERSION = "v3"
+PROMPT_VERSION = "v4"
 
 PART_TITLES = {"presentacion": "PRESENTACIÓN", "cronologia": "CRONOLOGÍA"}
 
@@ -84,7 +89,8 @@ ENTIDAD
   una afirmación.
 - Tipos: PERSON persona · ORG organización, institución o agrupación · PLACE lugar · EVENT
   evento o período con nombre · WORK obra o publicación · ROLE cargo con denominación propia
-  · OTHER solo si ninguno calza.
+  · OTHER solo si ninguno calza. Un premio, una beca o una distinción es siempre OTHER: su
+  entrega a alguien es un hecho, no un evento.
 
 """
 
@@ -107,7 +113,7 @@ TEMA: Elena Marchant Rivas (1871-1934)
 
 PRESENTACIÓN
 [0] Elena Marchant Rivas (Quillota, 1871 - Santiago, 1934) fue una educadora y escritora.
-[1] En 1889 se trasladó a Santiago, donde logró ingresar a la Escuela Normal de Preceptoras.
+[1] A los dieciocho años se trasladó a Santiago, donde logró ingresar a la Escuela Normal de Preceptoras.
 [2] Trabajó como inspectora en el Liceo de Niñas de Quillota, y en 1901 fue directora de ese establecimiento.
 [3] Colaboró con la revista La Aurora y el diario El Porvenir.
 [4] En 1905 fue designada Visitadora General de Escuelas por el presidente Ramón Cifuentes.
@@ -116,7 +122,7 @@ PRESENTACIÓN
 
 CRONOLOGÍA
 [7] 1910 Viaja a Lima y Buenos Aires.
-[8] 1915 Se casa con el médico Julio Barros. Dona su biblioteca a la Escuela Normal de Preceptoras.
+[8] 1915 Se casa con el médico Julio Barros, nacido en Lima. Dona su biblioteca a la Escuela Normal de Preceptoras.
 [9] 1920 Es elegida presidenta de la Sociedad de Maestras de Aconcagua.
 [10] 1934 Es sepultada en el Cementerio General."""
 
@@ -175,6 +181,9 @@ INVENTARIO
 - forms: todas las expresiones con que el documento, en cualquiera de sus unidades, nombra a
   la entidad, copiadas tal como están escritas: el nombre completo, las formas cortas ("Marchant") y las descripciones que
   la refieren ("ese establecimiento", "la educadora"). Sin pronombres ("ella", "lo", "su").
+- known_as: si el documento escribe solo una parte del nombre, un seudónimo o un apodo, y sabes
+  el nombre completo con que se conoce a la entidad, escríbelo aquí ("el Maestro Lagos" =>
+  "Darío Lagos Ortúzar"). null en los demás casos, que son casi todos.
 - description: una frase breve que identifique a la entidad (quién o qué es, de dónde, de
   cuándo). Aquí sí puedes usar lo que sabes. null si no tienes nada que agregar.
 - time: solo para eventos y períodos con nombre, su fecha o intervalo; null en los demás.
@@ -339,6 +348,12 @@ TIEMPO (campo time de cada afirmación)
   Si solo puedes acotarlo (por el lapso vital, por hechos cercanos), usa un rango con
   explicit=false; nunca inventes una fecha precisa.
 - En una entrada de cronología, la fecha inicial es la fecha de sus hechos (explicit=true).
+- Un hecho que la unidad solo menciona de paso, en un participio, una relativa o una aposición
+  ("el médico Julio Barros, nacido en Lima"), no toma la fecha de la entrada ni la de la
+  oración: lleva la suya si el texto la da ("fundada ese año") y si no, unknown o un rango que
+  puedas acotar.
+- Una edad ("a los dieciocho años") o un hecho fechado ("al estallar la guerra") permiten
+  calcular la fecha: úsala con explicit=false.
 - Una fecha nunca es un argumento ni una entidad.
 """ + FORMATO_TIEMPO + "\n"
 
@@ -365,7 +380,8 @@ entre comillas es un literal; un id es una entidad.
     explicit=false)
 [1] trasladarse {sujeto: e1, a: e3}, 1889
     ingresar {sujeto: e1, a: e4}, 1889
-    (verbo pronominal; "logró" se omite)
+    (verbo pronominal; "logró" se omite; la edad y el año de nacimiento dan 1889, con
+    explicit=false)
 [2] trabajar {sujeto: e1, como: "inspectora", en: e5}
     ser directora {sujeto: e1, de: e5}, 1901
     (un literal con su marcador; "ese establecimiento" es una forma de e5; regla 4)
@@ -381,7 +397,9 @@ entre comillas es un literal; un id es una entidad.
 [7] viajar {sujeto: e1, a: e13, a: e14}, 1910
     (el marcador omitido por la coordinación se repite)
 [8] casarse {sujeto: e1, con: e15}, 1915
+    nacer {sujeto: e15, en: e13}
     donar {sujeto: e1, objeto: "su biblioteca", a: e4}, 1915
+    (el nacimiento va de paso: la entrada no lo fecha, y su time es unknown)
 [9] elegir presidenta {objeto: e1, de: e16}, 1920
     (pasiva sin agente: nadie es sujeto y la elegida es el objeto; regla 4)
 [10] sepultar {objeto: e1, en: e17}, 1934
@@ -435,14 +453,30 @@ esperable es que la mayoría de las unidades no tenga nada nuevo (has_statements
 inventes para rellenar."""
 
 
-def statements_user(prefix: str, units: List[int], added: str = "", found: str = "") -> str:
+CORRECTION = """
+
+CORRECCIÓN
+En una respuesta anterior, estas afirmaciones quedaron sin ningún participante que sea una
+entidad, porque dejaron una entidad del INVENTARIO dentro de un literal, y así no se pueden
+conectar al grafo:
+{correction}
+Responde de nuevo cada una de las UNIDADES A RESPONDER, con todas sus afirmaciones. Aplica la
+regla 4 de VALORES: la entidad va como argumento con su id y el sustantivo que la rige pasa al
+predicado. Si el hecho es una valoración o no tiene ningún participante que sea una entidad,
+no lo extraigas."""
+
+
+def statements_user(prefix: str, units: List[int], added: str = "", found: str = "",
+                    correction: str = "") -> str:
     """The user message of one step-2 call: the document's fixed prefix, then what changes.
 
     `added` are the entities declared since the inventory, `found` what an earlier pass
-    extracted from these units (a gleaning call when given).
+    extracted from these units (a gleaning call when given), `correction` the statements of
+    an earlier answer that left an entity inside a literal (a retry).
     """
     asked = ", ".join(str(u) for u in units)
     text = prefix + (ADDED.format(added=added) if added else "")
     if found:
         return text + GLEANING.format(found=found, units=asked)
+    text += CORRECTION.format(correction=correction) if correction else ""
     return text + REQUEST.format(units=asked)
