@@ -546,3 +546,9 @@ def test_the_v4_rules_are_in_the_prompts():
     assert "no toma la fecha de la entrada" in statements      # G4
     assert "Una edad" in statements                            # G11
     assert "nacer {sujeto: e15, en: e13}\n" in statements      # the example shows G4
+
+
+def test_the_correction_keeps_what_the_literal_said():
+    text = prompts_v3.statements_user("PREFIJO", [3], correction="[3] finalizar {sujeto: \"x\"}")
+    assert "gestionar la apertura {de: e12}, nunca gestionar {objeto: e12}" in text
+    assert text.endswith("UNIDADES A RESPONDER: 3")

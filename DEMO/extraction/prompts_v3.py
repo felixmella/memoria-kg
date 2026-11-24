@@ -462,8 +462,10 @@ conectar al grafo:
 {correction}
 Responde de nuevo cada una de las UNIDADES A RESPONDER, con todas sus afirmaciones. Aplica la
 regla 4 de VALORES: la entidad va como argumento con su id y el sustantivo que la rige pasa al
-predicado. Si el hecho es una valoración o no tiene ningún participante que sea una entidad,
-no lo extraigas."""
+predicado, sin perder nada de lo que el literal decía: "gestionó la apertura de la Biblioteca
+Popular" => gestionar la apertura {{de: e12}}, nunca gestionar {{objeto: e12}}, que afirmaría otro
+hecho. Si el hecho es una valoración o no tiene ningún participante que sea una entidad, no lo
+extraigas."""
 
 
 def statements_user(prefix: str, units: List[int], added: str = "", found: str = "",
