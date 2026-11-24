@@ -19,6 +19,12 @@ Where this document and either of those differ, this one holds. Where this docum
 code differ about what exists, the code holds: field, property and module names proposed
 here are suggestions unless section 1 says they exist.
 
+**Since 2026-11-24 the next work is in `REVISION_PLAN.md`:** revise this process with the
+gaps the whole-corpus build showed (open decisions 3, 4 and 5 of section 15 among them),
+build a fair triple method next to it, and freeze both for the final runs. `ROADMAP.md`
+covers what follows: the runs, the evaluation, the application, the report. This document
+stays the reference for the design.
+
 ## 0. Ground rules
 
 Read `CLAUDE.md` first. The rules that matter most here:
@@ -282,9 +288,11 @@ snapshot `corpus-v3-01-991.json.gz` (the full one, with vectors, stays local). A
 editors' links, 77% of the pages linked from several minisites are whole (85% of the pairs,
 a figure half of whose misses come from one hub). On the way: a busy model (429) now
 requeues and cools down; requests time out (300 s, judges 45 s, embeddings 30 s); the
-document-graph labels record their coverage. Still to do: decision 4's remedy for homonyms
-joined by name (works and events with disagreeing dates or descriptions), the hand
-labelling of `data/audit/`. The graph is on Aura since 2026-11-19 (the instance had been
+document-graph labels record their coverage. The build is kept as it is (git tag
+`corpus-v3-01`): no correction pass is applied to it. Decision 4's remedy (the judge for
+identical names) moves into the revised process instead, with the other gaps the build
+showed (`REVISION_PLAN.md`). The hand labelling of `data/audit/` gives way to labelling in
+the application (`ROADMAP.md`). The graph is on Aura since 2026-11-19 (the instance had been
 paused, not deleted, and replaced build-02 there). The commands that built it, for a
 rebuild or a new run:
 

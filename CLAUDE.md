@@ -4,14 +4,20 @@ The code is in `DEMO/`; run everything from there with `DEMO/.venv` (Python 3.13
 (report, proposal) is Spanish; code, comments and commits are English.
 
 The document-graph extraction (schema version 3) is built and has been run on the whole
-corpus: build `corpus-v3-01`, 991 minisites (`data/output/EXPERIMENTS.md`, "The corpus").
-The current work is evaluating it, correcting homonyms joined by name, and writing the
-report. `IMPLEMENTATION_PLAN.md` is the plan: what exists, the design, the open decisions.
-Read it before starting a session.
+corpus: build `corpus-v3-01`, 991 minisites (`data/output/EXPERIMENTS.md`, "The corpus";
+git tag `corpus-v3-01`). That build stays as it is: it is the report's first full run, and
+no correction pass is applied to it.
+
+The current work is revising the process, and building a fair triple method next to it, so
+both can be frozen for the final runs: `REVISION_PLAN.md` (the known gaps with their
+evidence, the triple design, the freeze criteria). What follows the freeze (the runs, the
+evaluation, the application, the report) is in `ROADMAP.md`. `IMPLEMENTATION_PLAN.md`
+remains the design of record: what exists, the design, the open decisions. Read the
+revision plan, and the parts of the plan it cites, before starting a session.
 
 Where the corpus build lives: the Docker container `memoria-neo4j-corpus-v3-01` (Bolt on
-7694; point a CLI at it with `NEO4J_LOCAL_URI` and the password in the environment, which
-wins over `.env`), the full snapshot `data/snapshots/corpus-v3-01-991-full.json.gz`
+7694, Docker Desktop must be running; point a CLI at it with `NEO4J_LOCAL_URI` and the
+password in the environment, which wins over `.env`), the full snapshot `data/snapshots/corpus-v3-01-991-full.json.gz`
 (gitignored, 214 MB, the only file an aligned load can continue from), the vector-free one
 `corpus-v3-01-991.json.gz` (committed), and the Aura instance (a showcase copy; it pauses
 when unused and then does not resolve in DNS until resumed).

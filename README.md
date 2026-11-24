@@ -91,8 +91,11 @@ all their mentions on one entity of the graph (`eval_links.py`).
 **What is still weak**, and measured: 19% of the extracted statements name no entity (facts
 about processes or unnamed institutions) and are not loaded; 15% keep an entity inside a
 literal; 22% have no time anchor. Entities joined across minisites by an identical name skip
-the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). Faithfulness to
-the text is being measured by hand on sampled sheets (`data/audit/`).
+the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). This build is
+kept as the first full run. The gaps it showed are being fixed in the process before the
+final runs, together with a triple method built for a fair comparison
+([`REVISION_PLAN.md`](REVISION_PLAN.md)). Faithfulness to the text is still to be measured
+([`ROADMAP.md`](ROADMAP.md)).
 
 Every run, build and figure is recorded in
 [`DEMO/data/output/EXPERIMENTS.md`](DEMO/data/output/EXPERIMENTS.md).
@@ -101,10 +104,14 @@ Every run, build and figure is recorded in
 
 - `DEMO/data/snapshots/corpus-v3-01-991.json.gz`: the whole graph without its vectors (14 MB).
   `python snapshot.py import <file> --to local` restores it into a Neo4j database.
-- A copy on Neo4j Aura, for queries.
+- A copy on Neo4j Aura, for queries. `DEMO/queries/showcase.cypher` holds 27 tested ones:
+  one statement and its participants, a life assembled from 43 minisites, who appointed whom
+  to what, where the sources disagree, the alignment judge's reasons, and drawable views of
+  the whole graph.
 - `DEMO/explorer/build.py` makes a self-contained page from a snapshot: entity search, a
   timeline with the role of the entity in each statement, each statement's sentence and
   minisite, a date filter, the neighbourhood, and versions of one fact across sentences.
+- `DEMO/data/figures/`: the whole graph in two pictures (`DEMO/overview_figure.py`).
 
 ## Repository layout
 
@@ -119,6 +126,8 @@ DEMO/
   eval_links.py     score alignment against the editors' links
   audit_statements.py, audit_alignment.py   sheets to label by hand, and their scores
   explorer/         the static explorer: build.py and its page template
+  queries/          Cypher queries for showing a graph (showcase.cypher)
+  overview_figure.py   a picture of a whole graph from its snapshot
   extraction/
     segment.py      sentences and chronology entries with offsets
     docgraph.py     the document-graph contract (schema version 3) and its checks
@@ -138,7 +147,10 @@ DEMO/
   data/output/      named runs, indexed in EXPERIMENTS.md
   data/snapshots/   graph snapshots
   data/audit/       labelling sheets
-IMPLEMENTATION_PLAN.md   the working plan: what exists, decisions, what is left
+  data/figures/     pictures of graphs, for the report
+IMPLEMENTATION_PLAN.md   the design of record: what exists, decisions
+REVISION_PLAN.md         the next work: the process revised and frozen, a fair triple method
+ROADMAP.md               after that: the final runs, evaluation, the application, the report
 ```
 
 ## Running it

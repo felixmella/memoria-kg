@@ -742,3 +742,21 @@ paused, not deleted: a paused instance does not resolve in DNS. The role query o
 (section 11) answers, e.g. Salvador Allende names Augusto Pinochet Comandante en Jefe del
 Ejército de Chile (1973-08-23); the canonical predicate is «designar», whose members also
 show the residue of the extraction («nombar», «>designar»).
+
+**Status (2026-11-24).** Kept as built: this is the report's first full run, and no
+correction pass is applied to it (git tag `corpus-v3-01`). The graph has 990 sources for
+991 minisites: «Hombres proletarios» names one entity in its inventory, and none of its 16
+statements cites it, so nothing of it is loaded. Queries for showing it are in
+`DEMO/queries/showcase.cypher`. Two pictures of it are in `data/figures/`
+(`overview_figure.py`): `corpus-v3-01-entidades.png` (the main component, 13,905 of the
+18,216 entities, linked when they share a statement) and `corpus-v3-01-afirmaciones.png`
+(42,086 statements and the same entities, as stored).
+
+What it showed about the process is what the revision fixes before the final runs
+(`REVISION_PLAN.md`, section 1):
+- identical names join without the judge: 1,518 entities in several minisites were joined
+  only that way, «Aurora de Chile» of 1812 and of 1938 among them;
+- names below the similarity floor never reach the judge («Pinochet»);
+- a predicate form joins a cluster for good after one judgment: 393 «asumir» and 84
+  «volver» sit under the label «reasumir»;
+- chronology entries lend their date to incidental facts.
