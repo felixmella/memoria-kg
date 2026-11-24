@@ -377,7 +377,11 @@ def extract_document_graph(
         traced=traced,
         input={"doc_id": source.doc_id, "n_units": len(units), "topic": topic,
                "parts": [p.model_dump(mode="json") for p in part_sources]},
-        metadata={"method": method, "model": model, **params},
+        # A trace attribute holds at most 200 characters: the paired run is named by its trace.
+        metadata={"method": method, "model": model,
+                  **{k: v for k, v in params.items() if k != "inventory_from"},
+                  **({"inventory_from_trace": params["inventory_from"]["trace_id"]}
+                     if "inventory_from" in params else {})},
         tags=[method, model, params["prompt_version"]],
         session_id=session_id,
     ) as trace:
