@@ -480,3 +480,48 @@ the evidence that settled it, so the report can state it.
 - Step 1 is the paired run's step 1 (its `origin == "inventory"` entries), checked again
   against the same texts; what the paired run's step 2 added is not given.
 - `batch.py --triples-from <run>`; method `document-triples`, prompt `triples-v4`.
+
+## 9. Validation and the freeze checklist (2026-11-24)
+
+The validation of section 4.1 is in `data/output/EXPERIMENTS.md`, "The revised process": the
+60 minisites realigned from corpus-v3-01's own extractions (`realign-v4-60`, which isolates
+the aligner), extracted and aligned anew (`validation-v4-60`), and as triples
+(`validation-triples-60`), plus two focused checks (`validation-v4-g4`,
+`validation-v4-correction`) and a judge replay. About USD 2.1 in all.
+
+What it showed, in short:
+
+- **Alignment.** Homonyms are kept apart (0 → 7 names on the same extractions: the juntas
+  of 1810 and 1932, of 1924 and 1973; a president and his son); «Pinochet» joins the
+  dictator; «asumir» is its own predicate; no label is a non-member; editors' links 89% →
+  91% of pairs and 80% → 83% of pages, with no more candidate wrong merges (34).
+- **Extraction.** Statements lost to literals 340 → 49, unloadable statements 953 → 666,
+  narrative statements without time 437 → 327, at +9% cost; 322 more statements in the
+  graph (+11%).
+- **Triples**, from the same inventories: 5,363 triples for 4,041 statements, none with
+  more than two participants against 29%; twice the normalized predicates (1,820 against
+  936) and 60% more canonical ones (1,035 against 645); more facts unanchored in time (13%
+  against 9%); entity alignment as good (91% of pairs, 84% of pages).
+- **Found and fixed during the validation:** prompts that changed inside a document defeated
+  the judge look-ahead (800dd83); the literal correction sometimes replaced a phrase by its
+  entity (192bef8); the judge split long-lived parties by era (dfa6c34).
+
+The checklist of section 5:
+
+| Criterion | State |
+|---|---|
+| Every gap fixed or declared a limitation, with its count | Done: the gap table (7.2) and the limitations (7.5) |
+| A regression test from each real case | «Aurora de Chile» 1812 / 1938, «Pinochet», «Alone», «Bello», «CORFO», «asumir» / «reasumir» / «volver», «llevar a cabo» / «ocurrir», «Valdivia», the Fuerte Bulnes literal, the thin inventory: in the tests. Braulio Arenas's birth and the incidental dates are prompt rules: shown by `validation-v4-g4` |
+| Prompt and aligner versions bumped and recorded | `prompt_version` v4 (triples-v4), `ALIGN_PROMPT_VERSION` v4 |
+| `python -m pytest` passes; `test_data.py` loads every saved run | Yes, corpus-v3-01 and the validation runs included |
+| The 60-minisite validation shows the fixes and nothing worse | Yes, with the three corrections above applied after it |
+| A git tag marks the frozen code | Proposed `process-final`, for the author to set after reading this |
+
+Projected for the final runs, from the validation's costs scaled to the corpus (the judge's
+share grows with the graph, so these lean high):
+
+| Run | Extraction | Alignment |
+|---|---|---|
+| `corpus-v3-02` (v4, DeepSeek V4.1 Flash) | ≈ USD 4.6 | ≈ USD 5–6 |
+| the triple run from its inventories | ≈ USD 3.8 | ≈ USD 6–8 |
+| each other extraction model | ≈ USD 4–6 | ≈ USD 5–6 |

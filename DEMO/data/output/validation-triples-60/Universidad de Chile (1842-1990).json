@@ -1,0 +1,3555 @@
+{
+  "source": {
+    "doc_id": "Universidad de Chile (1842-1990)",
+    "article_id": "Universidad de Chile (1842-1990)",
+    "title": "Universidad de Chile (1842-1990)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-720.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Universidad de Chile (1842-1990)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 3332,
+        "text_sha1": "74e553001de7af3baf656205ad4cf260cf9eec62"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Universidad de Chile (1842-1990)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 21,
+        "n_units": 17,
+        "n_chars": 1525,
+        "text_sha1": "b78f034d9435855363e7996dae76a545017d6294"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "started_at": "2026-11-24T18:45:20+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-v4",
+      "n_units": 38,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Universidad de Chile (1842-1990)",
+      "document_digest": "fe17f7470616",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "prompt_version": "v4",
+        "trace_id": "bd1ac52b9773074757c99e9957675abb",
+        "started_at": "2026-11-24T18:24:50+00:00",
+        "cost": 0.00107,
+        "run": "validation-v4-60"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "ba77811264d30c4bcbc6176e18738141",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue fundada'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue fundada\", \"predicate\": \"ser fundado\", \"sujeto\": {\"entity\": \"e3\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"en ese período\"}, \"confidence\": 0.9, \"notes\": \"Pasiva sin agente; 'ese período' remite a la Colonia.\"}, {\"predicate_text\": \"fue\", \"predicate\": \"estar en\", \"sujeto\": {\"entity\": \"e3\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"La aposición 'en Santiago' ubica la universidad.\"}]}"
+      },
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "no cambiar {sujeto: \"La creación de la Universidad Católica\", objeto: \"esa privilegiada situación\"}, 1888"
+      },
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "significar {sujeto: \"La formación de profesionales\", objeto: \"la aparición de un nuevo actor en la Universidad y el país: el estudiantado\"}, XX"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "significar {sujeto: \"lo que\", objeto: \"su conformación como universidad nacional\"}"
+      },
+      {
+        "units": [
+          14
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ser {sujeto: \"La implementación de la reforma\", objeto: \"difícil\"}, 1960/1969"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: 'con'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se vivieron\", \"predicate\": \"vivirse\", \"sujeto\": {\"entity\": null, \"literal\": \"Nuevos aires\"}, \"objeto\": {\"entity\": null, \"literal\": null}, \"time\": {\"value\": \"1980/1989\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"mediados de la década de 1980\"}, \"confidence\": 0.6, \"notes\": \"El sujeto es un literal. La fecha se acota por la mención de mediados de la década de 1980.\"}, {\"predicate_text\": \"con\", \"predicate\": \"con\", \"sujeto\": {\"entity\": null, \"literal\": \"Nuevos aires\"}, \"objeto\": {\"entity\": \"e14\", \"literal\": null}, \"time\": {\"value\": \"1980/1989\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"mediados de la década de 1980\"}, \"confidence\": 0.6, \"notes\": \"Se interpreta la frase 'con la democratización de la FECH' como una relación entre 'Nuevos aires' y la FECH. La fecha se acota por la mención de mediados de la década de 1980.\"}]}"
+      },
+      {
+        "units": [
+          30
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: ':'\n{\"unit\": 30, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Nuevo Estatuto Orgánico de Universidades\", \"predicate\": \":\", \"sujeto\": {\"entity\": \"e28\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1931\"}, \"confidence\": 0.6, \"notes\": \"Entrada nominal sin verbo; no se afirma un hecho relacional claro. Se registra solo la existencia del estatuto en 1931.\"}]}"
+      },
+      {
+        "units": [
+          33
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: ':'\n{\"unit\": 33, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Convención de Reforma Universitaria de la FECH\", \"predicate\": \":\", \"sujeto\": {\"entity\": \"e31\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1966\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1966\"}, \"confidence\": 0.6, \"notes\": \"Entrada nominal; se registra la convención en 1966.\"}, {\"predicate_text\": \"es puesta en marcha\", \"predicate\": \"ser puesto en marcha\", \"sujeto\": {\"entity\": \"e17\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1966/1973\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"hasta 1973\"}, \"confidence\": 0.85, \"notes\": \"La reforma se pone en marcha hasta 1973.\"}]}"
+      },
+      {
+        "units": [
+          34
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: ':'\n{\"unit\": 34, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Golpe de Estado\", \"predicate\": \":\", \"sujeto\": {\"entity\": \"e18\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1973\"}, \"confidence\": 0.9, \"notes\": \"Entrada nominal; se registra el golpe de Estado de 1973.\"}, {\"predicate_text\": \"Intervención militar\", \"predicate\": \"ser intervenido militarmente\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1973\"}, \"confidence\": 0.8, \"notes\": \"'en las universidades' incluye a la Universidad de Chile; se resuelve por el tema.\"}, {\"predicate_text\": \"Inicio\", \"predicate\": \"iniciar\", \"sujeto\": {\"entity\": \"e32\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1973\"}, \"confidence\": 0.85, \"notes\": \"Entrada sin verbo; 'Inicio de Contrarreforma Universitaria'.\"}]}"
+      },
+      {
+        "units": [
+          35
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: ':'\n{\"unit\": 35, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Ley General de Universidades\", \"predicate\": \":\", \"sujeto\": {\"entity\": \"e33\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1981\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1981\"}, \"confidence\": 0.6, \"notes\": \"Entrada nominal; se registra la ley en 1981.\"}, {\"predicate_text\": \"pierde\", \"predicate\": \"perder\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1981\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1981\"}, \"confidence\": 0.85, \"notes\": \"El objeto literal 'sus sedes provinciales' no es entidad; se relaciona con el Instituto Pedagógico de Valparaíso por el contexto de la entrada.\"}, {\"predicate_text\": \"pasa a ser\", \"predicate\": \"pasar a ser\", \"sujeto\": {\"entity\": \"e19\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1981\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1981\"}, \"confidence\": 0.7, \"notes\": \"'un instituto profesional independiente' es literal; se vincula con el Instituto Pedagógico de Valparaíso por contexto.\"}]}"
+      },
+      {
+        "units": [
+          37
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: ':'\n{\"unit\": 37, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Retorno a la democracia\", \"predicate\": \":\", \"sujeto\": {\"entity\": \"e34\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1990\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1990\"}, \"confidence\": 0.9, \"notes\": \"Entrada nominal; se registra el retorno a la democracia en 1990.\"}, {\"predicate_text\": \"Fin\", \"predicate\": \"terminar\", \"sujeto\": {\"entity\": \"e34\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1990\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1990\"}, \"confidence\": 0.8, \"notes\": \"'Fin de los rectores delegados' se asocia al retorno a la democracia.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 6355,
+        "cached_tokens": 4096,
+        "completion_tokens": 3228,
+        "cost": 0.00118245624,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 6346,
+        "cached_tokens": 6272,
+        "completion_tokens": 2404,
+        "cost": 0.00073246768,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "prompt_tokens": 6370,
+        "cached_tokens": 6272,
+        "completion_tokens": 3089,
+        "cost": 0.00093620968,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1,
+          7,
+          8,
+          11,
+          14,
+          18
+        ],
+        "prompt_tokens": 6712,
+        "cached_tokens": 6272,
+        "completion_tokens": 1044,
+        "cost": 0.00036849568,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          30,
+          33,
+          34,
+          35,
+          37
+        ],
+        "prompt_tokens": 6334,
+        "cached_tokens": 6272,
+        "completion_tokens": 1136,
+        "cost": 0.00035849967999999996,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 136,
+      "text": "Durante la Colonia, la educación fue una tarea encabezada prioritariamente por la Iglesia Católica y, en menor medida, por los cabildos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 137,
+      "char_end": 242,
+      "text": "La primera y única universidad fundada en ese período fue la Real Universidad de San Felipe, en Santiago.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 243,
+      "char_end": 461,
+      "text": "La independencia de Chile, señaló la necesidad de formar un nuevo tipo de ciudadano, que fuese proclive a las ideas patrióticas y nacionales; entonces surgió el Instituto Nacional como modelo para la educación pública.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 463,
+      "char_end": 612,
+      "text": "La Universidad de San Felipe, se transformó en la Universidad de Chile, inaugurada en 1843 y cuyo primer rector fue el sabio venezolano Andrés Bello.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 613,
+      "char_end": 765,
+      "text": "Durante el resto del siglo XIX, otros connotados intelectuales ocuparon este cargo, como Ignacio Domeyko, Diego Barros Arana y José Victorino Lastarria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 767,
+      "char_end": 961,
+      "text": "Durante los primeros años, la Universidad de Chile fue expandiendo sus planes de estudio y creando nuevas facultades, consolidándose como la principal institución de educación superior del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 962,
+      "char_end": 1096,
+      "text": "La universidad fue nombrada Superintendencia de Educación, lo cual le otorgó un rol decisivo en la estructura de la educación chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1097,
+      "char_end": 1183,
+      "text": "La creación de la Universidad Católica, en 1888, no cambió esa privilegiada situación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1185,
+      "char_end": 1383,
+      "text": "La formación de profesionales, aspecto ligado al surgimiento de la clase media urbana, significó a comienzos del siglo XX la aparición de un nuevo actor en la Universidad y el país: el estudiantado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1384,
+      "char_end": 1564,
+      "text": "En 1906 fue creada la Federación de Estudiantes de la Universidad de Chile, FECH, organización que tuvo una activa participación en los movimientos sociales de principios de siglo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1566,
+      "char_end": 1700,
+      "text": "La universidad continuó su expansión durante las décadas siguientes, liderada por rectores como Juvenal Hernández y Juan Gómez Millas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1701,
+      "char_end": 1851,
+      "text": "Traspasó las fronteras capitalinas e inició un proceso de fundación de sedes provinciales, lo que significó su conformación como universidad nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1852,
+      "char_end": 2110,
+      "text": "Sin embargo, la burocratización, las crecientes demandas por una democratización en su estructura y las tendencias ideológicas de la década de 1960, hicieron que sus distintos estamentos, pero en especial los estudiantes, exigieran una reforma universitaria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2111,
+      "char_end": 2266,
+      "text": "A través de ella se buscaba, en líneas generales, una mayor dedicación a la investigación y a los problemas sociales, así como el cogobierno universitario.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2268,
+      "char_end": 2400,
+      "text": "La implementación de la reforma fue difícil, debido a las visiones opuestas sobre el rol de la sociedad, el Estado y la universidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2401,
+      "char_end": 2569,
+      "text": "En verdad, tal hecho no hizo sino reflejar las profundas diferencias políticas existentes en el país, que alcanzaron su máxima expresión con el golpe de Estado de 1973.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2570,
+      "char_end": 2737,
+      "text": "Éste impuso la intervención militar en la institución, la disolución de la FECH y una contrarreforma que se repitió también en los otros centros de educación superior.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2738,
+      "char_end": 2864,
+      "text": "La Universidad de Chile sufrió drásticos cambios en su estructura, perdiendo sus sedes provinciales y el Instituto Pedagógico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2866,
+      "char_end": 3000,
+      "text": "Nuevos aires se vivieron a mediados de la década de 1980, con la democratización de la FECH y la defensa del patrimonio universitario.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3001,
+      "char_end": 3163,
+      "text": "El retorno a la democracia, en 1990, permitió finalizar con el sistema de rectores delegados, meta ambicionada durante largos años por la comunidad universitaria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3164,
+      "char_end": 3331,
+      "text": "Desde entonces, la Universidad de Chile ha intentado continuar por su senda histórica, aquella que la sitúa como una institución de carácter público, laica y nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 259,
+      "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 261,
+      "char_end": 337,
+      "text": "1843\nInauguración de la Universidad de Chile. Andrés Bello asume como rector",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 339,
+      "char_end": 409,
+      "text": "1846\nInicio de la publicación de los Anales de la Universidad de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 411,
+      "char_end": 449,
+      "text": "1867\nIgnacio Domeyko asume como rector",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 451,
+      "char_end": 489,
+      "text": "1869\nCreación del Instituto Pedagógico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 491,
+      "char_end": 586,
+      "text": "1879\nNueva Ley sobre instrucción secundaria y superior modifica los atributos de la Universidad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 588,
+      "char_end": 667,
+      "text": "1906\nFundación de la Federación de Estudiantes de la Universidad de Chile, FECH",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 669,
+      "char_end": 735,
+      "text": "1920\nDisolución de la FECH por el gobierno de Juan Luis Sanfuentes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 737,
+      "char_end": 794,
+      "text": "1927\nCreación de la Superintendencia de Educación Pública",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 796,
+      "char_end": 841,
+      "text": "1931\nNuevo Estatuto Orgánico de Universidades",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 843,
+      "char_end": 885,
+      "text": "1936\nInauguración de la Biblioteca Central",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 887,
+      "char_end": 985,
+      "text": "1954\nIncorporación del Instituto Pedagógico de Valparaíso, iniciando la expansión hacia provincias",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 987,
+      "char_end": 1160,
+      "text": "1966\nConvención de Reforma Universitaria de la FECH (Federación de Estudiantes de la Universidad de Chile). Primeros atisbos de la Reforma que es puesta en marcha hasta 1973",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1162,
+      "char_end": 1265,
+      "text": "1973\nGolpe de Estado. Intervención militar en las universidades. Inicio de Contrarreforma Universitaria",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1267,
+      "char_end": 1430,
+      "text": "1981\nLey General de Universidades. La Universidad de Chile pierde sus sedes provinciales. El Instituto Pedagógico pasa a ser un instituto profesional independiente",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1432,
+      "char_end": 1463,
+      "text": "1984\nDemocratización de la FECH",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 1465,
+      "char_end": 1524,
+      "text": "1990\nRetorno a la democracia. Fin de los rectores delegados",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Iglesia Católica",
+      "type": "ORG",
+      "forms": [
+        "la Iglesia Católica"
+      ],
+      "known_as": null,
+      "description": "Institución religiosa que encabezó la educación durante la Colonia en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "cabildos",
+      "type": "ORG",
+      "forms": [
+        "los cabildos"
+      ],
+      "known_as": null,
+      "description": "Corporaciones municipales coloniales que también participaban en la educación.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Real Universidad de San Felipe",
+      "type": "ORG",
+      "forms": [
+        "la Real Universidad de San Felipe",
+        "La Universidad de San Felipe"
+      ],
+      "known_as": null,
+      "description": "Primera y única universidad fundada en Chile durante la Colonia, en Santiago; origen de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile, sede de la Real Universidad de San Felipe y de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "independencia de Chile",
+      "type": "EVENT",
+      "forms": [
+        "La independencia de Chile"
+      ],
+      "known_as": null,
+      "description": "Proceso de emancipación de Chile de la Corona española, a comienzos del siglo XIX.",
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "Instituto Nacional",
+      "type": "ORG",
+      "forms": [
+        "el Instituto Nacional"
+      ],
+      "known_as": null,
+      "description": "Establecimiento educacional chileno fundado en 1813, modelo de la educación pública.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "la Universidad de Chile",
+        "La universidad",
+        "la universidad",
+        "universidad nacional",
+        "la institución"
+      ],
+      "known_as": null,
+      "description": "Universidad pública chilena fundada en 1842 e inaugurada en 1843, principal institución de educación superior del país.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Andrés Bello",
+      "type": "PERSON",
+      "forms": [
+        "el sabio venezolano Andrés Bello",
+        "Andrés Bello"
+      ],
+      "known_as": null,
+      "description": "Intelectual venezolano, primer rector de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Ignacio Domeyko",
+      "type": "PERSON",
+      "forms": [
+        "Ignacio Domeyko"
+      ],
+      "known_as": null,
+      "description": "Intelectual y científico, rector de la Universidad de Chile desde 1867.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Diego Barros Arana",
+      "type": "PERSON",
+      "forms": [
+        "Diego Barros Arana"
+      ],
+      "known_as": null,
+      "description": "Historiador e intelectual chileno, rector de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "José Victorino Lastarria",
+      "type": "PERSON",
+      "forms": [
+        "José Victorino Lastarria"
+      ],
+      "known_as": null,
+      "description": "Intelectual y político chileno, rector de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Superintendencia de Educación",
+      "type": "ROLE",
+      "forms": [
+        "Superintendencia de Educación",
+        "superintendencia de educación"
+      ],
+      "known_as": null,
+      "description": "Rol de supervisión de la educación chilena que asumió la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Universidad Católica",
+      "type": "ORG",
+      "forms": [
+        "la Universidad Católica"
+      ],
+      "known_as": null,
+      "description": "Universidad privada chilena fundada en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "Federación de Estudiantes de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "la Federación de Estudiantes de la Universidad de Chile",
+        "FECH",
+        "Federación de Estudiantes de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Organización estudiantil de la Universidad de Chile, fundada en 1906.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Juvenal Hernández",
+      "type": "PERSON",
+      "forms": [
+        "Juvenal Hernández"
+      ],
+      "known_as": null,
+      "description": "Rector de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Juan Gómez Millas",
+      "type": "PERSON",
+      "forms": [
+        "Juan Gómez Millas"
+      ],
+      "known_as": null,
+      "description": "Rector de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "reforma universitaria",
+      "type": "EVENT",
+      "forms": [
+        "una reforma universitaria",
+        "la reforma",
+        "Reforma",
+        "Reforma Universitaria"
+      ],
+      "known_as": null,
+      "description": "Movimiento de reforma de la universidad chilena, impulsado desde mediados de los años 1960 hasta 1973.",
+      "time": {
+        "value": "1960/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "golpe de Estado de 1973",
+      "type": "EVENT",
+      "forms": [
+        "el golpe de Estado de 1973",
+        "Golpe de Estado"
+      ],
+      "known_as": null,
+      "description": "Golpe militar del 11 de septiembre de 1973 que derrocó al gobierno de Salvador Allende.",
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Instituto Pedagógico",
+      "type": "ORG",
+      "forms": [
+        "el Instituto Pedagógico",
+        "Instituto Pedagógico"
+      ],
+      "known_as": null,
+      "description": "Institución de formación docente creada en 1869, dependiente de la Universidad de Chile hasta 1981.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Ley Orgánica",
+      "type": "WORK",
+      "forms": [
+        "la Ley Orgánica"
+      ],
+      "known_as": null,
+      "description": "Ley de 1842 que creó la Universidad de Chile.",
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1842"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Facultad de Ciencias Físicas y Matemáticas",
+      "type": "ORG",
+      "forms": [
+        "Facultades de Ciencias Físicas y Matemáticas"
+      ],
+      "known_as": null,
+      "description": "Facultad creada junto con la fundación de la Universidad de Chile en 1842.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Facultad de Ciencias Físicas y Matemáticas'"
+      ]
+    },
+    {
+      "id": "e22",
+      "name": "Facultad de Medicina",
+      "type": "ORG",
+      "forms": [
+        "de Medicina"
+      ],
+      "known_as": null,
+      "description": "Facultad creada junto con la fundación de la Universidad de Chile en 1842.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Facultad de Medicina'"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "Facultad de Humanidades",
+      "type": "ORG",
+      "forms": [
+        "la Facultad de Humanidades"
+      ],
+      "known_as": null,
+      "description": "Facultad creada en 1842 que se convirtió en superintendencia de educación.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Anales de la Universidad de Chile",
+      "type": "WORK",
+      "forms": [
+        "los Anales de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Publicación académica de la Universidad de Chile, iniciada en 1846.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Ley sobre instrucción secundaria y superior",
+      "type": "WORK",
+      "forms": [
+        "Nueva Ley sobre instrucción secundaria y superior"
+      ],
+      "known_as": null,
+      "description": "Ley de 1879 que modificó los atributos de la Universidad de Chile.",
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1879"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Juan Luis Sanfuentes",
+      "type": "PERSON",
+      "forms": [
+        "el gobierno de Juan Luis Sanfuentes"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile entre 1915 y 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Superintendencia de Educación Pública",
+      "type": "ORG",
+      "forms": [
+        "la Superintendencia de Educación Pública"
+      ],
+      "known_as": null,
+      "description": "Organismo creado en 1927 para supervisar la educación pública chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Estatuto Orgánico de Universidades",
+      "type": "WORK",
+      "forms": [
+        "Nuevo Estatuto Orgánico de Universidades"
+      ],
+      "known_as": null,
+      "description": "Normativa universitaria chilena de 1931.",
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Biblioteca Central",
+      "type": "ORG",
+      "forms": [
+        "la Biblioteca Central"
+      ],
+      "known_as": null,
+      "description": "Biblioteca de la Universidad de Chile inaugurada en 1936.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Instituto Pedagógico de Valparaíso",
+      "type": "ORG",
+      "forms": [
+        "el Instituto Pedagógico de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Instituto incorporado en 1954, que inició la expansión de la Universidad de Chile hacia provincias.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e19"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Convención de Reforma Universitaria de la FECH",
+      "type": "EVENT",
+      "forms": [
+        "Convención de Reforma Universitaria de la FECH"
+      ],
+      "known_as": null,
+      "description": "Convención estudiantil de 1966 que impulsó la reforma universitaria.",
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e17"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Contrarreforma Universitaria",
+      "type": "EVENT",
+      "forms": [
+        "Contrarreforma Universitaria",
+        "una contrarreforma"
+      ],
+      "known_as": null,
+      "description": "Proceso de reversión de la reforma universitaria iniciado tras el golpe de Estado de 1973.",
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Ley General de Universidades",
+      "type": "WORK",
+      "forms": [
+        "Ley General de Universidades"
+      ],
+      "known_as": null,
+      "description": "Ley de 1981 que reestructuró el sistema universitario chileno.",
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "retorno a la democracia",
+      "type": "EVENT",
+      "forms": [
+        "El retorno a la democracia",
+        "Retorno a la democracia"
+      ],
+      "known_as": null,
+      "description": "Proceso de restauración democrática en Chile en 1990.",
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "fue una tarea encabezada",
+      "predicate": "encabezar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la educación"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante la Colonia"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: la Iglesia Católica encabezó la educación durante la Colonia.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 136,
+        "text": "Durante la Colonia, la educación fue una tarea encabezada prioritariamente por la Iglesia Católica y, en menor medida, por los cabildos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue una tarea encabezada",
+      "predicate": "encabezar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la educación"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante la Colonia"
+      },
+      "confidence": 0.7,
+      "notes": "Los cabildos encabezaron la educación 'en menor medida'; se conserva el hecho con menor confianza.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 136,
+        "text": "Durante la Colonia, la educación fue una tarea encabezada prioritariamente por la Iglesia Católica y, en menor medida, por los cabildos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue fundada",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La única universidad fundada en ese período (la Colonia) es la Real Universidad de San Felipe; el lugar, Santiago, se toma de la aposición.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 137,
+        "char_end": 242,
+        "text": "La primera y única universidad fundada en ese período fue la Real Universidad de San Felipe, en Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue fundada'"
+      ]
+    },
+    {
+      "predicate_text": "surgió",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es el Instituto Nacional, mencionado al final de la unidad.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 243,
+        "char_end": 461,
+        "text": "La independencia de Chile, señaló la necesidad de formar un nuevo tipo de ciudadano, que fuese proclive a las ideas patrióticas y nacionales; entonces surgió el Instituto Nacional como modelo para la educación pública.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgió",
+      "predicate": "surgir como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "modelo para la educación pública"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 243,
+        "char_end": 461,
+        "text": "La independencia de Chile, señaló la necesidad de formar un nuevo tipo de ciudadano, que fuese proclive a las ideas patrióticas y nacionales; entonces surgió el Instituto Nacional como modelo para la educación pública.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se transformó",
+      "predicate": "transformarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 463,
+        "char_end": 612,
+        "text": "La Universidad de San Felipe, se transformó en la Universidad de Chile, inaugurada en 1843 y cuyo primer rector fue el sabio venezolano Andrés Bello.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inaugurada",
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1843",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1843"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 463,
+        "char_end": 612,
+        "text": "La Universidad de San Felipe, se transformó en la Universidad de Chile, inaugurada en 1843 y cuyo primer rector fue el sabio venezolano Andrés Bello.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "primer rector"
+        }
+      ],
+      "time": {
+        "value": "1843",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El primer rector de la Universidad de Chile; se acota a 1843 por la inauguración.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 463,
+        "char_end": 612,
+        "text": "La Universidad de San Felipe, se transformó en la Universidad de Chile, inaugurada en 1843 y cuyo primer rector fue el sabio venezolano Andrés Bello.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "este cargo"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el resto del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": "'Este cargo' remite al rectorado de la Universidad de Chile.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 613,
+        "char_end": 765,
+        "text": "Durante el resto del siglo XIX, otros connotados intelectuales ocuparon este cargo, como Ignacio Domeyko, Diego Barros Arana y José Victorino Lastarria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "este cargo"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el resto del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 613,
+        "char_end": 765,
+        "text": "Durante el resto del siglo XIX, otros connotados intelectuales ocuparon este cargo, como Ignacio Domeyko, Diego Barros Arana y José Victorino Lastarria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "este cargo"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el resto del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 613,
+        "char_end": 765,
+        "text": "Durante el resto del siglo XIX, otros connotados intelectuales ocuparon este cargo, como Ignacio Domeyko, Diego Barros Arana y José Victorino Lastarria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue expandiendo",
+      "predicate": "expandir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus planes de estudio"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante los primeros años"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 767,
+        "char_end": 961,
+        "text": "Durante los primeros años, la Universidad de Chile fue expandiendo sus planes de estudio y creando nuevas facultades, consolidándose como la principal institución de educación superior del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creando",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "nuevas facultades"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante los primeros años"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 767,
+        "char_end": 961,
+        "text": "Durante los primeros años, la Universidad de Chile fue expandiendo sus planes de estudio y creando nuevas facultades, consolidándose como la principal institución de educación superior del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consolidándose",
+      "predicate": "consolidarse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la principal institución de educación superior del país"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante los primeros años"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 767,
+        "char_end": 961,
+        "text": "Durante los primeros años, la Universidad de Chile fue expandiendo sus planes de estudio y creando nuevas facultades, consolidándose como la principal institución de educación superior del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue nombrada",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente; la universidad fue nombrada Superintendencia de Educación.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 962,
+        "char_end": 1096,
+        "text": "La universidad fue nombrada Superintendencia de Educación, lo cual le otorgó un rol decisivo en la estructura de la educación chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "otorgó",
+      "predicate": "otorgar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "lo cual"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un rol decisivo en la estructura de la educación chilena"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "El sujeto 'lo cual' remite al nombramiento como Superintendencia; no es entidad, se deja como literal.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 962,
+        "char_end": 1096,
+        "text": "La universidad fue nombrada Superintendencia de Educación, lo cual le otorgó un rol decisivo en la estructura de la educación chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "no cambió",
+      "predicate": "no cambiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La creación de la Universidad Católica"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "esa privilegiada situación"
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1888"
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto contiene la entidad e13; según la regla 4 el sustantivo principal 'creación' pasa al predicado, pero el hecho es negativo y el objeto es una descripción. Se deja como literal con baja confianza.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1097,
+        "char_end": 1183,
+        "text": "La creación de la Universidad Católica, en 1888, no cambió esa privilegiada situación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7",
+        "e13"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "significó",
+      "predicate": "significar la aparición de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La formación de profesionales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a comienzos del siglo XX"
+      },
+      "confidence": 0.55,
+      "notes": "Regla 4: 'la aparición de un nuevo actor en la Universidad y el país: el estudiantado' contiene e7; el sustantivo principal 'la aparición de un nuevo actor en ...: el estudiantado' pasa al predicado y e7 queda como objeto. El sujeto 'La formación de profesionales' no es entidad.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1185,
+        "char_end": 1383,
+        "text": "La formación de profesionales, aspecto ligado al surgimiento de la clase media urbana, significó a comienzos del siglo XX la aparición de un nuevo actor en la Universidad y el país: el estudiantado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue creada",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1906"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1384,
+        "char_end": 1564,
+        "text": "En 1906 fue creada la Federación de Estudiantes de la Universidad de Chile, FECH, organización que tuvo una activa participación en los movimientos sociales de principios de siglo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una activa participación en los movimientos sociales de principios de siglo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1384,
+        "char_end": 1564,
+        "text": "En 1906 fue creada la Federación de Estudiantes de la Universidad de Chile, FECH, organización que tuvo una activa participación en los movimientos sociales de principios de siglo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuó",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su expansión"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "durante las décadas siguientes"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1566,
+        "char_end": 1700,
+        "text": "La universidad continuó su expansión durante las décadas siguientes, liderada por rectores como Juvenal Hernández y Juan Gómez Millas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "liderada",
+      "predicate": "ser liderado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "durante las décadas siguientes"
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con agente: el agente es Juvenal Hernández.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1566,
+        "char_end": 1700,
+        "text": "La universidad continuó su expansión durante las décadas siguientes, liderada por rectores como Juvenal Hernández y Juan Gómez Millas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "liderada",
+      "predicate": "ser liderado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "durante las décadas siguientes"
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con agente: el agente es Juan Gómez Millas.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1566,
+        "char_end": 1700,
+        "text": "La universidad continuó su expansión durante las décadas siguientes, liderada por rectores como Juvenal Hernández y Juan Gómez Millas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Traspasó",
+      "predicate": "traspasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fronteras capitalinas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: la Universidad de Chile.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1701,
+        "char_end": 1851,
+        "text": "Traspasó las fronteras capitalinas e inició un proceso de fundación de sedes provinciales, lo que significó su conformación como universidad nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inició",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un proceso de fundación de sedes provinciales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1701,
+        "char_end": 1851,
+        "text": "Traspasó las fronteras capitalinas e inició un proceso de fundación de sedes provinciales, lo que significó su conformación como universidad nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "significó",
+      "predicate": "significar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "lo que"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su conformación como universidad nacional"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "El sujeto 'lo que' remite al proceso de fundación de sedes; no es entidad.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1701,
+        "char_end": 1851,
+        "text": "Traspasó las fronteras capitalinas e inició un proceso de fundación de sedes provinciales, lo que significó su conformación como universidad nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "exigieran",
+      "predicate": "exigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "la década de 1960"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es la Universidad de Chile (sus estamentos, en especial los estudiantes). La fecha se acota por la mención de la década de 1960.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1852,
+        "char_end": 2110,
+        "text": "Sin embargo, la burocratización, las crecientes demandas por una democratización en su estructura y las tendencias ideológicas de la década de 1960, hicieron que sus distintos estamentos, pero en especial los estudiantes, exigieran una reforma universitaria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se buscaba",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una mayor dedicación a la investigación y a los problemas sociales"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto es la reforma universitaria, mencionada en la unidad anterior. La fecha se acota por el contexto de la década de 1960.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2111,
+        "char_end": 2266,
+        "text": "A través de ella se buscaba, en líneas generales, una mayor dedicación a la investigación y a los problemas sociales, así como el cogobierno universitario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se buscaba",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el cogobierno universitario"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto es la reforma universitaria, mencionada en la unidad anterior. La fecha se acota por el contexto de la década de 1960.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2111,
+        "char_end": 2266,
+        "text": "A través de ella se buscaba, en líneas generales, una mayor dedicación a la investigación y a los problemas sociales, así como el cogobierno universitario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue difícil",
+      "predicate": "ser difícil la implementación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "difícil"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'La implementación de la reforma' contiene e17; 'la implementación de' pasa al predicado y e17 queda como sujeta. Fecha acotada por la década de 1960 mencionada en la unidad 12.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2268,
+        "char_end": 2400,
+        "text": "La implementación de la reforma fue difícil, debido a las visiones opuestas sobre el rol de la sociedad, el Estado y la universidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "alcanzaron",
+      "predicate": "alcanzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las profundas diferencias políticas existentes en el país"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su máxima expresión"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "el golpe de Estado de 1973"
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto es un literal; el objeto es un literal. La fecha se toma del evento mencionado.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2401,
+        "char_end": 2569,
+        "text": "En verdad, tal hecho no hizo sino reflejar las profundas diferencias políticas existentes en el país, que alcanzaron su máxima expresión con el golpe de Estado de 1973.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "impuso",
+      "predicate": "imponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la intervención militar en la institución"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'Éste' se refiere al golpe de Estado de 1973 (e18). 'La institución' se refiere a la Universidad de Chile (e7).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2570,
+        "char_end": 2737,
+        "text": "Éste impuso la intervención militar en la institución, la disolución de la FECH y una contrarreforma que se repitió también en los otros centros de educación superior.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impuso",
+      "predicate": "imponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la disolución de la FECH"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'Éste' se refiere al golpe de Estado de 1973 (e18). La FECH es e14.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2570,
+        "char_end": 2737,
+        "text": "Éste impuso la intervención militar en la institución, la disolución de la FECH y una contrarreforma que se repitió también en los otros centros de educación superior.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e14"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impuso",
+      "predicate": "imponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'Éste' se refiere al golpe de Estado de 1973 (e18).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2570,
+        "char_end": 2737,
+        "text": "Éste impuso la intervención militar en la institución, la disolución de la FECH y una contrarreforma que se repitió también en los otros centros de educación superior.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufrió",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "drásticos cambios en su estructura"
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es la Universidad de Chile (e7). La fecha se acota desde el golpe de 1973 en adelante.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2738,
+        "char_end": 2864,
+        "text": "La Universidad de Chile sufrió drásticos cambios en su estructura, perdiendo sus sedes provinciales y el Instituto Pedagógico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "perdiendo",
+      "predicate": "perder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus sedes provinciales"
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es la Universidad de Chile (e7). La fecha se acota desde el golpe de 1973 en adelante.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2738,
+        "char_end": 2864,
+        "text": "La Universidad de Chile sufrió drásticos cambios en su estructura, perdiendo sus sedes provinciales y el Instituto Pedagógico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "perdiendo",
+      "predicate": "perder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es la Universidad de Chile (e7). La fecha se acota desde el golpe de 1973 en adelante.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2738,
+        "char_end": 2864,
+        "text": "La Universidad de Chile sufrió drásticos cambios en su estructura, perdiendo sus sedes provinciales y el Instituto Pedagógico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vivieron",
+      "predicate": "vivirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Nuevos aires"
+        }
+      ],
+      "time": {
+        "value": "1980/1989",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a mediados de la década de 1980"
+      },
+      "confidence": 0.5,
+      "notes": "Hecho sin participante que sea entidad: 'Nuevos aires' es una metáfora. No se extrae.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2866,
+        "char_end": 3000,
+        "text": "Nuevos aires se vivieron a mediados de la década de 1980, con la democratización de la FECH y la defensa del patrimonio universitario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "permitió",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "finalizar con el sistema de rectores delegados"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1990"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es el retorno a la democracia (e34).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3001,
+        "char_end": 3163,
+        "text": "El retorno a la democracia, en 1990, permitió finalizar con el sistema de rectores delegados, meta ambicionada durante largos años por la comunidad universitaria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha intentado",
+      "predicate": "intentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "continuar por su senda histórica"
+        }
+      ],
+      "time": {
+        "value": "1990/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto es la Universidad de Chile (e7). 'Desde entonces' se refiere a 1990.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3164,
+        "char_end": 3331,
+        "text": "Desde entonces, la Universidad de Chile ha intentado continuar por su senda histórica, aquella que la sitúa como una institución de carácter público, laica y nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se aprueba",
+      "predicate": "aprobar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "crea",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se crean",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es la fundación de la Universidad de Chile.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se crean",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se crean",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convierte en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-11-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 19 de noviembre"
+      },
+      "confidence": 0.85,
+      "notes": "La relativa 'que se convierte' tiene por antecedente la Facultad de Humanidades.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 259,
+        "text": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inauguración",
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1843",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1843"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 261,
+        "char_end": 337,
+        "text": "1843\nInauguración de la Universidad de Chile. Andrés Bello asume como rector",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asume",
+      "predicate": "asumir como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1843",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1843"
+      },
+      "confidence": 0.9,
+      "notes": "'rector' se interpreta como el cargo de rector de la Universidad de Chile; se usa el cargo del inventario más próximo (Superintendencia de Educación) solo si el texto lo respalda; en rigor el texto dice 'rector', que no está en el inventario.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 261,
+        "char_end": 337,
+        "text": "1843\nInauguración de la Universidad de Chile. Andrés Bello asume como rector",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inicio",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1846",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1846"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; 'Inicio de la publicación' se lee como el comienzo de la publicación de los Anales.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 339,
+        "char_end": 409,
+        "text": "1846\nInicio de la publicación de los Anales de la Universidad de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asume",
+      "predicate": "asumir como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1867",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1867"
+      },
+      "confidence": 0.85,
+      "notes": "'rector' no es entidad del inventario; se aproxima al cargo de rector, pero el inventario no lo recoge. Se deja el cargo genérico como literal.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 411,
+        "char_end": 449,
+        "text": "1867\nIgnacio Domeyko asume como rector",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Creación",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1869",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1869"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 451,
+        "char_end": 489,
+        "text": "1869\nCreación del Instituto Pedagógico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "modifica",
+      "predicate": "modificar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1879"
+      },
+      "confidence": 0.9,
+      "notes": "El objeto es 'los atributos de la Universidad'; regla 4: el sustantivo principal pasa al predicado y la entidad queda como participante.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 491,
+        "char_end": 586,
+        "text": "1879\nNueva Ley sobre instrucción secundaria y superior modifica los atributos de la Universidad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fundación",
+      "predicate": "ser fundado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 588,
+        "char_end": 667,
+        "text": "1906\nFundación de la Federación de Estudiantes de la Universidad de Chile, FECH",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Disolución",
+      "predicate": "ser disuelto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 669,
+        "char_end": 735,
+        "text": "1920\nDisolución de la FECH por el gobierno de Juan Luis Sanfuentes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Disolución",
+      "predicate": "disolver",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.85,
+      "notes": "'el gobierno de Juan Luis Sanfuentes' se resuelve como el gobernante que dispuso la disolución.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 669,
+        "char_end": 735,
+        "text": "1920\nDisolución de la FECH por el gobierno de Juan Luis Sanfuentes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Creación",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 737,
+        "char_end": 794,
+        "text": "1927\nCreación de la Superintendencia de Educación Pública",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.6,
+      "notes": "La entrada no tiene verbo; se interpreta que el Estatuto Orgánico de Universidades corresponde a la Universidad de Chile. Se usa 'ser' como predicado de convención.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 796,
+        "char_end": 841,
+        "text": "1931\nNuevo Estatuto Orgánico de Universidades",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inauguración",
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 843,
+        "char_end": 885,
+        "text": "1936\nInauguración de la Biblioteca Central",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Incorporación",
+      "predicate": "ser incorporado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1954",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1954"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; se lee en pasiva. El complemento 'a la Universidad de Chile' está implícito.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 887,
+        "char_end": 985,
+        "text": "1954\nIncorporación del Instituto Pedagógico de Valparaíso, iniciando la expansión hacia provincias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "iniciando",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1954",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1954"
+      },
+      "confidence": 0.7,
+      "notes": "'iniciando la expansión hacia provincias' se atribuye a la Universidad de Chile por el contexto.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 887,
+        "char_end": 985,
+        "text": "1954\nIncorporación del Instituto Pedagógico de Valparaíso, iniciando la expansión hacia provincias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.7,
+      "notes": "La Convención de Reforma Universitaria de la FECH pertenece a la FECH; se usa 'ser' como predicado de convención.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 987,
+        "char_end": 1160,
+        "text": "1966\nConvención de Reforma Universitaria de la FECH (Federación de Estudiantes de la Universidad de Chile). Primeros atisbos de la Reforma que es puesta en marcha hasta 1973",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es puesta en marcha",
+      "predicate": "ser puesto en marcha",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "hasta 1973"
+      },
+      "confidence": 0.85,
+      "notes": "La reforma se pone en marcha desde 1966 hasta 1973; el rango se toma de la propia entrada.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 987,
+        "char_end": 1160,
+        "text": "1966\nConvención de Reforma Universitaria de la FECH (Federación de Estudiantes de la Universidad de Chile). Primeros atisbos de la Reforma que es puesta en marcha hasta 1973",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; se usa 'ser' como predicado de convención para el golpe de Estado.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1162,
+        "char_end": 1265,
+        "text": "1973\nGolpe de Estado. Intervención militar en las universidades. Inicio de Contrarreforma Universitaria",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Intervención militar",
+      "predicate": "intervenir militarmente",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.75,
+      "notes": "La intervención militar en las universidades se atribuye al golpe de Estado; se relaciona con la Universidad de Chile como institución afectada.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1162,
+        "char_end": 1265,
+        "text": "1973\nGolpe de Estado. Intervención militar en las universidades. Inicio de Contrarreforma Universitaria",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inicio de Contrarreforma Universitaria",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; se normaliza 'Inicio de' como 'iniciar'.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1162,
+        "char_end": 1265,
+        "text": "1973\nGolpe de Estado. Intervención militar en las universidades. Inicio de Contrarreforma Universitaria",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.6,
+      "notes": "Entrada sin verbo; se usa 'ser' como predicado de convención para la Ley General de Universidades.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1267,
+        "char_end": 1430,
+        "text": "1981\nLey General de Universidades. La Universidad de Chile pierde sus sedes provinciales. El Instituto Pedagógico pasa a ser un instituto profesional independiente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pierde",
+      "predicate": "perder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus sedes provinciales"
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1267,
+        "char_end": 1430,
+        "text": "1981\nLey General de Universidades. La Universidad de Chile pierde sus sedes provinciales. El Instituto Pedagógico pasa a ser un instituto profesional independiente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a ser",
+      "predicate": "pasar a ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un instituto profesional independiente"
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1267,
+        "char_end": 1430,
+        "text": "1981\nLey General de Universidades. La Universidad de Chile pierde sus sedes provinciales. El Instituto Pedagógico pasa a ser un instituto profesional independiente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Democratización",
+      "predicate": "ser democratizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; se lee en pasiva.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1432,
+        "char_end": 1463,
+        "text": "1984\nDemocratización de la FECH",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; se usa 'ser' como predicado de convención para el retorno a la democracia.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1465,
+        "char_end": 1524,
+        "text": "1990\nRetorno a la democracia. Fin de los rectores delegados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fin de los rectores delegados",
+      "predicate": "finalizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los rectores delegados"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; se normaliza 'Fin de' como 'finalizar'. El sujeto es un literal, no una entidad del inventario.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1465,
+        "char_end": 1524,
+        "text": "1990\nRetorno a la democracia. Fin de los rectores delegados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    }
+  ],
+  "coverage": {
+    "n_units": 38,
+    "answered": 38,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": []
+  }
+}

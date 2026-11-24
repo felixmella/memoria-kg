@@ -760,3 +760,157 @@ What it showed about the process is what the revision fixes before the final run
 - a predicate form joins a cluster for good after one judgment: 393 «asumir» and 84
   «volver» sit under the label «reasumir»;
 - chronology entries lend their date to incidental facts.
+
+## The revised process (2026-11-24)
+
+The process after the revision of `REVISION_PLAN.md` (sections 7 and 8): extraction prompt
+v4 with three new checks, alignment prompts v4 with candidates by name and no exact route,
+predicates bound per document, and the triple method. Validated on the 60 minisites of the
+first corpus-v3-01 stage (`batch.py --around 3647 3430 3486 100580 3429 3323 --size 60`),
+each graph in a container of its own, against snapshot `corpus-v3-01.json.gz` of the same 60.
+Everything below cost about USD 2.1: extraction 0.70 (four runs), alignment about 1.23 (three
+loads), a judge replay 0.12, and about 0.08 for a first realignment attempt stopped early.
+
+### realign-v4-60: the saved corpus-v3-01 extractions, realigned
+
+The 60 extraction files of corpus-v3-01 as they are, loaded with the revised aligner (floors
+0.50 and 0.60, `--judge-workers 8`) in the order of the first load: it isolates the
+alignment changes. Snapshot `data/snapshots/realign-v4-60.json.gz`. Judge tokens: entities
+2,486,943 input (1,019,648 cached) and 274,845 output; predicates 1,276,266 (681,344) and
+194,250: about USD 0.35, against 0.13 for the first load. 60 documents in 36 minutes (B: 39).
+
+- **Every entity decision reached the judge or a veto** (1,855 judged against 412); 647 had
+  an identical-name candidate, 61 a candidate found by name. The look-ahead took 1,843 of
+  the 1,855 answers sent ahead. (Its first attempt took them almost never: the prompts
+  showed counts that changed inside a document; fixed before this load, commit 800dd83.)
+- **Homonyms are now kept apart** (names held by several entities of one type: 0 → 7): the
+  Junta de Gobierno of 1810 and of 1932; the Junta Militar of 1924–1925 and the junta of
+  1973 (which held 11 entries as one node before); Germán Riesco Errázuriz the president and
+  his son; the Código del Trabajo of 1931 and the laws of 1924; the laws of descanso
+  dominical of 1907 and 1917; the Partido Nacional Fascista of Italy and of Chile. Two were
+  false splits of long-lived parties (Partido Liberal, Partido Demócrata), described from
+  different decades; the judge rule was narrowed for it (commit dfa6c34, below).
+- **«Pinochet»**: the 12 entries that name the dictator now land on Augusto José Ramón
+  Pinochet Ugarte; corpus-v3-01 had a separate «Pinochet».
+- **Predicates.** «asumir» is its own canonical predicate (87 statements; in corpus-v3-01
+  they were labelled «reasumir»), «volver» joined «regresar», no label is a non-member (8
+  before), and clusters mixing predicates with and without a direct object went from 5 to 3.
+- **Against the editors' links** (`eval_links.py data/output/corpus-v3-01 ...`): pairs on
+  one entity 89% → 91%, pages whole 80% → 83% (tight links 85% → 87%), and the candidates
+  for wrong merges stay at 34.
+
+### validation-v4-60: the revised process end to end
+
+`batch.py --run validation-v4-60 --around ... --size 60 --budget 0.60 --workers 8`, prompt
+v4: 60 of 60 written, USD 0.314 (corpus-v3-01: 0.288; inventory 0.085, statements 0.183,
+retries 0.046), median 114 s per minisite. Then loaded as above, snapshot
+`data/snapshots/validation-v4-60.json.gz`, judge tokens about USD 0.38.
+
+Extraction, against corpus-v3-01 on the same 60:
+
+| Indicator | corpus-v3-01 | validation-v4-60 |
+|---|---|---|
+| Statements | 4,007 | 4,041 |
+| without any entity (not loaded) | 953 | 666 |
+| of those, with an entity inside a literal | 340 | 49 |
+| with an entity inside a literal | 691 | 407 |
+| Narrative statements without time | 437 of 2,162 | 327 of 2,153 |
+| Inventory entries cited by no statement | 470 of 2,580 | 355 of 2,579 |
+| Entries with known_as | — | 66 |
+| Units with statements | 2,247 | 2,226 |
+| Not an infinitive / ending in a marker | 7 / 20 | 1 / 13 |
+| Failures (kind) | miscopied 90, length 2 | entity_in_literal 252, miscopied 55 |
+| USD | 0.288 | 0.314 |
+
+- **The literal correction recovers most of what was lost**: of 227 units asked again for
+  an entity left in a literal, 197 came back with nothing lost. 21 units now state nothing:
+  20 of them had nothing loadable before either, and the rest are evaluations («la CORFO
+  constituyó una experiencia exitosa»), which rule A4 leaves out.
+- **But some retries put the entity in place of the phrase that named it** («establecer la
+  autonomía del Banco Central» → establecer {objeto: Banco Central}). The correction text
+  was sharpened after this run (commit 192bef8) and checked on the 10 minisites with the
+  most retries (`validation-v4-correction`, USD 0.055): units recovered 76 of 87 → 49 of 76,
+  the drift pattern among them 51% → 33%, and loadable statements 547 → 527 (corpus-v3-01:
+  462). Fewer facts, more faithful ones: the sharper text is the one kept.
+- **known_as** is used sparingly and sensibly: «Pinochet» → «Augusto Pinochet», «CORFO» ↔
+  «Corporación de Fomento de la Producción», «Convención» → «Convención del Partido Radical
+  de 1936».
+- **The incidental dates of G4** hardly occur in this political sample (5 participle facts).
+  `validation-v4-g4` reran the 12 minisites of corpus-v3-01 with the most of them (USD 0.069):
+  «Braulio Arenas, nacido en La Serena» no longer takes 1984; of the other 7 facts whose date
+  changed, all went from the entry's day to its year («La chica del Crillón, dirigida por
+  Jorge Délano»: 1941-07-22 → 1941), none to a wrong date.
+
+Graph, `python metrics.py data/snapshots/corpus-v3-01.json.gz data/snapshots/realign-v4-60.json.gz data/snapshots/validation-v4-60.json.gz`:
+
+| Indicator | corpus-v3-01 | realign-v4-60 | validation-v4-60 |
+|---|---|---|---|
+| Statements, entities, predicates | 3,051, 1,264, 591 | 3,051, 1,249, 585 | 3,373, 1,315, 645 |
+| Entities in more than one minisite | 287 | 298 | 301 |
+| Entity decisions that reached the judge | 412 | 1,855 | 1,972 |
+| Names held by several entities of one type | 0 | 7 | 12 |
+| Type-crossing merges | 6 | 7 | 3 |
+| Predicate labels that are no member | 8 | 0 | 0 |
+| Facts in two or more texts, times not overlapping | 40 of 199 | 43 of 214 | 49 of 231 |
+| Editors' links: pairs, pages whole | 89%, 80% | 91%, 83% | 90%, 81% |
+
+- 322 more statements reach the graph from the same texts (+11%), almost all of them facts
+  the literals had swallowed.
+- Of the 12 names kept apart, the new ones are right or defensible (the Alianza Liberal of
+  the 1870s and of the 1920s; Antofagasta as region, province and city; Pisagua as port and
+  as prison camp) except the Partido Demócrata and the Partido Conservador Social Cristiano;
+  this load ran before the judge rule was narrowed.
+- 8 statements name one entity twice (3 before), 6 of them in the MIR's chronology, where
+  the model cited one entry in two roles («pasar {sujeto: MIR, a: MIR}» for «pasa a la
+  clandestinidad»): an extraction slip, not a merge.
+
+### The judge rule on long-lived entities, replayed
+
+After the two false splits, the rule that a different era tells homonyms apart was narrowed
+to founding, birth and publication dates, authors, places and kinds of thing (commit
+dfa6c34). Replayed on the 652 judgments of realign-v4-60 whose candidates included the
+entry's identical name (from Langfuse, USD 0.12): asked again with its own prompt, the judge
+repeats 650; it had kept only 9 of the 652 apart. Under the new rule two answers change: the
+Partido Demócrata is joined, and one Partido Conservador Social Cristiano stays apart from a
+same-named entity its description misdates.
+
+### validation-triples-60: the triple method on the same 60
+
+`batch.py --run validation-triples-60 --triples-from validation-v4-60 --around ... --size 60
+--budget 0.40 --workers 6`: step 2 as triples (prompt triples-v4), step 1 taken from
+validation-v4-60's inventories. 60 of 60 written, USD 0.258 (plus the paired run's 0.085 of
+inventory). Loaded as the others (55 minutes; judge tokens about USD 0.50); snapshot
+`data/snapshots/validation-triples-60.json.gz`. The two graphs differ only in what step 2
+may write.
+
+`python metrics.py data/output/validation-v4-60 data/output/validation-triples-60` and the
+snapshots:
+
+| Indicator | document graph (validation-v4-60) | triples (validation-triples-60) |
+|---|---|---|
+| Items extracted | 4,041 statements | 5,363 triples |
+| with three or more participants | 1,154 (29%) | 0 |
+| Units with at least one | 2,226 (95%) | 2,258 (97%) |
+| Distinct normalized predicates | 936 | 1,820 |
+| ending in a preposition | 13 | 2,142 (40%) |
+| Unanchored in time | 362 (9%) | 694 (13%) |
+| Without any entity (not loaded) | 666 (16%) | 760 (14%) |
+| Inventory entries cited by none | 352 (14%) | 289 (11%) |
+| Output characters per source character | 6.1 | 7.0 |
+| In the graph: statements, entities | 3,373, 1,315 | 4,593, 1,330 |
+| Canonical predicates (used once) | 645 (333) | 1,035 (544) |
+| Facts in two or more texts, times not overlapping | 49 of 231 (21%) | 75 of 287 (26%) |
+| Editors' links: pairs, pages whole | 90%, 81% | 91%, 84% |
+| USD: extraction, alignment | 0.314, ≈0.38 | 0.258 (+0.085), ≈0.50 |
+
+- **What the triple cannot hold, it splits or loses.** «senador por Tarapacá» becomes
+  `ser elegido {objeto: "senador"}` and `ser elegido {objeto: Tarapacá}`; the 29% of
+  statements with three or more participants become two or more triples each, and the link
+  between the non-subject participants is gone.
+- **The predicate vocabulary doubles** (the preposition joins the predicate, and the voice
+  follows each triple's subject), so canonicalization works twice as hard: 2,005 predicate
+  judgments against 1,032, and 60% more canonical predicates, more of them used once.
+- **Time anchoring is worse** (13% unanchored against 9%), and more repeated facts disagree.
+- **Entity alignment is as good or slightly better**: the triples cite more inventory entries,
+  so more of the editors' links reach the graph, and pairs and pages score a point or three
+  higher. The comparison of identity is fair: same inventories, same aligner.
