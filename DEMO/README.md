@@ -321,6 +321,40 @@ entity by any name the texts give it, its statements in time with the role it pl
 from a statement to its sentence and minisite, a date filter, its neighbourhood, and the
 versions of one fact stated by different sentences. A prototype for the query chapter.
 
+## Show a graph in Neo4j: `queries/showcase.cypher`
+
+27 Cypher queries for the whole-corpus graph, each preceded by a `// === <title>` line and a
+comment on what it shows, tested on Aura (0.1 to 3 s each). They go from one statement to
+the whole corpus and back to a sentence:
+
+- a statement with several participants;
+- a life assembled from many minisites;
+- a path between two people;
+- questions by role and by preposition;
+- the presidents read off the corpus;
+- where the sources disagree;
+- the alignment judge's decisions and reasons;
+- the triple view as a projection;
+- views of the whole graph that can be drawn: summarized by type, the map of the
+  minisites, the facts stated in several texts.
+
+Queries #15 and #25–#27 use APOC virtual nodes and relationships, which Aura has and the
+local container does not. In Neo4j's result legend, caption `Entity` by `canonical_name`,
+`Statement` by `predicate` and `ARG` by `role`.
+
+## A picture of a whole graph: `overview_figure.py`
+
+```bash
+pip install -r requirements-figures.txt          # igraph and matplotlib; the pipeline does not need them
+python overview_figure.py data/snapshots/corpus-v3-01-991.json.gz \
+    data/figures/corpus-v3-01-entidades.png --mode entities     # or --mode statements
+```
+
+Offline, from a snapshot. `entities` links two entities when some statement has both as
+arguments, which is where the clusters by period and subject show. `statements` draws the
+graph as stored, each statement linked to its participants. Both draw the main connected
+component, about 15 and 40 s for the whole corpus.
+
 ## Tests
 
 ```bash
@@ -343,3 +377,4 @@ when it is down and refuse any other.
   directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
 - `data/snapshots/` — graph snapshots, one per build (`EXPERIMENTS.md` describes each).
 - `data/audit/` — alignment labelling sheets, one per build.
+- `data/figures/` — pictures of graphs for the report, made by `overview_figure.py`.
