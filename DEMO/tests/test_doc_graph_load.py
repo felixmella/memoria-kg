@@ -57,6 +57,10 @@ LEFT_TO_THE_JUDGE = [
     ("Winnipeg", "WORK", "Winnipeg", "OTHER"),
     ("Congreso Termal", "EVENT", "Congreso Termal", "ORG"),
     ("Comisión Consultiva", "ORG", "Comisión Consultiva de 1925", "ORG"),
+    # A person's name with a particle is not about the person its tail names (corpus-v3-01
+    # vetoed «José de San Martín» against «San Martín»).
+    ("Valdivia", "PERSON", "Pedro de Valdivia", "PERSON"),
+    ("José de San Martín", "PERSON", "San Martín", "PERSON"),
     # ...and wrong ones no rule decides: these are the judge's to tell apart.
     ("Premio Nacional de Literatura", "WORK", "Premio Nobel de Literatura", "WORK"),
     ("gobierno de Gabriel González Videla", "ORG", "gobierno de Pedro Aguirre Cerda", "EVENT"),

@@ -80,13 +80,16 @@ def veto(name: str, etype: str, candidate_name: str, candidate_type: str) -> Opt
     - `type`: one is a person and the other an event, organization, place, office or work.
     - `complement`: one name contains the other after a preposition, so it is about it and
       not it ("gobierno de Juan Antonio Ríos" against "Juan Antonio Ríos"). A name that only
-      extends the other ("Partido Radical de Chile", "Pocuro, cerca de Los Andes") is not.
+      extends the other ("Partido Radical de Chile", "Pocuro, cerca de Los Andes") is not,
+      and neither is a person's against a person's: "de" is part of "Pedro de Valdivia".
     """
     a, b = _numbers(name), _numbers(candidate_name)
     if a and b and not (a <= b or b <= a):
         return "number"
     if {etype, candidate_type} & {"PERSON"} and {etype, candidate_type} & _NOT_A_PERSON:
         return "type"
+    if etype == candidate_type == "PERSON":
+        return None
     short, long = sorted((_flat(name), _flat(candidate_name)), key=len)
     if short and short != long and _contains(short, long):
         before = long[: re.search(rf"(?<!\w){re.escape(short)}(?!\w)", long).start()].split()
