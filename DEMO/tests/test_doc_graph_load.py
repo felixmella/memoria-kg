@@ -93,12 +93,153 @@ def align(aligner, client, name, etype="ORG", **options):
     return aligner.align_entry(name, etype, client.vector(name), **options)
 
 
-def test_an_entry_with_a_known_name_and_type_is_resolved_without_the_judge():
-    client = FakeClient()
+AURORA_1812 = "Primer periódico chileno, fundado en 1812 por Camilo Henríquez."
+AURORA_1938 = ("Publicación de la Alianza de Intelectuales de Chile para la Defensa de la "
+               "Cultura, aparecida en agosto de 1938.")
+
+
+def test_an_identical_name_is_a_candidate_for_the_judge_not_a_decision():
+    # corpus-v3-01: «Aurora de Chile» of 1938 joined the newspaper of 1812 by its name alone,
+    # though its entry said when it appeared.
+    client = FakeClient(answers(
+        EntryJudgment(reason="otra publicación, de 1938", candidate=None),
+        EntryJudgment(reason="el periódico de 1812", candidate=1)))
+    conn = FakeConn({"collect(DISTINCT m.description)": lambda p: [
+        {"key": k, "aliases": ["Aurora de Chile"], "statements": [], "first": 1812,
+         "last": 1813, "descriptions": [AURORA_1812]} for k in p["keys"]]})
+    a = entry_aligner(client, conn)
+    newspaper = align(a, client, "Aurora de Chile", "WORK", description=AURORA_1812)
+    homage = align(a, client, "Aurora de Chile", "WORK", description=AURORA_1938)
+    assert homage.key != newspaper.key and homage.route == "judge:new"
+    assert (homage.candidate, homage.score, homage.via) == ("Aurora de Chile", 1.0, "embedding")
+    prompt = client.prompts()[0]
+    assert "1. Aurora de Chile · WORK · sim 1.00" in prompt
+    assert f"descripción: {AURORA_1812}" in prompt and "fechas de sus afirmaciones: 1812–1813" in prompt
+    assert f"descripción: {AURORA_1938}" in prompt.split("CANDIDATOS")[0]
+    # Two entities now hold the name; a third entry is judged against both.
+    again = align(a, client, "Aurora de Chile", "WORK", description="Periódico de 1812.")
+    assert again.route == "judge:match" and again.key in {newspaper.key, homage.key}
+    assert client.prompts()[1].count("Aurora de Chile · WORK · sim 1.00") == 2
+    assert a.stats["identical"] == 2
+
+
+def test_a_name_merged_into_an_entity_brings_it_back_however_far_its_vector():
+    client = FakeClient(answers(EntryJudgment(reason="la sigla", candidate=1),
+                                EntryJudgment(reason="la sigla otra vez", candidate=1)))
+    client.place("CORFO", "Corporación de Fomento de la Producción", 0.55)
     a = entry_aligner(client)
-    first, again = align(a, client, PAC, "PERSON"), align(a, client, PAC, "PERSON")
-    assert first.key == again.key and (first.route, again.route) == ("new:empty-graph", "exact")
-    assert client.calls == []
+    corfo = align(a, client, "Corporación de Fomento de la Producción")
+    assert align(a, client, "CORFO").key == corfo.key
+    # Met again with a vector far from the entity's own name (as an acronym's can be), the
+    # name it was merged under still brings the entity in.
+    client.place("CORFO", "algo sin relación", 0.99)
+    again = align(a, client, "CORFO")
+    assert (again.key, again.route, again.via) == (corfo.key, "judge:match", "name")
+
+
+def test_the_triple_path_keeps_the_exact_route_of_its_builds():
+    from graph.doc_aligner import MentionAligner
+
+    client = FakeClient()
+    a = MentionAligner(FakeConn(), client, judge_model="judge")
+    first = a.align(PAC, "PERSON", PAC, client.vector(PAC))
+    again = a.align(PAC, "PERSON", PAC, client.vector(PAC))
+    assert first.key == again.key and again.route == "exact" and client.calls == []
+
+
+def pinochet_graph(client, a):
+    """The neighbourhood «Pinochet» met in corpus-v3-01 (bge-m3): five names nearer than the
+    dictator's, who ranked 10th at 0.62; the nearest, «Pinocheques», at 0.6996."""
+    near = [("Tancredo Pinochet", "PERSON", 0.80), ("José Pinochet Lebrun", "PERSON", 0.78),
+            ("El Caso Pinochet", "EVENT", 0.75), ("El accidente Pinochet", "EVENT", 0.74),
+            ("Pinocheques", "EVENT", 0.6996)]
+    for name, _, cosine in near:
+        client.place(name, "Pinochet", cosine)
+    client.place("Augusto José Ramón Pinochet Ugarte", "Pinochet", 0.62)
+    keys = {}
+    for name, etype in [(n, t) for n, t, _ in near] + [
+            ("Augusto José Ramón Pinochet Ugarte", "PERSON")]:
+        keys[name] = align(a, client, name, etype).key
+    a.mention_count[keys["Augusto José Ramón Pinochet Ugarte"]] = 40
+    return keys
+
+
+def test_a_short_name_is_also_compared_with_the_entities_whose_names_contain_it():
+    def judge(fmt, messages):
+        user = messages[-1]["content"]
+        number = re.search(r"\n(\d)\. Augusto José Ramón Pinochet Ugarte", user)
+        return EntryJudgment(reason="el general", candidate=int(number.group(1)) if number else None)
+
+    client = FakeClient(judge)
+    a = entry_aligner(client)
+    keys = pinochet_graph(client, a)
+    client.calls.clear()
+    r = align(a, client, "Pinochet", "PERSON",
+              description="General y dictador chileno, jefe del régimen militar entre 1973 y 1990.")
+    assert (r.key, r.route, r.via) == (keys["Augusto José Ramón Pinochet Ugarte"], "judge:match",
+                                       "tokens")
+    [prompt] = client.prompts()
+    offered = prompt.split("CANDIDATOS")[1]
+    assert "El Caso Pinochet" not in offered          # vetoed: a person is not an event
+    assert "Tancredo Pinochet · PERSON · sim 0.80" in offered
+
+
+def test_a_pseudonym_reaches_the_entity_its_known_as_names_whatever_its_similarity():
+    # «Alone» ranked 17,357th from Hernán Díaz Arrieta in corpus-v3-01 (0.24).
+    client = FakeClient(answers(EntryJudgment(reason="seudónimo de Díaz Arrieta", candidate=1)))
+    client.place("Alone", "Hernán Díaz Arrieta", 0.24)
+    a = entry_aligner(client)
+    critic = align(a, client, "Hernán Díaz Arrieta", "PERSON")
+    r = align(a, client, "Alone", "PERSON", known_as="Hernán Díaz Arrieta",
+              description="Seudónimo del crítico literario chileno Hernán Díaz Arrieta.")
+    assert (r.key, r.route, r.via) == (critic.key, "judge:match", "known_as")
+    assert "conocida como: Hernán Díaz Arrieta" in client.prompts()[0]
+    # Without known_as, an unrelated name far below the floor is still new, unjudged.
+    other = align(a, client, "Iris", "PERSON", description="Escritora chilena.")
+    assert other.route == "new:below-threshold" and len(client.calls) == 1
+
+
+def test_a_fuller_form_of_the_name_in_the_description_is_a_candidate():
+    # «Bello», in Andrés Bello's own minisite, missed the 0.70 floor at 0.676 and became an
+    # entity of its own, which a lieutenant Bello of 1913 later joined by name.
+    client = FakeClient(answers(EntryJudgment(reason="el humanista", candidate=1)))
+    client.place("Bello", "Andrés Bello", 0.45)
+    a = entry_aligner(client)
+    humanist = align(a, client, "Andrés Bello", "PERSON")
+    r = align(a, client, "Bello", "PERSON",
+              description="Andrés Bello, humanista venezolano-chileno (1781-1865).")
+    assert (r.key, r.via) == (humanist.key, "fuller")
+
+
+def test_entries_of_one_document_that_share_a_form_are_compared():
+    # Bello's own minisite declared «Andrés Bello» and «Bello» (forms «Bello», «el Educador»).
+    client = FakeClient(answers(EntryJudgment(reason="la misma persona", candidate=1)))
+    client.place("Bello", "Andrés Bello", 0.68)
+    doc = document_graph(
+        [("e1", "Andrés Bello", "PERSON", ["Andrés Bello", "Bello"]),
+         ("e2", "Bello", "PERSON", ["Bello", "el Educador"]), ("e3", "Caracas", "PLACE")],
+        [[("nacer", [("sujeto", "e1"), ("en", "e3")]),
+          ("escribir", [("sujeto", "e2"), ("objeto", '"la Gramática"')])]])
+    result, conn = load(doc, client)
+    [mentions] = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
+    keys = {m["entry_id"]: m["key"] for m in mentions["rows"]}
+    assert keys["e1"] == keys["e2"] and result.merged_entries == 2
+    # Caracas shares no form with either: it is never offered to them, nor they to it.
+    assert "Caracas" not in client.prompts()[0]
+
+
+def test_a_document_loaded_again_keeps_the_decisions_its_first_attempt_recorded():
+    client = FakeClient()
+    doc = document_graph(ENTITIES, [[DEGREE]])
+    conn = FakeConn({
+        "MENTIONED_IN {doc_id: $doc_id}": [{"entry_id": "e1", "key": "e_first", "route": "new:empty-graph"},
+                                           {"entry_id": "e2", "key": "e_univ", "route": "judge:match"}],
+        "CREATE (st:Statement": lambda p: [{"written": len(p["rows"]),
+                                            "edges": sum(len(r["args"]) for r in p["rows"])}]})
+    result, conn = load(doc, client, conn)
+    [written] = conn.params_of("CREATE (st:Statement")
+    assert [a["key"] for a in written["rows"][0]["args"]] == ["e_first", "e_univ"]
+    assert conn.params_of("MERGE (e)-[m:MENTIONED_IN") == [] and client.calls == []
 
 
 def test_an_entry_is_not_compared_with_what_its_own_document_created():
@@ -125,8 +266,11 @@ def test_the_judge_answers_with_the_number_of_a_candidate():
     assert "1. Partido Radical · ORG · sim 0.90" in prompt
     assert 'formas: "los radicales"' in prompt and "descripción: Partido político" in prompt
     assert "- fundar {objeto: Partido Radical de Chile}, 1863" in prompt
-    # The merged name is now known: no second judgment.
-    assert align(a, client, "Partido Radical de Chile").route == "exact"
+    # The merged name is now an alias: met again, its entity is offered as a candidate with
+    # the identical name, and the judge decides again.
+    client.answer = answers(EntryJudgment(reason="el mismo nombre", candidate=1))
+    again = align(a, client, "Partido Radical de Chile")
+    assert (again.key, again.route) == (radical.key, "judge:match")
 
 
 @pytest.mark.parametrize("candidate, route", [(None, "judge:new"), (7, "judge:invalid-key")])
@@ -323,7 +467,8 @@ def test_two_entries_of_a_document_that_land_on_one_entity_are_flagged():
     twice = [("e1", PAC, "PERSON"), ("e2", PAC, "PERSON"), ("e3", "Francia", "PLACE")]
     doc = document_graph(twice, [[("viajar", [("sujeto", "e1"), ("a", "e3")]),
                                   ("apoyar", [("sujeto", "e1"), ("objeto", "e2")])]])
-    result, conn = load(doc)
+    client = FakeClient(answers(EntryJudgment(reason="la misma persona", candidate=1)))
+    result, conn = load(doc, client)
     assert result.merged_entries == 2
     [mentions] = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
     flags = [m["props"].get("alignment_anomalies") for m in mentions["rows"]]

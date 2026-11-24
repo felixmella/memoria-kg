@@ -24,7 +24,7 @@ import json
 from typing import Dict, List, NamedTuple, Optional
 
 from extraction.docgraph import DocumentGraph, InventoryEntry, StoredStatement, compact
-from extraction.schema import temporal_interval
+from extraction.schema import _flat, temporal_interval
 from extraction.tracing import call_kwargs
 
 from .loader import _hid, _norm
@@ -53,6 +53,14 @@ def loadable_arguments(st: StoredStatement, entries: Dict[str, InventoryEntry]) 
         elif a.literal and a.literal.strip() and not entity_id:
             args.append({"order": order, "role": a.role.strip(), "literal": a.literal.strip()})
     return args
+
+
+def shares_a_form(a: InventoryEntry, b: InventoryEntry) -> bool:
+    """Whether two entries of one document name something alike: a name or form of one is a
+    name or form of the other."""
+    def names(e):
+        return {_flat(x) for x in [e.name, *e.forms] if x and x.strip()}
+    return bool(names(a) & names(b))
 
 
 def signature_of(args: List[dict]) -> List[str]:
@@ -215,47 +223,73 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
                url=src.url, license=src.license)
 
     # Entities: one decision per entry. An entry is not compared with what another entry of
-    # this document created.
+    # this document created, unless the two share a name or a form: the inventory may have
+    # declared one entity twice ("Bello" and "Andrés Bello" in Bello's own minisite), and
+    # only the judge can then join them.
     resolved: Dict[str, str] = {}
-    created_here: set = set()
+    created_by: Dict[str, InventoryEntry] = {}   # entity key -> the entry of this document
     mentions = []
     own_statements = {e.id: [compact(st, names) for st, args in loadable
                              if any(a.get("entry") is e for a in args)] for e in cited}
+    # A document loaded again after an interruption keeps the decisions its first attempt
+    # recorded: aligning an entry again could land it elsewhere than its MENTIONED_IN says.
+    recorded = {r["entry_id"]: r for r in conn.run(
+        "MATCH (e:Entity)-[m:MENTIONED_IN {doc_id: $doc_id}]->(:Source) "
+        "RETURN m.entry_id AS entry_id, e.key AS key, m.route AS route",
+        doc_id=src.doc_id)}
+    for e in cited:
+        if e.id in recorded:
+            resolved[e.id] = recorded[e.id]["key"]
+            if recorded[e.id]["route"] not in ("exact", "judge:match"):
+                created_by[recorded[e.id]["key"]] = e
+    pending = [e for e in cited if e.id not in recorded]
+
+    def exclude_for(e: InventoryEntry) -> set:
+        return {key for key, other in created_by.items() if not shares_a_form(e, other)}
+
+    def time_of(e: InventoryEntry) -> Optional[str]:
+        return e.time.value if e.time else None
+
     # With a `JudgeLookahead`, the judge calls the entries will need are sent at once; the
     # loop below takes their answers in order (graph/aligner.py explains why that keeps the
     # decisions of a sequential load).
     aligner.look_ahead([aligner.entry_state(
         e.name, e.type.value, entry_vectors[e.id], e.forms, e.description, own_statements[e.id],
-        src.title or src.doc_id) for e in cited])
-    for e in cited:
+        src.title or src.doc_id, exclude_for(e), getattr(e, "known_as", None), time_of(e))
+        for e in pending])
+    for e in pending:
         r = aligner.align_entry(e.name, e.type.value, entry_vectors[e.id], forms=e.forms,
                                 description=e.description, statements=own_statements[e.id],
-                                document=src.title or src.doc_id, exclude=created_here)
+                                document=src.title or src.doc_id, exclude=exclude_for(e),
+                                known_as=getattr(e, "known_as", None), time=time_of(e))
         if r.route not in ("exact", "judge:match"):   # every other route creates the entity
-            created_here.add(r.key)
+            created_by[r.key] = e
         resolved[e.id] = r.key
         mentions.append({"key": r.key, "entry_id": e.id, "props": {
             "name": e.name, "type": e.type.value, "forms": e.forms or None,
-            "description": e.description,
-            "time_value": e.time.value if e.time else None,
+            "known_as": getattr(e, "known_as", None), "description": e.description,
+            "time_value": time_of(e),
             "route": r.route, "score": r.score, "candidate": r.candidate, "reason": r.reason,
-            "anomalies": e.anomalies or None, "load_trace_id": load_trace_id,
+            "via": r.via, "anomalies": e.anomalies or None, "load_trace_id": load_trace_id,
         }})
     if aligner.lookahead is not None:
         aligner.lookahead.settle(aligner.tokens)
-    by_key: Dict[str, List[dict]] = {}
-    for m in mentions:
-        by_key.setdefault(m["key"], []).append(m)
+    by_key: Dict[str, List[InventoryEntry]] = {}
+    for e in cited:
+        by_key.setdefault(resolved[e.id], []).append(e)
     merged_entries = 0
+    rows_by_entry = {m["entry_id"]: m for m in mentions}
     for key, group in by_key.items():
         if len(group) > 1:
             # Either the inventory declared one entity twice or alignment merged two.
             merged_entries += len(group)
-            others = ", ".join(m["props"]["name"] for m in group)
-            for m in group:
-                m["props"]["alignment_anomalies"] = [
-                    f"entries of one document aligned to the same entity: {others}"]
-    conn.write(MENTION_QUERY, rows=mentions, article_id=article_id, doc_id=src.doc_id)
+            others = ", ".join(e.name for e in group)
+            for e in group:
+                if e.id in rows_by_entry:
+                    rows_by_entry[e.id]["props"]["alignment_anomalies"] = [
+                        f"entries of one document aligned to the same entity: {others}"]
+    if mentions:
+        conn.write(MENTION_QUERY, rows=mentions, article_id=article_id, doc_id=src.doc_id)
 
     # Predicates: one decision per normalized predicate, with its signature in this document.
     pred_items = {}

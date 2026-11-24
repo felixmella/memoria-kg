@@ -51,7 +51,7 @@ from .aligner import (
 )
 
 # Recorded on every load, so decisions made under different judge prompts are not confused.
-ALIGN_PROMPT_VERSION = "v3"
+ALIGN_PROMPT_VERSION = "v4"
 
 # --------------------------------------------------------------------------------------
 # Vetoes
@@ -113,7 +113,9 @@ class EntryState(TypedDict, total=False):
     etype: str
     vec: list
     forms: list
+    known_as: str
     description: str
+    time: str
     statements: list
     document: str
     exclude: frozenset
@@ -125,13 +127,16 @@ class EntryState(TypedDict, total=False):
 
 class EntryResolution(NamedTuple):
     """Where an inventory entry landed and how. `score` and `candidate` are the similarity
-    and name of the entity it was merged into, or of the nearest one it was kept apart from."""
+    and name of the entity it was merged into, or of the nearest one it was kept apart from;
+    `via` is how that candidate was found (`embedding`, `name`, `known_as`, `fuller`,
+    `tokens`)."""
 
     key: str
     route: str
     score: Optional[float]
     candidate: Optional[str]
     reason: Optional[str]
+    via: Optional[str] = None
 
 
 ENTRY_JUDGE_SYSTEM = """\
@@ -139,8 +144,15 @@ Decides si una ENTRADA del inventario de entidades de un documento es la MISMA e
 mundo real que alguno de los CANDIDATOS de un grafo de conocimiento histórico.
 
 Es la misma entidad cuando un nombre es variante del otro: una forma más o menos completa,
-una sigla u otra grafía ("CORFO" = "Corporación de Fomento de la Producción"; "Valparaíso" =
-"Valparaíso, Chile").
+una sigla, otra grafía, un seudónimo o un apodo ("CORFO" = "Corporación de Fomento de la
+Producción"; "Valparaíso" = "Valparaíso, Chile"; el seudónimo de un escritor y su nombre civil
+son la misma persona).
+
+Un nombre idéntico es un indicio a favor, no una prueba: muchos nombres se repiten (dos
+periódicos homónimos de distintas décadas, dos juntas de gobierno, un poema y la película que
+lleva su título). Compara las descripciones, las fechas y las afirmaciones. Si muestran cosas
+distintas (otra fecha de fundación, otro autor, otra época, otro lugar), no es la misma; si
+comparten el nombre y nada las distingue, sí lo es.
 
 NO es la misma entidad, aunque los nombres se parezcan:
 - un aspecto, un atributo, un período o una actividad de X frente a X ("gobierno de X",
@@ -148,24 +160,122 @@ NO es la misma entidad, aunque los nombres se parezcan:
 - un miembro, una parte o un subgrupo de X frente a X;
 - un evento en que X participó o que X encabezó frente a X;
 - el documento, el proyecto o la ley que creó X frente a X;
-- la misma clase de cosa en otro año o lugar: dos elecciones, dos premios, dos medallas, dos
-  juntas de gobierno;
+- la misma clase de cosa en otro año o lugar: dos elecciones, dos terremotos, dos medallas,
+  dos juntas de gobierno. Un premio o una beca que se otorga muchas veces es, en cambio, una
+  sola entidad: cada entrega es un hecho, no otra entidad;
+- una persona frente a otra que su descripción nombra (su padre, su hija, su maestro);
 - un grupo frente a la institución a la que pertenece, salvo que el nombre lo diga.
 
-Un tipo distinto es un indicio en contra y solo se ignora con una razón clara. Las formas, la
-descripción y las afirmaciones sirven para distinguir homónimos.
+Un tipo distinto es un indicio en contra y solo se ignora con una razón clara.
 
-Ante la duda, candidate=null: una fusión que falta cuesta un nodo duplicado, una fusión
+Ante una duda real, candidate=null: una fusión que falta cuesta un nodo duplicado, una fusión
 errónea cambia los hechos.
 
 Responde primero reason, nombrando la evidencia concreta (el mismo nombre completo, una
 sigla, las mismas fechas), y después candidate: el número del candidato, o null si ninguno
 corresponde."""
 
+# Words that never identify an entity by themselves, left out of the name-token index.
+_STOPWORDS = frozenset(
+    "de del la las los el y e en a al o u por para con sin sobre the of and".split())
+# A name with at most this many significant words is short: a surname, a pseudonym, a
+# single-word title. The embedding of a short name sits far from its full forms, and its
+# neighbourhood is crowded, so such an entry also gets the entities whose names contain its
+# words as candidates (the most mentioned first).
+SHORT_NAME_WORDS = 2
+TOKEN_CANDIDATES = 3
+# What the description and the forms can add: entities named there by a fuller form of the
+# entry's own name ("Andrés Bello" in the description of "Bello").
+_MAX_NGRAM = 8
+
+
+def _words(text: str) -> List[str]:
+    return re.findall(r"[^\W_]+(?:['’.\-][^\W_]+)*", _flat(text))
+
+
+def _significant(text: str) -> List[str]:
+    return [w for w in _words(text) if len(w) >= 3 and w not in _STOPWORDS]
+
+
+def name_key(text: str) -> str:
+    """A name as the lexical lookups compare it: its words, folded, punctuation dropped."""
+    return " ".join(_words(text))
+
+
+def _year(value) -> Optional[int]:
+    """The year of a stored date (a Neo4j or Python date, or text starting with one)."""
+    if value is None:
+        return None
+    year = getattr(value, "year", None)
+    if year is not None:
+        return int(year)
+    m = re.match(r"-?\d{1,4}", str(value))
+    return int(m.group()) if m else None
+
+
+def _span(first, last) -> str:
+    """"1812–1813" for the years an entity's statements cover; "" when none is dated."""
+    a, b = _year(first), _year(last)
+    if a is None:
+        return ""
+    return str(a) if b is None or b == a else f"{a}–{b}"
+
 
 class EntryAligner(EntityAligner):
     """`EntityAligner` for inventory entries. Same working set, keys and aliases, so the
-    entities it writes are those of any aligned graph."""
+    entities it writes are those of any aligned graph.
+
+    Nothing merges without the judge. An identical name is a candidate like any other: in
+    corpus-v3-01, where it decided alone, 15,114 entries joined by name and every homonym
+    became one node (two newspapers of 1812 and 1938, two military juntas). Besides the
+    nearest names by embedding, an entry's candidates are the entities that hold its exact
+    name, the one its `known_as` names, those named by a fuller form of its name in its
+    description or forms, and for a short name the entities whose names contain its words.
+    Those come whatever their similarity; the vetoes still apply.
+    """
+
+    # MentionAligner (triples, history) keeps the exact route of the first aligner.
+    judge_identical_names = True
+    lexical_candidates = True
+
+    def __init__(self, conn, client, judge_model: str, low: float = 0.50, k: int = 5,
+                 traced: bool = False):
+        self._holders: dict = {}        # flat alias -> {key}, any type
+        self._tokens: dict = {}         # significant word -> {key}
+        self._row: dict = {}            # key -> row of the working set
+        self.mention_count: dict = {}   # key -> entries resolved to it
+        super().__init__(conn, client, judge_model, low=low, k=k, traced=traced)
+        self.stats.setdefault("identical", 0)
+        self.stats.setdefault("lexical", 0)
+
+    # ---- working set ----
+    def _load_existing(self) -> None:
+        super()._load_existing()
+        for r in self.conn.run("MATCH (e:Entity)-[m:MENTIONED_IN]->() "
+                               "RETURN e.key AS key, count(m) AS n"):
+            self.mention_count[r["key"]] = r["n"]
+
+    def _add_memory(self, key: str, name: str, etype: str, emb) -> None:
+        self._row[key] = len(self.keys)
+        super()._add_memory(key, name, etype, emb)
+
+    def _register_alias(self, name: str, etype: str, key: str) -> None:
+        super()._register_alias(name, etype, key)
+        self._holders.setdefault(name_key(name), set()).add(key)
+        for w in _significant(name):
+            self._tokens.setdefault(w, set()).add(key)
+
+    def _commit(self, state: EntryState) -> dict:
+        out = super()._commit(state)
+        self.mention_count[out["entity_key"]] = self.mention_count.get(out["entity_key"], 0) + 1
+        return out
+
+    # ---- candidates ----
+    def _candidate(self, key: str, vec, via: str) -> dict:
+        i = self._row[key]
+        score = float(self.vectors.similarities(vec)[i]) if vec is not None else 0.0
+        return {"key": key, "name": self.names[i], "type": self.types[i], "score": score,
+                "via": via}
 
     def _candidates(self, vec, exclude: Iterable[str] = ()) -> list:
         if not self.keys:
@@ -176,10 +286,51 @@ class EntryAligner(EntityAligner):
         for i in np.argsort(-sims):
             if self.keys[i] not in exclude:
                 found.append({"key": self.keys[i], "name": self.names[i],
-                              "type": self.types[i], "score": float(sims[i])})
+                              "type": self.types[i], "score": float(sims[i]),
+                              "via": "embedding"})
                 if len(found) == self.k:
                     break
         return found
+
+    def _lexical(self, state: EntryState, exclude: set, taken: set) -> list:
+        """The candidates found by name rather than by embedding (see the class docstring),
+        each once, in that order of strength."""
+        if not self.lexical_candidates or not self.keys:
+            return []
+        name, etype, vec = state["name"], state["etype"], state["vec"]
+        out: List[dict] = []
+
+        def add(keys, via, same_type=True):
+            for key in sorted(keys):
+                if key in exclude or key in taken or key not in self._row:
+                    continue
+                if same_type and self.types[self._row[key]] != etype:
+                    continue
+                taken.add(key)
+                out.append(self._candidate(key, vec, via))
+
+        if self.judge_identical_names:
+            add(self._holders.get(name_key(name), ()), "name", same_type=False)
+        if state.get("known_as"):
+            add(self._holders.get(name_key(state["known_as"]), ()), "known_as", same_type=False)
+        own = _significant(name)
+        if own:
+            pattern = [re.compile(rf"(?<!\w){re.escape(w)}(?!\w)") for w in own]
+            for text in [state.get("description") or "", *(state.get("forms") or [])]:
+                words = _words(text)
+                for n in range(len(own) + 1, min(len(words), _MAX_NGRAM) + 1):
+                    for i in range(len(words) - n + 1):
+                        gram = " ".join(words[i:i + n])
+                        if gram in self._holders and all(p.search(gram) for p in pattern):
+                            add(self._holders[gram], "fuller")
+        if 1 <= len(own) <= SHORT_NAME_WORDS:
+            postings = [self._tokens.get(w, set()) for w in own]
+            holders = set.intersection(*postings) if all(postings) else set()
+            ranked = sorted((k for k in holders if k not in exclude and k not in taken
+                             and self.types[self._row[k]] == etype),
+                            key=lambda k: (-self.mention_count.get(k, 0), k))
+            add(ranked[:TOKEN_CANDIDATES], "tokens")
+        return out
 
     def _samples(self, keys: List[str]) -> dict:
         if not keys:
@@ -187,37 +338,47 @@ class EntryAligner(EntityAligner):
         rows = self.conn.run(
             "MATCH (e:Entity) WHERE e.key IN $keys "
             "OPTIONAL MATCH (e)<-[:ARG]-(st:Statement) "
-            "WITH e, collect(DISTINCT st.compact)[..3] AS statements "
+            "WITH e, collect(DISTINCT st.compact)[..3] AS statements, "
+            "min(st.time_start) AS first, max(coalesce(st.time_end, st.time_start)) AS last "
             "OPTIONAL MATCH (e)-[m:MENTIONED_IN]->(:Source) "
-            "RETURN e.key AS key, e.aliases AS aliases, statements, "
-            "collect(DISTINCT m.description)[..2] AS descriptions",
+            "RETURN e.key AS key, e.aliases AS aliases, statements, first, last, "
+            "collect(DISTINCT m.description)[..3] AS descriptions",
             keys=keys,
         )
         return {r["key"]: r for r in rows}
 
     def _retrieve(self, state: EntryState) -> dict:
-        known = self._alias.get((_norm_key(state["name"]), state["etype"]))
-        if known is not None:
-            self.stats["exact"] += 1
-            return {"candidates": [], "vetoed": [],
-                    "decision": {"action": "match", "key": known, "route": "exact"}}
-        found = self._candidates(state["vec"], state.get("exclude") or ())
-        if not found:
+        exclude = set(state.get("exclude") or ())
+        if not self.judge_identical_names:
+            known = self._alias.get((_norm_key(state["name"]), state["etype"]))
+            if known is not None:
+                self.stats["exact"] += 1
+                return {"candidates": [], "vetoed": [],
+                        "decision": {"action": "match", "key": known, "route": "exact"}}
+        found = self._candidates(state["vec"], exclude)
+        near = found if found and found[0]["score"] >= self.low else []
+        lexical = self._lexical(state, exclude, {c["key"] for c in near})
+        if not found and not lexical:
             route = "new:empty-graph" if not self.keys else "new:no-candidates"
             return {"candidates": [], "vetoed": [], "decision": {"action": "create", "route": route}}
-        if found[0]["score"] < self.low:
+        if not near and not lexical:
             return {"candidates": found, "vetoed": [],
                     "decision": {"action": "create", "route": "new:below-threshold"}}
+        offered = sorted(near + lexical, key=lambda c: -c["score"])
         kept, vetoed = [], []
-        for c in found:
+        for c in offered:
             rule = veto(state["name"], state["etype"], c["name"], c["type"])
             (vetoed if rule else kept).append({**c, "veto": rule} if rule else c)
-        if not kept or kept[0]["score"] < self.low:
-            # Every candidate near enough to be judged was ruled out. `candidates` keeps the
-            # vetoed ones first, so the record shows what the entry was kept apart from.
+        if not any(c["score"] >= self.low or c["via"] != "embedding" for c in kept):
+            # Every candidate worth judging was ruled out. `candidates` keeps the vetoed ones
+            # first, so the record shows what the entry was kept apart from.
             self.stats["vetoed"] = self.stats.get("vetoed", 0) + 1
             return {"candidates": vetoed + kept, "vetoed": vetoed,
                     "decision": {"action": "create", "route": f"veto:{vetoed[0]['veto']}"}}
+        if any(name_key(c["name"]) == name_key(state["name"]) for c in kept):
+            self.stats["identical"] += 1
+        if any(c["via"] != "embedding" for c in kept):
+            self.stats["lexical"] += 1
         return {"candidates": kept, "vetoed": vetoed, "decision": None}
 
     lookahead: Optional[JudgeLookahead] = None
@@ -225,10 +386,12 @@ class EntryAligner(EntityAligner):
     @staticmethod
     def entry_state(name: str, etype: str, vec, forms: Optional[List[str]] = None,
                     description: Optional[str] = None, statements: Optional[List[str]] = None,
-                    document: str = "", exclude: Iterable[str] = ()) -> dict:
+                    document: str = "", exclude: Iterable[str] = (),
+                    known_as: Optional[str] = None, time: Optional[str] = None) -> dict:
         """What the flow starts from for one entry (see `align_entry`)."""
         return {"name": name, "etype": etype, "vec": vec, "forms": forms or [],
-                "description": description or "", "statements": statements or [],
+                "known_as": known_as or "", "description": description or "",
+                "time": time or "", "statements": statements or [],
                 "document": document, "exclude": frozenset(exclude)}
 
     def look_ahead(self, items: List[dict]) -> None:
@@ -261,12 +424,19 @@ class EntryAligner(EntityAligner):
             for description in info.get("descriptions") or []:
                 if description:
                     lines.append(f"   descripción: {description}")
+            span = _span(info.get("first"), info.get("last"))
+            if span:
+                lines.append(f"   fechas de sus afirmaciones: {span}")
             lines += [f"   - {s}" for s in info.get("statements") or [] if s]
         entry = [f"  nombre: {state['name']}", f"  tipo: {state['etype']}"]
         if state.get("forms"):
             entry.append("  formas: " + ", ".join(f'"{f}"' for f in state["forms"][:8]))
+        if state.get("known_as"):
+            entry.append(f"  conocida como: {state['known_as']}")
         if state.get("description"):
             entry.append(f"  descripción: {state['description']}")
+        if state.get("time"):
+            entry.append(f"  fecha: {state['time']}")
         if state.get("statements"):
             entry.append(f"  afirmaciones en su documento ({state.get('document') or '-'}):")
             entry += [f"   - {s}" for s in state["statements"][:5]]
@@ -309,20 +479,25 @@ class EntryAligner(EntityAligner):
 
     def align_entry(self, name: str, etype: str, vec, forms: Optional[List[str]] = None,
                     description: Optional[str] = None, statements: Optional[List[str]] = None,
-                    document: str = "", exclude: Iterable[str] = ()) -> EntryResolution:
+                    document: str = "", exclude: Iterable[str] = (),
+                    known_as: Optional[str] = None, time: Optional[str] = None
+                    ) -> EntryResolution:
         """Resolve one inventory entry. `statements` are those of its document it takes part
         in, in compact notation; `exclude` are the keys of the entities other entries of the
         same document created."""
         with observation("align-entity", self.traced,
                          input={"name": name, "type": etype, "forms": forms or [],
-                                "description": description, "document": document,
+                                "known_as": known_as, "description": description,
+                                "document": document,
                                 "sentence": " | ".join((statements or [])[:3])}) as obs:
             out = self.graph.invoke(self.entry_state(name, etype, vec, forms, description,
-                                                     statements, document, exclude))
+                                                     statements, document, exclude,
+                                                     known_as, time))
             summary = _summary(out, "entity_key")
             if out.get("vetoed"):
                 summary["vetoed"] = [{"name": c["name"], "type": c["type"], "rule": c["veto"],
                                       "score": round(c["score"], 3)} for c in out["vetoed"]]
+            summary["via"] = [c.get("via") for c in (out.get("candidates") or [])[:3]]
             obs.update(output=summary)
         d, cands = out["decision"], out.get("candidates") or []
         if d["action"] == "match":
@@ -334,6 +509,7 @@ class EntryAligner(EntityAligner):
             score=None if target is None else round(target["score"], 4),
             candidate=None if target is None else target["name"],
             reason=d.get("reason"),
+            via=None if target is None else target.get("via"),
         )
 
 
@@ -651,7 +827,12 @@ assert RAW_JUDGE_SYSTEM.count("asumió como") == 1 and "fue derrotado por" in RA
 class MentionAligner(EntryAligner):
     """`EntityAligner` for the mentions of triples, with the corrections of the entry
     aligner: the vetoes, the judge's rules on what is not the same entity, and a numbered
-    answer. A mention is resolved each time it appears, as in `EntityAligner`."""
+    answer. A mention is resolved each time it appears, as in `EntityAligner`, and an
+    identical name still takes the exact route: the triple builds (pilot-v2-01) are history
+    and are not revised."""
+
+    judge_identical_names = False
+    lexical_candidates = False
 
     def _samples(self, keys: List[str]) -> dict:
         return {key: {"statements": examples}
