@@ -808,3 +808,13 @@ def test_known_as_also_brings_the_entities_nearest_to_it():
     assert rows[0]["key"] == rows[1]["key"]
     assert (rows[1]["props"]["route"], rows[1]["props"]["via"]) == ("judge:match", "known_as")
     assert "conocida como: Augusto Pinochet Ugarte" in client.prompts()[0]
+
+
+def test_mention_counts_change_between_documents_not_inside_one():
+    client = FakeClient(answers(*[EntryJudgment(reason="la misma", candidate=1)] * 3))
+    a = entry_aligner(client)
+    first = align(a, client, "Valparaíso", "PLACE")
+    align(a, client, "Valparaíso", "PLACE")
+    assert a.mention_count.get(first.key, 0) == 0      # the document is still being aligned
+    a.look_ahead([])                                    # the next document begins
+    assert a.mention_count[first.key] == 2

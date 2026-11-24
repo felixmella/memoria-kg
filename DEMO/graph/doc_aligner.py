@@ -250,7 +250,8 @@ class EntryAligner(EntityAligner):
         self._holders: dict = {}        # flat alias -> {key}, any type
         self._tokens: dict = {}         # significant word -> {key}
         self._row: dict = {}            # key -> row of the working set
-        self.mention_count: dict = {}   # key -> entries resolved to it
+        self.mention_count: dict = {}   # key -> entries resolved to it, before this document
+        self._counted: dict = {}        # ... and those of the document being aligned
         super().__init__(conn, client, judge_model, low=low, k=k, traced=traced)
         self.stats.setdefault("identical", 0)
         self.stats.setdefault("lexical", 0)
@@ -274,8 +275,16 @@ class EntryAligner(EntityAligner):
 
     def _commit(self, state: EntryState) -> dict:
         out = super()._commit(state)
-        self.mention_count[out["entity_key"]] = self.mention_count.get(out["entity_key"], 0) + 1
+        self._counted[out["entity_key"]] = self._counted.get(out["entity_key"], 0) + 1
         return out
+
+    def new_document(self) -> None:
+        """Count the entries of the document just aligned. Short names rank their candidates
+        by these counts, which stay as they were when a document began, so the judge calls
+        sent ahead for it (`look_ahead`) are the ones its entries make."""
+        for key, n in self._counted.items():
+            self.mention_count[key] = self.mention_count.get(key, 0) + n
+        self._counted.clear()
 
     # ---- candidates ----
     def _candidate(self, key: str, vec, via: str) -> dict:
@@ -409,7 +418,10 @@ class EntryAligner(EntityAligner):
 
     def look_ahead(self, items: List[dict]) -> None:
         """Send ahead the judge calls these entries (`entry_state`) would make against the
-        graph as it stands (`JudgeLookahead`). Nothing is decided or written here."""
+        graph as it stands (`JudgeLookahead`). Nothing is decided or written here. It is
+        called once per document, before its entries, which is when the counts of the
+        previous one are taken in (`new_document`)."""
+        self.new_document()
         if self.lookahead is None:
             return
         counted, self.stats = self.stats, dict(self.stats)   # retrieval counts its routes
