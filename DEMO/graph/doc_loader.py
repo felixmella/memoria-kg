@@ -75,6 +75,22 @@ def signature_of(args: List[dict]) -> List[str]:
     return seen
 
 
+def usage_of(using: List[tuple]) -> tuple:
+    """A predicate's signature in a document (each item once, in order of appearance) and its
+    usage there: how many statements use it, how many of them with an `objeto`, and how many
+    statements show each signature item."""
+    signature: List[str] = []
+    counts: Dict[str, int] = {}
+    with_object = 0
+    for _, args in using:
+        items = signature_of(args)
+        signature += [s for s in items if s not in signature]
+        for s in items:
+            counts[s] = counts.get(s, 0) + 1
+        with_object += any(a["role"] == "objeto" for a in args)
+    return signature, {"statements": len(using), "objeto": with_object, "signature": counts}
+
+
 def statement_id(st: StoredStatement, args: List[dict], article_id: str) -> str:
     """A Statement's identity: the statement as extracted and where it was read, never how it
     was aligned. Built from the names of the inventory entries, not their local ids, which
@@ -291,21 +307,21 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     if mentions:
         conn.write(MENTION_QUERY, rows=mentions, article_id=article_id, doc_id=src.doc_id)
 
-    # Predicates: one decision per normalized predicate, with its signature in this document.
+    # Predicates: one decision per normalized predicate, with its signature and its usage in
+    # this document (how many statements use it, how many with an objeto).
     pred_items = {}
     for predicate in predicates:
         using = [(st, args) for st, args in loadable if st.predicate == predicate]
-        signature: List[str] = []
-        for _, args in using:
-            signature += [s for s in signature_of(args) if s not in signature]
+        signature, usage = usage_of(using)
         pred_items[predicate] = pred_aligner.predicate_state(
             predicate, predicate_vectors[predicate], signature,
-            [compact(st, names) for st, _ in using[:2]])
+            [compact(st, names) for st, _ in using[:3]], usage)
     pred_aligner.look_ahead(list(pred_items.values()))
     pred_resolved = {}
     for predicate, item in pred_items.items():
         pred_resolved[predicate] = pred_aligner.align(
-            predicate, item["vec"], signature=item["signature"], examples=item["examples"])
+            predicate, item["vec"], signature=item["signature"], examples=item["examples"],
+            usage=item["usage"])
     if pred_aligner.lookahead is not None:
         pred_aligner.lookahead.settle(pred_aligner.tokens)
 

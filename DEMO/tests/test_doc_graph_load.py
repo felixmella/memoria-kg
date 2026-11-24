@@ -7,7 +7,8 @@ import re
 import pytest
 
 from graph.doc_aligner import (
-    CanonicalLabel, EntryAligner, EntryJudgment, NormalizedPredicateAligner, PredicateJudgment,
+    CanonicalDefinition, CanonicalLabel, EntryAligner, EntryJudgment, NormalizedPredicateAligner,
+    PredicateJudgment,
     veto,
 )
 from graph.doc_loader import load_document_graph, signature_of, loadable_arguments, statement_id
@@ -343,20 +344,31 @@ def test_a_normalized_predicate_seen_before_needs_no_judge():
     assert client.calls == [] and a.stats["exact"] == 1
 
 
+def use(statements=1, objeto=0, **signature):
+    """A predicate's usage in a document: its statements, how many with an objeto, and the
+    count of each signature item (keyword `sujeto_PERSON=2` is "sujeto→PERSON": 2)."""
+    return {"statements": statements, "objeto": objeto,
+            "signature": {k.replace("_", "→", 1): v for k, v in signature.items()}}
+
+
 def test_the_judge_sees_signatures_and_examples_and_answers_with_a_number():
     client = FakeClient(answers(same()))
     client.place("morir", "fallecer", 0.8)
     a = predicate_aligner(client)
     first = align_predicate(a, client, "fallecer", signature=["sujeto→PERSON", "en→PLACE"],
-                            examples=["fallecer {sujeto: A, en: Santiago}, 1941"])
+                            examples=["fallecer {sujeto: A, en: Santiago}, 1941"],
+                            usage=use(3, sujeto_PERSON=3, en_PLACE=2))
     second = align_predicate(a, client, "morir", signature=["sujeto→PERSON"],
-                             examples=["morir {sujeto: B}, 1946"])
+                             examples=["morir {sujeto: B}, 1946"], usage=use(1, sujeto_PERSON=1))
     assert second.key == first.key and second.route == "judge:match"
     [prompt] = client.prompts()
-    assert 'PREDICADO ENTRANTE: "morir"\n   firma: sujeto→PERSON\n   ej: morir {sujeto: B}' in prompt
-    assert '1. "fallecer" · sim 0.80 · variantes: fallecer' in prompt
-    assert "   firma: sujeto→PERSON, en→PLACE\n   ej: fallecer {sujeto: A, en: Santiago}" in prompt
+    assert ('PREDICADO ENTRANTE: "morir"\n   firma: sujeto→PERSON (1)\n'
+            '   ej: morir {sujeto: B}') in prompt
+    assert '1. "fallecer" · sim 0.80 · variantes: fallecer (3)' in prompt
+    assert ("   firma: sujeto→PERSON (3), en→PLACE (2)\n"
+            "   ej: fallecer {sujeto: A, en: Santiago}") in prompt
     assert a.members[a.index[first.key]] == ["fallecer", "morir"]
+    assert a.member_counts[first.key] == [3, 1]
 
 
 def test_a_predicate_is_matched_through_the_nearest_member_of_a_canonical_one():
@@ -370,25 +382,75 @@ def test_a_predicate_is_matched_through_the_nearest_member_of_a_canonical_one():
     assert (third.key, third.route, third.score) == (first.key, "judge:match", 0.8)
 
 
-def test_redefinition_changes_the_label_and_never_what_is_matched_against():
+def test_a_judged_form_is_judged_again_in_every_document_only_its_founder_is_not():
+    # corpus-v3-01: «reasumir» founded a cluster in Arturo Alessandri's minisite, «asumir»
+    # and «volver» joined it there ("volver a la Presidencia"), and from then on 393
+    # «asumir» and 84 «volver» joined it unjudged, labelled «reasumir».
+    verdicts = iter([
+        same(1),                                                  # Alessandri: asumir
+        PredicateJudgment(reason="asumir no es reasumir", relation="none", candidate=None),
+    ])
+    client = FakeClient(lambda fmt, messages: next(verdicts))
+    client.place("asumir", "reasumir", 0.85)
+    client.place("volver", "reasumir", 0.7)
+    a = predicate_aligner(client)
+    resumed = align_predicate(a, client, "reasumir", usage=use(1, 1))
+    assert align_predicate(a, client, "asumir", usage=use(2, 2)).key == resumed.key
+    # «volver a la Presidencia» takes no direct object, «reasumir el mando» does: vetoed.
+    returned = align_predicate(a, client, "volver", usage=use(1, 0))
+    assert returned.key != resumed.key and returned.route == "veto:diathesis"
+    assert a.labels[a.index[resumed.key]] == "asumir"
+    # Another document: «asumir» is not bound to the cluster it joined; it is judged again.
+    took_office = align_predicate(a, client, "asumir", usage=use(5, 5))
+    assert took_office.route == "judge:new" and took_office.key != resumed.key
+    second = client.prompts()[1]
+    assert '"asumir" · sim 1.00 · variantes: asumir (2); reasumir (1)' in second
+    # «volver» founded a predicate of its own and nothing else holds it: no judge.
+    calls = len(client.calls)
+    assert align_predicate(a, client, "volver", usage=use(3, 0)).key == returned.key
+    # «asumir» is now held by two canonical predicates: judged, with both offered.
+    client.answer = answers(same(2))
+    again = align_predicate(a, client, "asumir", usage=use(1, 1))
+    assert again.route == "judge:match" and len(client.calls) == calls + 1
+    offered = client.prompts()[-1].split("PREDICADOS CANÓNICOS")[1]
+    assert offered.count("variantes: asumir") == 2
+
+
+def test_a_predicate_with_a_direct_object_is_not_offered_a_cluster_without_one():
+    # «llevar a cabo» (an agent carries out an act) joined «realizarse», «ocurrir» (an event
+    # happens): one role structure each.
+    client = FakeClient(answers(same(1)))
+    client.place("llevar a cabo", "ocurrir", 0.75)
+    client.place("acontecer", "ocurrir", 0.8)
+    a = predicate_aligner(client)
+    happen = align_predicate(a, client, "ocurrir", usage=use(4, 0, sujeto_EVENT=4))
+    carried = align_predicate(a, client, "llevar a cabo",
+                              usage=use(2, 2, sujeto_PERSON=2, objeto_EVENT=2))
+    assert carried.key != happen.key and carried.route == "veto:diathesis"
+    assert client.calls == []
+    # One without an object reaches the judge as before.
+    assert align_predicate(a, client, "acontecer", usage=use(1, 0)).key == happen.key
+
+
+def test_a_canonical_predicate_is_named_after_its_most_used_member_and_only_defined():
     def judge(response_format, messages):
-        if response_format is CanonicalLabel:
-            return CanonicalLabel(label="terminar la vida", definition="Dejar de vivir.")
+        if response_format is CanonicalDefinition:
+            return CanonicalDefinition(definition="Dejar de vivir.")
         return same()
     client = FakeClient(judge)
     client.place("morir", "fallecer", 0.8)
-    client.place("terminar un mandato", "terminar la vida", 0.9)  # near the label only
+    client.place("terminar un mandato", "terminar la vida", 0.9)
     conn = FakeConn()
     a = predicate_aligner(client, conn)
-    first = align_predicate(a, client, "fallecer")
-    align_predicate(a, client, "morir")
+    first = align_predicate(a, client, "fallecer", usage=use(2))
+    align_predicate(a, client, "morir", usage=use(5))
+    assert a.labels[a.index[first.key]] == "morir"
     assert a.redefine() == [first.key] and a.dirty == set()
-    assert a.labels[a.index[first.key]] == "terminar la vida"
-    [written] = conn.params_of("SET p.label")
-    assert "emb" not in written
-    # It records how many members the definition covers, so the next load leaves it alone.
-    assert written["n"] == 2
-    # The broad label attracts nothing: a predicate near it and far from every member is new.
+    [written] = conn.params_of("SET p.label=$label, p.definition")
+    assert (written["label"], written["definition"], written["n"]) == ("morir", "Dejar de vivir.", 2)
+    asked = [c for c in client.calls if c["response_format"] is CanonicalDefinition]
+    assert "- fallecer (2)\n- morir (5)" in asked[0]["messages"][-1]["content"]
+    # Matching stays on the members: a predicate far from both is new, unjudged.
     judged = len(client.calls)
     other = align_predicate(a, client, "terminar un mandato")
     assert other.key != first.key and other.route == "new:below-threshold"
@@ -604,7 +666,7 @@ def prompt_judge(response_format, messages):
         same = 'ENTRANTE: "designar"' in user
         return PredicateJudgment(reason="-", relation="same" if same else "none",
                                  candidate=1 if same else None)
-    return CanonicalLabel(label="nombrar", definition="-")
+    return CanonicalDefinition(definition="-")
 
 
 FIRST = document_graph(

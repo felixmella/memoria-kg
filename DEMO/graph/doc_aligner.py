@@ -530,17 +530,25 @@ class CanonicalLabel(BaseModel):
     definition: str = Field(description="One-line definition of the relation.")
 
 
+class CanonicalDefinition(BaseModel):
+    definition: str = Field(description="One-line definition of the relation.")
+
+
 class NormalizedPredicateState(TypedDict, total=False):
     raw: str
     vec: list
     signature: list
     examples: list
+    usage: dict            # {"statements": n, "objeto": n with an objeto, "signature": {item: n}}
     candidates: list
+    vetoed: list
     decision: dict
     pred_key: str
 
 
-NORMALIZED_JUDGE_SYSTEM = """\
+# The judge prompt of prompt v3, kept for the triple path (RAW_JUDGE_SYSTEM): its builds are
+# history.
+_NORMALIZED_JUDGE_V3 = """\
 Decides si un PREDICADO ENTRANTE expresa la misma relación que alguno de los PREDICADOS
 CANÓNICOS de un grafo de conocimiento histórico. Todos están normalizados: en infinitivo y en
 voz activa. Cada uno trae su firma (los roles con que aparece y el tipo de cada argumento;
@@ -563,29 +571,111 @@ duda, "none".
 Responde primero reason y después relation y candidate: el número del candidato, o null con
 "none"."""
 
+NORMALIZED_JUDGE_SYSTEM = """\
+Decides si un PREDICADO ENTRANTE expresa la misma relación que alguno de los PREDICADOS
+CANÓNICOS de un grafo de conocimiento histórico. Todos están normalizados: en infinitivo y en
+voz activa. Cada canónico se nombra por su variante más usada y trae sus variantes (con
+cuántas afirmaciones usan cada una), su firma (los roles con que aparece y el tipo de cada
+argumento, con su frecuencia; LITERAL es un texto y no una entidad) y ejemplos de
+afirmaciones. El entrante trae su firma y sus afirmaciones en un documento.
+
+Un verbo puede tener varios sentidos ("volver a Chile" y "volver a la presidencia"): juzga el
+sentido que tiene en las afirmaciones del entrante, no el verbo aislado.
+
+Responde relation:
+- "same": significan lo mismo y sus roles se corresponden ("fallecer" = "morir"; "designar" =
+  "nombrar").
+- "inverse": la misma relación con sujeto y objeto intercambiados, por ser conversas
+  ("suceder" / "preceder").
+- "none": ningún candidato expresa la misma relación.
+
+No son la misma relación: realizar un acto y recibirlo o tener su resultado ("nombrar" frente
+a "desempeñar un cargo", "apoyar" frente a "recibir apoyo"); entrar y salir ("ingresar" /
+"renunciar"); ser elegido y ejercer; integrar y encabezar; un hecho y su intento, propuesta o
+promesa ("fundar" / "proponer fundar"); una relación y su negación ("aceptar" / "no
+aceptar"); una relación y su comienzo, su continuación, su repetición o su término ("elegir" /
+"reelegir", "publicar" / "dejar de publicar"); un predicado con objeto directo y otro sin él,
+porque sus roles no se corresponden ("realizar un acto" / "ocurrir"). Ante la duda, "none".
+
+Responde primero reason y después relation y candidate: el número del candidato, o null con
+"none"."""
+
 LABEL_SYSTEM = """\
 Te dan predicados normalizados que fueron agrupados como la MISMA relación. Da UNA etiqueta
 canónica concisa, en infinitivo, que valga para todo el conjunto, y una definición breve de la
 relación. Prefiere uno de los propios predicados si los cubre a todos. No unas dos relaciones
 con "o"."""
 
+DEFINITION_SYSTEM = """\
+Te dan predicados normalizados que fueron agrupados como la MISMA relación, cada uno con el
+número de afirmaciones que lo usan. Da una definición breve de la relación que expresan, en una
+línea, sin unir dos relaciones con "o"."""
+
+# A cluster of fewer statements says too little about whether its predicates take a direct
+# object.
+DIATHESIS_MIN = 3
+DIATHESIS_SHARE = 0.2
+
+
+def diathesis_veto(incoming: Optional[dict], candidate: Optional[list]) -> bool:
+    """Whether a predicate and a canonical one cannot share roles: one takes a direct object
+    in every statement and the other in under a fifth of its own, or the reverse.
+
+    corpus-v3-01 joined such pairs 29 times («llevar a cabo» into a cluster of «ocurrir»,
+    «admitir» into «integrarse», «transformar» into «convertirse»), and with them the
+    `sujeto` of an agent and the `sujeto` of what happens came to mean the same role.
+    `incoming` is the usage in the document, `candidate` [statements, with an objeto].
+    """
+    if not incoming or not candidate or not incoming.get("statements"):
+        return False
+    total, with_object = candidate
+    if total < DIATHESIS_MIN:
+        return False
+    share = with_object / total
+    mine = incoming["objeto"] / incoming["statements"]
+    return (mine == 1 and share < DIATHESIS_SHARE) or (mine == 0 and share > 1 - DIATHESIS_SHARE)
+
+
+def _counted(items: dict, limit: int) -> str:
+    return ", ".join(f"{k} ({v})" for k, v in sorted(items.items(), key=lambda x: -x[1])[:limit])
+
 
 class NormalizedPredicateAligner(PredicateAligner):
-    """`PredicateAligner` over normalized predicates, matching through member embeddings."""
+    """`PredicateAligner` over normalized predicates, matching through member embeddings.
+
+    *A judgment binds one document, not the form.* Only the form that founded a canonical
+    predicate joins it without the judge, and only while no other canonical predicate holds
+    it. Any other use of a form is judged in its document, with every canonical predicate
+    that holds it among the candidates. In corpus-v3-01 «asumir» joined the cluster that
+    «reasumir» had founded after one judgment of Alessandri's «volver a la Presidencia», and
+    391 statements of «asumir» followed it unjudged; «pasar», «cumplir» and «llevar» did
+    the same elsewhere.
+
+    *A canonical predicate is named after the member most statements use*, and the model is
+    asked only for its definition: asked for a label, it wrote «reasumir» over 393 «asumir».
+    """
 
     judge_system = NORMALIZED_JUDGE_SYSTEM
+    founder_only = True       # RawPredicateAligner (triples, history) keeps the member route
+    label_by_use = True
 
     def __init__(self, conn, client, judge_model: str, embed_model: str,
-                 low: float = 0.55, k: int = 5, traced: bool = False):
+                 low: float = 0.60, k: int = 5, traced: bool = False):
         self._row_keys: List[str] = []   # predicate key of each vector row (one per member)
-        self.signatures: dict = {}       # key -> ["sujeto→PERSON", ...]
+        self.signatures: dict = {}       # key -> {"sujeto→PERSON": n, ...}
+        self.member_counts: dict = {}    # key -> [statements per member]
+        self.diathesis: dict = {}        # key -> [statements, with an objeto]
+        self._holding: dict = {}         # normalized form -> {keys of the clusters holding it}
         super().__init__(conn, client, judge_model, embed_model, low=low, k=k, traced=traced)
+        self.stats.setdefault("vetoed", 0)
 
     def _load_existing(self) -> None:
         rows = self.conn.run(
             "MATCH (p:Predicate) WHERE p.embedding IS NOT NULL "
             "RETURN p.key AS key, p.label AS label, p.members AS members, p.embedding AS emb, "
-            "p.member_embeddings AS member_embeddings, p.signature AS signature"
+            "p.member_embeddings AS member_embeddings, p.signature AS signature, "
+            "p.signature_counts AS signature_counts, p.member_counts AS member_counts, "
+            "p.n_statements AS n_statements, p.n_objeto AS n_objeto"
         )
         for r in rows:
             members = r["members"] or []
@@ -594,21 +684,78 @@ class NormalizedPredicateAligner(PredicateAligner):
             vectors = [flat[i:i + dim] for i in range(0, len(flat), dim)]
             if len(vectors) != len(members):  # written before members kept their vectors
                 vectors = [r["emb"]]
+            signature = r.get("signature") or []
+            counts = r.get("signature_counts") or [1] * len(signature)
             self._add_memory(r["key"], r["label"], members, r["emb"], vectors,
-                             r.get("signature") or [])
+                             dict(zip(signature, counts)),
+                             r.get("member_counts") or [0] * len(members),
+                             [r.get("n_statements") or 0, r.get("n_objeto") or 0])
 
     def _add_memory(self, key: str, label: str, members: list, emb,
-                    vectors: Optional[list] = None, signature: Iterable[str] = ()) -> None:
+                    vectors: Optional[list] = None, signature=(), member_counts=None,
+                    diathesis=None) -> None:
         self.index[key] = len(self.keys)
         self.keys.append(key)
         self.labels.append(label)
         self.members.append(list(members))
-        self.signatures[key] = list(signature)
+        self.signatures[key] = (dict(signature) if isinstance(signature, dict)
+                                else {s: 1 for s in signature})
+        self.member_counts[key] = list(member_counts or [0] * len(members))
+        self.diathesis[key] = list(diathesis or [0, 0])
         for v in vectors or [emb]:
             self.vectors.add(v)
             self._row_keys.append(key)
         for m in members:
             self._member.setdefault(_norm_key(m), key)
+            self._holding.setdefault(_norm_key(m), set()).add(key)
+
+    def _founded(self, raw: str) -> Optional[str]:
+        """The canonical predicate a form joins without the judge: the one it founded, if no
+        other holds it."""
+        holding = self._holding.get(_norm_key(raw), set())
+        if len(holding) != 1:
+            return None
+        (key,) = holding
+        return key if _norm_key(self.members[self.index[key]][0]) == _norm_key(raw) else None
+
+    def _retrieve(self, state: NormalizedPredicateState) -> dict:
+        raw = state["raw"]
+        if self.founder_only:
+            known = self._founded(raw)
+        else:
+            known = self._member.get(_norm_key(raw))
+        if known is not None:
+            self.stats["exact"] += 1
+            return {"candidates": [], "vetoed": [],
+                    "decision": {"action": "match", "key": known, "route": "exact"}}
+        found = self._candidates(state["vec"])
+        held = [k for k in sorted(self._holding.get(_norm_key(raw), ()))
+                if k not in {c["key"] for c in found}]
+        found += [self._candidate(k, state["vec"]) for k in held]
+        found.sort(key=lambda c: -c["score"])
+        if not found:
+            return {"candidates": [], "vetoed": [],
+                    "decision": {"action": "create", "route": "new:empty-graph"}}
+        if found[0]["score"] < self.low:
+            return {"candidates": found, "vetoed": [],
+                    "decision": {"action": "create", "route": "new:below-threshold"}}
+        kept, vetoed = [], []
+        for c in found:
+            rule = "diathesis" if diathesis_veto(state.get("usage"),
+                                                 self.diathesis.get(c["key"])) else None
+            (vetoed if rule else kept).append({**c, "veto": rule} if rule else c)
+        if not kept or kept[0]["score"] < self.low:
+            self.stats["vetoed"] += 1
+            return {"candidates": vetoed + kept, "vetoed": vetoed,
+                    "decision": {"action": "create", "route": "veto:diathesis"}}
+        return {"candidates": kept, "vetoed": vetoed, "decision": None}
+
+    def _candidate(self, key: str, vec) -> dict:
+        sims = self.vectors.similarities(vec)
+        rows = [i for i, k in enumerate(self._row_keys) if k == key]
+        return {"key": key, "label": self.labels[self.index[key]],
+                "members": self.members[self.index[key]],
+                "score": float(max(sims[i] for i in rows))}
 
     def _candidates(self, vec) -> list:
         """The nearest canonical predicates, each scored by its nearest member."""
@@ -642,10 +789,11 @@ class NormalizedPredicateAligner(PredicateAligner):
 
     @staticmethod
     def predicate_state(raw: str, vec, signature: Optional[List[str]] = None,
-                        examples: Optional[List[str]] = None) -> dict:
+                        examples: Optional[List[str]] = None,
+                        usage: Optional[dict] = None) -> dict:
         """What the flow starts from for one normalized predicate (see `align`)."""
         return {"raw": raw, "vec": vec, "signature": signature or [],
-                "examples": examples or []}
+                "examples": examples or [], "usage": usage or {}}
 
     def look_ahead(self, items: List[dict]) -> None:
         """Send ahead the judge calls these predicates (`predicate_state`) would make against
@@ -663,6 +811,14 @@ class NormalizedPredicateAligner(PredicateAligner):
         finally:
             self.stats = counted
 
+    def _members_line(self, key: str) -> str:
+        members = self.members[self.index[key]]
+        counts = self.member_counts.get(key) or []
+        if self.label_by_use and any(counts):
+            order = sorted(range(len(members)), key=lambda i: (-counts[i], i))
+            return "; ".join(f"{members[i]} ({counts[i]})" for i in order[:6])
+        return "; ".join(members[:5])
+
     def _judge_request(self, state: NormalizedPredicateState) -> tuple:
         """The judge's messages for a predicate and its candidates, and the call's extras."""
         cands = state["candidates"]
@@ -670,15 +826,20 @@ class NormalizedPredicateAligner(PredicateAligner):
         lines = []
         for n, c in enumerate(cands, start=1):
             lines.append(f"{n}. \"{c['label']}\" · sim {c['score']:.2f} · variantes: "
-                         f"{'; '.join(c['members'][:5])}")
-            signature = self.signatures.get(c["key"]) or []
+                         f"{self._members_line(c['key'])}")
+            signature = self.signatures.get(c["key"]) or {}
             if signature:
-                lines.append(f"   firma: {', '.join(signature[:10])}")
+                shown = (_counted(signature, 8) if self.label_by_use
+                         else ", ".join(list(signature)[:10]))
+                lines.append(f"   firma: {shown}")
             lines += [f"   ej: {ex}" for ex in samples.get(c["key"], []) if ex]
         incoming = [f'PREDICADO ENTRANTE: "{state["raw"]}"']
-        if state.get("signature"):
+        usage = state.get("usage") or {}
+        if usage.get("signature"):
+            incoming.append(f"   firma: {_counted(usage['signature'], 8)}")
+        elif state.get("signature"):
             incoming.append(f"   firma: {', '.join(state['signature'][:10])}")
-        incoming += [f"   ej: {ex}" for ex in (state.get("examples") or [])[:2]]
+        incoming += [f"   ej: {ex}" for ex in (state.get("examples") or [])[:3]]
         user = ("\n".join(incoming) + "\n\nPREDICADOS CANÓNICOS\n" + "\n".join(lines)
                 + "\n\n¿Expresa la misma relación que algún candidato (reason, relation, "
                   "candidate)?")
@@ -711,44 +872,91 @@ class NormalizedPredicateAligner(PredicateAligner):
         return {"decision": {"action": "match", "key": key, "route": "judge:match",
                              "reason": answer.reason}}
 
+    def _fresh_key(self, raw: str) -> str:
+        """A key no canonical predicate holds: a form judged apart from every cluster that
+        holds it founds another one."""
+        key, n = _key("p_", raw), 1
+        while key in self.index:
+            n += 1
+            key = _key("p_", f"{raw}#{n}")
+        return key
+
+    def _count_use(self, key: str, raw: str, usage: dict) -> None:
+        """Add one document's use of `raw` to the counts of canonical predicate `key`, and
+        keep its label on the member most statements use."""
+        i = self.index[key]
+        members = self.members[i]
+        counts = self.member_counts.setdefault(key, [0] * len(members))
+        counts += [0] * (len(members) - len(counts))
+        n = int(usage.get("statements") or 0)
+        j = next(j for j, m in enumerate(members) if _norm_key(m) == _norm_key(raw))
+        counts[j] += n
+        d = self.diathesis.setdefault(key, [0, 0])
+        d[0] += n
+        d[1] += int(usage.get("objeto") or 0)
+        signature = self.signatures.setdefault(key, {})
+        for item, c in (usage.get("signature") or {}).items():
+            signature[item] = signature.get(item, 0) + c
+        if self.label_by_use and any(counts):
+            self.labels[i] = members[max(range(len(members)), key=lambda j: (counts[j], -j))]
+
     def _commit(self, state: NormalizedPredicateState) -> dict:
         dec, raw, vec = state["decision"], state["raw"], list(state["vec"])
-        signature = list(state.get("signature") or [])
+        usage = dict(state.get("usage") or {})
+        if not usage.get("signature") and state.get("signature"):
+            usage["signature"] = {s: 1 for s in state["signature"]}
         if dec["action"] == "match":
             key = dec["key"]
             members = self.members[self.index[key]]
-            known = self.signatures.setdefault(key, [])
-            known += [s for s in signature if s not in known]
             new_member = _norm_key(raw) not in {_norm_key(m) for m in members}
             if new_member:
                 members.append(raw)
                 self._member.setdefault(_norm_key(raw), key)
+                self._holding.setdefault(_norm_key(raw), set()).add(key)
                 self.vectors.add(vec)
                 self._row_keys.append(key)
                 self.dirty.add(key)
+            self._count_use(key, raw, usage)
+            signature = self.signatures[key]
             self.conn.run(
                 "MATCH (p:Predicate {key:$key}) SET p.signature = $signature, "
+                "p.signature_counts = $signature_counts, p.label = $label, "
+                "p.member_counts = $member_counts, p.n_statements = $n_statements, "
+                "p.n_objeto = $n_objeto, "
                 "p.members = CASE WHEN $new THEN p.members + $raw ELSE p.members END, "
                 "p.member_embeddings = CASE WHEN $new "
                 "THEN coalesce(p.member_embeddings, p.embedding) + $emb "
                 "ELSE p.member_embeddings END",
-                key=key, raw=raw, emb=vec, new=new_member, signature=known,
+                key=key, raw=raw, emb=vec, new=new_member,
+                **self._counts_params(key),
             )
         else:
-            key = _key("p_", raw)
+            key = self._fresh_key(raw)
+            self._add_memory(key, raw, [raw], vec)
+            self._count_use(key, raw, usage)
             self.conn.run(
                 "MERGE (p:Predicate {key:$key}) ON CREATE SET p.id=$key, p.label=$raw, "
                 "p.members=[$raw], p.embedding=$emb, p.member_embeddings=$emb, "
-                "p.signature=$signature, p.created_at=$now, p.inverse_of=$inverse_of",
-                key=key, raw=raw, emb=vec, signature=signature, now=_now(),
-                inverse_of=dec.get("inverse_of"),
+                "p.signature=$signature, p.signature_counts=$signature_counts, "
+                "p.member_counts=$member_counts, p.n_statements=$n_statements, "
+                "p.n_objeto=$n_objeto, p.created_at=$now, p.inverse_of=$inverse_of",
+                key=key, raw=raw, emb=vec, now=_now(), inverse_of=dec.get("inverse_of"),
+                **{k: v for k, v in self._counts_params(key).items() if k != "label"},
             )
-            self._add_memory(key, raw, [raw], vec, signature=signature)
             self.stats["created"] += 1
         for example in state.get("examples") or []:
             self._remember_example(key, example)
         self.touched.add(key)
         return {"pred_key": key}
+
+    def _counts_params(self, key: str) -> dict:
+        signature = sorted(self.signatures.get(key, {}).items(), key=lambda x: -x[1])
+        n_statements, n_objeto = self.diathesis.get(key, [0, 0])
+        return {"signature": [s for s, _ in signature],
+                "signature_counts": [c for _, c in signature],
+                "member_counts": self.member_counts.get(key, []),
+                "label": self.labels[self.index[key]],
+                "n_statements": n_statements, "n_objeto": n_objeto}
 
     def _build_graph(self):
         b = StateGraph(NormalizedPredicateState)
@@ -762,33 +970,40 @@ class NormalizedPredicateAligner(PredicateAligner):
         return b.compile()
 
     def align(self, raw: str, vec, signature: Optional[List[str]] = None,
-              examples: Optional[List[str]] = None):
+              examples: Optional[List[str]] = None, usage: Optional[dict] = None):
         """Resolve one normalized predicate. `signature` is the roles and argument types it
-        has in the document being loaded, `examples` statements of that document using it."""
+        has in the document being loaded, `examples` statements of that document using it,
+        and `usage` how many statements use it there, how many with an `objeto`, and each
+        signature item's count."""
         from .aligner import _resolution
 
         with observation("align-predicate", self.traced,
                          input={"raw": raw, "signature": signature or [],
                                 "example": " | ".join((examples or [])[:2]) or None}) as obs:
-            out = self.graph.invoke(self.predicate_state(raw, vec, signature, examples))
-            obs.update(output=_summary(out, "pred_key"))
+            out = self.graph.invoke(self.predicate_state(raw, vec, signature, examples, usage))
+            summary = _summary(out, "pred_key")
+            if out.get("vetoed"):
+                summary["vetoed"] = [{"label": c["label"], "rule": c["veto"],
+                                      "score": round(c["score"], 3)} for c in out["vetoed"]]
+            obs.update(output=summary)
         return _resolution(out, "pred_key")
 
     def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
-        """End of load: give each canonical predicate whose members changed a label and a
-        definition for its whole set. The label is for display; matching stays on the member
-        embeddings, which do not change. A predicate whose call fails keeps its label and
-        stays in `self.dirty`."""
+        """End of load: a definition for each canonical predicate whose members changed. The
+        label is the member most statements use (`_count_use`); matching stays on the member
+        embeddings, which do not change. A predicate whose call fails stays in `self.dirty`."""
         targets = [k for k in (self.dirty if keys is None else keys)
                    if k in self.index and len(self.members[self.index[k]]) > 1]
         done = []
         for key in targets:
             members = self.members[self.index[key]]
+            counts = self.member_counts.get(key) or [0] * len(members)
+            listed = "\n".join(f"- {m} ({c})" for m, c in zip(members, counts))
             answer, error = _ask(
                 self.client, self.judge_model,
-                [{"role": "system", "content": LABEL_SYSTEM},
-                 {"role": "user", "content": "PREDICADOS:\n" + "\n".join(f"- {m}" for m in members)}],
-                CanonicalLabel,
+                [{"role": "system", "content": DEFINITION_SYSTEM},
+                 {"role": "user", "content": "PREDICADOS:\n" + listed}],
+                CanonicalDefinition,
                 call_kwargs(self.traced, "predicate-redefine", key=key, n_members=len(members)),
                 self.tokens)
             if error:
@@ -799,8 +1014,8 @@ class NormalizedPredicateAligner(PredicateAligner):
             self.conn.run(
                 "MATCH (p:Predicate {key:$key}) SET p.label=$label, p.definition=$definition, "
                 "p.defined_members=$n",
-                key=key, label=answer.label, definition=answer.definition, n=len(members))
-            self.labels[self.index[key]] = answer.label
+                key=key, label=self.labels[self.index[key]], definition=answer.definition,
+                n=len(members))
             self.stats["redefined"] += 1
             done.append(key)
         self.dirty.difference_update(done)
@@ -811,7 +1026,7 @@ class NormalizedPredicateAligner(PredicateAligner):
 # The same corrections for triples (plan, section 10)
 # --------------------------------------------------------------------------------------
 
-RAW_JUDGE_SYSTEM = NORMALIZED_JUDGE_SYSTEM.replace(
+RAW_JUDGE_SYSTEM = _NORMALIZED_JUDGE_V3.replace(
     """Todos están normalizados: en infinitivo y en
 voz activa.""",
     """Están escritos como en el
@@ -853,6 +1068,42 @@ class RawPredicateAligner(NormalizedPredicateAligner):
 
     judge_system = RAW_JUDGE_SYSTEM
     _samples = PredicateAligner._samples
+    founder_only = False
+    label_by_use = False
+
+    def __init__(self, conn, client, judge_model: str, embed_model: str,
+                 low: float = 0.55, k: int = 5, traced: bool = False):
+        super().__init__(conn, client, judge_model, embed_model, low=low, k=k, traced=traced)
+
+    def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
+        """End of load: a label and a definition for each canonical predicate whose members
+        changed, written by the judge model, as the triple builds had it. Matching stays on
+        the member embeddings."""
+        targets = [k for k in (self.dirty if keys is None else keys)
+                   if k in self.index and len(self.members[self.index[k]]) > 1]
+        done = []
+        for key in targets:
+            members = self.members[self.index[key]]
+            answer, error = _ask(
+                self.client, self.judge_model,
+                [{"role": "system", "content": LABEL_SYSTEM},
+                 {"role": "user",
+                  "content": "PREDICADOS:\n" + "\n".join(f"- {m}" for m in members)}],
+                CanonicalLabel,
+                call_kwargs(self.traced, "predicate-redefine", key=key, n_members=len(members)),
+                self.tokens)
+            if error:
+                self.stats["redefine_errors"] += 1
+                continue
+            self.conn.run(
+                "MATCH (p:Predicate {key:$key}) SET p.label=$label, p.definition=$definition, "
+                "p.defined_members=$n",
+                key=key, label=answer.label, definition=answer.definition, n=len(members))
+            self.labels[self.index[key]] = answer.label
+            self.stats["redefined"] += 1
+            done.append(key)
+        self.dirty.difference_update(done)
+        return done
 
     def align(self, raw: str, vec, subject: Optional[tuple] = None,
               obj: Optional[tuple] = None, sentence: str = "") -> Resolution:
