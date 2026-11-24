@@ -781,3 +781,26 @@ def test_an_answer_sent_ahead_that_failed_is_dropped_when_settled():
     ahead.settle(tokens)
     assert (ahead.unused, ahead.pending) == (1, {})
     ahead.close()
+
+
+def test_known_as_also_brings_the_entities_nearest_to_it():
+    # The graph holds the dictator as «Augusto José Ramón Pinochet Ugarte»; an entry «Pinochet»
+    # says it is known as «Augusto Pinochet Ugarte», which no entity is named exactly.
+    full = "Augusto José Ramón Pinochet Ugarte"
+    client = FakeClient(answers(EntryJudgment(reason="el dictador", candidate=1)))
+    client.place("Augusto Pinochet Ugarte", full, 0.93)
+    client.place("Pinochet", full, 0.30)
+    conn = writing_conn()
+    entities, predicates = entry_aligner(client, conn), predicate_aligner(client, conn)
+    first = document_graph([("e1", full, "PERSON")], [[("nacer", [("sujeto", "e1")])]],
+                           doc_id="Uno (1900-1950)")
+    second = document_graph([("e1", "Pinochet", "PERSON")], [[("morir", [("sujeto", "e1")])]],
+                            doc_id="Dos (1900-1950)")
+    second.inventory[0].known_as = "Augusto Pinochet Ugarte"
+    for doc in (first, second):
+        load_document_graph(conn, doc, doc.source.article_id, entities, predicates, client,
+                            embed_model="embed")
+    rows = [r for p in conn.params_of("MERGE (e)-[m:MENTIONED_IN") for r in p["rows"]]
+    assert rows[0]["key"] == rows[1]["key"]
+    assert (rows[1]["props"]["route"], rows[1]["props"]["via"]) == ("judge:match", "known_as")
+    assert "conocida como: Augusto Pinochet Ugarte" in client.prompts()[0]

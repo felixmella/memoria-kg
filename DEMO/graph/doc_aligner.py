@@ -114,6 +114,7 @@ class EntryState(TypedDict, total=False):
     vec: list
     forms: list
     known_as: str
+    known_as_vec: list
     description: str
     time: str
     statements: list
@@ -184,6 +185,9 @@ _STOPWORDS = frozenset(
 # words as candidates (the most mentioned first).
 SHORT_NAME_WORDS = 2
 TOKEN_CANDIDATES = 3
+# The entities nearest to the embedding of an entry's known_as, when it has one: the graph
+# may hold the full name in another form («Augusto José Ramón Pinochet Ugarte»).
+KNOWN_AS_CANDIDATES = 3
 # What the description and the forms can add: entities named there by a fuller form of the
 # entry's own name ("Andrés Bello" in the description of "Bello").
 _MAX_NGRAM = 8
@@ -313,6 +317,10 @@ class EntryAligner(EntityAligner):
             add(self._holders.get(name_key(name), ()), "name", same_type=False)
         if state.get("known_as"):
             add(self._holders.get(name_key(state["known_as"]), ()), "known_as", same_type=False)
+        if state.get("known_as_vec") is not None:
+            sims = self.vectors.similarities(state["known_as_vec"])
+            add([self.keys[i] for i in np.argsort(-sims)[:KNOWN_AS_CANDIDATES]
+                 if sims[i] >= self.low], "known_as", same_type=False)
         own = _significant(name)
         if own:
             pattern = [re.compile(rf"(?<!\w){re.escape(w)}(?!\w)") for w in own]
@@ -387,10 +395,12 @@ class EntryAligner(EntityAligner):
     def entry_state(name: str, etype: str, vec, forms: Optional[List[str]] = None,
                     description: Optional[str] = None, statements: Optional[List[str]] = None,
                     document: str = "", exclude: Iterable[str] = (),
-                    known_as: Optional[str] = None, time: Optional[str] = None) -> dict:
+                    known_as: Optional[str] = None, time: Optional[str] = None,
+                    known_as_vec=None) -> dict:
         """What the flow starts from for one entry (see `align_entry`)."""
         return {"name": name, "etype": etype, "vec": vec, "forms": forms or [],
-                "known_as": known_as or "", "description": description or "",
+                "known_as": known_as or "", "known_as_vec": known_as_vec,
+                "description": description or "",
                 "time": time or "", "statements": statements or [],
                 "document": document, "exclude": frozenset(exclude)}
 
@@ -480,8 +490,8 @@ class EntryAligner(EntityAligner):
     def align_entry(self, name: str, etype: str, vec, forms: Optional[List[str]] = None,
                     description: Optional[str] = None, statements: Optional[List[str]] = None,
                     document: str = "", exclude: Iterable[str] = (),
-                    known_as: Optional[str] = None, time: Optional[str] = None
-                    ) -> EntryResolution:
+                    known_as: Optional[str] = None, time: Optional[str] = None,
+                    known_as_vec=None) -> EntryResolution:
         """Resolve one inventory entry. `statements` are those of its document it takes part
         in, in compact notation; `exclude` are the keys of the entities other entries of the
         same document created."""
@@ -492,7 +502,7 @@ class EntryAligner(EntityAligner):
                                 "sentence": " | ".join((statements or [])[:3])}) as obs:
             out = self.graph.invoke(self.entry_state(name, etype, vec, forms, description,
                                                      statements, document, exclude,
-                                                     known_as, time))
+                                                     known_as, time, known_as_vec))
             summary = _summary(out, "entity_key")
             if out.get("vetoed"):
                 summary["vetoed"] = [{"name": c["name"], "type": c["type"], "rule": c["veto"],

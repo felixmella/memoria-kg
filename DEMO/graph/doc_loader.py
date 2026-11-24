@@ -227,9 +227,13 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     cited = [e for e in doc.inventory
              if any(a.get("entry") is e for _, args in loadable for a in args)]
     predicates = list(dict.fromkeys(st.predicate for st, _ in loadable))
-    entry_vectors = dict(zip((e.id for e in cited), embed_texts(
-        client, [e.name for e in cited], model=embed_model,
-        extra=call_kwargs(traced, "embed-entity-names", n=len(cited)))))
+    # An entry's name, and its known_as when it has one, are embedded in one call.
+    known = [e for e in cited if getattr(e, "known_as", None)]
+    vectors = embed_texts(client, [e.name for e in cited] + [e.known_as for e in known],
+                          model=embed_model,
+                          extra=call_kwargs(traced, "embed-entity-names", n=len(cited)))
+    entry_vectors = dict(zip((e.id for e in cited), vectors[:len(cited)]))
+    known_vectors = dict(zip((e.id for e in known), vectors[len(cited):]))
     predicate_vectors = dict(zip(predicates, embed_texts(
         client, predicates, model=embed_model,
         extra=call_kwargs(traced, "embed-predicates", n=len(predicates)))))
@@ -271,13 +275,14 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     # decisions of a sequential load).
     aligner.look_ahead([aligner.entry_state(
         e.name, e.type.value, entry_vectors[e.id], e.forms, e.description, own_statements[e.id],
-        src.title or src.doc_id, exclude_for(e), getattr(e, "known_as", None), time_of(e))
-        for e in pending])
+        src.title or src.doc_id, exclude_for(e), getattr(e, "known_as", None), time_of(e),
+        known_vectors.get(e.id)) for e in pending])
     for e in pending:
         r = aligner.align_entry(e.name, e.type.value, entry_vectors[e.id], forms=e.forms,
                                 description=e.description, statements=own_statements[e.id],
                                 document=src.title or src.doc_id, exclude=exclude_for(e),
-                                known_as=getattr(e, "known_as", None), time=time_of(e))
+                                known_as=getattr(e, "known_as", None), time=time_of(e),
+                                known_as_vec=known_vectors.get(e.id))
         if r.route not in ("exact", "judge:match"):   # every other route creates the entity
             created_by[r.key] = e
         resolved[e.id] = r.key

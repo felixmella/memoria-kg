@@ -307,10 +307,12 @@ def main() -> None:
                         help="Model for the alignment judges; otherwise JUDGE_MODEL from .env")
     parser.add_argument("--entity-floor", type=float, default=None, metavar="COSINE",
                         help="With --align: below this similarity an entity is new without "
-                             "asking the judge (default 0.50, chosen with OpenAI embeddings; "
-                             "with bge-m3 the judge almost never merged below 0.70)")
+                             "asking the judge, unless a candidate was found by name (default "
+                             "0.50: in corpus-v3-01, built at 0.70, the judge still matched 11%% "
+                             "of the entries between 0.70 and 0.80)")
     parser.add_argument("--predicate-floor", type=float, default=None, metavar="COSINE",
-                        help="With --align: the same for predicates (default 0.55)")
+                        help="With --align: the same for predicates (default 0.60 for document "
+                             "graphs, 0.55 for triples)")
     parser.add_argument("--judge-workers", type=int, default=1, metavar="N",
                         help="With --align, for document graphs: send each document's judge "
                              "calls ahead, N at a time, and take their answers in order; the "
