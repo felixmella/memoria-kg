@@ -716,10 +716,11 @@ def test_judge_calls_sent_ahead_leave_every_decision_as_a_sequential_load_takes_
     assert {"judge:match", "judge:new"} <= routes
     # Every entity judgment was taken from the calls sent ahead: none was asked twice.
     assert entities.lookahead.taken == entities.stats["judged"] and entities.lookahead.unused == 0
-    # "designar" joined "nombrar", so "elegir", asked ahead against "nombrar" alone, saw a
-    # different candidate in its turn: that answer went unused and it was asked again.
-    assert predicates.lookahead.unused == 1
-    assert len(judged) == len(seq_judged) + 1
+    # "designar" joined "nombrar" before "elegir" was judged, but inside a document every
+    # candidate is shown as it stood when the document began: "elegir" saw the prompt sent
+    # ahead for it, so no answer went unused and nothing was asked twice.
+    assert predicates.lookahead.unused == 0 and entities.lookahead.unused == 0
+    assert len(judged) == len(seq_judged)
     assert predicates.tokens["prompt"] >= 0   # unused answers are counted (FakeClient: 0)
 
 
@@ -818,3 +819,19 @@ def test_mention_counts_change_between_documents_not_inside_one():
     assert a.mention_count.get(first.key, 0) == 0      # the document is still being aligned
     a.look_ahead([])                                    # the next document begins
     assert a.mention_count[first.key] == 2
+
+
+def test_inside_a_document_a_canonical_predicate_is_shown_as_it_stood_when_it_began():
+    client = FakeClient(answers(same(1), same(1)))
+    client.place("designar", "nombrar", 0.8)
+    client.place("elegir", "nombrar", 0.75)
+    a = predicate_aligner(client)
+    a.look_ahead([])                                   # the first document
+    align_predicate(a, client, "nombrar", usage=use(1, 1))
+    a.look_ahead([])                                   # the second one begins
+    align_predicate(a, client, "designar", usage=use(4, 4))
+    align_predicate(a, client, "elegir", usage=use(1, 1))
+    first, second = client.prompts()
+    assert 'variantes: nombrar (1)' in first and 'variantes: nombrar (1)' in second
+    a.look_ahead([])                                   # the next document sees the change
+    assert 'designar (4)' in a._shown_candidate(a._founded("nombrar"))[1]

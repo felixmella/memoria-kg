@@ -252,6 +252,9 @@ class EntryAligner(EntityAligner):
         self._row: dict = {}            # key -> row of the working set
         self.mention_count: dict = {}   # key -> entries resolved to it, before this document
         self._counted: dict = {}        # ... and those of the document being aligned
+        # What the judge is shown of each candidate, as it stood when the document began
+        # (`new_document`); None until a document loader marks the first one.
+        self._shown: Optional[dict] = None
         super().__init__(conn, client, judge_model, low=low, k=k, traced=traced)
         self.stats.setdefault("identical", 0)
         self.stats.setdefault("lexical", 0)
@@ -285,6 +288,7 @@ class EntryAligner(EntityAligner):
         for key, n in self._counted.items():
             self.mention_count[key] = self.mention_count.get(key, 0) + n
         self._counted.clear()
+        self._shown = {}
 
     # ---- candidates ----
     def _candidate(self, key: str, vec, via: str) -> dict:
@@ -367,6 +371,18 @@ class EntryAligner(EntityAligner):
         )
         return {r["key"]: r for r in rows}
 
+    def _shown_samples(self, keys: List[str]) -> dict:
+        """`_samples`, the first one read for a candidate in a document kept for the rest of
+        it: an alias an earlier entry gave a candidate would otherwise change the prompt of a
+        later entry, and the judge call sent ahead for it would go unused (and be paid)."""
+        if self._shown is None:
+            return self._samples(keys)
+        missing = [k for k in keys if k not in self._shown]
+        if missing:
+            found = self._samples(missing)
+            self._shown.update({k: found.get(k) or {} for k in missing})
+        return {k: self._shown[k] for k in keys}
+
     def _retrieve(self, state: EntryState) -> dict:
         exclude = set(state.get("exclude") or ())
         if not self.judge_identical_names:
@@ -438,7 +454,7 @@ class EntryAligner(EntityAligner):
     def _judge_request(self, state: EntryState) -> tuple:
         """The judge's messages for an entry and its candidates, and the call's extras."""
         cands = state["candidates"]
-        known = self._samples([c["key"] for c in cands])
+        known = self._shown_samples([c["key"] for c in cands])
         lines = []
         for n, c in enumerate(cands, start=1):
             info = known.get(c["key"]) or {}
@@ -691,6 +707,9 @@ class NormalizedPredicateAligner(PredicateAligner):
         self.member_counts: dict = {}    # key -> [statements per member]
         self.diathesis: dict = {}        # key -> [statements, with an objeto]
         self._holding: dict = {}         # normalized form -> {keys of the clusters holding it}
+        # What the judge is shown of each candidate, as it stood when the document began; None
+        # until a document loader marks the first one (`look_ahead`).
+        self._shown: Optional[dict] = None
         super().__init__(conn, client, judge_model, embed_model, low=low, k=k, traced=traced)
         self.stats.setdefault("vetoed", 0)
 
@@ -822,7 +841,12 @@ class NormalizedPredicateAligner(PredicateAligner):
 
     def look_ahead(self, items: List[dict]) -> None:
         """Send ahead the judge calls these predicates (`predicate_state`) would make against
-        the graph as it stands (`JudgeLookahead`). Nothing is decided or written here."""
+        the graph as it stands (`JudgeLookahead`). Nothing is decided or written here. It is
+        called once per document, before its predicates: from then on, until the next
+        document, each candidate is shown to the judge as it stood at that moment
+        (`_shown_candidate`), so that counts an earlier predicate of the document changed do
+        not make a later prompt differ from the one sent ahead."""
+        self._shown = {}
         if self.lookahead is None:
             return
         counted, self.stats = self.stats, dict(self.stats)   # retrieval counts its routes
@@ -844,20 +868,30 @@ class NormalizedPredicateAligner(PredicateAligner):
             return "; ".join(f"{members[i]} ({counts[i]})" for i in order[:6])
         return "; ".join(members[:5])
 
+    def _shown_candidate(self, key: str) -> List[str]:
+        """The lines that show a canonical predicate to the judge, after its number and
+        similarity: its label and members, its signature, its examples."""
+        if self._shown is not None and key in self._shown:
+            return self._shown[key]
+        signature = self.signatures.get(key) or {}
+        lines = [f"\"{self.labels[self.index[key]]}\"", f"variantes: {self._members_line(key)}"]
+        if signature:
+            shown = (_counted(signature, 8) if self.label_by_use
+                     else ", ".join(list(signature)[:10]))
+            lines.append(f"   firma: {shown}")
+        lines += [f"   ej: {ex}" for ex in self._samples([key]).get(key, []) if ex]
+        if self._shown is not None:
+            self._shown[key] = lines
+        return lines
+
     def _judge_request(self, state: NormalizedPredicateState) -> tuple:
         """The judge's messages for a predicate and its candidates, and the call's extras."""
         cands = state["candidates"]
-        samples = self._samples([c["key"] for c in cands])
         lines = []
         for n, c in enumerate(cands, start=1):
-            lines.append(f"{n}. \"{c['label']}\" · sim {c['score']:.2f} · variantes: "
-                         f"{self._members_line(c['key'])}")
-            signature = self.signatures.get(c["key"]) or {}
-            if signature:
-                shown = (_counted(signature, 8) if self.label_by_use
-                         else ", ".join(list(signature)[:10]))
-                lines.append(f"   firma: {shown}")
-            lines += [f"   ej: {ex}" for ex in samples.get(c["key"], []) if ex]
+            label, members, *rest = self._shown_candidate(c["key"])
+            lines.append(f"{n}. {label} · sim {c['score']:.2f} · {members}")
+            lines += rest
         incoming = [f'PREDICADO ENTRANTE: "{state["raw"]}"']
         usage = state.get("usage") or {}
         if usage.get("signature"):
