@@ -103,13 +103,20 @@ def test_a_canonical_predicate_keeps_one_vector_per_member_across_loads(graph):
     load(graph, client, document_graph(
         ENTITIES, [[("designar", [("sujeto", "e3"), ("objeto", "e1")])]], doc_id="Otro"))
     [p] = graph.run("MATCH (p:Predicate) RETURN p.members AS members, p.signature AS signature, "
+                    "p.signature_counts AS counts, p.member_counts AS member_counts, "
+                    "p.n_statements AS n, p.n_objeto AS n_objeto, p.label AS label, "
                     "size(p.member_embeddings) AS floats, size(p.embedding) AS dim")
     assert p["members"] == ["nombrar", "designar"] and p["floats"] == 2 * p["dim"]
     assert p["signature"] == ["sujeto→PERSON", "objeto→PERSON", "atributo→ROLE"]
-    # A fresh aligner reads both members back and matches the second one exactly.
+    assert (p["counts"], p["member_counts"], p["n"], p["n_objeto"]) == ([2, 2, 1], [1, 1], 2, 2)
+    # A fresh aligner reads both members and the counts back. The founding form joins its
+    # predicate exactly; the joined one is judged again, in its own document.
     again = NormalizedPredicateAligner(graph, client, judge_model="judge", embed_model="embed")
-    assert again.align("designar", client.vector("designar")).route == "exact"
-    assert len(again._row_keys) == 2
+    assert len(again._row_keys) == 2 and again.diathesis[again.keys[0]] == [2, 2]
+    assert again.align("nombrar", client.vector("nombrar")).route == "exact"
+    judged = len(client.calls)
+    assert again.align("designar", client.vector("designar")).route == "judge:match"
+    assert len(client.calls) == judged + 1
 
 
 def test_a_snapshot_round_trip_keeps_two_edges_between_the_same_nodes(graph):
@@ -186,3 +193,20 @@ def test_the_corrected_aligners_load_triples_and_reload_them(graph):
     client.place("Pedro Aguirre", PAC, 0.9)
     corrected(client, document([[(("Pedro Aguirre", "PERSON"), "viajó", None)]], doc_id="Otro"))
     assert "   - Pedro Aguirre Cerda — nació en — Pocuro" in client.prompts()[-1]
+
+
+def test_a_load_interrupted_before_its_statements_resumes_with_its_recorded_decisions(graph):
+    client = FakeClient(lambda fmt, messages: EntryJudgment(reason="otra", candidate=None))
+    doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])
+    load(graph, client, doc)
+    before = {r["entry"]: r["key"] for r in graph.run(
+        "MATCH (e:Entity)-[m:MENTIONED_IN]->() RETURN m.entry_id AS entry, e.key AS key")}
+    graph.run("MATCH (st:Statement) DETACH DELETE st")   # stopped before writing them
+    judged = len(client.calls)
+    again = load(graph, client, doc)
+    assert again.statements == 2 and len(client.calls) == judged
+    after = {r["entry"]: r["key"] for r in graph.run(
+        "MATCH (e:Entity)-[m:MENTIONED_IN]->() RETURN m.entry_id AS entry, e.key AS key")}
+    assert after == before
+    [n] = graph.run("MATCH (e:Entity) RETURN count(e) AS n")
+    assert n["n"] == 4
