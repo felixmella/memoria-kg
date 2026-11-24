@@ -348,3 +348,76 @@ container, as `memoria-neo4j-corpus-v3-01` (Bolt 7694) has.
     tokens, 0.0029 cached, 0.294 output.
 - `DEMO/queries/showcase.cypher` has 27 tested queries. Several of them (#11, #23, #27) are
   the starting points for the gap hunt.
+
+## 7. The gap hunt: results (2026-11-24)
+
+Section 2 done on corpus-v3-01, offline: the snapshot `corpus-v3-01-991.json.gz` read in
+Python, the 991 saved extractions, and `eval_links.py`. The judges' reasons are on
+`MENTIONED_IN`, so Langfuse was not needed. Counts are from the whole corpus unless said
+otherwise.
+
+### 7.1 What the route buckets show
+
+- **The judge is not the problem.** In samples of 25 to 30 per bucket, `judge:match` (WORK
+  and EVENT under 0.85 included) had one wrong merge in 30 («revista Anthropos», Gusinde's
+  journal of 1924, joined a Spanish one of 1992). `judge:new`, the vetoes and
+  `new:below-threshold` read right. Given identical names with different types, the judge
+  separated correctly: Chañarcillo the mine and the play, Lonquén the place and the book.
+- **The failures are structural:** what the judge never sees (identical names, names under
+  the floor, forms bound by one judgment), and what the extraction model leaves in a literal.
+
+### 7.2 Gap table
+
+| Gap | Evidence | Count | Fix | Cost | Test |
+|---|---|---|---|---|---|
+| G1 identical names skip the judge | No two entities share a name and type, so every homonym is one node: «El Mercurio» (72 entries, 67 exact), «Junta Militar» (32; 1924 and 1973), «Golpe de Estado» (28), «Revista de Santiago», «La Democracia» (founded 1888, 1891, 1892 and 1899) | 15,105 exact decisions across minisites | Every identical name goes to the judge as a candidate; the judge prompt says a same name is evidence, not proof, and is shown the candidate's date span and three descriptions | ≈15,000 judge calls on the corpus, ≈USD 2–3 | «Aurora de Chile» 1812 / 1938 |
+| G2 names under the floor; short names in a crowded neighbourhood | «Pinochet» (nearest 0.6996); «Bello» in Bello's own minisite at 0.676, then a lieutenant Bello of 1913 joined it by name; «Alone» in 20 minisites, one node apart from Hernán Díaz Arrieta; «Valdivia» = Pedro de Valdivia vetoed against the city | 10,280 below the 0.70 floor (9,956 in 0.50–0.70) | Floor 0.50. Lexical candidates whatever their similarity: holders of the identical name, the entity `known_as` names (new optional inventory field), a fuller form of the name in the description or forms, and for names of one or two words the entities whose names contain them (most mentioned first, 3 at most) | ≈10,000 + ≈1,000 judge calls, ≈USD 2 | «Pinochet», «Alone», «Bello», «CORFO» |
+| G3 a judged form binds for good | «reasumir» founded a cluster, «asumir» joined it by one judgment, then 391 «asumir» joined by the member route; «pasar» (1 judgment, 100 exact) in «convertirse en»; «cumplir» (38) in «terminar»; «llevar» (139) labelled «traer consigo»; «dictar» (159) labelled «dictaminar» | 4,948 (document, form) pairs joined a cluster they did not found; 46 labels (554 statements) are no member | Only a cluster's founding form joins it without the judge, and only while it is a member of no other cluster; every other use is judged in its document. Label = the member most statements use. Judge rule: a relation and its start, continuation, repetition or end differ | ≈5,000 predicate judge calls, ≈USD 1 | «asumir» / «reasumir» / «volver» |
+| G3b clusters that mix diatheses | Forms that nearly always take a direct object joined forms that never do: «transformar» / «convertirse», «admitir» / «integrarse», «llevar a cabo» / «ocurrir», «presentar» / «salir a la luz», «destacar» / «destacarse» | 29 clusters | Veto: a predicate whose statements in the document all have an `objeto` is not offered a cluster where under 20% do, nor the reverse (clusters of 3 statements or more) | none | «llevar a cabo» / «ocurrir» |
+| G4 incidental facts take the entry's date | Braulio Arenas born 1984; «El Mercurio de Santiago, creado por Agustín Edwards» dated 1908; «Tomás Cárdenas, ovejero nacido en Chiloé» born 1940; Portales «dies» in 1863 in an entry about a novel | 63 participle facts in chronologies dated with the entry's year, about a third wrong | Prompt rule (TIEMPO): a fact mentioned in passing takes the entry's date only when the text dates it | none | prompt text |
+| G5 predicates that are no verb | JSON fragments («:null», «,args,») from derailed answers; nouns («huelga», «abolición»); connectives («junto con») | ≈110 not infinitive; 401 end in a marker («contar con» 70, «ser hijo de» 15) | A unit with a predicate that is not an infinitive is asked again, like a miscopied one. Markers at the end: a limitation | negligible | debris case |
+| G6 thin inventories | The first inventory call returned one entity in ≈60 tokens: «La energía hidráulica en Chile» (98% of its statements without entity), «Migración campo ciudad», «Hombres proletarios» | 3 minisites (0.25 entries per 1,000 characters; median 7.5) | An inventory stretch with nothing declared before it and under one entry per 1,000 characters is asked again; the better attempt is kept | negligible | thin case |
+| G7 one name, several types | Mostly legitimate (a WORK «Pablo Neruda» is de Lellis's book of 1957). The slip is systematic for awards: 569 award entries spread over OTHER 365, EVENT 141, WORK 42, ROLE 14, ORG 7 | 39 award names under more than one type, «Premio Nacional de Literatura» among them | Prompt rule: a prize, a grant or a distinction is OTHER; its award is a fact. The judge rule on «dos premios» is reworded (it split «Beca Guggenheim» 1976 / 1978) | none | prompt text |
+| G8 years that disagree | Query #23 compares start years | — | Compare intervals for overlap (evaluation code) | none | metrics test |
+| G9 one entity twice in an inventory | «Bello» / «Andrés Bello», «Padre Hurtado» / «Alberto Hurtado Larraín» | 43 pairs | Entries of one document that share a name or form are compared by the aligner; the judge decides | negligible | «Bello» / «Andrés Bello» |
+| G10 (new) an entity inside the literal of an unloadable statement | «finalizar {sujeto: "las obras de reconstrucción del Fuerte Bulnes"}», «aparecer {sujeto: "el primer número de La Linterna del Diablo"}»: the fact is lost because the model kept the entity in a literal | 3,751 of the 11,143 statements without entity (34%); 3,123 of the 7,111 unused entries are named only inside literals | A unit with such a statement is asked again with the offending statements shown; the attempt with fewer violations is kept | ≈3,000 units asked again, ≈USD 0.5 | Fuerte Bulnes case |
+| G11 (new) time left unknown where the text dates it | 38% of narrative statements have no time; samples include «al estallar la Primera Guerra Mundial» and «a los nueve años» (born 1955) | 11,984 narrative statements | Prompt rule (TIEMPO): an age or a dated event dates a fact, with `explicit=false` | none | prompt text |
+| G12 (new) the predicate judge sees a useless signature | A cluster's signature is the union of every role and type seen (20+ items), cut at 10 | all clusters | Signature items are counted and shown by frequency; members shown with their counts | none | prompt test |
+
+### 7.3 What `eval_links.py` says, read closely
+
+- **Splits.** The "same page, different entities" list is dominated by link spans wider than
+  the entity: the editors link «Escuela de Derecho de la Universidad de Chile» to the
+  university's page. Kept to links whose text and entry name share at least half their
+  words (8,424 of 8,997 reached), 81% of the pages linked from several minisites are whole
+  (875 of 1,084) and 88% of the pairs. The remaining splits are name variants («Armando
+  Rubio» / «Armando Rubio Huidobro», «Sub-terra» / «Sub Terra»), pseudonyms («Omer Emeth» /
+  «Emilio Vaisse») and the same name under two types: G2 and the judge's territory.
+- **Wrong merges.** "One entity, different pages": 412, of which 341 with tight links. Most
+  are one entity with two pages (a minisite and an article about the same person). The
+  genuine ones are same-titled periodicals of different years («Revista Chilena» 1875 and
+  1917, «La Mujer» 1877 and 1897, «Revista de Santiago»): G1.
+- **For the report:** `eval_links.py` should report the tight figures next to the raw ones.
+
+### 7.4 Discrepancies (section 2, item 6)
+
+30 one-time events (birth, death, founding, creation) whose dated statements do not overlap,
+of 91 such entity-events in the corpus:
+
+| Kind | Cases | Examples |
+|---|---|---|
+| The sources disagree | ≈13 | Manquilef born 1877 or 1887 and Melfi 1889 or 1892 (each minisite with itself); FECH 1906 / 1907; Editorial Rapa Nui 1945 / 1946; Pedro Lemebel 1952 / 1955 |
+| Genuine ambiguity | ≈4 | ENDESA 1943 / 1944 from vague sentences; Calbuco 1598–1602 |
+| A pipeline limit | ≈13 | Homonyms joined by name («La Democracia», «El Trabajo», «La Hora», two missions of Loreto): G1. A date borrowed from the entry (Portales, Arenas, Cuccini): G4. Extraction slips (Cori's death dated by an earlier sentence) |
+
+So about half of what reads as disagreement is the graph's value (a question for a
+historian), and most of the pipeline share is what G1 and G4 fix.
+
+### 7.5 Limitations declared, with their counts
+
+- Statements without entities stay unloaded (11,143, 19%), except those G10 recovers.
+- A normalized predicate ending in a marker (401, 0.7%), such as «contar con».
+- Polysemy of a single founding form («llevar», «pasar» keep all their senses in their own
+  cluster). G3 stops a form from carrying a sense into another cluster; it does not split
+  a form's own senses (open decision 3).
+- Misspelled predicates the infinitive check accepts («nombar», «perteneser»): a handful.
