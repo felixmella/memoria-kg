@@ -8,12 +8,17 @@ corpus: build `corpus-v3-01`, 991 minisites (`data/output/EXPERIMENTS.md`, "The 
 git tag `corpus-v3-01`). That build stays as it is: it is the report's first full run, and
 no correction pass is applied to it.
 
-The current work is revising the process, and building a fair triple method next to it, so
-both can be frozen for the final runs: `REVISION_PLAN.md` (the known gaps with their
-evidence, the triple design, the freeze criteria). What follows the freeze (the runs, the
-evaluation, the application, the report) is in `ROADMAP.md`. `IMPLEMENTATION_PLAN.md`
-remains the design of record: what exists, the design, the open decisions. Read the
-revision plan, and the parts of the plan it cites, before starting a session.
+The process has been revised (extraction prompt v4, alignment prompts v4, the triple method
+`document-triples`) and validated on the 60 sample minisites: `REVISION_PLAN.md` sections 7
+to 9 (the gap table, the decisions, the freeze checklist) and `data/output/EXPERIMENTS.md`,
+"The revised process". The next step is the author's: tag the frozen code (`process-final`)
+and approve the final runs. What follows the freeze (the runs, the evaluation, the
+application, the report) is in `ROADMAP.md`. `IMPLEMENTATION_PLAN.md` remains the design of
+record. Read the revision plan before starting a session.
+
+The validation graphs live in containers `memoria-neo4j-validation-a`, `-b` and `-c` (Bolt
+7695, 7696, 7697: realign-v4-60, validation-v4-60, validation-triples-60), with their full
+snapshots as `data/snapshots/*-60-full.json.gz` (local only).
 
 Where the corpus build lives: the Docker container `memoria-neo4j-corpus-v3-01` (Bolt on
 7694, Docker Desktop must be running; point a CLI at it with `NEO4J_LOCAL_URI` and the
