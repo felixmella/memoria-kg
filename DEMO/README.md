@@ -176,10 +176,11 @@ predicates are deduplicated by exact string only; the two modes refuse to share 
 can be a run folder, which stands for its `*.json`.
 
 `--entity-floor` and `--predicate-floor` set the similarity below which an entity or
-predicate is new without asking the judge (defaults 0.50 and 0.55, chosen with OpenAI
-embeddings). With `BAAI/bge-m3` the judge merged 2 of 128 entity pairs scored under 0.70 in
-the pilot builds, and no predicate pair under 0.60, so a corpus build can raise them and save
-most judge calls. The floors are recorded in each load's trace metadata.
+predicate is new without asking the judge. For document graphs the defaults are 0.50 and
+0.60: corpus-v3-01, built at 0.70 for entities, showed the judge still matching 11% of the
+entries between 0.70 and 0.80, and «Pinochet» missing the floor at 0.6996. A candidate found
+by name reaches the judge whatever its similarity. The floors are recorded in each load's
+trace metadata.
 
 A judge call that fails (a truncated or invalid answer, an API error) is asked once more.
 If it fails again the mention becomes a new node with route `judge:error`: a failed judgment
@@ -212,14 +213,29 @@ decision: the inventory entry as its document declared it, and how it was resolv
 Alignment differs from the triple load (`graph/doc_aligner.py`):
 
 - Each inventory entry is resolved once per document, and never against an entity another
-  entry of the same document created.
+  entry of the same document created, unless the two share a name or a form.
+- **Nothing merges without the judge** (alignment prompts v4). An identical name is a
+  candidate, not a decision. Besides the nearest names by embedding, an entry is offered the
+  holders of its exact name, the entities its `known_as` names or is nearest to, a fuller form
+  of its name written in its description or forms, and for a short name (one or two words)
+  the entities whose names contain it, the most mentioned first. These come whatever their
+  similarity (`via` on `MENTIONED_IN` says how the candidate was found).
 - Deterministic vetoes run before the judge: two names with different numbers, a person
   against anything that is not one, and a name that contains the other after a preposition
-  ("gobierno de X" against X). An entry whose near candidates are all vetoed becomes a new
-  entity with route `veto:<rule>`.
+  ("gobierno de X" against X; never between two persons). An entry whose candidates are all
+  vetoed becomes a new entity with route `veto:<rule>`.
+- The entity judge sees each candidate's names, three descriptions, the years its statements
+  cover and three of them; the rules say a same name is evidence and not proof, a pseudonym
+  is its author, and a prize given many times is one entity.
 - Predicates are compared in normalized form and matched through the embeddings of a
-  canonical predicate's members; its label is for display. The judge sees each predicate's
-  signature (roles and argument types).
+  canonical predicate's members. **A judgment binds its document, not the form:** only the
+  form that founded a canonical predicate joins it without the judge, and only while no other
+  one holds it; any other use is judged in its document. A predicate whose statements all
+  take a direct object is not offered a cluster that almost never does, nor the reverse
+  (`veto:diathesis`). A canonical predicate is named after its most used member; the model
+  writes only its definition. The judge sees members and signature items with their counts.
+- Inside one document every candidate is shown as it stood when the document began, so the
+  calls sent ahead (`--judge-workers`) are the ones the decisions make.
 - Both judges answer with a candidate number.
 
 Not loaded, and counted: statements without any entity, and inventory entries no statement
@@ -227,8 +243,13 @@ cites.
 
 A document graph whose statements are in the graph is skipped, so an interrupted load
 resumes by running the same command. Statements are written last, in one transaction; a
-document interrupted before them is loaded again, and the alignment decisions its first
-attempt recorded on `MENTIONED_IN` are kept (the record is written once).
+document interrupted before them is loaded again, and its entries take the decisions its
+first attempt recorded on `MENTIONED_IN` without being aligned again.
+
+**The triple method** (`batch.py --triples-from RUN`, method `document-triples`) extracts
+triples from the same minisites, starting from each one's step-1 inventory in the paired
+document-graph run. A triple is stored as a statement with roles `sujeto` and `objeto`, so it
+loads, measures and queries like any document graph (`extraction/prompts_triples.py`).
 
 `--judge-workers N` sends each document's judge calls ahead, N at a time, before its entries
 (then its predicates) are decided one by one; a decision takes the answer sent ahead when its

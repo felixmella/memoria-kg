@@ -1332,6 +1332,9 @@ Each has a default so implementation is not blocked; the runs of steps 5 to 9 se
 3. **Different senses under one normalized predicate.** «Contar» and «contar con» both
    become `contar` and differ only in their roles. *Default: exact match on the normalized
    predicate alone; if the pilot shows it often, add the signature to the key.*
+   **Resolved 2026-11-24** (`REVISION_PLAN.md`, 8.2): not by the key. A judgment binds its
+   document, not the form: only a canonical predicate's founding form joins it unjudged, and
+   a diathesis veto keeps predicates with and without a direct object apart.
 4. **Completed names, descriptive forms and homonyms.** Rule I4 wants the name as written.
    Prompt v2 asked for "the fullest inferable form" and produced names the text does not
    contain («Partido Radical de Chile»), which also kept homonyms apart. With I4, equal
@@ -1341,8 +1344,13 @@ Each has a default so implementation is not blocked; the runs of steps 5 to 9 se
    route unchanged. The metrics tool lists every exact match that joins entries of
    different minisites, for review after build D. If they are a problem, send exact matches
    whose descriptions or times disagree to the judge.*
+   **Resolved 2026-11-24** (`REVISION_PLAN.md`, 8.1): every identical name goes to the judge;
+   corpus-v3-01 had joined 15,105 entries by name and made one node of every homonym.
 5. **What text is embedded for entities.** *Default: the name only, which keeps the floors
    comparable. Adding the description is an experiment for later.*
+   **Resolved 2026-11-24** (`REVISION_PLAN.md`, G2): the name only, plus candidates found by
+   name (the identical name, the entry's new `known_as`, a fuller form in its description,
+   the names that contain a short one), whatever their similarity, and a floor of 0.50.
 6. **Group size of grouped judge decisions.** *Default: one entry per call. Grouping is the
    main lever on alignment cost, so measure it once build D exists.*
 7. **Semantics of time intervals**: the value format, open periods, expressions like «fines

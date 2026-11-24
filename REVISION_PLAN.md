@@ -383,16 +383,18 @@ otherwise.
 | G10 (new) an entity inside the literal of an unloadable statement | «finalizar {sujeto: "las obras de reconstrucción del Fuerte Bulnes"}», «aparecer {sujeto: "el primer número de La Linterna del Diablo"}»: the fact is lost because the model kept the entity in a literal | 3,751 of the 11,143 statements without entity (34%); 3,123 of the 7,111 unused entries are named only inside literals | A unit with such a statement is asked again with the offending statements shown; the attempt with fewer violations is kept | ≈3,000 units asked again, ≈USD 0.5 | Fuerte Bulnes case |
 | G11 (new) time left unknown where the text dates it | 38% of narrative statements have no time; samples include «al estallar la Primera Guerra Mundial» and «a los nueve años» (born 1955) | 11,984 narrative statements | Prompt rule (TIEMPO): an age or a dated event dates a fact, with `explicit=false` | none | prompt text |
 | G12 (new) the predicate judge sees a useless signature | A cluster's signature is the union of every role and type seen (20+ items), cut at 10 | all clusters | Signature items are counted and shown by frequency; members shown with their counts | none | prompt test |
+| G13 (new) the complement veto splits persons | «José de San Martín» vetoed against «San Martín»: the «de» of a person's name read as a link. Candidates by name make the case common («Valdivia» / «Pedro de Valdivia») | 1 in corpus-v3-01 | No complement veto between two persons | none | «Valdivia» |
 
 ### 7.3 What `eval_links.py` says, read closely
 
-- **Splits.** The "same page, different entities" list is dominated by link spans wider than
+- **Splits.** The top of the "same page, different entities" list is link spans wider than
   the entity: the editors link «Escuela de Derecho de la Universidad de Chile» to the
-  university's page. Kept to links whose text and entry name share at least half their
-  words (8,424 of 8,997 reached), 81% of the pages linked from several minisites are whole
-  (875 of 1,084) and 88% of the pairs. The remaining splits are name variants («Armando
-  Rubio» / «Armando Rubio Huidobro», «Sub-terra» / «Sub Terra»), pseudonyms («Omer Emeth» /
-  «Emilio Vaisse») and the same name under two types: G2 and the judge's territory.
+  university's page. They barely move the rates: over the links more than half of whose
+  content words are in the entry's name (8,705 of 8,997 reached; `eval_links.py` now
+  reports them), 79% of the pages linked from several minisites are whole (883 of 1,111) and
+  85% of the pairs. The splits that remain are name variants («Armando Rubio» / «Armando
+  Rubio Huidobro», «Sub-terra» / «Sub Terra»), pseudonyms («Omer Emeth» / «Emilio Vaisse»)
+  and the same name under two types: G2 and the judge's territory.
 - **Wrong merges.** "One entity, different pages": 412, of which 341 with tight links. Most
   are one entity with two pages (a minisite and an article about the same person). The
   genuine ones are same-titled periodicals of different years («Revista Chilena» 1875 and
@@ -421,3 +423,60 @@ historian), and most of the pipeline share is what G1 and G4 fix.
   cluster). G3 stops a form from carrying a sense into another cluster; it does not split
   a form's own senses (open decision 3).
 - Misspelled predicates the infinitive check accepts («nombar», «perteneser»): a handful.
+
+## 8. Decisions taken in the revision (2026-11-24)
+
+The author left these to judgement ("treat the plans as suggestions"); each is recorded with
+the evidence that settled it, so the report can state it.
+
+### 8.1 The exact route: every identical name goes to the judge
+
+- **Chosen: (a), judge all identical names**, as a candidate with the same standing as any
+  other. Not (b), the risky ones only.
+- **Why not (b).** The proposed risk signals do not separate the cases. Descriptions whose
+  years differ by more than 15 flag 766 of the 15,105 exact joins across minisites, and in a
+  sample of 30 most were right (a city described by two different events in its history);
+  the wrong ones («El monje», the poem and the film; the juntas of 1924 and 1973) were not
+  where the types or the years pointed. Single words and the types WORK, EVENT, ORG and
+  OTHER cover more than half of the joins anyway.
+- **Why (a) is safe.** Given identical names with different types, the judge separated
+  correctly in a sample of 15 (Chañarcillo the mine and the play, La Tirana the feast and
+  the book, Arauco the province and the publisher). The prompt now says a same name is
+  evidence, not proof, and shows the candidate's date span. Cost: about 15,000 more calls on
+  the corpus, USD 2–3.
+- **What else changed with it:** candidates by name (G2), a floor of 0.50, entries of one
+  document that share a form are compared (G9), and a resumed load keeps its recorded
+  decisions instead of re-aligning them. The triple path of the v2 builds keeps its exact
+  route: those builds are history.
+
+### 8.2 The predicate-sense policy: a judgment binds its document, not the form
+
+- **Chosen:** only the founding form of a canonical predicate joins it without the judge,
+  and only while no other canonical predicate holds it. Every other use of a form is judged
+  in its document, with each cluster that holds the form offered. A canonical predicate is
+  named after its most used member; the model writes only its definition.
+- **Plus a deterministic veto (diathesis):** a predicate whose statements in the document all
+  take an `objeto` is not offered a cluster where under a fifth do, nor the reverse. The
+  plan's definition of "same" already required roles that correspond; 29 clusters broke it.
+- **Not chosen:** keying membership by form plus signature. Signatures are noisy (a union of
+  20+ items per cluster in corpus-v3-01), so the key would fragment synonyms, and "covered by
+  the signatures seen so far" converges to "always" as a cluster grows.
+- **Aspect verbs** («comenzar a», «volver a», «dejar de»): kept as written, as prompt v3 does.
+  They are 414 statements (under 1%); stripping them would need a new field and loses what
+  the text asserts. The judge rule says a relation and its start, continuation, repetition
+  or end are not the same relation («elegir» / «reelegir»).
+- **Accepted limitation:** a founding form keeps all its own senses («llevar», «pasar»).
+- Cost: about 5,000 more predicate calls on the corpus, USD 1.
+
+### 8.3 The triple method
+
+- **As section 3 designed it**, with one adjustment for fairness: the voice follows each
+  triple's own subject, so a passive without an agent takes the affected participant as its
+  subject («ser elegido presidenta de»). With an active predicate the triple would have no
+  subject, and «es elegida presidenta de la Sociedad» would lose the link between its two
+  participants, which no reasonable triple extractor does.
+- The answer has its own schema (`sujeto`, `predicate`, `objeto`), so the model cannot write
+  a third participant; it is stored as a statement with those two roles.
+- Step 1 is the paired run's step 1 (its `origin == "inventory"` entries), checked again
+  against the same texts; what the paired run's step 2 added is not given.
+- `batch.py --triples-from <run>`; method `document-triples`, prompt `triples-v4`.

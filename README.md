@@ -31,8 +31,8 @@ Document-graph extraction (LLM)          1. inventory: every entity of the minis
         │                                2. statements: per unit, with any number of participants
         │                                   checked mechanically against the text
         ▼
-Alignment onto the graph                 one decision per inventory entry: exact name, nearest
-        │                                candidates by embedding, deterministic vetoes, LLM judge
+Alignment onto the graph                 one decision per inventory entry: candidates by
+        │                                embedding and by name, deterministic vetoes, LLM judge
         ▼
 Neo4j property graph                     (Statement)-[:ARG {role}]->(Entity), predicate, source,
                                          time, and the record of every alignment decision
@@ -52,10 +52,11 @@ What matters most in it:
 - **Identity inside a minisite is the extraction's.** The inventory resolves a document's
   references (pronouns, short names) before any statement is written, so alignment only
   decides whether an entry is something the graph already has.
-- **Similarity alone never merges.** Above a floor, a judge model decides, with the entity's
-  statements and the candidates' as context; vetoes rule out what cannot be the same (a person
-  and an event, "gobierno de X" and X, two different years). Every decision is stored with its
-  route, score and reason.
+- **Nothing merges without the judge**, not even an identical name. A judge model decides
+  among candidates found by embedding and by name, with the entity's statements and the
+  candidates' descriptions and dates as context; vetoes rule out what cannot be the same (a
+  person and an event, "gobierno de X" and X, two different years). Every decision is stored
+  with its route, score and reason.
 - **Open-weight models only**, served by [DeepInfra](https://deepinfra.com) or a local server:
   `deepseek-ai/DeepSeek-V4.1-Flash-1017` extracts and judges, `BAAI/bge-m3` embeds.
 
@@ -90,12 +91,12 @@ all their mentions on one entity of the graph (`eval_links.py`).
 
 **What is still weak**, and measured: 19% of the extracted statements name no entity (facts
 about processes or unnamed institutions) and are not loaded; 15% keep an entity inside a
-literal; 22% have no time anchor. Entities joined across minisites by an identical name skip
-the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). This build is
-kept as the first full run. The gaps it showed are being fixed in the process before the
-final runs, together with a triple method built for a fair comparison
-([`REVISION_PLAN.md`](REVISION_PLAN.md)). Faithfulness to the text is still to be measured
-([`ROADMAP.md`](ROADMAP.md)).
+literal; 22% have no time anchor. Entities joined across minisites by an identical name
+skipped the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). This
+build is kept as the first full run. The gaps it showed are fixed in the revised process
+(prompt v4, alignment prompts v4), with a triple method built for a fair comparison; the gap
+table, the decisions and the validation are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
+Faithfulness to the text is still to be measured ([`ROADMAP.md`](ROADMAP.md)).
 
 Every run, build and figure is recorded in
 [`DEMO/data/output/EXPERIMENTS.md`](DEMO/data/output/EXPERIMENTS.md).
@@ -164,7 +165,8 @@ python corpus.py fetch && python corpus.py parse   # the corpus (polite: one pag
 python run.py "data/corpus/text/Pedro Aguirre Cerda (1879-1941).txt" --method document-graph
 python batch.py --run my-run --sample 20 --seed 1 --budget 0.20
 docker compose up -d                               # a local Neo4j
-python load.py --align --entity-floor 0.70 --predicate-floor 0.60 --judge-workers 8 data/output/my-run
+python load.py --align --judge-workers 8 data/output/my-run                    # floors 0.50, 0.60
+python batch.py --run my-triples --triples-from my-run --budget 0.20            # the triple method
 ```
 
 ## History
