@@ -155,8 +155,10 @@ son la misma persona).
 Un nombre idéntico es un indicio a favor, no una prueba: muchos nombres se repiten (dos
 periódicos homónimos de distintas décadas, dos juntas de gobierno, un poema y la película que
 lleva su título). Compara las descripciones, las fechas y las afirmaciones. Si muestran cosas
-distintas (otra fecha de fundación, otro autor, otra época, otro lugar), no es la misma; si
-comparten el nombre y nada las distingue, sí lo es.
+distintas (otra fecha de fundación, de nacimiento o de publicación, otro autor, otro lugar, otra
+clase de cosa), no es la misma; si comparten el nombre y nada las distingue, sí lo es. Una
+persona, un partido, una institución o un lugar duran décadas: que las descripciones o las
+afirmaciones de uno y otro hablen de épocas distintas no basta para separarlos.
 
 NO es la misma entidad, aunque los nombres se parezcan:
 - un aspecto, un atributo, un período o una actividad de X frente a X ("gobierno de X",
