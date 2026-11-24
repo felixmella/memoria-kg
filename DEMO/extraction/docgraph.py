@@ -134,6 +134,57 @@ class StatementsResponse(BaseModel):
     )
 
 
+class TripleValue(BaseModel):
+    """One end of a triple. Exactly one of the two has a value, checked as for an argument."""
+
+    entity: Optional[str] = Field(default=None, description="Id of an inventory entity.")
+    literal: Optional[str] = Field(default=None, description="A fragment copied from the unit.")
+
+
+class Triple(BaseModel):
+    """What one unit says about one pair of participants of a fact: the triple method's answer
+    (`--method document-triples`). Stored as a `Statement` with roles `sujeto` and `objeto`
+    only (`triple_statement`), so both methods are loaded and measured alike."""
+
+    predicate_text: Optional[str] = Field(
+        description="The verbal expression as written in the unit; null when it has no verb."
+    )
+    predicate: str = Field(
+        description="Normalized predicate: infinitive, lowercase, with the preposition that "
+                    "introduces the object."
+    )
+    sujeto: TripleValue
+    objeto: Optional[TripleValue] = Field(default=None, description="Null for one participant.")
+    time: TemporalInfo
+    confidence: float = Field(ge=0.0, le=1.0)
+    notes: Optional[str] = Field(default=None, description="What was resolved from context.")
+
+
+class UnitTriples(BaseModel):
+    unit: int = Field(ge=0)
+    has_statements: bool
+    statements: List[Triple]
+
+
+class TriplesResponse(BaseModel):
+    """Answer of step 2 of the triple method. `units` first, as in `StatementsResponse`."""
+
+    units: List[UnitTriples]
+    new_entities: List[EntityEntry] = Field(
+        description="Entities the inventory missed, with provisional ids (n1, n2, ...)."
+    )
+
+
+def triple_statement(t: Triple) -> Statement:
+    """A triple as the statement the document graph stores: its ends become the arguments
+    `sujeto` and `objeto`, an empty end none."""
+    args = [Argument(role=role, entity=v.entity, literal=v.literal)
+            for role, v in (("sujeto", t.sujeto), ("objeto", t.objeto))
+            if v is not None and ((v.entity or "").strip() or (v.literal or "").strip())]
+    return Statement(predicate_text=t.predicate_text, predicate=t.predicate, args=args,
+                     time=t.time, confidence=t.confidence, notes=t.notes)
+
+
 class _ItemwiseAnswer(BaseModel):
     """An answer whose items are validated one by one after the call.
 
@@ -158,6 +209,13 @@ class InventoryAnswer(_ItemwiseAnswer):
 
 class StatementsAnswer(_ItemwiseAnswer):
     strict: ClassVar[type] = StatementsResponse
+
+    units: List[Any]
+    new_entities: List[Any] = Field(default_factory=list)
+
+
+class TriplesAnswer(_ItemwiseAnswer):
+    strict: ClassVar[type] = TriplesResponse
 
     units: List[Any]
     new_entities: List[Any] = Field(default_factory=list)
@@ -361,8 +419,12 @@ def marker_in_unit(marker: str, unit_text: str) -> bool:
 
 
 def check_statement(st: Statement, unit_text: str,
-                    entries: Mapping[str, EntityEntry]) -> List[str]:
-    """The anomalies of one statement against the unit it cites and the inventory."""
+                    entries: Mapping[str, EntityEntry], triple: bool = False) -> List[str]:
+    """The anomalies of one statement against the unit it cites and the inventory.
+
+    With `triple`, the statement is a triple of the triple method: its predicate carries the
+    preposition that introduces its object, which must then be written in the unit, and its
+    only roles are `sujeto` and `objeto` (`triple_shape`)."""
     anomalies: List[str] = []
     cited: List[EntityEntry] = []
     by_role: Dict[str, set] = {}
@@ -409,7 +471,13 @@ def check_statement(st: Statement, unit_text: str,
     verb = words[1:2] if words[:1] == ["no"] else words[:1]  # a negated fact keeps its "no"
     if not verb or not _INFINITIVE.fullmatch(verb[0]):
         anomalies.append(f"predicate_not_infinitive: {st.predicate!r}")
-    if words and words[-1] in MARKER_WORDS:
+    if triple:
+        if words and words[-1] in MARKER_WORDS and not marker_in_unit(words[-1], unit_text):
+            anomalies.append(f"marker_not_in_unit: {words[-1]!r}")
+        roles = [_flat(a.role) for a in st.args]
+        if len(roles) > 2 or any(r not in ("sujeto", "objeto") for r in roles)                 or len(set(roles)) < len(roles):
+            anomalies.append(f"triple_shape: roles {roles}")
+    elif words and words[-1] in MARKER_WORDS:
         anomalies.append(f"predicate_ends_with_marker: {st.predicate!r}")
 
     if not anchored and not any(appears_in(form, unit_text)
@@ -428,14 +496,15 @@ def entities_in_literals(st: Statement, entries: Mapping[str, EntityEntry]) -> L
 
 
 def build_statement(st: Statement, provenance: UnitProvenance,
-                    entries: Mapping[str, EntityEntry], pass_index: int = 0) -> StoredStatement:
+                    entries: Mapping[str, EntityEntry], pass_index: int = 0,
+                    triple: bool = False) -> StoredStatement:
     """Assemble a stored statement from a model answer plus its unit.
 
     The single entry point, as `build_raw_triple` is for triples: time is normalized, every
     check is applied, and the statement is kept whatever they find.
     """
     time, time_anomalies = normalize_temporal(st.time)
-    anomalies = check_statement(st, provenance.text, entries)
+    anomalies = check_statement(st, provenance.text, entries, triple=triple)
     anomalies += [f"time: {a}" for a in time_anomalies]
     return StoredStatement(
         predicate_text=(st.predicate_text or "").strip() or None,

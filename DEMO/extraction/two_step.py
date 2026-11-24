@@ -43,6 +43,13 @@ where that was an earlier, miscopied answer.
 
 The user message of every step-2 call of a document starts with the same text (topic,
 document, inventory), so the provider's prompt cache serves it after the first call.
+
+*The triple method* (`document-triples`, `triples=True`) is this method with step 2 asking
+for triples (`prompts_triples.py`) and step 1 taken from a paired document-graph run
+(`inventory_from`): its step-1 entries, checked again against the same text. The two graphs
+then differ only in what step 2 may write. A triple is stored as a statement with roles
+`sujeto` and `objeto`, and everything after the answer -- the checks, the retries, the
+corrections, gleaning -- is the same code.
 """
 
 from __future__ import annotations
@@ -56,6 +63,7 @@ from pydantic import BaseModel, ValidationError
 
 from .calls import structured_call
 from .docgraph import (
+    ORIGIN_INVENTORY,
     ORIGIN_STATEMENTS,
     CallRecord,
     Coverage,
@@ -68,11 +76,14 @@ from .docgraph import (
     PartSource,
     StatementsAnswer,
     StoredStatement,
+    TriplesAnswer,
     UnitProvenance,
     UnitStatements,
+    UnitTriples,
     build_statement,
     compact,
     entities_in_literals,
+    triple_statement,
 )
 from .prompts_v3 import (
     INVENTORY_PREFIX,
@@ -90,6 +101,7 @@ from .segment import split_blocks, split_sentences
 from .tracing import call_kwargs, document_trace, flush
 
 METHOD = "document-graph"
+TRIPLES_METHOD = "document-triples"
 
 # An inventory call is taken as miscopied when this many of its names, and this share of them,
 # are not written in the document.
@@ -198,13 +210,28 @@ def extract_document_graph(
     progress: Optional[Callable[[CallRecord], None]] = None,
     traced: bool = False,
     session_id: Optional[str] = None,
+    triples: bool = False,
+    inventory_from: Optional[DocumentGraph] = None,
 ) -> DocumentGraph:
     """Extract the document graph of one minisite.
 
     `source` describes the minisite; its `parts` are filled in here. `progress(call)` is
     called once per model call with its record, whose `error` is set when the call failed.
+
+    With `triples`, step 2 asks for triples (the triple method). With `inventory_from`, a
+    document graph of the same texts, step 1 is not run: its step-1 entries are the
+    inventory. A different text raises `ValueError`.
     """
+    from .prompts_triples import PROMPT_VERSION as TRIPLES_VERSION, TRIPLES_SYSTEM
+
     units, part_sources = segment_document(parts)
+    if inventory_from is not None:
+        paired = {p.part: p.text_sha1 for p in inventory_from.source.parts}
+        if paired != {p.part: p.text_sha1 for p in part_sources}:
+            raise ValueError(f"{source.doc_id}: the paired run read other texts")
+    method = TRIPLES_METHOD if triples else METHOD
+    step2_system = TRIPLES_SYSTEM if triples else STATEMENTS_SYSTEM
+    step2_answer = TriplesAnswer if triples else StatementsAnswer
     source = source.model_copy(update={"parts": part_sources})
     by_index = {u.unit_index: u for u in units}
     document = render_document(units)
@@ -219,7 +246,7 @@ def extract_document_graph(
     repeats_dropped = 0
 
     params = {
-        "prompt_version": PROMPT_VERSION,
+        "prompt_version": TRIPLES_VERSION if triples else PROMPT_VERSION,
         "n_units": len(units),
         "range_chars": range_chars,
         "inventory_chars": inventory_chars,
@@ -228,8 +255,17 @@ def extract_document_graph(
         "topic": topic,
         "document_digest": digest_of(document),
     }
+    if inventory_from is not None:
+        params["inventory_from"] = {
+            "method": inventory_from.run.method, "model": inventory_from.run.model,
+            "prompt_version": inventory_from.run.params.get("prompt_version"),
+            "trace_id": inventory_from.run.trace_id,
+            "started_at": inventory_from.run.started_at,
+            "cost": round(sum(c.cost or 0.0 for c in inventory_from.run.calls
+                              if c.step == "inventory"), 6),
+        }
     run = GraphRun(
-        method=METHOD, model=model,
+        method=method, model=model,
         started_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
         params=params,
     )
@@ -281,9 +317,14 @@ def extract_document_graph(
         for raw in answer.units:
             cited = raw.get("unit") if isinstance(raw, dict) else None
             covered = [cited] if type(cited) is int and cited in asked else []
-            result = validated(UnitStatements, raw, step, pass_index, covered)
+            result = validated(UnitTriples if triples else UnitStatements, raw, step,
+                               pass_index, covered)
             if result is None:
                 continue
+            if triples:
+                result = UnitStatements(unit=result.unit, has_statements=result.has_statements,
+                                        statements=[triple_statement(t)
+                                                    for t in result.statements])
             if result.unit not in asked:
                 coverage.unit_out_of_range += 1
                 continue
@@ -296,7 +337,8 @@ def extract_document_graph(
                 for arg in st.args:
                     if arg.entity and arg.entity.strip() in stored_ids:
                         arg.entity = stored_ids[arg.entity.strip()]
-                built.append(build_statement(st, by_index[result.unit], inventory, pass_index))
+                built.append(build_statement(st, by_index[result.unit], inventory, pass_index,
+                                             triple=triples))
             miscopied = [a for s in built for a in s.anomalies
                          if a.split(":")[0] in COPY_ANOMALIES]
             if miscopied and not final:
@@ -331,22 +373,30 @@ def extract_document_graph(
                 record.statements += 1
 
     with document_trace(
-        name=f"{METHOD}:{source.doc_id}",
+        name=f"{method}:{source.doc_id}",
         traced=traced,
         input={"doc_id": source.doc_id, "n_units": len(units), "topic": topic,
                "parts": [p.model_dump(mode="json") for p in part_sources]},
-        metadata={"method": METHOD, "model": model, **params},
-        tags=[METHOD, model, PROMPT_VERSION],
+        metadata={"method": method, "model": model, **params},
+        tags=[method, model, params["prompt_version"]],
         session_id=session_id,
     ) as trace:
         run.trace_id = trace.id
 
-        # Step 1: the inventory, one call per stretch of the document.
+        # Step 1: the inventory, one call per stretch of the document, or the paired run's.
         inventoried = False
         redeclared = kept_earlier = 0
         inventory_prefix = INVENTORY_PREFIX.format(topic=topic, document=document)
         attempts = 2 if retries > 0 else 1
-        for stretch in build_ranges(units, inventory_chars, within_parts=False):
+        if inventory_from is not None:
+            for e in inventory_from.inventory:
+                if e.origin == ORIGIN_INVENTORY:
+                    inventory.add(EntityEntry(id=e.id, name=e.name, type=e.type, forms=e.forms,
+                                              known_as=e.known_as, description=e.description,
+                                              time=e.time))
+            inventoried = len(inventory) > 0
+        for stretch in ([] if inventory_from is not None
+                        else build_ranges(units, inventory_chars, within_parts=False)):
             asked = [u.unit_index for u in stretch]
             user = inventory_user(inventory_prefix, asked[0], asked[-1],
                                   so_far=render_inventory(inventory.entries) if inventory else "")
@@ -429,7 +479,7 @@ def extract_document_graph(
                 user = statements_user(prefix, asked, found=found,
                                        added=render_inventory(added) if added else "",
                                        correction=corrections)
-                answer, record = call(step, STATEMENTS_SYSTEM, user, StatementsAnswer, asked,
+                answer, record = call(step, step2_system, user, step2_answer, asked,
                                       pass_index)
                 if answer is not None:
                     take(answer, asked, step, pass_index, record, final)

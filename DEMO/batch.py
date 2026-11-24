@@ -14,6 +14,9 @@
   `run.py`), and three such minisites in a row stop the batch: that is a key, quota or
   balance problem, not the text.
 - `--dry-run` prints the selection and the projected cost without calling anything.
+- **The triple method.** `--triples-from <run>` extracts triples (`document-triples`) for
+  the minisites that document-graph run holds, starting from each one's inventory there; a
+  minisite the paired run lacks is left out. The selection options apply as usual.
 
 Every minisite is one line of `batch.jsonl` in the run folder: what it cost, how many
 statements, or why it failed.
@@ -23,6 +26,7 @@ Examples:
     python batch.py --run corpus-v3-01 --around 3647 3430 3486 --size 60 --dry-run
     python batch.py --run corpus-v3-01 --sample 50 --seed 1 --budget 0.50 --workers 4
     python batch.py --run corpus-v3-01 --status
+    python batch.py --run triples-v3-02 --triples-from corpus-v3-02 --budget 4 --workers 8
 """
 
 from __future__ import annotations
@@ -330,6 +334,9 @@ def main() -> None:
     parser.add_argument("--retries", type=int, default=1)
     parser.add_argument("--dry-run", action="store_true", help="no calls: selection and cost")
     parser.add_argument("--status", action="store_true", help="what the run has done so far")
+    parser.add_argument("--triples-from", default=None, metavar="RUN",
+                        help="the triple method, from the inventories of this document-graph "
+                             "run (data/output/RUN/)")
     args = parser.parse_args()
 
     manifest = load_manifest(args.corpus)
@@ -344,6 +351,15 @@ def main() -> None:
         args.ids = (args.ids or []) + [s["article_id"] for s in
                                        connected(sites, links, args.around, args.size)]
     chosen = select(sites, args.ids, args.sample, args.seed, args.limit, args.max_chars)
+    paired_dir = OUTPUT_DIR / args.triples_from if args.triples_from else None
+    if paired_dir is not None:
+        if paired_dir == run_dir:
+            sys.exit("--triples-from names the run being written.")
+        held = {s["stem"] for s in chosen if (paired_dir / f"{s['stem']}.json").exists()}
+        if len(held) < len(chosen):
+            print(f"{len(chosen) - len(held)} selected minisite(s) are not in {paired_dir}: "
+                  f"left out.")
+        chosen = [s for s in chosen if s["stem"] in held]
     done = existing_outputs(run_dir)
     todo = [s for s in chosen if s["stem"] not in done]
     spent = sum(doc_cost(d) for d in done.values())
@@ -377,11 +393,18 @@ def main() -> None:
     params = request_params(model)
 
     def extract(record: dict):
+        paired = None
+        if paired_dir is not None:
+            from extraction.reader import read_extraction
+            paired = read_extraction(paired_dir / f"{record['stem']}.json")
         doc = extract_document_graph(
             parts_of(record, text_dir), source_of(record, manifest), client, model,
             range_chars=args.range_chars, inventory_chars=args.inventory_chars,
             retries=args.retries, traced=traced, session_id=args.run,
+            triples=paired is not None, inventory_from=paired,
         )
+        if paired is not None:
+            doc.run.params["inventory_from"]["run"] = args.triples_from
         if params:
             doc.run.params["request_params"] = params
         return doc
