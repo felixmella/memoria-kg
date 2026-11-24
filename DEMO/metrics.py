@@ -36,7 +36,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Dict, Iterable, List
+from typing import Dict, Iterable, List, Optional
 
 from extraction.docgraph import (
     DocumentGraph, EntityEntry, Statement, compact, entities_in_literals,
@@ -268,7 +268,54 @@ def graph_indicators(snapshot: dict) -> Dict[str, str]:
                        sources_of, participants, uses, entity_routes, unit, crossing)
     if document_graph:
         rows["Entities joined by an exact name"] = f"{len(exact)}: {', '.join(exact)}" if exact else "0"
+        names = Counter((_flat(e["canonical_name"]), e["type"]) for e in entities.values())
+        rows["Names held by several entities of one type"] = str(
+            sum(1 for n in names.values() if n > 1))
+        via = Counter(r["props"].get("via") for r in rels
+                      if r["type"] == "MENTIONED_IN" and r["props"].get("via"))
+        if via:
+            rows["Entity decisions by candidate source"] = _routes(via)
+        rows["Predicate labels that are no member"] = str(sum(
+            1 for p in predicates if len(p.get("members") or []) > 1
+            and p.get("label") not in p["members"]))
+        stated, disagree = facts_in_several_texts(statements, rels)
+        rows["Facts stated in two or more texts"] = str(stated)
+        rows["  whose times do not overlap"] = _share(disagree, stated)
     return rows
+
+
+def _date(value) -> Optional[str]:
+    """A snapshot's date (`{"$date": "1920-01-01"}`) as ISO text, which orders as dates do."""
+    if isinstance(value, dict):
+        value = value.get("$date")
+    return str(value) if value else None
+
+
+def facts_in_several_texts(statements: Dict[str, dict], rels: List[dict]) -> tuple:
+    """How many facts (one canonical predicate with one set of entities) are stated in two or
+    more texts, and how many of those disagree on their time: two of their intervals, from
+    different texts, do not overlap. Comparing intervals, not start years, keeps a period
+    ("worked there 1920-1925") from reading as a disagreement with a year inside it."""
+    predicate_of = {r["start"][1]: r["end"][1] for r in rels if r["type"] == "HAS_PREDICATE"}
+    entities_of: Dict[str, set] = {}
+    for r in rels:
+        if r["type"] == "ARG":
+            entities_of.setdefault(r["start"][1], set()).add(r["end"][1])
+    facts: Dict[tuple, List[dict]] = {}
+    for sid, st in statements.items():
+        if sid in predicate_of and entities_of.get(sid):
+            facts.setdefault((predicate_of[sid], frozenset(entities_of[sid])), []).append(st)
+    stated = disagree = 0
+    for sts in facts.values():
+        if len({s.get("doc_id") for s in sts}) < 2:
+            continue
+        stated += 1
+        dated = [(s.get("doc_id"), _date(s.get("time_start")),
+                  _date(s.get("time_end")) or _date(s.get("time_start")))
+                 for s in sts if _date(s.get("time_start"))]
+        if any(a[0] != b[0] and a[2] < b[1] for a in dated for b in dated):
+            disagree += 1
+    return stated, disagree
 
 
 def _snapshot_rows(nodes, rels, entities, statements, predicates, document_graph, sources_of,

@@ -66,3 +66,28 @@ def test_the_reference_numbers_of_the_build_02_graph():
     # Subject and object decisions together: exact 283 + 106, judge:match 29 + 60, ...
     assert rows["Entity decisions by route (mentions)"].startswith(
         "exact 389, judge:new 114, new:below-threshold 101, judge:match 89")
+
+
+def test_facts_disagree_only_when_their_intervals_do_not_overlap():
+    from metrics import facts_in_several_texts
+
+    def st(sid, doc, start, end=None):
+        return sid, {"id": sid, "doc_id": doc, "time_start": {"$date": start},
+                     "time_end": {"$date": end or start}}
+
+    statements = dict([
+        st("a", "Uno", "1920-01-01", "1925-12-31"),   # worked there 1920-1925
+        st("b", "Dos", "1922-01-01", "1922-12-31"),   # ... in 1922: they agree
+        st("c", "Uno", "1912-01-01", "1912-12-31"),   # founded in 1912
+        st("d", "Dos", "1911-01-01", "1911-12-31"),   # ... in 1911: they disagree
+        st("e", "Uno", "1900-01-01"), st("f", "Uno", "1950-01-01"),   # one text only
+    ])
+    rels = []
+    for sid, pred, ents in [("a", "p_work", "x,y"), ("b", "p_work", "x,y"),
+                            ("c", "p_found", "x"), ("d", "p_found", "x"),
+                            ("e", "p_travel", "x"), ("f", "p_travel", "x")]:
+        rels.append({"type": "HAS_PREDICATE", "start": ["Statement", sid],
+                     "end": ["Predicate", pred], "props": {}})
+        rels += [{"type": "ARG", "start": ["Statement", sid], "end": ["Entity", e],
+                  "props": {}} for e in ents.split(",")]
+    assert facts_in_several_texts(statements, rels) == (2, 1)

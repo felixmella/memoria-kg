@@ -237,8 +237,10 @@ LIMIT 20
 
 // === 23. Facts stated more than once  [table]
 // Statements with the same canonical predicate and the same entities: how many are
-// stated in two or more texts, and how many of those disagree on the year (repeated
-// events such as travels count here too; #11 restricts to one-time events).
+// stated in two or more texts, and how many of those disagree on their time: two of their
+// intervals, from different texts, do not overlap. Comparing intervals and not start years
+// keeps a period ("worked there 1920-1925") from disagreeing with a year inside it.
+// Repeated events such as travels count here too; #11 restricts to one-time events.
 MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate)
 MATCH (st)-[:ARG]->(e:Entity)
 WITH st, p, e ORDER BY e.key
@@ -247,11 +249,12 @@ WITH p.key + '|' + reduce(s = '', k IN ents | s + k + ',') AS fact, collect(st) 
 WHERE size(sts) > 1
 WITH sts,
      size(reduce(acc = [], s IN sts | CASE WHEN s.doc_id IN acc THEN acc ELSE acc + s.doc_id END)) AS texts,
-     reduce(acc = [], s IN sts | CASE WHEN s.time_start IS NULL OR s.time_start.year IN acc
-                                      THEN acc ELSE acc + s.time_start.year END) AS years
+     [s IN sts WHERE s.time_start IS NOT NULL] AS dated
 RETURN count(*) AS stated_more_than_once,
        sum(CASE WHEN texts > 1 THEN 1 ELSE 0 END) AS in_two_or_more_texts,
-       sum(CASE WHEN texts > 1 AND size(years) > 1 THEN 1 ELSE 0 END) AS years_disagree
+       sum(CASE WHEN texts > 1 AND any(a IN dated WHERE any(b IN dated WHERE
+                 a.doc_id <> b.doc_id AND coalesce(a.time_end, a.time_start) < b.time_start))
+           THEN 1 ELSE 0 END) AS times_disagree
 
 // === 24. Statements per century  [table; a bar chart in Aura Dashboards]
 MATCH (st:Statement) WHERE st.time_start IS NOT NULL
