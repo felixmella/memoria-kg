@@ -322,6 +322,10 @@ def main() -> None:
                         help="Langfuse session. Reuse the extraction run's session id to see "
                              "a whole build, extraction through graph, in one place.")
     args = parser.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        # A load of hours is run with its output in a file: each line is written as it is
+        # printed, not when a buffer fills, so the file shows where the load is.
+        sys.stdout.reconfigure(line_buffering=True)
 
     docs = read_inputs(args.inputs, args.align)   # before touching any database
     document_graph = bool(docs) and isinstance(docs[0], DocumentGraph)

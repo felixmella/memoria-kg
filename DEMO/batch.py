@@ -338,6 +338,8 @@ def main() -> None:
                         help="the triple method, from the inventories of this document-graph "
                              "run (data/output/RUN/)")
     args = parser.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(line_buffering=True)   # a log file shows each minisite as it ends
 
     manifest = load_manifest(args.corpus)
     sites = manifest["minisites"]
