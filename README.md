@@ -93,9 +93,10 @@ all their mentions on one entity of the graph (`eval_links.py`).
 about processes or unnamed institutions) and are not loaded; 15% keep an entity inside a
 literal; 22% have no time anchor. Entities joined across minisites by an identical name
 skipped the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). This
-build is kept as the first full run. The gaps it showed are fixed in the revised process
-(prompt v4, alignment prompts v4), with a triple method built for a fair comparison; the gap
-table, the decisions and the validation are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
+build is kept as the first full run. The gaps it showed are fixed in the final process,
+frozen at git tag `process-final`, with a triple method built for a fair comparison: same
+texts, same inventories, same aligner. The gap table, the decisions, the validation and the
+review before the freeze are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
 Faithfulness to the text is still to be measured ([`ROADMAP.md`](ROADMAP.md)).
 
 Every run, build and figure is recorded in
@@ -125,6 +126,7 @@ DEMO/
   snapshot.py       copy a graph between databases through a file
   metrics.py        indicators of runs and of graphs, the same for both structures
   eval_links.py     score alignment against the editors' links
+  judge_bench.py    measure the entity judge on pairs of one name, with a known answer
   audit_statements.py, audit_alignment.py   sheets to label by hand, and their scores
   explorer/         the static explorer: build.py and its page template
   queries/          Cypher queries for showing a graph (showcase.cypher)
@@ -150,8 +152,8 @@ DEMO/
   data/audit/       labelling sheets
   data/figures/     pictures of graphs, for the report
 IMPLEMENTATION_PLAN.md   the design of record: what exists, decisions
-REVISION_PLAN.md         the next work: the process revised and frozen, a fair triple method
-ROADMAP.md               after that: the final runs, evaluation, the application, the report
+REVISION_PLAN.md         the revision and the review before the freeze: gaps, fixes, validation
+ROADMAP.md               after the freeze: the runs, the evaluation, the application, the report
 ```
 
 ## Running it

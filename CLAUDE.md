@@ -8,17 +8,29 @@ corpus: build `corpus-v3-01`, 991 minisites (`data/output/EXPERIMENTS.md`, "The 
 git tag `corpus-v3-01`). That build stays as it is: it is the report's first full run, and
 no correction pass is applied to it.
 
-The process has been revised (extraction prompt v4, alignment prompts v4, the triple method
-`document-triples`) and validated on the 60 sample minisites: `REVISION_PLAN.md` sections 7
-to 9 (the gap table, the decisions, the freeze checklist) and `data/output/EXPERIMENTS.md`,
-"The revised process". The next step is the author's: tag the frozen code (`process-final`)
-and approve the final runs. What follows the freeze (the runs, the evaluation, the
+The process is frozen: git tag `process-final` (2026-11-25). Its prompts are recorded as
+`final` (extraction `final`, `triples-final`; alignment `final`); runs and graphs made
+before keep the development's numbers (v3, v4; the final alignment prompts were v5). How it
+got there: `REVISION_PLAN.md`, sections 7 to 9 (the revision, validated on the 60 sample
+minisites) and 10 (the review before the freeze, which changed alignment and the load), and
+`data/output/EXPERIMENTS.md`. What follows is in `ROADMAP.md`, section 8 for the runs: small
+runs on one sample first, one full run (`corpus-final`) last. Changing the process now makes
+a new version: new prompt names, a validation run, a new tag. What follows the freeze (the runs, the evaluation, the
 application, the report) is in `ROADMAP.md`. `IMPLEMENTATION_PLAN.md` remains the design of
 record. Read the revision plan before starting a session.
 
+The application and the report now live in a separate project, `../memoria_app` (since
+2026-11-24): the web app that explores the graphs (not implemented yet; its brief is
+`docs/BRIEF.md` there) and the report (`informe/`, LaTeX), whose chapters 4 and 5 describe
+the frozen process and mark the final runs' numbers `\pendiente`. The folder
+`Título_de_la_Memoria_Tesis/` here is the old copy. A new graph from this pipeline reaches
+the app as a snapshot copied into `../memoria_app/data/snapshots/` with an entry in its
+`data/graphs.json`.
+
 The validation graphs live in containers `memoria-neo4j-validation-a`, `-b` and `-c` (Bolt
-7695, 7696, 7697: realign-v4-60, validation-v4-60, validation-triples-60), with their full
-snapshots as `data/snapshots/*-60-full.json.gz` (local only).
+7695, 7696, 7697: realign-v4-60, validation-v4-60, validation-triples-60) and `-d` (7698:
+validation-final-60, the final aligner on the extractions of validation-v4-60), with their
+full snapshots as `data/snapshots/*-60-full.json.gz` (local only).
 
 Where the corpus build lives: the Docker container `memoria-neo4j-corpus-v3-01` (Bolt on
 7694, Docker Desktop must be running; point a CLI at it with `NEO4J_LOCAL_URI` and the
