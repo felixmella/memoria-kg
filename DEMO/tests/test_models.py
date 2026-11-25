@@ -102,3 +102,21 @@ def test_judge_calls_carry_the_judge_models_parameters(profiles):
     # The judge's own, tighter cap on its short answer replaces the model's, and a hung
     # request gives up after JUDGE_TIMEOUT seconds (a client option, not sent to the model).
     assert call["extra"] == {**LOCAL, "max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT}
+
+
+def test_a_variant_is_its_model_called_with_the_variants_parameters(tmp_path, monkeypatch):
+    thinking = {"reasoning_effort": "medium", "max_tokens": 16384}
+    path = tmp_path / "models.json"
+    path.write_text(json.dumps({"defaults": DEFAULTS, "models": {
+        "local-model": LOCAL, "local-model@thinking": thinking}}), encoding="utf-8")
+    monkeypatch.setattr(models, "MODELS_PATH", path)
+    assert (models.api_model("local-model@thinking"), models.api_model("org/name")) == (
+        "local-model", "org/name")
+    text = "Pedro Aguirre Cerda nació en Pocuro."
+    client = FakeClient(lambda fmt, msgs: UnitExtraction(is_assertion=False, triples=[]))
+    source = SourceMeta(doc_id="Doc", n_chars=len(text))
+    doc = extract_document(text, source, client, model="local-model@thinking")
+    extract_document(text, source, client, model="local-model")
+    assert [(c["model"], c["extra"]) for c in client.calls] == [
+        ("local-model", {**DEFAULTS, **thinking}), ("local-model", {**DEFAULTS, **LOCAL})]
+    assert doc.run.model == "local-model@thinking"     # the run records which variant

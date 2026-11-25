@@ -14,6 +14,10 @@ Environment (DEMO/.env):
 Models need parameters the others must not receive -- a reasoning model thinks for minutes
 per call unless sent `reasoning_effort="none"` -- so they live in DEMO/models.json, keyed by
 model name, on top of `defaults` sent with every model.
+
+A name there may carry a variant after "@" (`org/name@thinking`): the same model, called
+under its own name with that entry's parameters. Runs record the full name, so two runs of
+one model with different parameters stay apart in every file.
 """
 
 from __future__ import annotations
@@ -44,6 +48,11 @@ def endpoint_problem() -> Optional[str]:
         return None
     return ("DEEPINFRA_API_KEY is not set. Put it in .env (see .env.example), or set "
             "LLM_BASE_URL to use a local server instead.")
+
+
+def api_model(model: str) -> str:
+    """The name the endpoint knows: a variant's model (`org/name@thinking` -> `org/name`)."""
+    return model.split("@", 1)[0]
 
 
 def request_params(model: str) -> Dict[str, Any]:

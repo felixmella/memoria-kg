@@ -21,7 +21,7 @@ from typing import Any, List, Optional, Tuple
 import openai
 from pydantic import BaseModel, ValidationError
 
-from .models import request_params
+from .models import api_model, request_params
 from .schema import UnitFailure
 
 
@@ -46,7 +46,7 @@ def structured_call(
         # `extra` wins over the model's parameters, so a caller can tighten one of them
         # (the alignment judges cap their short answers well below the default).
         completion = client.chat.completions.parse(
-            model=model, messages=messages, response_format=response_format,
+            model=api_model(model), messages=messages, response_format=response_format,
             **{**request_params(model), **(extra or {})}
         )
     except openai.LengthFinishReasonError as e:
