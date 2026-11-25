@@ -280,6 +280,9 @@ def graph_indicators(snapshot: dict) -> Dict[str, str]:
         rows["Predicate labels that are no member"] = str(sum(
             1 for p in predicates if len(p.get("members") or []) > 1
             and p.get("label") not in p["members"]))
+        labels = Counter(_flat(p.get("label") or "") for p in predicates)
+        rows["Predicate labels held by several predicates"] = str(
+            sum(1 for n in labels.values() if n > 1))
         stated, disagree = facts_in_several_texts(statements, rels)
         rows["Facts stated in two or more texts"] = str(stated)
         rows["  whose times do not overlap"] = _share(disagree, stated)

@@ -519,12 +519,53 @@ def test_a_judged_form_is_judged_again_in_every_document_only_its_founder_is_not
     # «volver» founded a predicate of its own and nothing else holds it: no judge.
     calls = len(client.calls)
     assert align_predicate(a, client, "volver", usage=use(3, 0)).key == returned.key
-    # «asumir» is now held by two canonical predicates: judged, with both offered.
-    client.answer = answers(same(2))
+    # «asumir» now has a predicate of its own and is a member of another: its next use is
+    # judged against the other one only, and joins it when the judge says so...
+    client.answer = answers(same(1))
     again = align_predicate(a, client, "asumir", usage=use(1, 1))
-    assert again.route == "judge:match" and len(client.calls) == calls + 1
+    assert (again.key, again.route) == (resumed.key, "judge:match")
+    assert len(client.calls) == calls + 1
     offered = client.prompts()[-1].split("PREDICADOS CANÓNICOS")[1]
-    assert offered.count("variantes: asumir") == 2
+    assert offered.count("variantes: asumir") == 1 and "reasumir (1)" in offered
+
+
+def test_a_form_has_one_canonical_predicate_of_its_own():
+    # validation-v4-60: «pasar» was first judged into «convertirse» («pasar a ser bicameral»);
+    # after that each use the judge took for none of its clusters founded another one, and
+    # the graph had three canonical predicates labelled «pasar».
+    none = PredicateJudgment(reason="otro sentido", relation="none", candidate=None)
+    client = FakeClient(answers(same(1), none, none, same(1)))
+    client.place("pasar", "convertirse", 0.63)
+    conn = FakeConn()
+    a = predicate_aligner(client, conn)
+    become = align_predicate(a, client, "convertirse", usage=use(3, 0))
+    assert align_predicate(a, client, "pasar", usage=use(1, 0)).key == become.key
+    moved = align_predicate(a, client, "pasar", usage=use(2, 0))      # «pasar a Madrid»
+    assert moved.route == "judge:new" and moved.key != become.key
+    passed = align_predicate(a, client, "pasar", usage=use(1, 0))     # «pasar por la Escuela»
+    assert (passed.key, passed.route) == (moved.key, "judge:own")
+    assert a.member_counts[moved.key] == [3]
+    # Its own predicate is where a use goes otherwise: it is not offered to the judge.
+    offered = client.prompts()[-1].split("PREDICADOS CANÓNICOS")[1]
+    assert '"convertirse"' in offered and '"pasar"' not in offered
+    # The judge can still send a use to the other predicate that holds the form.
+    assert align_predicate(a, client, "pasar", usage=use(1, 0)).key == become.key
+    assert len(conn.params_of("MERGE (p:Predicate")) == 2
+
+
+def test_a_form_of_its_own_stays_there_when_no_other_predicate_is_near_or_fits():
+    client = FakeClient(answers(same(1)))
+    client.place("comenzar", "iniciar", 0.75)
+    a = predicate_aligner(client)
+    start = align_predicate(a, client, "iniciar", usage=use(4, 4))
+    assert align_predicate(a, client, "comenzar", usage=use(2, 2)).key == start.key
+    # «la guerra comienza» has no direct object: «iniciar» is vetoed, «comenzar» is founded.
+    began = align_predicate(a, client, "comenzar", usage=use(3, 0))
+    assert began.route == "veto:diathesis" and began.key != start.key
+    # From then on the uses without an object go to it without a judge...
+    calls = len(client.calls)
+    again = align_predicate(a, client, "comenzar", usage=use(2, 0))
+    assert (again.key, again.route, len(client.calls)) == (began.key, "exact", calls)
 
 
 def test_a_predicate_with_a_direct_object_is_not_offered_a_cluster_without_one():

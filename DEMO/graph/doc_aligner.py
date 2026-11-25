@@ -817,14 +817,24 @@ class NormalizedPredicateAligner(PredicateAligner):
 
     *A judgment binds one document, not the form.* Only the form that founded a canonical
     predicate joins it without the judge, and only while no other canonical predicate holds
-    it. Any other use of a form is judged in its document, with every canonical predicate
-    that holds it among the candidates. In corpus-v3-01 «asumir» joined the cluster that
-    «reasumir» had founded after one judgment of Alessandri's «volver a la Presidencia», and
-    391 statements of «asumir» followed it unjudged; «pasar», «cumplir» and «llevar» did
+    it. Any other use of a form is judged in its document, with every other canonical
+    predicate that holds it among the candidates. In corpus-v3-01 «asumir» joined the cluster
+    that «reasumir» had founded after one judgment of Alessandri's «volver a la Presidencia»,
+    and 391 statements of «asumir» followed it unjudged; «pasar», «cumplir» and «llevar» did
     the same elsewhere.
+
+    *A form has one canonical predicate of its own at most.* A use the judge takes for none
+    of the others founds it the first time and stays in it afterwards (`judge:own`): the
+    form's own predicate is not offered to the judge, it is where the use goes otherwise.
+    Without this a form first judged into another cluster founded a new one each time the
+    judge said "none" («pasar» three times in 60 minisites, all labelled «pasar»), while a
+    form that had founded its cluster kept every sense in it.
 
     *A canonical predicate is named after the member most statements use*, and the model is
     asked only for its definition: asked for a label, it wrote «reasumir» over 393 «asumir».
+    Two canonical predicates can then carry one label, when a form is the most used member
+    of one and has founded another for another sense (3 labels in 60 minisites). Naming the
+    first after another member was tried and undone: it called 88 «asumir» «reasumir» again.
     """
 
     judge_system = NORMALIZED_JUDGE_SYSTEM
@@ -838,6 +848,7 @@ class NormalizedPredicateAligner(PredicateAligner):
         self.member_counts: dict = {}    # key -> [statements per member]
         self.diathesis: dict = {}        # key -> [statements, with an objeto]
         self._holding: dict = {}         # normalized form -> {keys of the clusters holding it}
+        self._home: dict = {}            # normalized form -> key of the cluster it founded
         # What the judge is shown of each candidate, as it stood when the document began; None
         # until a document loader marks the first one (`look_ahead`).
         self._shown: Optional[dict] = None
@@ -883,15 +894,19 @@ class NormalizedPredicateAligner(PredicateAligner):
         for m in members:
             self._member.setdefault(_norm_key(m), key)
             self._holding.setdefault(_norm_key(m), set()).add(key)
+        if members:
+            self._home.setdefault(_norm_key(members[0]), key)
+
+    def _own(self, raw: str) -> Optional[str]:
+        """The canonical predicate this form founded, if it founded one."""
+        return self._home.get(_norm_key(raw)) if self.founder_only else None
 
     def _founded(self, raw: str) -> Optional[str]:
         """The canonical predicate a form joins without the judge: the one it founded, if no
         other holds it."""
-        holding = self._holding.get(_norm_key(raw), set())
-        if len(holding) != 1:
-            return None
-        (key,) = holding
-        return key if _norm_key(self.members[self.index[key]][0]) == _norm_key(raw) else None
+        own = self._own(raw)
+        return own if own is not None and self._holding.get(_norm_key(raw), set()) <= {own} \
+            else None
 
     def _retrieve(self, state: NormalizedPredicateState) -> dict:
         raw = state["raw"]
@@ -903,17 +918,26 @@ class NormalizedPredicateAligner(PredicateAligner):
             self.stats["exact"] += 1
             return {"candidates": [], "vetoed": [],
                     "decision": {"action": "match", "key": known, "route": "exact"}}
-        found = self._candidates(state["vec"])
+        own = self._own(raw)
+
+        def unjudged(route: str) -> dict:
+            """Where a use goes when no other canonical predicate is near enough to ask about:
+            to the one its form founded, or to a new one."""
+            if own is None:
+                return {"action": "create", "route": route}
+            self.stats["exact"] += 1
+            return {"action": "match", "key": own, "route": "exact"}
+
+        found = self._candidates(state["vec"], exclude=() if own is None else (own,))
         held = [k for k in sorted(self._holding.get(_norm_key(raw), ()))
-                if k not in {c["key"] for c in found}]
+                if k != own and k not in {c["key"] for c in found}]
         found += [self._candidate(k, state["vec"]) for k in held]
         found.sort(key=lambda c: -c["score"])
         if not found:
-            return {"candidates": [], "vetoed": [],
-                    "decision": {"action": "create", "route": "new:empty-graph"}}
+            return {"candidates": [], "vetoed": [], "decision": unjudged("new:empty-graph")}
         if found[0]["score"] < self.low:
             return {"candidates": found, "vetoed": [],
-                    "decision": {"action": "create", "route": "new:below-threshold"}}
+                    "decision": unjudged("new:below-threshold")}
         kept, vetoed = [], []
         for c in found:
             rule = "diathesis" if diathesis_veto(state.get("usage"),
@@ -922,7 +946,7 @@ class NormalizedPredicateAligner(PredicateAligner):
         if not kept or kept[0]["score"] < self.low:
             self.stats["vetoed"] += 1
             return {"candidates": vetoed + kept, "vetoed": vetoed,
-                    "decision": {"action": "create", "route": "veto:diathesis"}}
+                    "decision": unjudged("veto:diathesis")}
         return {"candidates": kept, "vetoed": vetoed, "decision": None}
 
     def _candidate(self, key: str, vec) -> dict:
@@ -932,7 +956,7 @@ class NormalizedPredicateAligner(PredicateAligner):
                 "members": self.members[self.index[key]],
                 "score": float(max(sims[i] for i in rows))}
 
-    def _candidates(self, vec) -> list:
+    def _candidates(self, vec, exclude: Iterable[str] = ()) -> list:
         """The nearest canonical predicates, each scored by its nearest member."""
         if not self._row_keys:
             return []
@@ -940,7 +964,7 @@ class NormalizedPredicateAligner(PredicateAligner):
         best: dict = {}
         for i in np.argsort(-sims):
             key = self._row_keys[i]
-            if key not in best:
+            if key not in best and key not in exclude:
                 best[key] = float(sims[i])
                 if len(best) == self.k:
                     break
@@ -1088,10 +1112,23 @@ class NormalizedPredicateAligner(PredicateAligner):
         for item, c in (usage.get("signature") or {}).items():
             signature[item] = signature.get(item, 0) + c
         if self.label_by_use and any(counts):
-            self.labels[i] = members[max(range(len(members)), key=lambda j: (counts[j], -j))]
+            self.labels[i] = self._label_by_use(key)
+
+    def _label_by_use(self, key: str) -> str:
+        """The member most statements use (the earlier one on a tie)."""
+        members = self.members[self.index[key]]
+        counts = self.member_counts.get(key) or []
+        return members[max(range(len(members)),
+                           key=lambda j: (counts[j] if j < len(counts) else 0, -j))]
 
     def _commit(self, state: NormalizedPredicateState) -> dict:
         dec, raw, vec = state["decision"], state["raw"], list(state["vec"])
+        own = self._own(raw)
+        if dec["action"] != "match" and own is not None:
+            # The judge took this use for none of the other canonical predicates (or gave no
+            # usable answer): it stays in the one its form founded.
+            dec = {**dec, "action": "match", "key": own,
+                   "route": "judge:own" if dec["route"] == "judge:new" else dec["route"]}
         usage = dict(state.get("usage") or {})
         if not usage.get("signature") and state.get("signature"):
             usage["signature"] = {s: 1 for s in state["signature"]}
@@ -1137,7 +1174,7 @@ class NormalizedPredicateAligner(PredicateAligner):
         for example in state.get("examples") or []:
             self._remember_example(key, example)
         self.touched.add(key)
-        return {"pred_key": key}
+        return {"pred_key": key, "decision": dec}
 
     def _counts_params(self, key: str) -> dict:
         signature = sorted(self.signatures.get(key, {}).items(), key=lambda x: -x[1])
