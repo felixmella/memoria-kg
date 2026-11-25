@@ -780,8 +780,14 @@ con "o"."""
 
 DEFINITION_SYSTEM = """\
 Te dan predicados normalizados que fueron agrupados como la MISMA relación, cada uno con el
-número de afirmaciones que lo usan. Da una definición breve de la relación que expresan, en una
-línea, sin unir dos relaciones con "o"."""
+número de afirmaciones que lo usan, y ejemplos de esas afirmaciones. Da UNA definición breve de
+la relación tal como se usa en los ejemplos, en una línea, que valga para todos los predicados:
+no los definas uno por uno, no empieces por su nombre y no unas dos relaciones con "o". Un
+verbo puede tener otros sentidos: define el de los ejemplos."""
+
+# Statements shown to the model that writes a definition: without them it defined «nombrar»
+# (to appoint, 74 statements) as giving a name, and «dictar» (a law) as teaching a class.
+DEFINITION_EXAMPLES = 6
 
 # A cluster of fewer statements says too little about whether its predicates take a direct
 # object.
@@ -1215,10 +1221,21 @@ class NormalizedPredicateAligner(PredicateAligner):
             obs.update(output=summary)
         return _resolution(out, "pred_key")
 
+    def _definition_examples(self, key: str) -> List[str]:
+        """Statements of the graph that use a canonical predicate, the most used members
+        first and two of each at most."""
+        rows = self.conn.run(
+            "MATCH (p:Predicate {key:$key})<-[:HAS_PREDICATE]-(st:Statement) "
+            "WITH st.predicate AS form, count(*) AS n, collect(st.compact)[..2] AS examples "
+            "RETURN form, n, examples ORDER BY n DESC, form LIMIT 4", key=key)
+        found = [ex for r in rows for ex in r.get("examples") or [] if ex]
+        return found[:DEFINITION_EXAMPLES] or list(self._examples.get(key) or [])
+
     def redefine(self, keys: Optional[Iterable[str]] = None) -> List[str]:
-        """End of load: a definition for each canonical predicate whose members changed. The
-        label is the member most statements use (`_count_use`); matching stays on the member
-        embeddings, which do not change. A predicate whose call fails stays in `self.dirty`."""
+        """End of load: a definition for each canonical predicate whose members changed,
+        written from its members and statements that use them. The label is the member most
+        statements use (`_count_use`); matching stays on the member embeddings, which do not
+        change. A predicate whose call fails stays in `self.dirty`."""
         targets = [k for k in (self.dirty if keys is None else keys)
                    if k in self.index and len(self.members[self.index[k]]) > 1]
         done = []
@@ -1226,6 +1243,9 @@ class NormalizedPredicateAligner(PredicateAligner):
             members = self.members[self.index[key]]
             counts = self.member_counts.get(key) or [0] * len(members)
             listed = "\n".join(f"- {m} ({c})" for m, c in zip(members, counts))
+            examples = self._definition_examples(key)
+            if examples:
+                listed += "\n\nEJEMPLOS:\n" + "\n".join(f"- {ex}" for ex in examples)
             answer, error = _ask(
                 self.client, self.judge_model,
                 [{"role": "system", "content": DEFINITION_SYSTEM},

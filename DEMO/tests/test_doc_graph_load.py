@@ -602,6 +602,31 @@ def test_a_canonical_predicate_is_named_after_its_most_used_member_and_only_defi
     assert (written["label"], written["definition"], written["n"]) == ("morir", "Dejar de vivir.", 2)
     asked = [c for c in client.calls if c["response_format"] is CanonicalDefinition]
     assert "- fallecer (2)\n- morir (5)" in asked[0]["messages"][-1]["content"]
+
+
+def test_a_definition_is_written_from_statements_that_use_the_predicate():
+    # validation-v4-60: from its members alone, «nombrar» (74) with «designar» (34) was
+    # defined as "atribuir un nombre o denominación", and «dictar» (a law) as teaching.
+    appointed = "nombrar {sujeto: Ramón Barros Luco, objeto: Arturo Alessandri Palma, atributo: Ministro de Hacienda}, 1913"
+
+    def judge(response_format, messages):
+        if response_format is CanonicalDefinition:
+            return CanonicalDefinition(definition="Designar a alguien para un cargo.")
+        return same()
+    client = FakeClient(judge)
+    client.place("designar", "nombrar", 0.8)
+    conn = FakeConn({"collect(st.compact)[..2] AS examples": [
+        {"form": "nombrar", "n": 74, "examples": [appointed]},
+        {"form": "designar", "n": 34, "examples": ["designar {sujeto: A, objeto: B}, 1918"]}]})
+    a = predicate_aligner(client, conn)
+    first = align_predicate(a, client, "nombrar", usage=use(74, 74))
+    align_predicate(a, client, "designar", usage=use(34, 34))
+    assert a.redefine() == [first.key]
+    [asked] = [c for c in client.calls if c["response_format"] is CanonicalDefinition]
+    user = asked["messages"][-1]["content"]
+    assert f"EJEMPLOS:\n- {appointed}\n- designar {{sujeto: A, objeto: B}}, 1918" in user
+    system = asked["messages"][0]["content"]
+    assert "define el de los ejemplos" in system and "no los definas uno por uno" in system
     # Matching stays on the members: a predicate far from both is new, unjudged.
     judged = len(client.calls)
     other = align_predicate(a, client, "terminar un mandato")
