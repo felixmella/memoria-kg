@@ -1054,3 +1054,46 @@ the code.
   (the budget went to the benchmark): `validation-v4-60` and `validation-triples-60` compare
   the two structures under the revision's aligner. The runs after the freeze compare them
   under the final one (`ROADMAP.md`, section 8).
+
+## The evaluation (2026-11-25)
+
+The runs of `ROADMAP.md` section 8, on the sample `eval-100` (`data/samples/eval-100.json`:
+100 minisites at random, none of the 60, 560,059 characters).
+
+### The pilots of the candidate models
+
+Two of the pilot minisites (El boxeo en Chile, Juan Antonio Ríos; 11,404 characters) with
+each candidate, extraction only, before its run on the 100: `pilot-final-<model>`. Request
+parameters in `models.json`: temperature 0, up to 16,384 output tokens, and thinking off
+where a model has it (`reasoning_effort: none`). For GLM-5.3-Flash that switch leaves about
+24 reasoning tokens on a short question, as do the other two tried
+(`chat_template_kwargs.enable_thinking=false`, `thinking.type=disabled`), so it stands.
+
+| | DeepSeek V4 Flash 0731 | DeepSeek V4 Pro 0813 | GLM-5.3-Flash | Gemma 4 26B A4B | Qwen3 235B A22B 2507 |
+|---|---|---|---|---|---|
+| Units unanswered | 1 of 86 | 0 | 5 of 86 | 0 | 0 |
+| Failed calls | 1 of 11 (length) | 0 of 11 | 2 of 14 (length) | 0 of 14 | 0 of 15 |
+| Statements | 131 | 148 | 118 | 112 | 144 |
+| without an entity | 9.9% | 8.8% | 2.5% | 0.9% | 6.9% |
+| unanchored in time | 10.7% | 11.5% | 6.8% | 8.9% | 0.0% |
+| with an error the checks catch | 3.8% | 0.0% | 1.7% | 55.4% | 8.3% |
+| Inventory entries with an error the checks catch | 4.7% | 3.4% | 2.3% | 0.0% | 13.9% |
+| USD | 0.010 | 0.130 | 0.026 | 0.016 | 0.035 |
+| Seconds per minisite | 163, 306 | 178, 213 | 124, 271 | 163, 231 | 725, 932 |
+
+"An error the checks catch" is an anomaly other than `no_entity_argument` and
+`entity_unused`, which are measured on their own; the failed calls leave out the detections
+that lead to a retry (`miscopied`, `entity_in_literal`).
+
+- **All five answer the schemas, and all go on to the 100.** Two minisites decide nothing;
+  they show what to watch there.
+- **Gemma 4 26B writes the shape of the answer but not its contract**: 38 malformed
+  arguments, 30 entity ids that are not in the inventory, 24 predicates and 12 literals that
+  are not in their sentence.
+- **Answers that run to the cap.** GLM-5.3-Flash twice (with 1,349 and 2,183 reasoning
+  tokens) and DeepSeek V4 Flash 0731 once wrote 16,384 tokens and lost the units of that
+  call.
+- **Qwen3 235B dates every statement**, and is four times slower per minisite than the
+  others; its inventories have more entries, and more names that are not in the document.
+- These two minisites cost more per character than the 100 do: the reference's first 65
+  minisites of `eval-100` project to USD 0.45 for the 100.
