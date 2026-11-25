@@ -236,6 +236,17 @@ def test_an_entity_of_the_same_document_is_shown_with_what_the_document_says_of_
     assert a._fresh == {}
 
 
+def test_the_judge_is_told_what_separates_two_entities_of_one_name():
+    from graph.doc_aligner import ALIGN_PROMPT_VERSION, ENTRY_JUDGE_SYSTEM
+
+    assert ALIGN_PROMPT_VERSION == "v5"
+    for rule in ["MISMO NOMBRE Y MISMO TIPO", "evidencia concreta",
+                 "un padre y su hijo del mismo nombre", "dos juntas de gobierno",
+                 "Un lugar es uno solo aunque un documento lo trate como ciudad",
+                 "son pistas, no hechos comprobados", "Ante una duda real, candidate=null"]:
+        assert rule in ENTRY_JUDGE_SYSTEM, rule
+
+
 def test_the_triple_path_keeps_the_exact_route_of_its_builds():
     from graph.doc_aligner import MentionAligner
 

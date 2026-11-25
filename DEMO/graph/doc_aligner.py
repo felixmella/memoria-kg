@@ -58,7 +58,7 @@ from .aligner import (
 )
 
 # Recorded on every load, so decisions made under different judge prompts are not confused.
-ALIGN_PROMPT_VERSION = "v4"
+ALIGN_PROMPT_VERSION = "v5"
 
 # --------------------------------------------------------------------------------------
 # Vetoes
@@ -154,18 +154,39 @@ ENTRY_JUDGE_SYSTEM = """\
 Decides si una ENTRADA del inventario de entidades de un documento es la MISMA entidad del
 mundo real que alguno de los CANDIDATOS de un grafo de conocimiento histórico.
 
+Lo que ves de cada lado son pistas, no hechos comprobados. La descripción la escribió un modelo
+al leer un solo documento: presenta a la entidad desde ese documento (lo que hizo allí, la época
+de que trata) y puede errar una fecha o un detalle. Las afirmaciones son solo las de ese
+documento.
+
 Es la misma entidad cuando un nombre es variante del otro: una forma más o menos completa,
 una sigla, otra grafía, un seudónimo o un apodo ("CORFO" = "Corporación de Fomento de la
 Producción"; "Valparaíso" = "Valparaíso, Chile"; el seudónimo de un escritor y su nombre civil
 son la misma persona).
 
-Un nombre idéntico es un indicio a favor, no una prueba: muchos nombres se repiten (dos
-periódicos homónimos de distintas décadas, dos juntas de gobierno, un poema y la película que
-lleva su título). Compara las descripciones, las fechas y las afirmaciones. Si muestran cosas
-distintas (otra fecha de fundación, de nacimiento o de publicación, otro autor, otro lugar, otra
-clase de cosa), no es la misma; si comparten el nombre y nada las distingue, sí lo es. Una
-persona, un partido, una institución o un lugar duran décadas: que las descripciones o las
-afirmaciones de uno y otro hablen de épocas distintas no basta para separarlos.
+MISMO NOMBRE Y MISMO TIPO. Lo normal es que sea la misma entidad: responde su número, salvo que
+haya evidencia concreta de que son dos cosas distintas. Es evidencia concreta:
+- dos fechas de fundación, nacimiento, publicación o realización, cada una dicha de su lado, que
+  no pueden ser de una sola cosa (un periódico de 1830 y otro fundado en 1921);
+- una fecha de fundación, nacimiento o publicación de un lado y, del otro, un hecho anterior a
+  ella; o una vida acotada de un lado (una revista publicada entre 1850 y 1856) y, del otro, un
+  hecho posterior a su fin (un artículo aparecido en ella en 1880);
+- otro autor, fundador o director; otro país u otra ciudad; otra clase de cosa (un poema y la
+  película que lleva su título, un libro y la sección de una revista);
+- otra persona: un padre y su hijo del mismo nombre, dos personas de épocas que una sola vida
+  no cubre;
+- un órgano o un acontecimiento que se repite con el mismo nombre: dos juntas de gobierno, dos
+  elecciones, dos congresos, dos golpes de Estado.
+No es evidencia: que una descripción sea vaga y la otra precisa; que cada una cuente un momento,
+una función o un aspecto distinto de la entidad; que las afirmaciones sean de décadas distintas
+cuando nada acota la vida de la entidad y esta pudo durar (una persona, un partido, una
+institución, una ciudad).
+Los títulos de revistas, periódicos y libros se repiten más que los nombres de personas o de
+instituciones: con ellos, compara siempre los años y los responsables.
+Un lugar es uno solo aunque un documento lo trate como ciudad, puerto, departamento, provincia
+o región, o lo describa por lo que ocurrió o funcionó en él.
+Si varios candidatos llevan ese mismo nombre y tipo, elige aquel al que corresponden las fechas,
+la descripción y las afirmaciones de la entrada.
 
 NO es la misma entidad, aunque los nombres se parezcan:
 - un aspecto, un atributo, un período o una actividad de X frente a X ("gobierno de X",
@@ -182,7 +203,8 @@ NO es la misma entidad, aunque los nombres se parezcan:
 Un tipo distinto es un indicio en contra y solo se ignora con una razón clara.
 
 Ante una duda real, candidate=null: una fusión que falta cuesta un nodo duplicado, una fusión
-errónea cambia los hechos.
+errónea cambia los hechos. La única excepción es la de arriba: el mismo nombre y el mismo tipo,
+sin evidencia concreta de que sean dos cosas.
 
 Responde primero reason, nombrando la evidencia concreta (el mismo nombre completo, una
 sigla, las mismas fechas), y después candidate: el número del candidato, o null si ninguno
