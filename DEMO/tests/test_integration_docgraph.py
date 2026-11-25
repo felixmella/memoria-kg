@@ -236,7 +236,7 @@ def test_the_source_records_its_load(graph):
     assert (record["n_statements_extracted"], record["n_statements_loaded"],
             record["n_entries"], record["n_entries_cited"]) == (2, 2, 4, 4)
     assert (record["judge_model"], record["embed_model"], record["align_prompt_version"],
-            record["entity_floor"], record["predicate_floor"]) == ("judge", "embed", "v5", 0.5, 0.6)
+            record["entity_floor"], record["predicate_floor"]) == ("judge", "embed", "final", 0.5, 0.6)
     assert record["load_trace_id"] == "trace-1" and "pending_predicates" not in record
 
 

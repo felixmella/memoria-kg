@@ -20,6 +20,9 @@ inventory, types prizes as OTHER, and two rules of time: a fact mentioned in pas
 take a chronology entry's date, and an age or a dated event dates a fact. The example minisite
 shows both. The module keeps its name: "v3" is the schema version it writes.
 
+The v4 text is the final one: it is frozen with the process (git tag `process-final`) and
+recorded as `final`. The runs of the revision, made with the same text, recorded `v4`.
+
 The user message is ordered for the provider's prompt cache: topic, document and inventory
 first, identical in every step-2 call of a document, and what changes (entities added since,
 the units to answer) last.
@@ -29,7 +32,7 @@ from __future__ import annotations
 
 from typing import Iterable, List
 
-PROMPT_VERSION = "v4"
+PROMPT_VERSION = "final"
 
 PART_TITLES = {"presentacion": "PRESENTACIÓN", "cronologia": "CRONOLOGÍA"}
 

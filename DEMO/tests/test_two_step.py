@@ -124,7 +124,7 @@ def test_an_inventory_call_then_one_statements_call_per_range():
     assert [s.provenance.unit_index for s in doc.statements] == [0, 1, 2, 3, 4, 5]
     assert (doc.coverage.answered, doc.coverage.unit_missing) == (6, [])
     assert doc.run.failures == []
-    assert (doc.run.schema_version, doc.run.params["prompt_version"]) == (3, "v4")
+    assert (doc.run.schema_version, doc.run.params["prompt_version"]) == (3, "final")
     assert doc.run.params["n_ranges"] == 2
 
 
@@ -545,7 +545,7 @@ def test_the_inventory_asks_for_known_as_and_keeps_it_unless_it_repeats_the_name
 
 def test_the_v4_rules_are_in_the_prompts():
     statements, inventory = prompts_v3.STATEMENTS_SYSTEM, prompts_v3.INVENTORY_SYSTEM
-    assert prompts_v3.PROMPT_VERSION == "v4"
+    assert prompts_v3.PROMPT_VERSION == "final"
     for prompt in (statements, inventory):
         assert "Un premio, una beca o una distinción es siempre OTHER" in prompt
     assert "no toma la fecha de la entrada" in statements      # G4

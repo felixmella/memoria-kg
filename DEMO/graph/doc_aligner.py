@@ -58,7 +58,10 @@ from .aligner import (
 )
 
 # Recorded on every load, so decisions made under different judge prompts are not confused.
-ALIGN_PROMPT_VERSION = "v5"
+# The instructions are frozen with the process (git tag `process-final`). Graphs loaded
+# before carry the development's numbers: v3 (corpus-v3-01), v4 (the revision); the final
+# instructions were v5 until the freeze (REVISION_PLAN.md, section 10).
+ALIGN_PROMPT_VERSION = "final"
 
 # --------------------------------------------------------------------------------------
 # Vetoes

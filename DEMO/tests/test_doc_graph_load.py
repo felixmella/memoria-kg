@@ -244,7 +244,7 @@ def test_an_entity_of_the_same_document_is_shown_with_what_the_document_says_of_
 def test_the_judge_is_told_what_separates_two_entities_of_one_name():
     from graph.doc_aligner import ALIGN_PROMPT_VERSION, ENTRY_JUDGE_SYSTEM
 
-    assert ALIGN_PROMPT_VERSION == "v5"
+    assert ALIGN_PROMPT_VERSION == "final"
     for rule in ["MISMO NOMBRE Y MISMO TIPO", "evidencia concreta",
                  "un padre y su hijo del mismo nombre", "dos juntas de gobierno",
                  "Un lugar es uno solo aunque un documento lo trate como ciudad",
@@ -805,7 +805,7 @@ def test_the_source_records_its_load():
             record["n_statements_without_entity"]) == (3, 2, 1)
     assert (record["n_entries"], record["n_entries_cited"], record["n_units"]) == (5, 4, 2)
     assert (record["judge_model"], record["embed_model"], record["align_prompt_version"]) == (
-        "judge", "embed", "v5")
+        "judge", "embed", "final")
     assert (record["entity_floor"], record["predicate_floor"]) == (0.5, 0.6)
     assert (record["extraction_method"], record["load_trace_id"]) == ("test", "trace-1")
     assert "inventory_from_run" not in record and record["loaded_at"]
