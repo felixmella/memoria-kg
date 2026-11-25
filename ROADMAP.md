@@ -200,10 +200,21 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | `eval100-deepseek-v4.1-flash` | the reference: the prompts were written on it | 0.47 |
 | the same, again | `eval100-deepseek-v4.1-flash-repeat` | how much one model varies from run to run | 0.47 |
 | `deepseek-ai/DeepSeek-V4-Flash-0731` | `eval100-deepseek-v4-flash` | whether the newer version matters | 0.35 |
-| `deepseek-ai/DeepSeek-V4-Pro-0813` | `eval100-deepseek-v4-pro` | a much larger model of the same generation: the ceiling | 4.76 |
+| `deepseek-ai/DeepSeek-V4-Pro-0813` | `eval100-deepseek-v4-pro` | a much larger model of the same generation (the official release, not the preview): the ceiling | 4.76 |
 | `zai-org/GLM-5.3-Flash` | `eval100-glm-5.3-flash` | another lab's model at the same price (fp4) | 0.61 |
 | `google/gemma-4-26B-A4B-it` | `eval100-gemma-4-26b` | how small a model holds the structure (4B active) | 0.81 |
 | `Qwen/Qwen3-235B-A22B-Instruct-2507` | `eval100-qwen3-235b` | a larger model within budget | 1.20 |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017@thinking` | `eval100-deepseek-v4.1-flash-thinking` | the reference with thinking on | 1.0 |
+| `deepseek-ai/DeepSeek-V4-Flash-0731@thinking` | `eval100-deepseek-v4-flash-thinking` | the older version with thinking on | 0.5 |
+| `google/gemma-4-26B-A4B-it@thinking` | `eval100-gemma-4-26b-thinking` | whether thinking helps the small model | 1.0 |
+
+- **Thinking.** The other runs have it off, as the process does. The three `@thinking`
+  variants (`models.json`) turn it on at `reasoning_effort: medium`, for the models whose
+  switch works on DeepInfra: GLM-5.3-Flash ignores it (about 24 reasoning tokens at every
+  level, `none` included) and Qwen3 235B Instruct 2507 cannot think. The vendors' benchmarks
+  are run with thinking on; without it, DeepSeek's own table puts V4 Pro and V4 Flash level
+  on reasoning and the Pro ahead on world knowledge, which extraction from a given text
+  barely needs.
 
 - **How they were chosen**, from DeepInfra's list of 2026-11-25 (96 text models): served by
   DeepInfra itself (the "Partner" models are proprietary APIs); a context of 256k or more (the
@@ -275,11 +286,11 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models (4.8 of it the ceiling) | 8.7 |
+| 1, extraction models (4.6 of it the ceiling, 2.5 the thinking variants) | 10.9 |
 | 2, judges | 1.2 |
 | 3, structures | 1.2 |
 | 4, `corpus-final` | 11 |
-| In all | 22 |
+| In all | 24 |
 
 ### 8.7 How to run them
 
