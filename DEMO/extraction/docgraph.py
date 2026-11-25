@@ -332,6 +332,12 @@ class Coverage(BaseModel):
         default_factory=list,
         description="Units whose has_statements disagrees with their list of statements.",
     )
+    corrected: List[int] = Field(
+        default_factory=list,
+        description="Units whose statements are those of a retry that replaced a first answer "
+                    "with an entity left inside a literal (`entity_in_literal`), so that their "
+                    "faithfulness can be measured apart.",
+    )
 
 
 class DocumentGraph(BaseModel):

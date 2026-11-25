@@ -215,6 +215,8 @@ def _graph_rows(docs: List[DocumentGraph]) -> Dict[str, str]:
         "Statements without any entity": _share(no_entity, len(statements)),
         "Statements with an entity inside a literal": _share(swallowed, len(statements)),
         "Units left unanswered": str(sum(len(d.coverage.unit_missing) for d in docs)),
+        "Units rewritten by a correction retry": str(
+            sum(len(d.coverage.corrected) for d in docs)),
         "Tokens: prompt (cached) / completion": (
             f"{sum(c.prompt_tokens for c in calls)} ({sum(c.cached_tokens for c in calls)}) / "
             f"{sum(c.completion_tokens for c in calls)}"),

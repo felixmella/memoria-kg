@@ -353,7 +353,9 @@ def extract_document_graph(
                 lost = lost_to_literals(built)
                 if result.unit in pending:
                     earlier, earlier_flag = pending.pop(result.unit)
-                    if not better_than(built, earlier):
+                    if better_than(built, earlier):
+                        coverage.corrected.append(result.unit)
+                    else:
                         built, has_statements = earlier, earlier_flag
                 elif lost and not final:
                     pending[result.unit] = (built, has_statements)
@@ -515,6 +517,7 @@ def extract_document_graph(
         for s in statements:  # against the final inventory, which later calls may have extended
             s.literal_entities = entities_in_literals(s, inventory)
         coverage.answered = len(answered)
+        coverage.corrected.sort()
         coverage.unit_missing = [u.unit_index for u in units if u.unit_index not in answered]
         doc = DocumentGraph(source=source, run=run, units=units,
                             inventory=inventory.close(statements), statements=statements,

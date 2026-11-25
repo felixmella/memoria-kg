@@ -11,6 +11,7 @@ import pytest
 import run
 from extraction import prompts_v3
 from extraction.docgraph import (
+    Coverage,
     InventoryAnswer, MinisiteSource, StatementsAnswer, compact, verify_graph_provenance,
 )
 from extraction.reader import parse_extraction
@@ -470,6 +471,10 @@ def test_an_entity_left_inside_the_literal_of_an_unloadable_statement_is_asked_a
     [kept] = doc.statements
     assert (kept.predicate, kept.args[0].entity) == ("finalizar las obras de reconstrucción", "e1")
     assert doc.coverage.unit_missing == [] and "CORRECCIÓN" not in client.prompts()[1]
+    # The unit is listed as rewritten by a correction, so its faithfulness can be measured
+    # apart; a file written before the list existed reads as none.
+    assert doc.coverage.corrected == [0]
+    assert Coverage.model_validate({"n_units": 1, "answered": 1}).corrected == []
 
 
 @pytest.mark.parametrize("retry", [[LOST], [], FAILURES["api_error"]],
@@ -484,7 +489,7 @@ def test_a_retry_no_better_than_the_first_answer_leaves_it_in_place(retry):
             units=[result(0, *retry)])
     doc, _ = bulnes(respond)
     assert [s.predicate for s in doc.statements] == ["finalizar", "reconstruir"]
-    assert doc.coverage.unit_missing == []
+    assert doc.coverage.unit_missing == [] and doc.coverage.corrected == []
 
 
 def test_without_retries_an_entity_inside_a_literal_stays_as_written():
