@@ -88,6 +88,29 @@ def test_the_entry_closest_to_the_link_wins_over_a_longer_one_that_contains_it()
     assert entry_at(units, inventory, "presentacion", s, s + 36)["id"] == "e4"
 
 
+def test_a_link_inside_a_longer_name_is_not_tight():
+    # The editors linked «Universidad de Chile» inside «Escuela de Derecho de la Universidad
+    # de Chile», which the inventory declared whole: 9 such mentions were half of the missed
+    # pairs of corpus-v3-01, and none is a split.
+    from eval_links import entry_and_cover_at, tight
+
+    text = "Estudió en la Escuela de Derecho de la Universidad de Chile."
+    units = [{"part": "presentacion", "char_start": 0, "char_end": len(text), "text": text}]
+    school = {"id": "e1", "name": "Escuela de Derecho de la Universidad de Chile", "forms": []}
+    start = text.index("Universidad de Chile")
+    entry, cover = entry_and_cover_at(units, [school], "presentacion", start, start + 20)
+    assert entry is school and 0.4 < cover < 0.5
+    inside = Reached(1, "A", "ut", 720, "Universidad de Chile", "e1", school["name"], "k", cover)
+    assert not tight(inside)
+    # A short form the document itself uses is the whole of what the link spans.
+    short = {"id": "e2", "name": "Augusto Pinochet Ugarte", "forms": ["Pinochet"]}
+    text2 = "El general Pinochet asumió."
+    units2 = [{"part": "presentacion", "char_start": 0, "char_end": len(text2), "text": text2}]
+    entry, cover = entry_and_cover_at(units2, [short], "presentacion", 11, 19)
+    assert entry is short and cover == 1.0
+    assert tight(Reached(1, "A", "ut", 3, "Pinochet", "e2", short["name"], "k", cover))
+
+
 def test_a_tight_link_names_the_entry_it_reached_and_a_wide_one_does_not():
     from eval_links import Reached, tight
 

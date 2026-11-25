@@ -23,10 +23,12 @@ Then, over pairs of links in different minisites that both reached an entity:
 - **different targets on one entity**: candidates for wrong merges, listed for reading (two
   pages can be about one thing, such as a minisite and an article inside another).
 
-The editors often link a span wider than the entity («Escuela de Derecho de la Universidad
-de Chile» to the university's page), which reads as a split that is none. The scores are
-also given over the *tight* links only: those more than half of whose content words are in
-the name of the entry they reached (`tight`).
+The editors often link a span wider than the entity («matanza del Seguro Obrero» to the
+page of the Seguro Obrero), or a part of a longer name the inventory declared whole (the
+words «Universidad de Chile» inside «Escuela de Derecho de la Universidad de Chile»). Either
+reads as a split that is none. The scores are also given over the *tight* links only
+(`tight`): those more than half of whose content words are in the name of the entry they
+reached, and which cover more than half of the form they reached it by.
 
 A minisite that is itself in the graph also counts as a mention of its own page, through the
 entry named like its title, so a link to "Gabriela Mistral (1889-1957)" should reach the
@@ -62,6 +64,7 @@ class Reached(NamedTuple):
     entry: Optional[str]     # inventory id
     entry_name: Optional[str]
     entity: Optional[str]    # graph entity key
+    cover: float = 1.0       # share of the entry's written form that the link spans
 
 
 def _spans(unit_text: str, needle: str) -> List[Tuple[int, int]]:
@@ -72,20 +75,21 @@ def _spans(unit_text: str, needle: str) -> List[Tuple[int, int]]:
     return [m.span() for m in re.finditer(pattern, unit_text, re.I)]
 
 
-def entry_at(units: List[dict], inventory: List[dict], part: str, start: int,
-             end: int) -> Optional[dict]:
-    """The inventory entry written over [start, end) of `part`, by name or form: the one
-    whose written span is closest to the link's (the fewest characters in one and not the
-    other; then the most in common). It must cover at least half of the link: a link on
-    "fallecimiento de Aguirre Cerda" is about the death, not the person it names. A link on
-    "Salvador Allende Gossens (1908-1973)" inside "el gobierno de Salvador Allende Gossens
-    (1908-1973)" reaches "Salvador Allende", not "gobierno de Salvador Allende Gossens"."""
+def entry_and_cover_at(units: List[dict], inventory: List[dict], part: str, start: int,
+                       end: int) -> Tuple[Optional[dict], float]:
+    """The inventory entry written over [start, end) of `part`, by name or form, and the
+    share of that written form the link spans. The entry is the one whose written span is
+    closest to the link's (the fewest characters in one and not the other; then the most in
+    common). It must cover at least half of the link: a link on "fallecimiento de Aguirre
+    Cerda" is about the death, not the person it names. A link on "Salvador Allende Gossens
+    (1908-1973)" inside "el gobierno de Salvador Allende Gossens (1908-1973)" reaches
+    "Salvador Allende", not "gobierno de Salvador Allende Gossens"."""
     unit = next((u for u in units if u["part"] == part
                  and u["char_start"] <= start < u["char_end"]), None)
     if unit is None:
-        return None
+        return None, 0.0
     s, e = start - unit["char_start"], end - unit["char_start"]
-    best, best_rank = None, None
+    best, best_rank, cover = None, None, 0.0
     for entry in inventory:
         for form in [entry["name"], *(entry.get("forms") or [])]:
             for a, b in _spans(unit["text"], form):
@@ -94,8 +98,14 @@ def entry_at(units: List[dict], inventory: List[dict], part: str, start: int,
                     continue
                 rank = (max(b, e) - min(a, s) - overlap, -overlap)
                 if best_rank is None or rank < best_rank:
-                    best, best_rank = entry, rank
-    return best
+                    best, best_rank, cover = entry, rank, overlap / (b - a)
+    return best, cover
+
+
+def entry_at(units: List[dict], inventory: List[dict], part: str, start: int,
+             end: int) -> Optional[dict]:
+    """The entry of `entry_and_cover_at`, alone."""
+    return entry_and_cover_at(units, inventory, part, start, end)[0]
 
 
 def mentions_from_snapshot(path: Path) -> Tuple[Dict[Tuple[str, str], str], Dict[str, str]]:
@@ -162,13 +172,13 @@ def follow_links(docs: Dict[str, dict], manifest: dict, links: dict,
                 problems["part whose text changed since it was extracted"] += 1
                 continue
             for link in doc_links.get(key, []):
-                entry = entry_at(doc["units"], doc["inventory"], part["part"],
-                                 link["start"] + shift, link["end"] + shift)
+                entry, cover = entry_and_cover_at(doc["units"], doc["inventory"], part["part"],
+                                                  link["start"] + shift, link["end"] + shift)
                 entity = mentions.get((doc_id, entry["id"])) if entry else None
                 reached.append(Reached(record["article_id"], doc_id, link["kind"],
                                        link["target"], link["text"],
                                        entry["id"] if entry else None,
-                                       entry["name"] if entry else None, entity))
+                                       entry["name"] if entry else None, entity, cover))
         # The minisite as a mention of its own page.
         core = title_core(record["title"])
         own = next((e for e in doc["inventory"] if _flat(e["name"]) == core), None)
@@ -187,13 +197,17 @@ def _words(text: str) -> set:
 
 
 def tight(r: Reached) -> bool:
-    """Whether a link is about the entry it reached: more than half of the content words of
-    its text are in the entry's name. «Pinochet» reaching «Augusto Pinochet» is; «Escuela de
-    Derecho de la Universidad de Chile» reaching «Universidad de Chile» is not."""
+    """Whether a link is about the entry it reached, and no more or less than it: more than
+    half of the content words of its text are in the entry's name, and it spans more than
+    half of the form it reached the entry by. «Pinochet» reaching «Augusto Pinochet» by its
+    form «Pinochet» is. A link on «Escuela de Derecho de la Universidad de Chile» reaching
+    «Universidad de Chile» is not (the link is wider), and neither is a link on «Universidad
+    de Chile» reaching the entry «Escuela de Derecho de la Universidad de Chile» (the entry
+    is wider: the editor linked the university inside the school's name)."""
     if not r.entry_name:
         return False
     a = _words(r.text)
-    return bool(a) and len(a & _words(r.entry_name)) / len(a) > 0.5
+    return bool(a) and len(a & _words(r.entry_name)) / len(a) > 0.5 and r.cover > 0.5
 
 
 def pair_scores(reached: List[Reached]) -> dict:
