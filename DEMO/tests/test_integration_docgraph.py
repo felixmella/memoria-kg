@@ -195,6 +195,141 @@ def test_the_corrected_aligners_load_triples_and_reload_them(graph):
     assert "   - Pedro Aguirre Cerda — nació en — Pocuro" in client.prompts()[-1]
 
 
+def test_the_vectors_of_merged_names_are_kept_on_the_entity_and_read_back(graph):
+    # «CORFO» first, its full name merged into it, then a spelling of the full name that is
+    # far from the acronym: the entity is found through the name it was given.
+    full, variant = "Corporación de Fomento a la Producción", "Corporación de Fomento de la Producción"
+    client = FakeClient(lambda fmt, messages: EntryJudgment(reason="la misma", candidate=1))
+    client.place(full, "CORFO", 0.41)
+    client.place(variant, full, 0.97)
+
+    def minisite(doc_id, name, known_as=None):
+        doc = document_graph([("e1", name, "ORG")], [[("crear", [("objeto", "e1")])]],
+                             doc_id=doc_id)
+        doc.inventory[0].known_as = known_as
+        return doc
+
+    load(graph, client, minisite("Uno", "CORFO"))
+    load(graph, client, minisite("Dos", full, known_as="CORFO"))
+    load(graph, client, minisite("Tres", variant))
+    [e] = graph.run("MATCH (e:Entity) RETURN e.canonical_name AS name, e.aliases AS aliases, "
+                    "size(e.alias_embeddings) AS floats, size(e.embedding) AS dim")
+    assert e["name"] == "CORFO" and e["aliases"] == ["CORFO", full, variant]
+    assert e["floats"] == 2 * e["dim"]
+    routes = graph.run("MATCH ()-[m:MENTIONED_IN]->(s:Source) RETURN s.article_id AS doc, "
+                       "m.route AS route, m.via AS via, m.score AS score ORDER BY m.name")
+    assert [(r["doc"], r["route"], r["via"]) for r in routes] == [
+        ("Uno", "new:empty-graph", None), ("Dos", "judge:match", "known_as"),
+        ("Tres", "judge:match", "embedding")]
+    assert routes[2]["score"] == 0.97
+    # A snapshot without vectors leaves them out with the others.
+    from snapshot import export_graph
+    [node] = export_graph(graph, embeddings=False)["nodes"]["Entity"]
+    assert "alias_embeddings" not in node and "embedding" not in node
+
+
+def test_the_source_records_its_load(graph):
+    doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])
+    load(graph, FakeClient(), doc)
+    [src] = graph.run("MATCH (s:Source) RETURN properties(s) AS p")
+    record = src["p"]
+    assert (record["n_statements_extracted"], record["n_statements_loaded"],
+            record["n_entries"], record["n_entries_cited"]) == (2, 2, 4, 4)
+    assert (record["judge_model"], record["embed_model"], record["align_prompt_version"],
+            record["entity_floor"], record["predicate_floor"]) == ("judge", "embed", "v5", 0.5, 0.6)
+    assert record["load_trace_id"] == "trace-1" and "pending_predicates" not in record
+
+
+def test_a_document_stopped_in_the_middle_is_finished_without_asking_again(graph):
+    from graph.aligner import EndpointUnreachable
+
+    client = FakeClient(lambda fmt, messages: EntryJudgment(reason="otra", candidate=None))
+    doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])
+    entities = EntryAligner(graph, client, judge_model="judge")
+    predicates = NormalizedPredicateAligner(graph, client, judge_model="judge",
+                                            embed_model="embed")
+
+    def run():
+        return load_document_graph(graph, doc, doc.source.article_id, entities, predicates,
+                                   client, embed_model="embed", load_trace_id="trace-1")
+
+    # The endpoint fails at the third entry.
+    align_entry, calls = entities.align_entry, []
+
+    def third_fails(name, *args, **kwargs):
+        calls.append(name)
+        if len(calls) == 3:
+            raise EndpointUnreachable("api_error: APITimeoutError: Request timed out.")
+        return align_entry(name, *args, **kwargs)
+    entities.align_entry = third_fails
+    with pytest.raises(EndpointUnreachable):
+        run()
+    [state] = graph.run("MATCH (e:Entity) WITH count(e) AS entities "
+                        "MATCH ()-[m:MENTIONED_IN]->() WITH entities, count(m) AS mentions "
+                        "OPTIONAL MATCH (st:Statement) RETURN entities, mentions, count(st) AS statements")
+    assert state == {"entities": 2, "mentions": 2, "statements": 0}
+
+    # It fails again at the second predicate.
+    entities.align_entry = lambda name, *a, **k: calls.append(name) or align_entry(name, *a, **k)
+    align, aligned = predicates.align, []
+
+    def second_fails(raw, *args, **kwargs):
+        aligned.append(raw)
+        if len(aligned) == 2:
+            raise EndpointUnreachable("api_error: APITimeoutError: Request timed out.")
+        return align(raw, *args, **kwargs)
+    predicates.align = second_fails
+    with pytest.raises(EndpointUnreachable):
+        run()
+    assert calls[3:] == ["Arturo Alessandri Palma", "Ministro del Interior"]   # only the rest
+    [src] = graph.run("MATCH (s:Source) RETURN s.pending_predicates AS pending")
+    assert src["pending"].startswith('{"titularse": ["p_')
+
+    # The third attempt finishes: nothing is aligned twice.
+    predicates.align = lambda raw, *a, **k: aligned.append(raw) or align(raw, *a, **k)
+    result = run()
+    assert result.statements == 2 and len(calls) == 5 and aligned[2:] == ["nombrar"]
+    [counts] = graph.run("MATCH (e:Entity) WITH count(e) AS entities MATCH (p:Predicate) "
+                         "RETURN entities, collect(p.n_statements) AS uses, "
+                         "collect(p.member_counts) AS members")
+    assert counts == {"entities": 4, "uses": [1, 1], "members": [[1], [1]]}
+    [src] = graph.run("MATCH (s:Source) RETURN s.pending_predicates AS pending, "
+                      "s.n_statements_loaded AS loaded")
+    assert src == {"pending": None, "loaded": 2}
+
+
+def test_a_form_keeps_one_canonical_predicate_of_its_own_across_loads(graph):
+    from graph.doc_aligner import PredicateJudgment
+
+    answers = iter(["same", "none", "none"])
+
+    def judge(fmt, messages):
+        if fmt is EntryJudgment:                       # the same people in every minisite
+            return EntryJudgment(reason="la misma", candidate=1)
+        relation = next(answers)
+        return PredicateJudgment(reason="-", relation=relation,
+                                 candidate=1 if relation == "same" else None)
+    client = FakeClient(judge)
+    client.place("pasar", "convertirse", 0.63)
+    people = [("e1", PAC, "PERSON"), ("e2", "Madrid", "PLACE")]
+
+    def minisite(doc_id, predicate):
+        return document_graph(people, [[(predicate, [("sujeto", "e1"), ("a", "e2")])]],
+                              doc_id=doc_id)
+    for doc_id, predicate in [("Uno", "convertirse"), ("Dos", "pasar"), ("Tres", "pasar"),
+                              ("Cuatro", "pasar")]:
+        load(graph, client, minisite(doc_id, predicate))
+    rows = graph.run("MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate) "
+                     "RETURN st.doc_id AS doc, p.label AS label, st.predicate_route AS route "
+                     "ORDER BY st.extracted_at, doc")
+    by_doc = {r["doc"]: (r["label"], r["route"]) for r in rows}
+    assert by_doc == {"Uno": ("convertirse", "new:empty-graph"),
+                      "Dos": ("convertirse", "judge:match"),
+                      "Tres": ("pasar", "judge:new"), "Cuatro": ("pasar", "judge:own")}
+    [n] = graph.run("MATCH (p:Predicate) RETURN count(p) AS n")
+    assert n["n"] == 2
+
+
 def test_a_load_interrupted_before_its_statements_resumes_with_its_recorded_decisions(graph):
     client = FakeClient(lambda fmt, messages: EntryJudgment(reason="otra", candidate=None))
     doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])

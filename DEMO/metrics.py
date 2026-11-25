@@ -283,6 +283,15 @@ def graph_indicators(snapshot: dict) -> Dict[str, str]:
         labels = Counter(_flat(p.get("label") or "") for p in predicates)
         rows["Predicate labels held by several predicates"] = str(
             sum(1 for n in labels.values() if n > 1))
+        loaded = [s for s in nodes.get("Source", []) if s.get("n_statements_extracted")]
+        if loaded:   # graphs whose Sources record their load (graph/doc_loader.py)
+            extracted = sum(s["n_statements_extracted"] for s in loaded)
+            rows["Statements extracted, of the Sources in the graph"] = str(extracted)
+            rows["  of them without any entity (not loaded)"] = _share(
+                sum(s.get("n_statements_without_entity") or 0 for s in loaded), extracted)
+            rows["Aligned with (judge; embeddings; floors; prompts)"] = "; ".join(sorted({
+                f"{s.get('judge_model')}; {s.get('embed_model')}; {s.get('entity_floor')}/"
+                f"{s.get('predicate_floor')}; {s.get('align_prompt_version')}" for s in loaded}))
         stated, disagree = facts_in_several_texts(statements, rels)
         rows["Facts stated in two or more texts"] = str(stated)
         rows["  whose times do not overlap"] = _share(disagree, stated)

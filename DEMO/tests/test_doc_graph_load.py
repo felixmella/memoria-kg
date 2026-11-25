@@ -98,6 +98,11 @@ def align(aligner, client, name, etype="ORG", **options):
     return aligner.align_entry(name, etype, client.vector(name), **options)
 
 
+def mention_rows(conn):
+    """Every MENTIONED_IN row written so far: one write per entry, as each is decided."""
+    return [r for p in conn.params_of("MERGE (e)-[m:MENTIONED_IN") for r in p["rows"]]
+
+
 AURORA_1812 = "Primer periódico chileno, fundado en 1812 por Camilo Henríquez."
 AURORA_1938 = ("Publicación de la Alianza de Intelectuales de Chile para la Defensa de la "
                "Cultura, aparecida en agosto de 1938.")
@@ -331,8 +336,7 @@ def test_entries_of_one_document_that_share_a_form_are_compared():
         [[("nacer", [("sujeto", "e1"), ("en", "e3")]),
           ("escribir", [("sujeto", "e2"), ("objeto", '"la Gramática"')])]])
     result, conn = load(doc, client)
-    [mentions] = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
-    keys = {m["entry_id"]: m["key"] for m in mentions["rows"]}
+    keys = {m["entry_id"]: m["key"] for m in mention_rows(conn)}
     assert keys["e1"] == keys["e2"] and result.merged_entries == 2
     # Caracas shares no form with either: it is never offered to them, nor they to it.
     assert "Caracas · PLACE" not in client.prompts()[0]
@@ -695,11 +699,12 @@ def test_a_statement_is_written_with_one_edge_per_entity_and_its_literals_on_the
 
 def test_only_the_entries_a_loaded_statement_cites_are_aligned_and_recorded():
     result, conn = load(document_graph(ENTITIES, [[DEGREE]]))
-    [mentions] = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
-    assert [m["entry_id"] for m in mentions["rows"]] == ["e1", "e2"]
-    record = mentions["rows"][0]["props"]
+    # One write per entry, as soon as it is decided.
+    writes = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
+    assert [[m["entry_id"] for m in w["rows"]] for w in writes] == [["e1"], ["e2"]]
+    record = writes[0]["rows"][0]["props"]
     assert (record["name"], record["type"], record["route"]) == (PAC, "PERSON", "new:empty-graph")
-    assert mentions["doc_id"] == "Doc (1900-1950)"
+    assert writes[0]["doc_id"] == "Doc (1900-1950)"
 
 
 def test_two_entries_of_a_document_that_land_on_one_entity_are_flagged():
@@ -709,11 +714,101 @@ def test_two_entries_of_a_document_that_land_on_one_entity_are_flagged():
     client = FakeClient(answers(EntryJudgment(reason="la misma persona", candidate=1)))
     result, conn = load(doc, client)
     assert result.merged_entries == 2
-    [mentions] = conn.params_of("MERGE (e)-[m:MENTIONED_IN")
-    flags = [m["props"].get("alignment_anomalies") for m in mentions["rows"]]
-    assert flags[0] == flags[1] and "same entity" in flags[0][0] and flags[2] is None
+    [flagged] = conn.params_of("SET m.alignment_anomalies")
+    assert [f["entry_id"] for f in flagged["rows"]] == ["e1", "e2"]
+    assert all("same entity" in f["anomalies"][0] for f in flagged["rows"])
     [written] = conn.params_of("CREATE (st:Statement")
     assert [r["st"]["alignment_anomalies"] is not None for r in written["rows"]] == [False, True]
+
+
+def test_a_document_stopped_among_its_entries_keeps_what_it_had_decided():
+    # A judge call that the endpoint does not serve stops a document in the middle; load.py
+    # runs it again. Until the decisions were written one by one, the second attempt aligned
+    # every entry again, against the entities the first had just created.
+    from graph.aligner import EndpointUnreachable
+
+    doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])
+    written = {}
+
+    def conn_with_memory():
+        def recorded(params):
+            return [{"entry_id": i, "key": k, "route": "new:empty-graph"}
+                    for i, k in written.items()]
+        conn = FakeConn({"MENTIONED_IN {doc_id: $doc_id}": recorded,
+                         "CREATE (st:Statement": lambda p: [{
+                             "written": len(p["rows"]),
+                             "edges": sum(len(r["args"]) for r in p["rows"])}]})
+        real = conn.write
+
+        def write(query, **params):
+            if "MERGE (e)-[m:MENTIONED_IN" in query:
+                written.update({r["entry_id"]: r["key"] for r in params["rows"]})
+            return real(query, **params)
+        conn.write = write
+        return conn
+
+    class Outage(FakeClient):
+        def _embed(self, model, input, **extra):
+            return super()._embed(model, input, **extra)
+
+    client = FakeClient()
+    aligner = entry_aligner(client)
+    calls = {"n": 0}
+    align_entry = aligner.align_entry
+
+    def failing(*args, **kwargs):
+        calls["n"] += 1
+        if calls["n"] == 3:
+            raise EndpointUnreachable("api_error: APIConnectionError: Connection error.")
+        return align_entry(*args, **kwargs)
+    aligner.align_entry = failing
+    with pytest.raises(EndpointUnreachable):
+        load_document_graph(conn_with_memory(), doc, doc.source.article_id, aligner,
+                            predicate_aligner(client), client, embed_model="embed")
+    assert list(written) == ["e1", "e2"]
+    aligner.align_entry = align_entry
+    aligned = []
+    aligner.align_entry = lambda name, *a, **k: aligned.append(name) or align_entry(name, *a, **k)
+    conn = conn_with_memory()
+    load_document_graph(conn, doc, doc.source.article_id, aligner, predicate_aligner(client),
+                        client, embed_model="embed")
+    assert aligned == ["Arturo Alessandri Palma", "Ministro del Interior"]
+    assert [r["entry_id"] for r in mention_rows(conn)] == ["e3", "e4"]
+
+
+def test_a_document_tried_again_keeps_the_predicates_it_had_decided():
+    # Aligning a predicate twice would count its statements twice in its canonical predicate.
+    doc = document_graph(ENTITIES, [[DEGREE], [APPOINTMENT]])
+    client = FakeClient()
+    conn = FakeConn({
+        "RETURN src.pending_predicates AS pending": [
+            {"pending": '{"titularse": ["p_first", "judge:match", 0.81]}'}],
+        "CREATE (st:Statement": lambda p: [{"written": len(p["rows"]),
+                                            "edges": sum(len(r["args"]) for r in p["rows"])}]})
+    predicates = predicate_aligner(client, conn)
+    load_document_graph(conn, doc, doc.source.article_id, entry_aligner(client, conn),
+                        predicates, client, embed_model="embed")
+    [rows] = [p["rows"] for p in conn.params_of("CREATE (st:Statement")]
+    assert [(r["pred_key"], r["st"]["predicate_route"]) for r in rows][0] == ("p_first", "judge:match")
+    assert predicates.members == [["nombrar"]] and "p_first" in predicates.touched
+    # Each decision is noted as it is taken, and the note is dropped with the statements in.
+    [noted] = conn.params_of("SET src.pending_predicates = $pending")
+    assert '"nombrar"' in noted["pending"] and '"titularse"' in noted["pending"]
+    assert "REMOVE src.pending_predicates" in conn.queries[-1][0]
+
+
+def test_the_source_records_its_load():
+    result, conn = load(document_graph(ENTITIES, [[DEGREE], [APPOINTMENT, NO_ENTITY]]))
+    [written] = conn.params_of("SET src += $record")
+    record = written["record"]
+    assert (record["n_statements_extracted"], record["n_statements_loaded"],
+            record["n_statements_without_entity"]) == (3, 2, 1)
+    assert (record["n_entries"], record["n_entries_cited"], record["n_units"]) == (5, 4, 2)
+    assert (record["judge_model"], record["embed_model"], record["align_prompt_version"]) == (
+        "judge", "embed", "v5")
+    assert (record["entity_floor"], record["predicate_floor"]) == (0.5, 0.6)
+    assert (record["extraction_method"], record["load_trace_id"]) == ("test", "trace-1")
+    assert "inventory_from_run" not in record and record["loaded_at"]
 
 
 def test_a_statement_id_does_not_depend_on_the_local_ids_or_on_alignment():
@@ -873,8 +968,7 @@ def load_both(workers):
     for doc in (FIRST, SECOND):
         load_document_graph(conn, doc, doc.source.article_id, entities, predicates, client,
                             embed_model="embed")
-    mentions = [(r["entry_id"], r["key"], r["props"]["route"])
-                for p in conn.params_of("MERGE (e)-[m:MENTIONED_IN") for r in p["rows"]]
+    mentions = [(r["entry_id"], r["key"], r["props"]["route"]) for r in mention_rows(conn)]
     statements = [(r["stmt_id"], r["pred_key"], r["st"]["predicate_route"])
                   for p in conn.params_of("CREATE (st:Statement") for r in p["rows"]]
     judged = [c for c in client.calls if c["response_format"] in (EntryJudgment, PredicateJudgment)]
@@ -978,7 +1072,7 @@ def test_known_as_also_brings_the_entities_nearest_to_it():
     for doc in (first, second):
         load_document_graph(conn, doc, doc.source.article_id, entities, predicates, client,
                             embed_model="embed")
-    rows = [r for p in conn.params_of("MERGE (e)-[m:MENTIONED_IN") for r in p["rows"]]
+    rows = mention_rows(conn)
     assert rows[0]["key"] == rows[1]["key"]
     assert (rows[1]["props"]["route"], rows[1]["props"]["via"]) == ("judge:match", "known_as")
     assert "conocida como: Augusto Pinochet Ugarte" in client.prompts()[0]

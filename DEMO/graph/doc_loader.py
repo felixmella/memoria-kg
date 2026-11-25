@@ -15,6 +15,18 @@ Alignment is per document: each inventory entry a statement cites is resolved on
 normalized predicate, then the statements are written. What is not loaded, and counted:
 statements without any entity (they connect to nothing) and entries no statement cites.
 
+*A document can be tried again.* The model endpoint fails in the middle of documents (a
+corpus load of hours meets several outages), and load.py then runs the document again. Each
+decision is therefore written when it is taken: an entry's on its `MENTIONED_IN`, a
+predicate's in `Source.pending_predicates` until the statements are in. The second attempt
+reads them and asks nothing twice. Decisions kept only in memory until the end of the
+document, as they were, made the second attempt judge every entry again, now against the
+entities the first attempt had created.
+
+*The Source records its load* (`load_record`): what was extracted from the minisite and how
+much of it is in the graph, and the judge, the embeddings, the floors and the prompt version
+it was aligned with. A graph then says how it was built without its Langfuse traces.
+
 A v3 graph does not mix with a v2 one (`SUBJECT`/`OBJECT`); `load.py` refuses.
 """
 
@@ -27,6 +39,8 @@ from extraction.docgraph import DocumentGraph, InventoryEntry, StoredStatement, 
 from extraction.schema import _flat, temporal_interval
 from extraction.tracing import call_kwargs
 
+from .aligner import Resolution, _now
+from .doc_aligner import ALIGN_PROMPT_VERSION
 from .loader import _hid, _norm
 
 LITERAL = "LITERAL"
@@ -179,9 +193,24 @@ MATCH (src:Source {article_id: $article_id})
 MERGE (e)-[m:MENTIONED_IN {doc_id: $doc_id, entry_id: row.entry_id}]->(src)
 ON CREATE SET m += row.props
 """
-# ON CREATE: the decision recorded for an entry is the first one. A document loaded again
-# after an interruption finds the entities its first attempt created by their exact names,
-# and that second, "exact" decision must not replace the one that created them.
+# ON CREATE: the decision recorded for an entry is the first one, and it is written as soon as
+# it is taken, so a document loaded again after an interruption does not align the entry again.
+
+FLAG_MENTIONS_QUERY = """
+UNWIND $rows AS row
+MATCH (:Entity)-[m:MENTIONED_IN {doc_id: $doc_id, entry_id: row.entry_id}]->
+      (:Source {article_id: $article_id})
+SET m.alignment_anomalies = row.anomalies
+"""
+
+# The predicate decisions of a document being loaded, as JSON {predicate: [key, route, score]}.
+PENDING_QUERY = """
+MATCH (src:Source {article_id: $article_id}) SET src.pending_predicates = $pending
+"""
+
+RECORD_QUERY = """
+MATCH (src:Source {article_id: $article_id}) SET src += $record REMOVE src.pending_predicates
+"""
 
 # A Statement is written once, with its edges, and never rewired (see `loader.py`).
 STATEMENT_QUERY = """
@@ -200,6 +229,35 @@ MATCH (e:Entity {key: arg.key})
 CREATE (st)-[:ARG {role: arg.role, order: arg.order}]->(e)
 RETURN count(DISTINCT st) AS written, count(*) AS edges
 """
+
+
+def load_record(doc: DocumentGraph, aligner, pred_aligner, embed_model: str,
+                load_trace_id: Optional[str], loaded: int, skipped: int, cited: int) -> dict:
+    """What a Source says about its load: the extraction it came from, how much of it reached
+    the graph, and what it was aligned with."""
+    paired = (doc.run.params.get("inventory_from") or {}).get("run")
+    record = {
+        "extraction_method": doc.run.method,
+        "extraction_model": doc.run.model,
+        "extraction_prompt": doc.run.params.get("prompt_version"),
+        "extracted_at": doc.run.started_at,
+        "extraction_trace_id": doc.run.trace_id,
+        "inventory_from_run": paired,
+        "n_units": len(doc.units),
+        "n_statements_extracted": len(doc.statements),
+        "n_statements_loaded": loaded,
+        "n_statements_without_entity": skipped,
+        "n_entries": len(doc.inventory),
+        "n_entries_cited": cited,
+        "judge_model": getattr(aligner, "judge_model", None),
+        "embed_model": embed_model,
+        "entity_floor": getattr(aligner, "low", None),
+        "predicate_floor": getattr(pred_aligner, "low", None),
+        "align_prompt_version": ALIGN_PROMPT_VERSION,
+        "load_trace_id": load_trace_id,
+        "loaded_at": _now(),
+    }
+    return {k: v for k, v in record.items() if v is not None}
 
 
 def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred_aligner,
@@ -248,11 +306,11 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
     # only the judge can then join them.
     resolved: Dict[str, str] = {}
     created_by: Dict[str, InventoryEntry] = {}   # entity key -> the entry of this document
-    mentions = []
     own_statements = {e.id: [compact(st, names) for st, args in loadable
                              if any(a.get("entry") is e for a in args)] for e in cited}
     # A document loaded again after an interruption keeps the decisions its first attempt
-    # recorded: aligning an entry again could land it elsewhere than its MENTIONED_IN says.
+    # recorded: aligning an entry again could land it elsewhere than its MENTIONED_IN says,
+    # and it would be judged against the entity it created itself.
     recorded = {r["entry_id"]: r for r in conn.run(
         "MATCH (e:Entity)-[m:MENTIONED_IN {doc_id: $doc_id}]->(:Source) "
         "RETURN m.entry_id AS entry_id, e.key AS key, m.route AS route",
@@ -286,36 +344,44 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
         if r.route not in ("exact", "judge:match"):   # every other route creates the entity
             created_by[r.key] = e
         resolved[e.id] = r.key
-        mentions.append({"key": r.key, "entry_id": e.id, "props": {
-            "name": e.name, "type": e.type.value, "forms": e.forms or None,
-            "known_as": getattr(e, "known_as", None), "description": e.description,
-            "time_value": time_of(e),
-            "route": r.route, "score": r.score, "candidate": r.candidate, "reason": r.reason,
-            "via": r.via, "anomalies": e.anomalies or None, "load_trace_id": load_trace_id,
-        }})
+        # Written now, not with the rest of the document: see the module docstring.
+        conn.write(MENTION_QUERY, article_id=article_id, doc_id=src.doc_id, rows=[{
+            "key": r.key, "entry_id": e.id, "props": {
+                "name": e.name, "type": e.type.value, "forms": e.forms or None,
+                "known_as": getattr(e, "known_as", None), "description": e.description,
+                "time_value": time_of(e),
+                "route": r.route, "score": r.score, "candidate": r.candidate,
+                "reason": r.reason, "via": r.via, "anomalies": e.anomalies or None,
+                "load_trace_id": load_trace_id,
+            }}])
     if aligner.lookahead is not None:
         aligner.lookahead.settle(aligner.tokens)
     by_key: Dict[str, List[InventoryEntry]] = {}
     for e in cited:
         by_key.setdefault(resolved[e.id], []).append(e)
     merged_entries = 0
-    rows_by_entry = {m["entry_id"]: m for m in mentions}
+    flagged = []
     for key, group in by_key.items():
         if len(group) > 1:
             # Either the inventory declared one entity twice or alignment merged two.
             merged_entries += len(group)
             others = ", ".join(e.name for e in group)
-            for e in group:
-                if e.id in rows_by_entry:
-                    rows_by_entry[e.id]["props"]["alignment_anomalies"] = [
-                        f"entries of one document aligned to the same entity: {others}"]
-    if mentions:
-        conn.write(MENTION_QUERY, rows=mentions, article_id=article_id, doc_id=src.doc_id)
+            flagged += [{"entry_id": e.id, "anomalies": [
+                f"entries of one document aligned to the same entity: {others}"]} for e in group]
+    if flagged:
+        conn.write(FLAG_MENTIONS_QUERY, rows=flagged, article_id=article_id, doc_id=src.doc_id)
 
     # Predicates: one decision per normalized predicate, with its signature and its usage in
-    # this document (how many statements use it, how many with an objeto).
+    # this document (how many statements use it, how many with an objeto). Those an earlier
+    # attempt at this document took are kept: aligning a predicate again would count its
+    # statements twice in its canonical predicate.
+    pending_rows = conn.run("MATCH (src:Source {article_id: $article_id}) "
+                            "RETURN src.pending_predicates AS pending", article_id=article_id)
+    decided = json.loads((pending_rows[0].get("pending") if pending_rows else None) or "{}")
     pred_items = {}
     for predicate in predicates:
+        if predicate in decided:
+            continue
         using = [(st, args) for st, args in loadable if st.predicate == predicate]
         signature, usage = usage_of(using)
         pred_items[predicate] = pred_aligner.predicate_state(
@@ -323,10 +389,18 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
             [compact(st, names) for st, _ in using[:3]], usage)
     pred_aligner.look_ahead(list(pred_items.values()))
     pred_resolved = {}
-    for predicate, item in pred_items.items():
-        pred_resolved[predicate] = pred_aligner.align(
-            predicate, item["vec"], signature=item["signature"], examples=item["examples"],
-            usage=item["usage"])
+    for predicate in predicates:
+        if predicate in decided:
+            pred_resolved[predicate] = Resolution(*decided[predicate])
+            pred_aligner.touched.add(decided[predicate][0])
+            continue
+        item = pred_items[predicate]
+        r = pred_aligner.align(predicate, item["vec"], signature=item["signature"],
+                               examples=item["examples"], usage=item["usage"])
+        pred_resolved[predicate] = r
+        decided[predicate] = [r.key, r.route, r.score]
+        conn.write(PENDING_QUERY, article_id=article_id,
+                   pending=json.dumps(decided, ensure_ascii=False))
     if pred_aligner.lookahead is not None:
         pred_aligner.lookahead.settle(pred_aligner.tokens)
 
@@ -358,5 +432,7 @@ def load_document_graph(conn, doc: DocumentGraph, article_id: str, aligner, pred
         raise RuntimeError(
             f"{src.doc_id}: {len(rows)} statements to load, {written} written, "
             f"{len(present)} already present; {edges} ARG edges created, {expected} expected")
+    conn.write(RECORD_QUERY, article_id=article_id, record=load_record(
+        doc, aligner, pred_aligner, embed_model, load_trace_id, len(rows), skipped, len(cited)))
     return GraphLoadResult(written, len(present), len(loadable) - len(rows), skipped,
                            len(cited), merged_entries)
