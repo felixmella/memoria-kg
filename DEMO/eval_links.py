@@ -34,8 +34,13 @@ A minisite that is itself in the graph also counts as a mention of its own page,
 entry named like its title, so a link to "Gabriela Mistral (1889-1957)" should reach the
 entity of Gabriela Mistral's own minisite.
 
+Without a snapshot only the first two steps run, and they need the extraction alone: how many
+of the editors' links the inventories declare as an entity, and how many of those tightly.
+That compares extraction models on the same minisites without aligning anything.
+
 Example:
     python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01.json.gz
+    python eval_links.py data/output/eval100-glm-5.3-flash        # the extraction alone
 """
 
 from __future__ import annotations
@@ -245,6 +250,22 @@ def pair_scores(reached: List[Reached]) -> dict:
             "missed": missed, "conflicts": conflicts}
 
 
+def entry_rates(reached: List[Reached]) -> Dict[str, Tuple[int, int, int]]:
+    """Per kind of link: those followed, those that reached an inventory entry, and those
+    that reached it tightly (`tight`). This needs the extraction alone."""
+    out = {}
+    for kind in sorted({r.kind for r in reached}):
+        rs = [r for r in reached if r.kind == kind]
+        out[kind] = (len(rs), sum(1 for r in rs if r.entry), sum(1 for r in rs if tight(r)))
+    return out
+
+
+def entry_report(reached: List[Reached]) -> None:
+    print("Links followed (kind: total, with an inventory entry, tightly)")
+    for kind, (n, entry, close) in entry_rates(reached).items():
+        print(f"  {kind:<5} {n:>6} {entry:>6} ({entry / n:.0%}) {close:>6} ({close / n:.0%})")
+
+
 def report(reached: List[Reached], scores: dict, names: Dict[str, str], show: int = 15) -> None:
     kinds = Counter(r.kind for r in reached)
     print("Links followed (kind: total, with an inventory entry, with a graph entity)")
@@ -283,7 +304,9 @@ def report(reached: List[Reached], scores: dict, names: Dict[str, str], show: in
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("run", type=Path, help="folder of the document-graph extraction")
-    parser.add_argument("snapshot", type=Path, help="snapshot of the graph built from it")
+    parser.add_argument("snapshot", type=Path, nargs="?", default=None,
+                        help="snapshot of the graph built from it; without one, only the "
+                             "extraction is scored")
     parser.add_argument("--corpus", type=Path, default=CORPUS_DIR)
     parser.add_argument("--show", type=int, default=15)
     args = parser.parse_args()
@@ -296,10 +319,13 @@ def main() -> None:
             docs[d["source"]["doc_id"]] = d
     if not docs:
         sys.exit(f"No document graphs (schema version 3) in {args.run}")
-    mentions, names = mentions_from_snapshot(args.snapshot)
+    mentions, names = mentions_from_snapshot(args.snapshot) if args.snapshot else ({}, {})
     reached, problems = follow_links(docs, manifest, links, mentions, args.corpus)
     for what, n in problems.items():
         print(f"Left out: {n} {what}")
+    if args.snapshot is None:
+        entry_report(reached)
+        return
     report(reached, pair_scores(reached), names, args.show)
 
 

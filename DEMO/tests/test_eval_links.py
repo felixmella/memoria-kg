@@ -1,6 +1,6 @@
 """Following the editors' links to the graph, and scoring alignment against them."""
 
-from eval_links import Reached, entry_at, link_shift, pair_scores
+from eval_links import Reached, entry_at, entry_rates, link_shift, pair_scores
 
 UNITS = [
     {"part": "presentacion", "char_start": 0, "char_end": 40,
@@ -121,3 +121,13 @@ def test_a_tight_link_names_the_entry_it_reached_and_a_wide_one_does_not():
     assert not tight(reached("Escuela de Derecho de la Universidad de Chile",
                              "Universidad de Chile"))
     assert not tight(reached("Pedro Aguirre Cerda (1879-1941)", None))
+
+
+def test_without_a_graph_the_links_are_scored_on_the_inventories_alone():
+    rs = [Reached(0, "A", "ut", 1, "Partido Radical", "e1", "Partido Radical", None),
+          Reached(0, "A", "ut", 2, "juventud", None, None, None),
+          # The university inside the school's name: reached, but not tightly.
+          Reached(0, "B", "ut", 3, "Universidad de Chile", "e9",
+                  "Escuela de Derecho de la Universidad de Chile", None, 0.4),
+          Reached(0, "B", "od", 5, "retrato", None, None, None)]
+    assert entry_rates(rs) == {"od": (1, 0, 0), "ut": (3, 2, 1)}
