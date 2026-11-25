@@ -210,30 +210,54 @@ Literal arguments, time and the source unit stay on the `Statement` (`literal_ro
 `literal_values`, `args_json`, `compact`). `MENTIONED_IN` is the record of an alignment
 decision: the inventory entry as its document declared it, and how it was resolved.
 
+Each `Source` records its load: the extraction it came from (`extraction_method`,
+`extraction_model`, `extraction_prompt`, `extracted_at`), how much of it is in the graph
+(`n_statements_extracted`, `n_statements_loaded`, `n_statements_without_entity`, `n_entries`,
+`n_entries_cited`, `n_units`) and what it was aligned with (`judge_model`, `embed_model`,
+`entity_floor`, `predicate_floor`, `align_prompt_version`, `loaded_at`, `load_trace_id`). A
+snapshot then says how its graph was built without the Langfuse traces.
+
 Alignment differs from the triple load (`graph/doc_aligner.py`):
 
 - Each inventory entry is resolved once per document, and never against an entity another
   entry of the same document created, unless the two share a name or a form.
-- **Nothing merges without the judge** (alignment prompts v4). An identical name is a
-  candidate, not a decision. Besides the nearest names by embedding, an entry is offered the
-  holders of its exact name, the entities its `known_as` names or is nearest to, a fuller form
-  of its name written in its description or forms, and for a short name (one or two words)
-  the entities whose names contain it, the most mentioned first. These come whatever their
-  similarity (`via` on `MENTIONED_IN` says how the candidate was found).
+- **Nothing merges without the judge**. An identical name is a candidate, not a decision.
+- **An entity is matched through every name it holds.** The working set keeps the vector of
+  each name merged into an entity, not only of the one that created it (`alias_embeddings`
+  on the node), and a candidate is scored by its nearest name. An entity first met as
+  «CORFO» is otherwise out of reach of its own full name (0.41).
+- **Candidates by name, whatever their similarity** (`via` on `MENTIONED_IN` says which
+  lookup found the one chosen): the holders of the entry's exact name (`name`); the entities
+  its `known_as` names or is nearest to (`known_as`); those named exactly as one of its forms
+  (`forms`); a fuller form of its name written in its description or forms (`fuller`); those
+  named by a phrase inside its name, the longest first (`contained`: «Partido Comunista» for
+  «Partido Comunista de Chile»); and for a name of up to three words the entities whose
+  names contain them, the most mentioned first (`tokens`).
 - Deterministic vetoes run before the judge: two names with different numbers, a person
   against anything that is not one, and a name that contains the other after a preposition
   ("gobierno de X" against X; never between two persons). An entry whose candidates are all
   vetoed becomes a new entity with route `veto:<rule>`.
 - The entity judge sees each candidate's names, three descriptions, the years its statements
-  cover and three of them; the rules say a same name is evidence and not proof, a pseudonym
-  is its author, and a prize given many times is one entity.
+  cover and three of them. An entity another entry of the same document just created is
+  shown with what that document says of it (its statements are written only at the end).
+  The rules say that an entity of the same name and type is the same one unless something
+  concrete separates them (two founding or birth dates that cannot be one thing's, a fact
+  before the other's founding or after its end, another author, country or kind of thing, a
+  father and his son, a body or event that recurs under one name), that descriptions are
+  hints a model wrote from one document and may misdate, and that a place is one whether a
+  document treats it as a town, a port, a province or a region. `judge_bench.py` measures
+  the judge on that question (below).
 - Predicates are compared in normalized form and matched through the embeddings of a
   canonical predicate's members. **A judgment binds its document, not the form:** only the
   form that founded a canonical predicate joins it without the judge, and only while no other
-  one holds it; any other use is judged in its document. A predicate whose statements all
+  one holds it; any other use is judged in its document. **A form has one canonical predicate
+  of its own at most:** a use the judge takes for none of the others founds it the first time
+  (`judge:new`) and stays in it afterwards (`judge:own`); the form's own predicate is not
+  offered to the judge, it is where the use goes otherwise. A predicate whose statements all
   take a direct object is not offered a cluster that almost never does, nor the reverse
   (`veto:diathesis`). A canonical predicate is named after its most used member; the model
-  writes only its definition. The judge sees members and signature items with their counts.
+  writes only its definition, from the members and statements that use them. The judge sees
+  members and signature items with their counts.
 - Inside one document every candidate is shown as it stood when the document began, so the
   calls sent ahead (`--judge-workers`) are the ones the decisions make.
 - Both judges answer with a candidate number.
@@ -242,9 +266,11 @@ Not loaded, and counted: statements without any entity, and inventory entries no
 cites.
 
 A document graph whose statements are in the graph is skipped, so an interrupted load
-resumes by running the same command. Statements are written last, in one transaction; a
-document interrupted before them is loaded again, and its entries take the decisions its
-first attempt recorded on `MENTIONED_IN` without being aligned again.
+resumes by running the same command. Statements are written last, in one transaction. Every
+alignment decision is written when it is taken (an entry's on its `MENTIONED_IN`, a
+predicate's in `Source.pending_predicates`, removed with the statements in), so a document
+stopped in the middle, by an outage or by hand, is finished without asking anything twice
+and without counting a predicate's statements twice.
 
 **The triple method** (`batch.py --triples-from RUN`, method `document-triples`) extracts
 triples from the same minisites, starting from each one's step-1 inventory in the paired
@@ -330,6 +356,27 @@ Offline. Each editor link is followed to the inventory entry written over it and
 entry's graph entity. Mentions in different minisites linked to the same page should be one
 entity (the share that is, is a recall of alignment), and one entity reached from different
 pages is listed for reading. A minisite in the graph also counts as a mention of its own page.
+The scores are also given over the tight links only: those that name the entry they reached
+and span most of the form they reached it by, which leaves out a link wider than the entity
+and a link on part of a longer name («Universidad de Chile» inside «Escuela de Derecho de la
+Universidad de Chile»).
+
+## Measure the entity judge: `judge_bench.py`
+
+```bash
+python judge_bench.py build data/output/corpus-v3-01 data/snapshots/corpus-v3-01-991.json.gz
+python judge_bench.py run --name final --budget 0.10    # paid: about USD 0.06
+python judge_bench.py report data/audit/judge-same-name/revised.jsonl data/audit/judge-same-name/final.jsonl
+```
+
+Pairs of entries that share a name and a type, with a known answer: the same entity when the
+site's editors linked both to one page, different when they belong to different clusters of a
+short table of homonyms (two journals of one title, the juntas of 1810 to 1973). Each pair is
+asked as the aligner asks it, through its own prompt builder, when the graph holds the first
+entry alone. `data/audit/judge-same-name/` keeps the 506 pairs measured on 2026-11-25 and the
+judge's answers under the revision's instructions and under the final ones: of 300 pairs the editors link to one page, the judge
+kept apart 13 (4.3%) and then 4 (1.3%); of 126 pairs of homonyms it joined 7 and then 8.
+`--system FILE` tries other instructions; `--fold dev|test` takes half of the names.
 
 ## Explore a graph: `explorer/build.py` (prototype)
 

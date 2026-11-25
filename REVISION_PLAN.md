@@ -525,3 +525,203 @@ share grows with the graph, so these lean high):
 | `corpus-v3-02` (v4, DeepSeek V4.1 Flash) | ≈ USD 4.6 | ≈ USD 5–6 |
 | the triple run from its inventories | ≈ USD 3.8 | ≈ USD 6–8 |
 | each other extraction model | ≈ USD 4–6 | ≈ USD 5–6 |
+
+## 10. The freeze review (2026-11-25)
+
+A second reading of the revised process before the freeze, by a session that took no part
+in the revision: the code, the saved validation runs and the judge calls of their loads. The
+extraction stands as section 9 left it. Alignment had four
+defects that 60 minisites were too few to show, or that the validation had read too kindly,
+and the load had two. They are fixed, tested and validated below.
+
+With the review the process is frozen (git tag `process-final`), and its prompts are named
+`final`: the extraction's is the text of v4 (`final`, and `triples-final` for the triple
+method), the alignment's are this review's (`ALIGN_PROMPT_VERSION = "final"`; the
+development numbered them v5). Runs and graphs made before the freeze keep the numbers they
+recorded.
+
+### 10.1 How it was checked
+
+- **The saved graphs, read decision by decision**: every name held by several entities, every
+  join under a similarity of 0.70, the predicate clusters, the corrected units of
+  `validation-v4-correction`.
+- **The judge calls of the validation loads**, read from Langfuse (3,209 of validation-v4-60)
+  and replayed under other instructions: the same question, the same candidates, another
+  system prompt.
+- **A benchmark whose answers are the editors'** (`judge_bench.py`, data in
+  `data/audit/judge-same-name/`): 506 pairs of entries of corpus-v3-01 that share a name and
+  a type. 300 are the same entity, because the editors linked both to one page; 126 are
+  homonyms, from a table of 19 names the corpus uses for several things; 44 are a place
+  described as a town in one minisite and as a province or region in another. Each is asked
+  as the aligner asks it when the graph holds the first entry alone, which is the state with
+  least evidence, and one every shared entity passes through. Half of the names (by a hash)
+  served to adjust the instructions, the other half to confirm them.
+- **Candidate retrieval at the size of the corpus, without the judge**: the 35,446 entries of
+  corpus-v3-01 replayed in the order of a folder load onto a graph that grows as corpus-v3-01
+  clustered it (18,216 entities), asking for each entry the editors linked to an already
+  linked page whether an entity of those earlier mentions is among its candidates.
+- **One realignment of the 60** with the result (`validation-final-60`, 10.4).
+
+All of it cost USD 0.92: 0.54 for the benchmark, the replays and the embeddings of
+20,588 names, 0.37 for the realignment and 0.01 to write the definitions again.
+
+### 10.2 What was found
+
+| Finding | Evidence | Fix | Test |
+|---|---|---|---|
+| F1 The judge keeps apart what a name joins | Of the 12 names validation-v4-60 holds under several entities of one type, 4 are homonyms (Riesco and his son, the juntas of 1810 and 1932, the laws of 1907 and 1917, the fascist parties of Italy and Chile), 2 are arguable («Gobierno», «Doctor Honoris Causa») and 6 are one entity in two or three nodes: «Partido Demócrata» ×3, «Antofagasta» ×3 (city, province, region), «Alianza Liberal», «Código del Trabajo», «Partido Conservador Social Cristiano», «Pisagua» (port and prison camp). Section 9 read four of the six as defensible. On the benchmark the judge kept apart 13 of 300 pairs the editors link to one page (4.3%) and 18 of the 44 places | The final instructions: with the same name and type the entry is the candidate unless something concrete separates them (two founding or birth dates, a fact before the other's founding or after its end, another author or country or kind of thing, a father and his son, a body or event that recurs); descriptions are hints a model wrote from one document and may misdate; a place is one, whatever level a document gives it | Benchmark: 4 of 300 kept apart (1.3%), 7 of 44 places; homonyms joined 7 → 8 of 126. Replay of validation-v4-60: 6 of its 8 false splits join, every homonym stays apart |
+| F2 An entity is reached only through its first name | The working set held one vector per entity, of the name that created it. validation-v4-60 met «CORFO» first and merged «Corporación de Fomento a la Producción» into it; «Corporación de Fomento de la Producción» then scored 0.41 against «CORFO» (rank 528), was not offered the entity, and made a second one | One vector per name: each name merged into an entity keeps its vector (`alias_embeddings`), and a candidate is scored by its nearest name | The «CORFO» case, in memory and on Neo4j |
+| F3 The five nearest are crowded | «Partido Comunista de Chile» ranks «Partido Comunista» 11th (0.805) behind five names that end in «de Chile», at 1,300 entities; the party is two nodes in validation-v4-60 | Candidates by name also from the entry's forms (`forms`) and from the phrases of its own name (`contained`); the names that contain a short name, now for names of up to three words (`tokens`) | The «Partido Comunista de Chile» case; «Pinochet» met before the full name |
+| F4 A candidate of the same document is shown empty | Two entries of one inventory that share a name are compared (G9), but the first one's description and statements are written only when the document is: Riesco's son was judged against «Germán Riesco Errázuriz · PERSON · sim 1.00» and nothing else. 2 of 1,992 judgments; under F1's rule both would have joined | The aligner keeps what the document says of the entities it creates and shows it | The Riesco case |
+| F5 A form founds a new predicate each time the judge says "none" | A form first judged into another cluster had no canonical predicate of its own to return to: «pasar», «definir» and «reconocer» founded three each in 60 minisites, «resolver» two; 8 labels are held by several predicates. A form that had founded its cluster kept every sense in it | A form has one canonical predicate of its own at most. A use the judge takes for none of the others founds it (`judge:new`) and later ones stay in it (`judge:own`); it is not offered to the judge | The «pasar» case, in memory and on Neo4j |
+| F6 Definitions written from the members' names alone | «nombrar» (74 statements, with «designar») defined as "atribuir un nombre o denominación"; «dictar» (a law) as "impartir una clase" | The definition is asked with up to six statements of the predicate | The «nombrar» case |
+| F7 A document stopped in the middle starts over | Decisions were written when each phase of a document ended. A judge call the endpoint does not serve stops the document (the corpus build met this in one document of three); the second attempt then judged each entry against the entity its first attempt had created, and counted each predicate's statements twice | Each decision is written when it is taken: an entry's on `MENTIONED_IN`, a predicate's in `Source.pending_predicates` until the statements are in | A document stopped at its third entry and again at its second predicate |
+| F8 A graph does not say how it was built | The judge, the floors and the prompt version of a load were only in its Langfuse trace | Each `Source` records its load: the extraction, what reached the graph, what it was aligned with | In memory and on Neo4j |
+| F9 A link inside a longer name reads as a split | The editors link «Universidad de Chile» inside «Escuela de Derecho de la Universidad de Chile», which the inventory declares whole: half of the missed pairs of corpus-v3-01 | `eval_links.py`: a tight link also spans more than half of the form it reached | The case; corpus-v3-01 over tight links: 94% of pairs, 81% of pages (888 of 1,096) |
+
+The candidate rules of F2 and F3, replayed at the size of the corpus: an entry that names
+its entity as an earlier minisite did finds it always (4,094 of 4,096); one that names it
+otherwise found it 459 times of 596 with the revision's rules (77.0%), and 475 with the final
+ones (79.7%), among them «CORFO», «Pinochet», «Partido Comunista de Chile», «Santiago de Chile»
+and Hernán Díaz Arrieta from «Alone». Most of the 121 that remain are not the same entity
+(«teatro de la Universidad Católica», «gobierno de Manuel Bulnes») or share no word with it
+(«Ley Maldita», «Omer Emeth»), which only `known_as` reaches, and corpus-v3-01's inventories
+had none.
+
+### 10.3 Checked and left as it is
+
+- **The extraction prompt.** No change: it is validated, and a change would need its own run.
+- **The literal correction (G10).** 45 of the 76 corrected units of
+  `validation-v4-correction` were read. About four in five split the phrase faithfully, most
+  by leaving its noun as a literal and raising the entity with its marker («establecer
+  {objeto: "la autonomía", de: Banco Central}»); the rest put the entity where the text names
+  something of it («dar por concluido {objeto: Partido Conservador}» for its «ciclo de vida
+  política»), and two mislead («exiliar {objeto: Partido Radical}» for the «liberales
+  radicales» of 1829–1861, before the party existed). Kept, since those units stated nothing
+  loadable before. `coverage.corrected` now lists the units a correction rewrote, so the
+  evaluation can measure their faithfulness apart.
+- **The number veto** keeps «crisis mundial de 1929» from «Gran Depresión de 1930». Rare.
+- **The complement veto between places.** 298 place entries of corpus-v3-01 are named
+  «<word> de <place>» and vetoed against that place, most of them rightly («cordillera de los
+  Andes», «estrecho de Magallanes», «valle del Elqui»); about 30 are the place itself
+  («ciudad de Santiago», «puerto de Valparaíso»). Where the editors link both, the veto is
+  right 8 times in 12.
+- **Descriptions are the model's.** Of the four linked pairs the judge still keeps apart, two
+  it is right about against the link (a journal of 1900–1904 and its namesake of 1912; the
+  university reform of Córdoba in 1918 and the Chilean one of the 1960s), and two follow a
+  wrong date in a description (a draughtsman given the years 1857–1942 in one minisite and
+  1850–1956 in another; a journal founded in 1930 described by the years one man directed
+  it). The judge is told descriptions are hints; the inventory prompt still lets the model
+  add what it knows, and that is where such dates come from.
+- **The homonyms the judge joins** (8 of 126) are the ones the entries do not tell apart:
+  six are «Pluma y Lápiz» of 1900–1904 and of 1912, which the corpus itself describes as the
+  revival of the first, most of them with an entry that says only «revista chilena de
+  comienzos del siglo XX»; a «Partido Nacional» of 1906 and of 1969 with no date of
+  founding on either side; a «Revista de Artes y Letras» of 1887 and of 1918.
+- **A consolidation pass** (asking again, at the end of a load and with all the evidence
+  gathered, about the entities that share a name, and merging) was considered and not built:
+  it needs entities to be merged after the fact, which cannot be validated at scale now. The
+  count of names held by several entities of one type is reported instead (`metrics.py`).
+- **Times the format does not hold**: 73 statements of corpus-v3-01 are dated before our era
+  and 5 in a three-digit year; they keep their value and have no interval.
+
+### 10.4 Validation: validation-final-60
+
+The 60 extractions of `validation-v4-60`, loaded again under the frozen aligner into a
+database of its own (container `memoria-neo4j-validation-d`, Bolt 7698; snapshots
+`data/snapshots/validation-final-60.json.gz` and, local only,
+`validation-final-60-full.json.gz`; Langfuse session `realign-v5-60-load`, its working
+name). Same files, same order, same judge and embeddings: what differs is the aligner. Its
+Sources recorded the aligner's development number at load, and were renamed `final` with
+the code.
+
+| Indicator | validation-v4-60 | validation-final-60 |
+|---|---|---|
+| Statements, entities | 3,373, 1,315 | 3,373, 1,286 |
+| Canonical predicates (used once) | 645 (333) | 638 (326) |
+| Entity judgments (matched) | 1,972 (909) | 1,978 (938) |
+| Names merged into an entity of another name | 175 | 193 |
+| Names held by several entities of one type | 12 | 8 |
+| Entities joined across types | 3 | 3 |
+| Predicate labels held by several predicates | 8 | 3 |
+| Editors' links: pairs, pages whole | 90%, 87 of 108 (81%) | 94% (1,522 of 1,626), 89 of 108 (82%) |
+| over tight links (F9's criterion) | 92%, 89 of 106 (84%) | 96%, 93 of 106 (88%) |
+| Entities that gather mentions of different pages | 33 | 34 |
+| Facts in two or more texts, times not overlapping | 49 of 231 (21%) | 54 of 233 (23%) |
+| Statements that name one entity twice | 8 | 9 |
+| USD, alignment | ≈ 0.38 | ≈ 0.37 |
+
+- **The split entities join.** Of the 8 names still held by several entities, 5 are the
+  homonyms (Riesco and his son, the juntas, the laws of 1907 and 1917, the fascist parties,
+  a congress), 1 is arguable («Gobierno») and 2 are one entity in two nodes («Código del
+  Trabajo», «Partido Conservador Social Cristiano»): 6 false splits became 2.
+- **The 30 entities of validation-v4-60 that the final aligner joins to another were
+  read.** About 22 joins are right («CORFO» and its full name, «Partido Comunista de Chile», «Antofagasta»,
+  «Partido Demócrata», «Pisagua», «Alianza Liberal», «Acción Chilena Anticomunista», the
+  «BID», the «MAPU»), about 5 are arguable (a body and the body it became), and **3 are
+  wrong**: «Ley de Registro Civil» and «Ley de Matrimonio Civil» into «leyes de registro
+  civil y matrimonio», «motín del 20 de abril de 1851» into «Revolución de 1851», and entries
+  for the constitution of 1823 into a catch-all «Constitución». All three are a part taken
+  for its whole, through the new candidates by name. A clause that named that case in the
+  instructions was replayed on the 272 judgments involved: it undid 2 of the wrong
+  joins and 3 right ones, and was not kept. It stays a limitation: about 1 join in 10 of
+  those the review added, 3 entities in 1,286.
+- **8 entities are new in validation-final-60**: mentions that rearranged between neighbours as
+  the candidates changed (the judge's variation between two loads, as section 9 measured).
+- **The links agree.** Pairs of linked mentions that share an entity rise four points, and
+  pages held whole by 2 (4 over tight links). The entities that gather mentions the editors
+  link to different pages go from 33 to 34: the joins did not come at the cost of mixing.
+- **Predicates.** «pasar», «definir», «reconocer» and «resolver» have one canonical predicate
+  of their own each. Three labels are still held by two predicates («asumir»,
+  «manifestarse», «aplicar»): the form is the most used member of one and founded another
+  for another sense. Naming the first after its next member was tried and undone, since it
+  called «reasumir» a predicate with 88 «asumir» in it. The 106 predicates of several
+  members were defined again from their statements: «nombrar» is "asignar a alguien un
+  cargo" now.
+- **The load** took 37 minutes with 8 judge workers. The look-ahead served 1,919 of 1,976
+  entity judgments and 853 of 1,028 predicate ones; 13 predicate calls ran away and were
+  asked again, as before, and 2 predicate judgments failed (none of the entities').
+- **Not repeated:** the triple graph of the 60 was not aligned again under the final aligner
+  (the budget went to the benchmark): `validation-v4-60` and `validation-triples-60` compare
+  the two structures under the revision's aligner. The runs after the freeze compare them
+  under the final one (`ROADMAP.md`, section 8).
+
+### 10.5 The freeze checklist, as it stands
+
+| Criterion | State |
+|---|---|
+| Every gap fixed or declared a limitation, with its count | Sections 7.2, 7.5, 10.2 and 10.3 |
+| A regression test from each real case | Section 9's, and: «CORFO» through a merged name, «Partido Comunista de Chile», Riesco and his son, «pasar», «nombrar»'s definition, a document stopped twice, the link inside «Escuela de Derecho de la Universidad de Chile» |
+| Prompt and aligner versions recorded | `final` and `triples-final` in each extraction file; `final` on each `Source`, with the judge, the embeddings and the floors |
+| `python -m pytest` passes; `test_data.py` loads every saved run | Yes: 2,757 tests, the Neo4j integration tests included |
+| The 60-minisite validation shows the fixes and nothing worse | 10.4 |
+| A git tag marks the frozen code | `process-final`, on the commit that holds this review |
+
+Projected for the final runs, from this load's cost scaled to the corpus (991 minisites to
+60, and the judge's share grows with the graph, so these lean high):
+
+| Run | Extraction | Alignment |
+|---|---|---|
+| the whole corpus, document graph, DeepSeek V4.1 Flash | ≈ USD 4.7 | ≈ USD 6 |
+| the triple run from its inventories | ≈ USD 3.9 | ≈ USD 8 |
+| 60 minisites, document graph, per extraction model | ≈ USD 0.3 | ≈ USD 0.4 |
+
+### 10.6 What changed in `../memoria_app`
+
+Brought up to date on 2026-11-25, on top of a first commit of that project as it stood:
+
+- **The report** (`informe/`). Chapter 5 describes the final aligner, adds this review (section
+  «Revisión final») and the final process as a fourth column of `tab:validacion-alineacion`,
+  and reports the editors' links over tight links too. The frozen instructions are called
+  *finales* rather than v4 in chapters 4 and 5 and in the appendix, whose judges are copied
+  from `graph/doc_aligner.py` again (the extraction listings were checked identical to the
+  code). «Construcciones finales» and the pending marks follow the runs of `ROADMAP.md`,
+  section 8. It compiles (88 pages).
+- **The data.** `validation-final-60` (snapshot, full snapshot, catalogue entry, offsets
+  checked against the stored texts); the catalogue says which aligner the earlier
+  validation graphs used, and its pending graphs are those of the roadmap's section 8.
+- **The data contract** (`docs/DATA.md`): the Source's load record, `alias_embeddings`, the
+  `forms` and `contained` candidates, the `judge:own` route, `coverage.corrected`, the names
+  of the prompt versions. `docs/CONTEXT.md` and `docs/BRIEF.md` follow (the graphs to come,
+  an entity's display name), and `docs/reference/` holds this repository's documents and
+  code as tagged.

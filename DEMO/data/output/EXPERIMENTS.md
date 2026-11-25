@@ -914,3 +914,143 @@ snapshots:
 - **Entity alignment is as good or slightly better**: the triples cite more inventory entries,
   so more of the editors' links reach the graph, and pairs and pages score a point or three
   higher. The comparison of identity is fair: same inventories, same aligner.
+
+## The freeze review (2026-11-25)
+
+A second reading of the revised process before the freeze (`REVISION_PLAN.md`, section 10).
+It changed alignment and the load, left the extraction as it was, and froze the process: its
+prompts are recorded as `final` from then on. Nothing was extracted: the measurements below use the saved extractions, the judge and the
+embeddings. They cost USD 0.92 in all.
+
+### The entity judge on pairs of one name: `data/audit/judge-same-name/`
+
+`judge_bench.py build data/output/corpus-v3-01 data/snapshots/corpus-v3-01-991.json.gz` made
+506 pairs of entries that share a name and a type, each asked as the aligner asks it when the
+graph holds the first entry alone (`pairs.json`; the answers under the revision's instructions in
+`revised.jsonl`, under the final ones in `final.jsonl`). The judge is `deepseek-ai/DeepSeek-V4.1-Flash-1017`.
+
+| Pairs | Answer | Wrong, revision's instructions | Wrong, final instructions |
+|---|---|---|---|
+| `linked-hard`: linked by the editors to one page, the least alike descriptions of each name | same | 8 of 160 (5.0%) | 2 of 160 (1.2%) |
+| `linked-random`: linked to one page, one pair per name at random | same | 5 of 140 (3.6%) | 2 of 140 (1.4%) |
+| `homonym`: different clusters of the 19 names of `HOMONYMS` | different | 7 of 126 (5.6%) | 8 of 126 (6.3%) |
+| `homonym-same`: one cluster of those names | same | 1 of 36 | 0 of 36 |
+| `toponym-level`: a place as a town and as a province or region | same, by policy | 18 of 44 (41%) | 7 of 44 (16%) |
+
+- **The revision's instructions kept apart one pair in 23 of those the editors link to one page** (13 of 300, 4.3%).
+  4,054 names of corpus-v3-01 are in two or more minisites, and each passes once through the
+  state the benchmark asks about, so that is on the order of 170 entities split at their
+  second mention, before the later mentions scatter between the two nodes. The splits follow
+  what the descriptions say and the text does not: a party described from two decades
+  («Los Diez», «Alianza Liberal»), a school by its founding (1849) and by its building
+  (1886), a city and its province.
+- **The final ones keep apart 4 of 300 (1.3%)**: two against a link that is itself loose (a journal of
+  1900–1904 and its namesake of 1912; the university reform of Córdoba and the Chilean one),
+  two after a wrong date in a description.
+- **Homonyms stay apart as before** (119 and then 118 of 126). Those joined are the ones the
+  entries do not tell apart: six pairs of «Pluma y Lápiz», where one entry says only
+  «revista chilena de comienzos del siglo XX».
+- **The places.** Of the 7 still apart under the final instructions, 4 are different places that the rule of the
+  set took for one («El Teniente» the mine and a site of the semi-arid north; «San Carlos»
+  in Chile and in Argentina), and 3 are a town and its province or department
+  («Constitución», «Coquimbo», «Osorno»).
+- The instructions were adjusted on half of the names (`--fold dev`) and confirmed on the
+  other half: linked pairs kept apart 6 → 3 of 143 on the first half, 7 → 1 of 157 on the
+  second. Seven wordings were tried; they differ from each other by one or two pairs per set,
+  which is the judge's own variation. The benchmark, the replays below and the
+  embeddings cost USD 0.54.
+
+**Replayed on the load of validation-v4-60** (its 3,209 judge calls are in Langfuse; the
+entity judge was asked 1,992 times, 715 of them with a candidate of the entry's name and
+type). Under the final instructions, with the two empty candidates shown as the aligner now
+shows them:
+
+| Judgments replayed | Changed | What changed |
+|---|---|---|
+| 29 in which the candidate of the same name and type was not chosen | 8 | 6 of the 8 entities the revision's judge had split join («Partido Demócrata» twice, «Antofagasta» twice, «Pisagua», «Alianza Liberal»); 2 are neutral. The homonyms stay apart: Riesco's son, the juntas of 1932 and of 1981, the law of 1907, the fascist party of 1938, a union congress of 1953 |
+| 170 of the 686 that had joined it | 0 | |
+| 80 of the 1,277 others | 3 | «Asociación Chilena Anticomunista» joins «Acción Chilena Anticomunista» (right); «Congreso Pleno» joins «Congreso Nacional» (the editors link both to one page); «Ley de Registro Civil» joins «leyes de registro civil y matrimonio» (a part into its whole: wrong) |
+
+### Candidate retrieval at the size of the corpus
+
+The 35,446 entries of corpus-v3-01 that reached its graph, replayed in the order of a folder
+load onto a graph that grows as corpus-v3-01 clustered it (990 documents, 18,216 entities,
+1,919 merged names), without the judge. For each of the 4,692 entries the editors linked to a
+page that an earlier minisite had linked too: is an entity of those earlier mentions among the
+candidates the judge would be shown? Vectors: `BAAI/bge-m3` of the 20,588 distinct names.
+
+| The entry names the entity | the revision's rules | + one vector per name | the final rules |
+|---|---|---|---|
+| as an earlier mention did | 4,094 of 4,096 | 4,094 | 4,094 |
+| otherwise | 459 of 596 (77.0%) | 466 (78.2%) | 475 (79.7%) |
+| Candidates shown per judged entry | 4.32 | 4.32 | 4.41 |
+
+- The 16 that the final rules gain are names of entities many minisites mention: «CORFO», «Pinochet»,
+  «Partido Comunista de Chile», «Santiago de Chile», «Hernán Díaz Arrieta» where the graph
+  had met «Alone», «Armada Nacional», «Fernando Campos».
+- Most of the 121 still missed are not the entity the link suggests («teatro de la
+  Universidad Católica», «gobierno de Manuel Bulnes», «Cabildo de Santiago»). The others
+  share no word with it («Ley Maldita», «Omer Emeth», «crisis económica de 1929» for «Gran
+  Depresión»): `known_as` is what reaches those, and the inventories of corpus-v3-01 had
+  none.
+
+### validation-final-60: the extractions of validation-v4-60 under the final aligner
+
+The 60 extractions of `validation-v4-60`, loaded again under the frozen aligner into a
+database of its own (container `memoria-neo4j-validation-d`, Bolt 7698; snapshots
+`data/snapshots/validation-final-60.json.gz` and, local only,
+`validation-final-60-full.json.gz`; Langfuse session `realign-v5-60-load`, its working
+name). Same files, same order, same judge and embeddings: what differs is the aligner. Its
+Sources recorded the aligner's development number at load, and were renamed `final` with
+the code.
+
+| Indicator | validation-v4-60 | validation-final-60 |
+|---|---|---|
+| Statements, entities | 3,373, 1,315 | 3,373, 1,286 |
+| Canonical predicates (used once) | 645 (333) | 638 (326) |
+| Entity judgments (matched) | 1,972 (909) | 1,978 (938) |
+| Names merged into an entity of another name | 175 | 193 |
+| Names held by several entities of one type | 12 | 8 |
+| Entities joined across types | 3 | 3 |
+| Predicate labels held by several predicates | 8 | 3 |
+| Editors' links: pairs, pages whole | 90%, 87 of 108 (81%) | 94% (1,522 of 1,626), 89 of 108 (82%) |
+| over tight links (F9's criterion) | 92%, 89 of 106 (84%) | 96%, 93 of 106 (88%) |
+| Entities that gather mentions of different pages | 33 | 34 |
+| Facts in two or more texts, times not overlapping | 49 of 231 (21%) | 54 of 233 (23%) |
+| Statements that name one entity twice | 8 | 9 |
+| USD, alignment | ≈ 0.38 | ≈ 0.37 |
+
+- **The split entities join.** Of the 8 names still held by several entities, 5 are the
+  homonyms (Riesco and his son, the juntas, the laws of 1907 and 1917, the fascist parties,
+  a congress), 1 is arguable («Gobierno») and 2 are one entity in two nodes («Código del
+  Trabajo», «Partido Conservador Social Cristiano»): 6 false splits became 2.
+- **The 30 entities of validation-v4-60 that the final aligner joins to another were
+  read.** About 22 joins are right («CORFO» and its full name, «Partido Comunista de Chile», «Antofagasta»,
+  «Partido Demócrata», «Pisagua», «Alianza Liberal», «Acción Chilena Anticomunista», the
+  «BID», the «MAPU»), about 5 are arguable (a body and the body it became), and **3 are
+  wrong**: «Ley de Registro Civil» and «Ley de Matrimonio Civil» into «leyes de registro
+  civil y matrimonio», «motín del 20 de abril de 1851» into «Revolución de 1851», and entries
+  for the constitution of 1823 into a catch-all «Constitución». All three are a part taken
+  for its whole, through the new candidates by name. A clause that named that case in the
+  instructions was replayed on the 272 judgments involved: it undid 2 of the wrong
+  joins and 3 right ones, and was not kept. It stays a limitation: about 1 join in 10 of
+  those the review added, 3 entities in 1,286.
+- **8 entities are new in validation-final-60**: mentions that rearranged between neighbours as
+  the candidates changed (the judge's variation between two loads, as section 9 measured).
+- **The links agree.** Pairs of linked mentions that share an entity rise four points, and
+  pages held whole by 2 (4 over tight links). The entities that gather mentions the editors
+  link to different pages go from 33 to 34: the joins did not come at the cost of mixing.
+- **Predicates.** «pasar», «definir», «reconocer» and «resolver» have one canonical predicate
+  of their own each. Three labels are still held by two predicates («asumir»,
+  «manifestarse», «aplicar»): the form is the most used member of one and founded another
+  for another sense. Naming the first after its next member was tried and undone, since it
+  called «reasumir» a predicate with 88 «asumir» in it. The 106 predicates of several
+  members were defined again from their statements: «nombrar» is "asignar a alguien un
+  cargo" now.
+- **The load** took 37 minutes with 8 judge workers. The look-ahead served 1,919 of 1,976
+  entity judgments and 853 of 1,028 predicate ones; 13 predicate calls ran away and were
+  asked again, as before, and 2 predicate judgments failed (none of the entities').
+- **Not repeated:** the triple graph of the 60 was not aligned again under the final aligner
+  (the budget went to the benchmark): `validation-v4-60` and `validation-triples-60` compare
+  the two structures under the revision's aligner. The runs after the freeze compare them
+  under the final one (`ROADMAP.md`, section 8).
