@@ -81,9 +81,9 @@ def _counts(conn: Neo4jConnection) -> Dict[str, int]:
     return {**nodes, "relationships": rels}
 
 
-# The vectors of entities and predicates: most of a snapshot's size, and needed only to align
-# more documents onto the graph.
-VECTOR_PROPERTIES = ("embedding", "member_embeddings")
+# The vectors of entities and predicates (of each name of an entity and each member of a
+# predicate): most of a snapshot's size, and needed only to align more documents onto the graph.
+VECTOR_PROPERTIES = ("embedding", "member_embeddings", "alias_embeddings")
 
 
 def export_graph(conn: Neo4jConnection, embeddings: bool = True) -> dict:

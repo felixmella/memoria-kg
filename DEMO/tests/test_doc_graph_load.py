@@ -142,6 +142,100 @@ def test_a_name_merged_into_an_entity_brings_it_back_however_far_its_vector():
     assert (again.key, again.route, again.via) == (corfo.key, "judge:match", "name")
 
 
+def test_an_entity_is_matched_through_every_name_merged_into_it():
+    # validation-v4-60: the graph met «CORFO» first, then merged «Corporación de Fomento a la
+    # Producción» into it (known_as). «Corporación de Fomento de la Producción» came next:
+    # 0.41 from «CORFO», rank 528, so the entity was not offered and a second one was made.
+    full, variant = "Corporación de Fomento a la Producción", "Corporación de Fomento de la Producción"
+    client = FakeClient(answers(EntryJudgment(reason="la sigla", candidate=1),
+                                EntryJudgment(reason="otra grafía", candidate=1)))
+    client.place(full, "CORFO", 0.41)
+    client.place(variant, full, 0.97)
+    conn = FakeConn()
+    a = entry_aligner(client, conn)
+    corfo = align(a, client, "CORFO")
+    assert align(a, client, full, known_as="CORFO").key == corfo.key
+    r = align(a, client, variant)
+    assert (r.key, r.route, r.via, r.candidate) == (corfo.key, "judge:match", "embedding", "CORFO")
+    assert r.score == 0.97                     # of the nearest name the entity holds
+    assert "1. CORFO · ORG · sim 0.97" in client.prompts()[-1]
+    # The vector of each merged name is kept on the node, for a later load to read back.
+    stored = conn.params_of("SET e.alias_embeddings")
+    assert [p["key"] for p in stored] == [corfo.key, corfo.key] and len(stored[0]["emb"]) == 1024
+    again = EntryAligner(FakeConn({
+        "e.embedding IS NOT NULL": [{"key": corfo.key, "name": "CORFO", "type": "ORG",
+                                     "emb": client.vector("CORFO").tolist(),
+                                     "aliases": ["CORFO", full], "typed": None}],
+        "e.alias_embeddings IS NOT NULL": [{"key": corfo.key, "dim": 1024,
+                                            "flat": client.vector(full).tolist()}]}),
+        client, judge_model="judge")
+    [first] = again._candidates(client.vector(variant))
+    assert (first["key"], round(first["score"], 2)) == (corfo.key, 0.97)
+
+
+def test_an_entity_named_by_a_phrase_of_the_entry_s_name_is_a_candidate():
+    # validation-v4-60: «Partido Comunista de Chile» ranked «Partido Comunista» 11th (0.805)
+    # behind other names ending in «de Chile», and the party became two entities.
+    def judge(fmt, messages):
+        user = messages[-1]["content"]
+        number = re.search(r"\n(\d)\. Partido Comunista · ORG", user)
+        same = "nombre: Partido Comunista de Chile" in user and number
+        return EntryJudgment(reason="-", candidate=int(number.group(1)) if same else None)
+
+    client = FakeClient(judge)
+    a = entry_aligner(client)
+    party = align(a, client, "Partido Comunista")
+    client.place("Partido Comunista de Chile", "Partido Comunista", 0.805)
+    for i, other in enumerate(["Movimiento Nacionalista de Chile", "Federación Obrera de Chile",
+                               "Confederación de Trabajadores de Chile", "Acción Sindical Chilena",
+                               "Federación de Obreros de Chile"]):
+        client.place(other, "Partido Comunista de Chile", 0.90 - i / 100)
+        assert align(a, client, other).key != party.key
+    client.calls.clear()
+    r = align(a, client, "Partido Comunista de Chile")
+    assert (r.key, r.route, r.via, r.score) == (party.key, "judge:match", "contained", 0.805)
+    assert "\n6. Partido Comunista · ORG · sim 0.8" in client.prompts()[0]
+    # A name that is about another one is still vetoed, whatever found it.
+    calls = len(client.calls)
+    school = align(a, client, "Escuela de Cuadros del Partido Comunista")
+    assert (school.key != party.key, school.route, len(client.calls)) == (
+        True, "veto:complement", calls)
+
+
+def test_an_entity_named_as_one_of_the_entry_s_forms_is_a_candidate():
+    client = FakeClient(answers(EntryJudgment(reason="el general", candidate=1)))
+    client.place("Augusto José Ramón Pinochet Ugarte", "Pinochet", 0.30)
+    a = entry_aligner(client)
+    short = align(a, client, "Pinochet", "PERSON")
+    r = align(a, client, "Augusto José Ramón Pinochet Ugarte", "PERSON",
+              forms=["Augusto Pinochet Ugarte", "el general Pinochet", "Pinochet"])
+    assert (r.key, r.route, r.via) == (short.key, "judge:match", "forms")
+
+
+def test_an_entity_of_the_same_document_is_shown_with_what_the_document_says_of_it():
+    # validation-v4-60: Germán Riesco's minisite declares the president and his son of the
+    # same name. The son was judged against the entity his father's entry had just created,
+    # shown without a description or a statement: both are written when the document is.
+    client = FakeClient(answers(EntryJudgment(reason="es el hijo", candidate=None)))
+    conn = FakeConn({"collect(DISTINCT m.description)": lambda p: [
+        {"key": k, "aliases": ["Germán Riesco Errázuriz"], "statements": [], "first": None,
+         "last": None, "descriptions": []} for k in p["keys"]]})
+    a = entry_aligner(client, conn)
+    father = align(a, client, "Germán Riesco Errázuriz", "PERSON",
+                   description="Abogado y político chileno, Presidente de la República entre 1901 y 1906.",
+                   statements=["nacer {sujeto: Germán Riesco Errázuriz, en: Rancagua}, 1854",
+                               "morir {sujeto: Germán Riesco Errázuriz}, 1916"])
+    son = align(a, client, "Germán Riesco Errázuriz", "PERSON",
+                description="Parlamentario y ministro de Estado chileno, hijo de Germán Riesco Errázuriz.")
+    assert son.key != father.key and son.route == "judge:new"
+    offered = client.prompts()[0].split("CANDIDATOS")[1]
+    assert "descripción: Abogado y político chileno, Presidente de la República" in offered
+    assert "fechas de sus afirmaciones: 1854–1916" in offered
+    assert "- nacer {sujeto: Germán Riesco Errázuriz, en: Rancagua}, 1854" in offered
+    a.new_document()            # the next document reads the graph, which now holds them
+    assert a._fresh == {}
+
+
 def test_the_triple_path_keeps_the_exact_route_of_its_builds():
     from graph.doc_aligner import MentionAligner
 
@@ -230,7 +324,9 @@ def test_entries_of_one_document_that_share_a_form_are_compared():
     keys = {m["entry_id"]: m["key"] for m in mentions["rows"]}
     assert keys["e1"] == keys["e2"] and result.merged_entries == 2
     # Caracas shares no form with either: it is never offered to them, nor they to it.
-    assert "Caracas" not in client.prompts()[0]
+    assert "Caracas · PLACE" not in client.prompts()[0]
+    # The entity of the same document is shown with what the document says of it.
+    assert "- nacer {sujeto: Andrés Bello, en: Caracas}" in client.prompts()[0]
 
 
 def test_a_document_loaded_again_keeps_the_decisions_its_first_attempt_recorded():

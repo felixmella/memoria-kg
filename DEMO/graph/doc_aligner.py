@@ -5,8 +5,14 @@ with what the document graph changes:
 
 *Entities are resolved once per inventory entry*, not once per mention. Identity inside a
 document was decided by the extraction, so an entry is never compared with an entity another
-entry of its own document created. The judge sees the entry as the inventory declares it
-(name, type, forms, description) and the statements it takes part in.
+entry of its own document created, unless the two share a name or a form. The judge sees the
+entry as the inventory declares it (name, type, forms, description) and the statements it
+takes part in.
+
+*An entity is matched through every name it holds.* The working set keeps one vector per
+name: the one that created the entity and each name merged into it since. An entity whose
+first name was an acronym is otherwise out of reach of its own full name: «Corporación de
+Fomento de la Producción» scores 0.41 against «CORFO».
 
 *Deterministic vetoes run before the judge.* The wrong merges of build-02 were mostly an
 entity merged with something about it ("gobierno de X" into X) or with a sibling that differs
@@ -33,7 +39,7 @@ import numpy as np
 from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel, Field
 
-from extraction.schema import _contains, _flat
+from extraction.schema import _contains, _drop_article, _flat
 from extraction.tracing import call_kwargs, observation
 
 from .aligner import (
@@ -41,6 +47,7 @@ from .aligner import (
     JudgeLookahead,
     PredicateAligner,
     Resolution,
+    _Vectors,
     _ask,
     _failed_judgment,
     _key,
@@ -185,11 +192,16 @@ corresponde."""
 _STOPWORDS = frozenset(
     "de del la las los el y e en a al o u por para con sin sobre the of and".split())
 # A name with at most this many significant words is short: a surname, a pseudonym, a
-# single-word title. The embedding of a short name sits far from its full forms, and its
-# neighbourhood is crowded, so such an entry also gets the entities whose names contain its
-# words as candidates (the most mentioned first).
-SHORT_NAME_WORDS = 2
+# title, a name without its last part. The embedding of a short name sits far from its fuller
+# forms, and its neighbourhood is crowded, so such an entry also gets the entities whose names
+# contain its words as candidates (the most mentioned first).
+SHORT_NAME_WORDS = 3
 TOKEN_CANDIDATES = 3
+# The reverse: entities named by a phrase inside the entry's own name, the longest phrase
+# first («Partido Comunista» for «Partido Comunista de Chile», which ranked it 11th by
+# embedding among 1,300 entities); and entities named exactly as one of the entry's forms.
+CONTAINED_CANDIDATES = 2
+FORM_CANDIDATES = 3
 # The entities nearest to the embedding of an entry's known_as, when it has one: the graph
 # may hold the full name in another form («Augusto José Ramón Pinochet Ugarte»).
 KNOWN_AS_CANDIDATES = 3
@@ -230,28 +242,51 @@ def _span(first, last) -> str:
     return str(a) if b is None or b == a else f"{a}–{b}"
 
 
+def _years_of(statements: Iterable[str], time: Optional[str] = None) -> List[int]:
+    """The years that date statements written in compact notation (`... }, 1811-09-04`), and
+    those of an entry's own time."""
+    tails = [s.rsplit("}", 1)[-1] for s in statements] + [time or ""]
+    return [int(y) for tail in tails for y in re.findall(r"(?<!\d)\d{4}(?!\d)", tail)]
+
+
 class EntryAligner(EntityAligner):
     """`EntityAligner` for inventory entries. Same working set, keys and aliases, so the
     entities it writes are those of any aligned graph.
 
     Nothing merges without the judge. An identical name is a candidate like any other: in
     corpus-v3-01, where it decided alone, 15,114 entries joined by name and every homonym
-    became one node (two newspapers of 1812 and 1938, two military juntas). Besides the
-    nearest names by embedding, an entry's candidates are the entities that hold its exact
-    name, the one its `known_as` names, those named by a fuller form of its name in its
-    description or forms, and for a short name the entities whose names contain its words.
-    Those come whatever their similarity; the vetoes still apply.
+    became one node (two newspapers of 1812 and 1938, two military juntas). The judge is told
+    that an entity of the same name and type is the same one unless something concrete says
+    otherwise: asked without that, it kept apart 4% of the pairs the site's editors link to
+    one page (a party described from two decades, a city and its province).
+
+    Besides the nearest entities by embedding, each scored by its nearest name, an entry's
+    candidates are those found by name, whatever their similarity (`_lexical`): the entities
+    that hold its exact name, the one its `known_as` names, those named exactly as one of
+    its forms, those named by a fuller form of its name in its description or forms, those
+    named by a phrase inside its name, and for a short name those whose names contain its
+    words. The vetoes still apply.
     """
 
-    # MentionAligner (triples, history) keeps the exact route of the first aligner.
+    # MentionAligner (triples, history) keeps the exact route of the first aligner, and its
+    # one vector per entity.
     judge_identical_names = True
     lexical_candidates = True
+    alias_vectors = True
 
     def __init__(self, conn, client, judge_model: str, low: float = 0.50, k: int = 5,
                  traced: bool = False):
         self._holders: dict = {}        # flat alias -> {key}, any type
         self._tokens: dict = {}         # significant word -> {key}
         self._row: dict = {}            # key -> row of the working set
+        # The vectors of the names merged into an entity after the one that created it, and
+        # the row of the entity each belongs to.
+        self._alias_vectors = _Vectors()
+        self._alias_rows: List[int] = []
+        # What the document being aligned said of the entities it created: their statements
+        # reach the graph only when the document is written, and without this a later entry
+        # of the same document would be shown an empty candidate.
+        self._fresh: dict = {}
         self.mention_count: dict = {}   # key -> entries resolved to it, before this document
         self._counted: dict = {}        # ... and those of the document being aligned
         # What the judge is shown of each candidate, as it stood when the document began
@@ -267,6 +302,15 @@ class EntryAligner(EntityAligner):
         for r in self.conn.run("MATCH (e:Entity)-[m:MENTIONED_IN]->() "
                                "RETURN e.key AS key, count(m) AS n"):
             self.mention_count[r["key"]] = r["n"]
+        if not self.alias_vectors:
+            return
+        for r in self.conn.run("MATCH (e:Entity) WHERE e.alias_embeddings IS NOT NULL "
+                               "RETURN e.key AS key, e.alias_embeddings AS flat, "
+                               "size(e.embedding) AS dim"):
+            flat, dim = r["flat"] or [], r["dim"]
+            if r["key"] in self._row and dim:
+                for i in range(0, len(flat) - dim + 1, dim):
+                    self._add_alias_vector(r["key"], flat[i:i + dim])
 
     def _add_memory(self, key: str, name: str, etype: str, emb) -> None:
         self._row[key] = len(self.keys)
@@ -278,9 +322,39 @@ class EntryAligner(EntityAligner):
         for w in _significant(name):
             self._tokens.setdefault(w, set()).add(key)
 
+    def _add_alias_vector(self, key: str, vec) -> None:
+        self._alias_vectors.add(vec)
+        self._alias_rows.append(self._row[key])
+
+    def _scores(self, vec) -> np.ndarray:
+        """Cosine of `vec` against every entity of the working set: against the nearest of
+        the names it holds."""
+        sims = self.vectors.similarities(vec)
+        if self._alias_rows:
+            np.maximum.at(sims, np.asarray(self._alias_rows, dtype=np.intp),
+                          self._alias_vectors.similarities(vec))
+        return sims
+
     def _commit(self, state: EntryState) -> dict:
+        dec = state["decision"]
+        # A name the entity did not hold yet brings its vector to the working set.
+        new_name = (self.alias_vectors and dec["action"] == "match"
+                    and state.get("vec") is not None
+                    and dec["key"] not in self._holders.get(name_key(state["name"]), ()))
         out = super()._commit(state)
-        self._counted[out["entity_key"]] = self._counted.get(out["entity_key"], 0) + 1
+        key = out["entity_key"]
+        if new_name:
+            self._add_alias_vector(key, state["vec"])
+            self.conn.run("MATCH (e:Entity {key:$key}) SET e.alias_embeddings = "
+                          "coalesce(e.alias_embeddings, []) + $emb",
+                          key=key, emb=list(state["vec"]))
+        if dec["action"] != "match":
+            years = _years_of(state.get("statements") or [], state.get("time"))
+            self._fresh[key] = {
+                "descriptions": [state["description"]] if state.get("description") else [],
+                "statements": list(state.get("statements") or [])[:3],
+                "first": min(years) if years else None, "last": max(years) if years else None}
+        self._counted[key] = self._counted.get(key, 0) + 1
         return out
 
     def new_document(self) -> None:
@@ -290,20 +364,20 @@ class EntryAligner(EntityAligner):
         for key, n in self._counted.items():
             self.mention_count[key] = self.mention_count.get(key, 0) + n
         self._counted.clear()
+        self._fresh.clear()
         self._shown = {}
 
     # ---- candidates ----
-    def _candidate(self, key: str, vec, via: str) -> dict:
+    def _candidate(self, key: str, scores, via: str) -> dict:
         i = self._row[key]
-        score = float(self.vectors.similarities(vec)[i]) if vec is not None else 0.0
-        return {"key": key, "name": self.names[i], "type": self.types[i], "score": score,
-                "via": via}
+        return {"key": key, "name": self.names[i], "type": self.types[i],
+                "score": float(scores[i]) if scores is not None else 0.0, "via": via}
 
     def _candidates(self, vec, exclude: Iterable[str] = ()) -> list:
         if not self.keys:
             return []
         exclude = set(exclude)
-        sims = self.vectors.similarities(vec)
+        sims = self._scores(vec)
         found = []
         for i in np.argsort(-sims):
             if self.keys[i] not in exclude:
@@ -316,29 +390,46 @@ class EntryAligner(EntityAligner):
 
     def _lexical(self, state: EntryState, exclude: set, taken: set) -> list:
         """The candidates found by name rather than by embedding (see the class docstring),
-        each once, in that order of strength."""
+        each once, in that order of strength. `via` says which lookup found each."""
         if not self.lexical_candidates or not self.keys:
             return []
         name, etype, vec = state["name"], state["etype"], state["vec"]
+        scores = self._scores(vec) if vec is not None else None
         out: List[dict] = []
 
-        def add(keys, via, same_type=True):
-            for key in sorted(keys):
+        def add(keys, via, same_type=True, limit=0) -> int:
+            added = 0
+            for key in keys:
                 if key in exclude or key in taken or key not in self._row:
                     continue
                 if same_type and self.types[self._row[key]] != etype:
                     continue
                 taken.add(key)
-                out.append(self._candidate(key, vec, via))
+                out.append(self._candidate(key, scores, via))
+                added += 1
+                if added == limit:
+                    break
+            return added
 
+        def most_mentioned(keys) -> list:
+            return sorted(keys, key=lambda k: (-self.mention_count.get(k, 0), k))
+
+        own_key = name_key(name)
         if self.judge_identical_names:
-            add(self._holders.get(name_key(name), ()), "name", same_type=False)
+            add(sorted(self._holders.get(own_key, ())), "name", same_type=False)
         if state.get("known_as"):
-            add(self._holders.get(name_key(state["known_as"]), ()), "known_as", same_type=False)
+            add(sorted(self._holders.get(name_key(state["known_as"]), ())), "known_as",
+                same_type=False)
         if state.get("known_as_vec") is not None:
-            sims = self.vectors.similarities(state["known_as_vec"])
+            sims = self._scores(state["known_as_vec"])
             add([self.keys[i] for i in np.argsort(-sims)[:KNOWN_AS_CANDIDATES]
                  if sims[i] >= self.low], "known_as", same_type=False)
+        # Entities named exactly as the document names this one, with or without the article.
+        named_alike: set = set()
+        for form in state.get("forms") or []:
+            for key in {name_key(form), name_key(_drop_article(_flat(form)))} - {own_key, ""}:
+                named_alike |= self._holders.get(key, set())
+        add(most_mentioned(named_alike), "forms", limit=FORM_CANDIDATES)
         own = _significant(name)
         if own:
             pattern = [re.compile(rf"(?<!\w){re.escape(w)}(?!\w)") for w in own]
@@ -348,14 +439,18 @@ class EntryAligner(EntityAligner):
                     for i in range(len(words) - n + 1):
                         gram = " ".join(words[i:i + n])
                         if gram in self._holders and all(p.search(gram) for p in pattern):
-                            add(self._holders[gram], "fuller")
+                            add(sorted(self._holders[gram]), "fuller")
+        # Entities named by a phrase of this entry's name, the longest phrases first.
+        words, left = _words(name), CONTAINED_CANDIDATES
+        for n in range(len(words) - 1, 0, -1):
+            for i in range(len(words) - n + 1):
+                gram = " ".join(words[i:i + n])
+                if left > 0 and gram in self._holders and _significant(gram):
+                    left -= add(most_mentioned(self._holders[gram]), "contained", limit=left)
         if 1 <= len(own) <= SHORT_NAME_WORDS:
             postings = [self._tokens.get(w, set()) for w in own]
             holders = set.intersection(*postings) if all(postings) else set()
-            ranked = sorted((k for k in holders if k not in exclude and k not in taken
-                             and self.types[self._row[k]] == etype),
-                            key=lambda k: (-self.mention_count.get(k, 0), k))
-            add(ranked[:TOKEN_CANDIDATES], "tokens")
+            add(most_mentioned(holders), "tokens", limit=TOKEN_CANDIDATES)
         return out
 
     def _samples(self, keys: List[str]) -> dict:
@@ -371,7 +466,19 @@ class EntryAligner(EntityAligner):
             "collect(DISTINCT m.description)[..3] AS descriptions",
             keys=keys,
         )
-        return {r["key"]: r for r in rows}
+        found = {r["key"]: dict(r) for r in rows}
+        for key in keys:
+            fresh = self._fresh.get(key)
+            if not fresh:
+                continue
+            info = found.setdefault(key, {"key": key})
+            if not [d for d in info.get("descriptions") or [] if d]:
+                info["descriptions"] = fresh["descriptions"]
+            if not [s for s in info.get("statements") or [] if s]:
+                info["statements"] = fresh["statements"]
+                if info.get("first") is None:
+                    info["first"], info["last"] = fresh["first"], fresh["last"]
+        return found
 
     def _shown_samples(self, keys: List[str]) -> dict:
         """`_samples`, the first one read for a candidate in a document kept for the rest of
