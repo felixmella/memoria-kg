@@ -204,17 +204,18 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
 | `zai-org/GLM-5.3-Flash` | `eval100-glm-5.3-flash` | another lab's model at the same price (fp4) | 0.61 |
 | `google/gemma-4-26B-A4B-it` | `eval100-gemma-4-26b` | how small a model holds the structure (4B active) | 0.81 |
 | `Qwen/Qwen3-235B-A22B-Instruct-2507` | `eval100-qwen3-235b` | a larger model within budget | 1.20 |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1017@thinking` | `eval100-deepseek-v4.1-flash-thinking` | the reference with thinking on | 1.0 |
-| `deepseek-ai/DeepSeek-V4-Flash-0731@thinking` | `eval100-deepseek-v4-flash-thinking` | the older version with thinking on | 0.5 |
-| `google/gemma-4-26B-A4B-it@thinking` | `eval100-gemma-4-26b-thinking` | whether thinking helps the small model | 1.0 |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017@thinking-low-64k` | `eval100-deepseek-v4.1-flash-thinking-low` | the reference with thinking on (low, with a cap of 65,536 output tokens) | 1.8 |
 
-- **Thinking.** The other runs have it off, as the process does. The three `@thinking`
-  variants (`models.json`) turn it on at `reasoning_effort: medium`, for the models whose
-  switch works on DeepInfra: GLM-5.3-Flash ignores it (about 24 reasoning tokens at every
-  level, `none` included) and Qwen3 235B Instruct 2507 cannot think. The vendors' benchmarks
-  are run with thinking on; without it, DeepSeek's own table puts V4 Pro and V4 Flash level
-  on reasoning and the Pro ahead on world knowledge, which extraction from a given text
-  barely needs.
+- **Thinking.** The other runs have it off, as the process does. With it on, the reasoning
+  alone exceeds a 16,384-token answer: at `medium` on the three models whose switch works on
+  DeepInfra (DeepSeek V4.1 Flash, V4 Flash 0731, Gemma 4; runs stopped,
+  `*-thinking-medium-stopped`), and at `low` already in the inventory. The comparison is
+  therefore the reference at `low` with room (about four times the cost and twelve times the
+  time of the same run without thinking); V4 Flash 0731 and Gemma 4 thought longer still and
+  are left out. GLM-5.3-Flash ignores the switch and Qwen3 235B Instruct 2507 cannot think
+  (`EXPERIMENTS.md`, "Thinking"). The vendors' benchmarks are run with thinking on; without
+  it, DeepSeek's own table puts V4 Pro and V4 Flash level on reasoning and the Pro ahead on
+  world knowledge, which extraction from a given text barely needs.
 
 - **How they were chosen**, from DeepInfra's list of 2026-11-25 (96 text models): served by
   DeepInfra itself (the "Partner" models are proprietary APIs); a context of 256k or more (the
@@ -286,7 +287,7 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models (4.6 of it the ceiling, 2.5 the thinking variants) | 10.9 |
+| 1, extraction models (4.6 of it the ceiling, 2.2 the thinking comparison with its stopped attempts) | 10.6 |
 | 2, judges | 1.2 |
 | 3, structures | 1.2 |
 | 4, `corpus-final` | 11 |

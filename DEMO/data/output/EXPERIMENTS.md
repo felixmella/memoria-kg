@@ -1097,3 +1097,28 @@ that lead to a retry (`miscopied`, `entity_in_literal`).
   others; its inventories have more entries, and more names that are not in the document.
 - These two minisites cost more per character than the 100 do: the reference's first 65
   minisites of `eval-100` project to USD 0.45 for the 100.
+
+### Thinking
+
+Every other run of the evaluation has thinking off, as the process does. With it on:
+
+- **At `reasoning_effort: medium` the answer does not fit.** Three runs on `eval-100` were
+  stopped after about twenty minutes (`*-thinking-medium-stopped`). DeepSeek V4 Flash 0731
+  wrote about 13,000 output tokens per call, against 2,100 without thinking, and lost the
+  units of the calls that reached the cap of 16,384 (6 of the 41 units of «Atenea»). The
+  reference and Gemma 4 26B had finished no minisite, after 25 and 15 calls at the cap. They
+  cost about USD 0.4.
+- **At `low` the inventory alone passes the cap**: both pilot minisites failed at their
+  first call (`pilot-final-deepseek-v4.1-flash-thinking-low`, USD 0.02).
+- **At `low` with room** (`max_tokens` 65,536, which the endpoint accepts), El boxeo en Chile
+  is complete: 48 statements, its inventory in 19,920 tokens and its statements in about
+  11,000 per call, against 2,000 to 3,000 without thinking; USD 0.017, about four times its
+  cost without thinking, and 18 minutes (`pilot-final-deepseek-v4.1-flash-thinking-low-64k`;
+  Langfuse shows four calls, none retried, the inventory 759 s). The run on the 100 has that
+  setting: `eval100-deepseek-v4.1-flash-thinking-low`.
+- **The switch, model by model, on DeepInfra**: DeepSeek V4.1 Flash does not think unless
+  given a level; V4 Flash 0731 thinks briefly on a short question (100 to 300 reasoning
+  tokens) and at length on an extraction call; GLM-5.3-Flash writes about 24 reasoning
+  tokens at every level, `none` included; Qwen3 235B Instruct 2507 does not think; Gemma 4
+  thinks when given a level, and DeepInfra returns its reasoning in `reasoning_content`
+  without counting it apart in the usage.
