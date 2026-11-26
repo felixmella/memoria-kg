@@ -253,10 +253,13 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
   reach, V4 Flash 0731 and Gemma 4 are better on two measures and worse on two or three;
   Qwen3 235B came to 3.5 times the reference's cost; the Pro is not better. The reference
   with thinking lost 16 minisites, whose inventory's reasoning did not end within 65,536
-  tokens.
+  tokens. Confirmed on 2026-11-26, after an informal accuracy check (`EXPERIMENTS.md`):
+  GLM-5.3-Flash is as faithful as the reference, its statements better formed, at the cost
+  of more silent sentences in the narratives.
 - **Labelling is deferred.** The run files keep every statement with its sentence, so a
-  labelled sample (the same units for every model) can be drawn later, if the free measures
-  do not settle the choice or the report needs a correctness figure.
+  labelled sample (the same units for every model) can be drawn later, if the report needs a
+  correctness figure. The informal check's sheet (`data/audit/step1-accuracy/`) can be
+  labelled again, blind, and compared with its labels.
 
 ### 8.3 Step 2: judges, on the chosen extraction
 

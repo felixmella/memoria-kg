@@ -1,0 +1,156 @@
+# unit letter completeness(y/p/n) statement=codes
+# codes: ok | X unfaithful (not in the text, or contradicts it) | P partly faithful (distorted)
+#        E wrong entity in an argument | R roles wrong | T wrong time | T0 time left out though given
+#        L a participant that is an entity left inside a literal | V faithful but no usable participant
+#        D duplicate of another statement of the same set | g a generic term made an entity (minor)
+#        N predicate not normalized (minor) | e the right entity, but its entry carries a wrong form (minor)
+U01 A y A1=g
+U01 B y B1=ok
+U01 C y C1=ok
+U02 A y A1=ok A2=R
+U02 B y B1=ok B2=ok
+U02 C y C1=ok
+U03 A p A1=E A2=P
+U03 B p B1=ok B2=ok
+U03 C p C1=ok C2=ok
+U04 A y A1=ok
+U04 B n
+U04 C p C1=V
+U05 A y A1=ok A2=ok A3=R
+U05 B y B1=ok B2=ok B3=ok
+U05 C p C1=ok C2=L C3=ok
+U06 A p A1=L
+U06 B y B1=ok
+U06 C p C1=P C2=ok
+U07 A p A1=V A2=ok
+U07 B p B1=ok
+U07 C p C1=ok
+U08 A p A1=T A2=T A3=ok A4=T
+U08 B p B1=ok B2=ok B3=T
+U08 C p C1=T0 C2=T0 C3=T0
+U09 A p A1=L
+U09 B p B1=L
+U09 C y C1=ok
+U10 A y A1=ok
+U10 B y B1=ok
+U10 C y C1=ok
+U11 A y A1=ok
+U11 B y B1=ok
+U11 C y C1=ok C2=ok
+U12 A p A1=R
+U12 B y B1=R B2=V
+U12 C p C1=N
+U13 A p A1=ok
+U13 B y B1=ok
+U13 C n
+U14 A y A1=ok A2=ok
+U14 B p B1=ok
+U14 C p C1=ok
+U15 A y A1=ok
+U15 B y B1=ok
+U15 C p C1=ok
+U16 A p A1=ok A2=R
+U16 B p B1=ok B2=ok
+U16 C p C1=ok C2=ok
+U17 A y A1=ok A2=V
+U17 B p B1=ok
+U17 C p C1=ok
+U18 A p A1=ok A2=V
+U18 B y B1=ok B2=ok
+U18 C p C1=ok
+U19 A n A1=E
+U19 B y B1=ok B2=ok
+U19 C p C1=ok
+U20 A y A1=ok A2=ok A3=ok A4=ok
+U20 B y B1=ok B2=ok B3=ok B4=ok
+U20 C y C1=ok C2=ok C3=R C4=ok
+U21 A p A1=ok
+U21 B p B1=ok
+U21 C p C1=ok
+U22 A y A1=ok A2=T A3=P
+U22 B y B1=ok B2=ok
+U22 C y C1=ok C2=ok
+U23 A p A1=ok
+U23 B p B1=ok
+U23 C n
+U24 A p A1=L A2=ok
+U24 B p B1=ok B2=ok
+U24 C p C1=L C2=ok
+U25 A y A1=ok A2=ok
+U25 B p B1=ok
+U25 C p C1=ok
+U26 A y A1=R A2=ok
+U26 B y B1=ok B2=ok
+U26 C y C1=ok C2=ok
+U27 A p A1=T0
+U27 B y B1=ok B2=ok B3=ok
+U27 C p C1=ok C2=ok C3=ok C4=ok
+U28 A p A1=ok A2=ok
+U28 B y B1=ok B2=ok
+U28 C y C1=ok C2=ok
+U29 A n
+U29 B n
+U29 C y C1=ok
+U30 A p A1=ok A2=L
+U30 B y B1=ok B2=ok
+U30 C p C1=T0
+U31 A y A1=ok
+U31 B p B1=ok
+U31 C y C1=ok
+U32 A p A1=ok A2=ok
+U32 B y B1=ok B2=ok
+U32 C y C1=ok C2=R
+U33 A y A1=E A2=ok
+U33 B y B1=E B2=ok
+U33 C p C1=L
+U34 A y A1=ok
+U34 B y B1=ok
+U34 C y C1=e
+U35 A p A1=ok
+U35 B n
+U35 C y C1=P C2=ok C3=ok
+U36 A n
+U36 B y B1=ok B2=ok
+U36 C p C1=ok
+U37 A p A1=ok
+U37 B y B1=ok
+U37 C y C1=ok
+U38 A p A1=ok A2=ok A3=ok
+U38 B p B1=ok B2=ok B3=ok B4=V
+U38 C p C1=T0 C2=T0 C3=V
+U39 A y A1=ok
+U39 B y B1=ok
+U39 C y C1=ok
+U40 A y A1=ok
+U40 B y B1=ok
+U40 C y C1=ok
+U41 A p A1=ok
+U41 B p B1=ok
+U41 C y C1=e C2=ok
+U42 A y A1=ok
+U42 B y B1=ok
+U42 C y C1=ok
+U43 A p A1=ok A2=ok A3=ok
+U43 B p B1=ok B2=ok
+U43 C p C1=ok
+U44 A y A1=ok
+U44 B y B1=ok
+U44 C y C1=ok
+U45 A p A1=X A2=ok
+U45 B y B1=ok B2=ok
+U45 C y C1=ok C2=ok
+U46 A n
+U46 B p B1=ok B2=ok B3=ok B4=ok
+U46 C p C1=L C2=L C3=ok
+U47 A y A1=ok
+U47 B y B1=ok
+U47 C y C1=D C2=ok
+U48 A y A1=E
+U48 B y B1=ok
+U48 C p C1=V
+U49 A p A1=ok A2=D
+U49 B p B1=P
+U49 C p C1=ok C2=ok
+U50 A y A1=ok
+U50 B y B1=ok
+U50 C p C1=E

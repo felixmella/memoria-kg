@@ -1240,3 +1240,48 @@ On the 84, against the reference on the same 84:
   84; 26.5 counting what the lost minisites cost) is beyond the final run. GLM-5.3-Flash,
   whose reasoning is a third of its output against 83%, gets most of the gain on entities at
   less than a third of the cost.
+
+#### An informal accuracy check: `data/audit/step1-accuracy/`
+
+The statements of three runs, read against their source by one labeller (Claude, in the
+session that chose the extractor), blind, on the design of `ROADMAP.md` 8.8. Each run got the
+same 50 units: 25 sentences of the narratives and 25 entries of the chronologies, from 38
+minisites (seed 20261126). Every unit's statements were shown as A, B and C, in an order drawn
+per unit. No agreement was measured, so this is a check behind the choice, not the labelling
+the report needs; the sheet can be labelled again, blind (`README.md` there).
+
+| | DeepSeek V4.1 Flash (reference) | GLM-5.3-Flash | DeepSeek V4 Flash 0731 |
+|---|---|---|---|
+| Statements | 86 | 75 | 71 |
+| false or garbled | 3 (3%) | 3 (4%) | 6 (8%) |
+| a role or the date wrong | 5 (6%) | 2 (3%) | 6 (8%) |
+| faithful, less than the unit gives | 17 (20%) | 3 (4%) | 7 (10%) |
+| correct | 61 (71%) | 67 (89%) | 52 (73%) |
+| Units complete, under the prompt's rule on entities | 29 of 50 | 33 of 50 | 21 of 50 |
+
+"Less than the unit gives" covers three cases: an entity left inside a literal, a statement
+without an entity where one takes part, and a duplicate. A unit is complete when every fact it
+states is there with all its participants. Under the prompt's rule, a fact in which no entity
+takes part is not extracted, so four units owe nothing.
+
+- **GLM-5.3-Flash is as faithful as the reference, and neither invents**: their wrong
+  statements misread the unit. Both take «los hermanos coadjutores de la Compañía de Jesús»
+  for the order, which then arrives in Chile in 1748. V4 Flash 0731 has twice as many, with
+  the sample's one invention: for the women's first presidential vote (1952) it writes that
+  Clotilde Garretón de Soffia took part in the electoral law.
+- **The free measures count what separates them.** The reference's weak statements are
+  entities inside literals and statements without an entity: Matta collaborates «con la
+  biografía de Manuel Rodríguez», where GLM-5.3-Flash names Manuel Rodríguez as an entity.
+- **No date of GLM-5.3-Flash is wrong**, those it took from the chronology included. The
+  reference has two wrong and V4 Flash 0731 three, among them fiestas dated by the battles
+  they remember.
+- **What the free measures missed: GLM-5.3-Flash leaves more sentences silent.** On the 100
+  it writes nothing for 20.0% of the narrative's sentences, against 11.9% for the reference
+  (11.1% on its repeat; 9.1% for V4 Flash 0731).
+  - 198 sentences are silent in GLM-5.3-Flash alone, and 45 in the reference alone.
+  - Of a sample of 30 of the first, 12 state a fact with an entity that it missed («no todos
+    los militares compartían la adhesión al neoliberalismo»). The other 18 have nothing to
+    extract: no entity, an appraisal, or a sentence cut before its verb.
+  - Of 12 of the second, 9 were misses of the reference.
+  - Net, about 45 more facts with an entity are lost in 1,895 sentences, most of them
+    background.
