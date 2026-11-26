@@ -298,8 +298,13 @@ The triple method from the chosen run's inventories (`batch.py --triples-from`),
 the chosen judge (`eval100-<extractor>-triples`): about USD 1.2. Measured: the structure
 table on texts the prompts were not written on, with the final aligner; canonical predicates
 against documents loaded, for both methods; the projection of the n-ary statements to
-triples, free. The triples are extracted (`eval100-glm-5.3-flash-triples`, all 100, 7,452
-triples, USD 0.585); their load waits for DeepSeek.
+triples, free.
+
+**The outcome** (`EXPERIMENTS.md`, "Step 3"): the triples split the 32% of statements with
+three or more participants, and their predicate vocabulary is 60% larger. Their alignment
+costs 1.29 times the document graph's. Entity alignment is as good (76% of the editors' pairs,
+84–85% of pages whole), and time anchoring is level. The document graph's statements project
+to 8,112 triples; the triples cannot be put back together.
 
 ### 8.5 Step 4: the whole corpus, in both structures
 
@@ -309,11 +314,12 @@ scale.
 - **`corpus-final`, the document graph.** The 100 of `eval100-glm-5.3-flash` are reused:
   same frozen process, model and settings, and each document is extracted on its own. The
   other 891 are extracted, for about USD 6.4. The graph starts from step 2's 100-document
-  graph, restored from its snapshot, and the 891 are loaded on top, for about 5.4. Port 7699.
+  graph, restored from its snapshot, and the 891 are loaded on top, for about 5.9 (the 100
+  cost 0.665). Port 7699.
 - **`corpus-final-triples`.** The triple method, from `corpus-final`'s inventories. The 100 of
   `eval100-glm-5.3-flash-triples` are reused and the other 891 extracted, for about 5.3. The
-  graph starts from step 3's 100-document triple graph and loads the 891, for about 7.1:
-  1.3 times the document graph's, as on the 60 of the validation. Port 7684.
+  graph starts from step 3's 100-document triple graph and loads the 891, for about 7.6:
+  1.29 times the document graph's, as measured on the 100. Port 7684.
 - **The order.** Each graph loads its 100 first, then the 891 in file-name order. The two are
   built alike. The order is arbitrary as to content, and `corpus-v3-01` was built in stages
   too.
@@ -328,10 +334,10 @@ scale.
 | Step | USD, about |
 |---|---|
 | 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards, 0.9 Hy4-flash with thinking) | 15.2 |
-| 2, judges (0.7 spent on the screening; the two loads about 1.1) | 1.8 |
-| 3, structures (0.6 spent on the triples; their load about 0.6) | 1.2 |
-| 4, the two corpus graphs: `corpus-final` (11.8) and `corpus-final-triples` (12.4), the 891 each | 24.2 |
-| In all | 42.4 |
+| 2, judges, spent (0.7 the screening, 1.1 the two loads) | 1.8 |
+| 3, structures, spent (0.6 the triples, 0.9 their load) | 1.5 |
+| 4, the two corpus graphs, the 891 each: `corpus-final` (6.4 extraction, 5.9 alignment) and `corpus-final-triples` (5.3, 7.6) | 25.2 |
+| In all | 43.7 |
 
 ### 8.7 How to run them
 

@@ -1519,11 +1519,54 @@ containers and 7699 is kept for corpus-final, so the next loads of the evaluatio
 ### Step 3: the two structures
 
 `eval100-glm-5.3-flash-triples` is the triple method on the 100, by GLM-5.3-Flash, from its
-own inventories of `eval100-glm-5.3-flash` (`batch.py --triples-from`), so the entities are
-the same as the document graph's.
-- All 100 minisites were written: 509 calls, none failed, every unit answered.
-- 7,452 triples, against the document graph's 5,445 statements, for USD 0.585.
-- Its load waits for DeepSeek.
+own inventories of `eval100-glm-5.3-flash` (`batch.py --triples-from`). All 100 minisites were
+written: 509 calls, none failed, every unit answered. It was loaded as the document graph
+was, by DeepSeek V4.1 Flash into a database of its own (`memoria-neo4j-eval100-glm-triples`,
+Bolt 7685), and saved as `data/snapshots/eval100-glm-5.3-flash-triples-100.json.gz`. Its
+document graph is step 2's first load. Both have the same texts, the same inventories, the
+same judge and aligner, and so they differ only in what step 2 of the extraction may write.
+These texts were not the ones the prompts were written on.
+
+| Indicator | document graph | triples |
+|---|---|---|
+| Items extracted | 5,445 statements | 7,452 triples |
+| with three or more participants | 1,768 (32%) | 0 |
+| Units with at least one | 3,195 of 3,598 (89%) | 3,178 (88%) |
+| Distinct predicates | 1,681 | 2,690 |
+| ending in a preposition | 22 (0%) | 4,262 (57%) |
+| Unanchored in time | 825 (15%) | 1,073 (14%) |
+| Without any entity (not loaded) | 257 (5%) | 130 (2%) |
+| Inventory entries cited by none | 385 (9%) | 329 (7%) |
+| Output characters per source character | 5.6 | 6.6 |
+| In the graph: statements, entities | 5,188, 3,165 | 7,320, 3,195 |
+| Canonical predicates (used once; with several members) | 1,177 (723; 219) | 1,680 (942; 368) |
+| Facts in two or more texts, times not overlapping | 38 of 258 (15%) | 62 of 446 (14%) |
+| Editors' links: pairs on one entity, pages whole | 419 of 548 (76%), 98 of 116 (84%) | 474 of 620 (76%), 102 of 120 (85%) |
+| tight links: pairs, pages whole | 87%, 88% | 87%, 89% |
+| Judge calls: entities, predicates (relabelling) | 3,794, 2,371 (219) | 3,816, 3,968 (368) |
+| Decisions with `judge:error` | 1 predicate | 2 predicates |
+| USD: extraction, alignment | 0.707, 0.665 | 0.585 (+0.153 of inventory), 0.857 |
+
+- **What the triple cannot hold, it splits.** 32% of the statements have three or more
+  participants. As triples each becomes several, and the link between the participants
+  besides the subject is gone, as with «senador por Tarapacá» in the validation.
+  - The document graph's statements project to 8,112 subject-predicate-object triples, one
+    per participant beside the first, against the 7,452 the triple method wrote.
+  - So the projection is free in one direction only: triples cannot be put back together.
+- **The predicate vocabulary grows by 60%.** The preposition joins the predicate in 57% of the
+  triples. Canonicalization works harder: 3,968 predicate judgments against 2,371, 43% more
+  canonical predicates, more of them used once. That is the larger share of the alignment's
+  extra cost, 1.29 times the document graph's.
+- **Time anchoring is level** (14% unanchored against 15%). In the validation the triples were
+  worse.
+- **Entity alignment is as good.** The editors' pairs land on one entity at 76% in both, and
+  pages are whole at 84% and 85%. The triples cite more inventory entries (2% without an
+  entity, against 5%), so more of the links reach the graph: 620 pairs against 548.
+- **For step 4:** a triple load of the 891 would cost about USD 7.6 (0.857 per 100), and the
+  document graph's about 5.9.
+- `python metrics.py data/output/eval100-glm-5.3-flash data/output/eval100-glm-5.3-flash-triples`,
+  then again on the two snapshots; `python eval_links.py data/output/eval100-glm-5.3-flash-triples
+  <snapshot>`.
 
 ### How the evaluation's numbers are made
 
