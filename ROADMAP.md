@@ -255,7 +255,11 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
   with thinking lost 16 minisites, whose inventory's reasoning did not end within 65,536
   tokens. Confirmed on 2026-11-26, after an informal accuracy check (`EXPERIMENTS.md`):
   GLM-5.3-Flash is as faithful as the reference, its statements better formed, at the cost
-  of more silent sentences in the narratives.
+  of more silent sentences in the narratives. Two models were added afterwards. Ling-3.0-flash
+  failed its pilot, with thinking and without: its answers ran to the cap and its statements
+  did not copy the text. Hy4-flash is better than the reference on two measures and worse on
+  two, so it does not replace it; it covers more of the narratives, with more errors of role
+  and date.
 - **Labelling is deferred.** The run files keep every statement with its sentence, so a
   labelled sample (the same units for every model) can be drawn later, if the report needs a
   correctness figure. The informal check's sheet (`data/audit/step1-accuracy/`) can be
@@ -299,7 +303,7 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts) | 13.6 |
+| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards) | 14.3 |
 | 2, judges | 1.2 |
 | 3, structures | 1.2 |
 | 4, `corpus-final`, GLM-5.3-Flash extracting | 13 |

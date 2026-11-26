@@ -19,7 +19,13 @@ report needs.
 - **Silent sentences.** `silent.py` lists the narrative sentences one run leaves without
   statements while the other does not, with a sample of each.
 
-Run from `DEMO/`: `python data/audit/step1-accuracy/tally.py`.
+- **Hy4-flash, added afterwards.** `make_sheet2.py` draws the same 50 units and writes
+  `sheet2.md`, with Hy4-flash and GLM-5.3-Flash as A and B (`key2.json`). That part is not
+  blind: GLM-5.3-Flash's statements repeat, word for word, those of `sheet.md`, so its side
+  was recognised and not labelled again. Hy4-flash's labels are in `labels2.txt`, and
+  `tally2.py` sets them beside the other three.
+
+Run from `DEMO/`: `python data/audit/step1-accuracy/tally.py` (and `tally2.py`).
 
 | | Reference | GLM-5.3-Flash | V4 Flash 0731 |
 |---|---|---|---|

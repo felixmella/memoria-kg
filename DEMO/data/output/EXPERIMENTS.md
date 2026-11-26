@@ -1285,3 +1285,82 @@ takes part is not extracted, so four units owe nothing.
   - Of 12 of the second, 9 were misses of the reference.
   - Net, about 45 more facts with an entity are lost in 1,895 sentences, most of them
     background.
+
+#### Added afterwards: Ling-3.0-flash and Hy4-flash
+
+These are the two cheapest models of the tier: USD 3.3 and 4.4 for the corpus, by the
+pipeline's measured tokens. The first selection left them out by its rules, not by a measure.
+Ling-3.0-flash has a context of 128k against the 256k the selection asked, which no minisite
+needs. Hy4-flash lost the one place for its tier to GLM-5.3-Flash. Both think unless given
+`reasoning_effort: none`, which stops them. Each was piloted with thinking off and on; "on"
+is the model's default, with the room and the timeout of DeepSeek's `@thinking-low-64k`
+(`models.json`).
+
+| | Ling-3.0-flash | the same, thinking | Hy4-flash | the same, thinking |
+|---|---|---|---|---|
+| Units unanswered | 19 of 86 | 42 of 86 (a minisite lost) | 0 | 0 |
+| Failed calls | 6 of 21 (length) | 4 of 11 (length) | 0 of 13 | 0 of 9 |
+| Statements | 90 | 49 | 155 | 136 |
+| without an entity | 1.1% | 2.0% | 12.9% | 0.7% |
+| unanchored in time | 1.1% | 6.1% | 11.6% | 9.6% |
+| with an error the checks catch | 64.4% | 24.5% | 6.5% | 1.5% |
+| Inventory entries with an error the checks catch | 15.7% | 4.3% | 1.9% | 0.0% |
+| USD | 0.030 | 0.051 | 0.012 | 0.068 |
+| Seconds per minisite | 471 | 1549 | 138 | 1134 |
+
+- **Ling-3.0-flash fails the pilot, with thinking and without.** Its answers, not its
+  reasoning, run to the cap: 16,384 tokens without thinking, 65,536 with it, where one
+  minisite was lost. What it writes does not copy its sentence: the predicate of 57% of its
+  statements is not in it. It was not run on the 100.
+- **Hy4-flash on the 100** (`eval100-hy4-flash`), against the reference and GLM-5.3-Flash:
+
+| | DeepSeek V4.1 Flash (reference) | the same, again | GLM-5.3-Flash | Hy4-flash |
+|---|---|---|---|---|
+| Units unanswered | 1 (0.0%) | 2 (0.1%) | 0 (0.0%) | 0 (0.0%) |
+| Failed calls | 0 of 656 (0.0%) | 1 of 656 (0.2%) | 1 of 577 (0.2%) | 0 of 679 (0.0%) |
+| Retries for a detection | 387 | 412 | 147 | 510 |
+| Statements | 5663 | 5794 | 5445 | 6852 |
+| per unit | 1.57 | 1.61 | 1.51 | 1.90 |
+| with three or more participants | 32.8% | 32.0% | 32.5% | 32.3% |
+| without an entity | 15.5% | 15.8% | 4.7% | 15.1% |
+| unanchored in time | 20.1% | 20.1% | 15.2% | 23.8% |
+| with an error the checks catch | 4.6% | 5.4% | 4.6% | 8.0% |
+| with an entity inside a literal | 10.7% | 9.9% | 2.8% | 10.3% |
+| Inventory entries | 4268 | 4332 | 4499 | 5187 |
+| cited by no statement | 13.4% | 13.6% | 8.7% | 15.2% |
+| with an error the checks catch | 1.9% | 2.1% | 4.5% | 2.0% |
+| Editors' links to minisites declared | 477 of 647 (73.7%) | 487 of 647 (75.3%) | 484 of 647 (74.8%) | 524 of 647 (81.0%) |
+| tightly | 70.5% | 71.4% | 71.4% | 77.0% |
+| Output tokens | 1,297,583 | 1,346,633 | 1,781,941 | 1,762,899 |
+| USD | 0.447 | 0.429 | 0.707 | 0.559 |
+| USD for the corpus, projected | 4.5 | 4.3 | 7.1 | 5.6 |
+| Seconds per minisite | 97 | 96 | 107 | 148 |
+
+- **The rule.** Against the reference, Hy4-flash is better on two measures: links declared
+  (81.0%), and statements without an entity (15.1%), by 0.4 points, just above the
+  reference's own difference. It is worse on two (errors 8.0%, unanchored 23.8%) and level on
+  entities inside literals. That is no majority, so GLM-5.3-Flash stays.
+- **It covers more.** It leaves 3.3% of the narrative's sentences without a statement (11.9%
+  for the reference, 20.0% for GLM-5.3-Flash). It writes 1.90 statements per unit and
+  declares the most editors' links of any run (81.0%, 77.0% tightly).
+- **Read against the source** on the same 50 units (`labels2.txt`). This part is not blind:
+  GLM-5.3-Flash's side of the second sheet was recognised from the first.
+
+| | Reference | GLM-5.3-Flash | V4 Flash 0731 | Hy4-flash |
+|---|---|---|---|---|
+| Statements | 86 | 75 | 71 | 107 |
+| false or garbled | 3 (3%) | 3 (4%) | 6 (8%) | 4 (4%) |
+| a role or the date wrong | 5 (6%) | 2 (3%) | 6 (8%) | 11 (10%) |
+| faithful, less than the unit gives | 17 (20%) | 3 (4%) | 7 (10%) | 13 (12%) |
+| correct | 61 (71%) | 67 (89%) | 52 (73%) | 79 (74%) |
+| Units complete, under the prompt's rule on entities | 29 of 50 | 33 of 50 | 21 of 50 | 34 of 50 |
+| Units silent | 1 | 3 | 4 | 0 |
+
+  Hy4-flash is as faithful as the reference and GLM-5.3-Flash, and the most complete: no
+  unit is silent. It has the most wrong roles and dates. Most of the dates are taken from
+  context the text does not give, such as 1837 for a reason the narrative gives about the
+  celebrations before that year.
+- **Thinking makes Hy4-flash's output clean** (1.5% of statements with an error, nothing
+  retried) at 5.7 times the cost and 8 times the time. On the 100 that is about USD 3.2 and
+  four hours; an extraction of the corpus would cost about USD 32, beyond the final run.
+- The two models cost USD 0.71 (Ling-3.0-flash 0.08, Hy4-flash 0.63), DeepInfra's billing.
