@@ -1,0 +1,2794 @@
+{
+  "source": {
+    "doc_id": "Romancero",
+    "article_id": "Romancero",
+    "title": "Romancero",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3695.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Romancero",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 18,
+        "n_chars": 2752,
+        "text_sha1": "2bba51112ceca789ad900b96dd7c62fd332224db"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Romancero_Chronology",
+        "unit_kind": "block",
+        "first_unit": 18,
+        "n_units": 3,
+        "n_chars": 318,
+        "text_sha1": "c551ddeae62835b2c4174dabdc24e90f751f1e98"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "tencent/Hy4-flash",
+    "started_at": "2026-11-26T15:35:02+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 21,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Romancero",
+      "document_digest": "2a79951ade78",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "06a1da7e391e659a83e594873026b03e",
+    "failures": [
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ser {sujeto: \"Su trabajo\", atributo: \"uno de los que dio inicio a los estudios del folclor chileno\"}"
+      },
+      {
+        "units": [
+          9
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "completar {sujeto: \"nuevos estudios\", objeto: \"el trabajo de Vicuña\"}"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "crearse {objeto: \"nuevas variantes de romances ya conocidos\"}"
+      },
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "existir {objeto: \"un sinnúmero de romances\"}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'no existir'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se cantan\", \"predicate\": \"cantar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e32\", \"literal\": null}, {\"role\": \"con\", \"entity\": null, \"literal\": \"la música\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"El relativo 'con la que se cantan los romances' se refiere a 'la música'; pasiva refleja con objeto e32 y marcador 'con'.\"}, {\"predicate_text\": \"se ha recogido\", \"predicate\": \"recoger\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"numerosas grabaciones de cultores del género\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"El relativo 'como se ha recogido' se refiere al hecho anterior; no se extrae como hecho separado con entidades claras más allá del objeto literal.\"}, {\"predicate_text\": \"puede ser\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"La música\"}, {\"role\": \"atributo\", \"entity\": \"e37\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e38\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e39\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e40\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Se omite el auxiliar modal 'puede' porque no cambia lo afirmado; los atributos coordinados comparten sujeto y predicado.\"}, {\"predicate_text\": \"no existir\", \"predicate\": \"no existir\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"un ritmo propio que la caracterice\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Construcción con 'sin existir'; se conserva la negación en el predicado.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 2982,
+        "cached_tokens": 2048,
+        "completion_tokens": 2637,
+        "cost": 0.0008125209995904,
+        "entities": 43,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 6706,
+        "cached_tokens": 4608,
+        "completion_tokens": 5538,
+        "cost": 0.0017168619990784002,
+        "entities": 0,
+        "statements": 18,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 6688,
+        "cached_tokens": 6656,
+        "completion_tokens": 1695,
+        "cost": 0.0004985029986688,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 6679,
+        "cached_tokens": 6656,
+        "completion_tokens": 534,
+        "cost": 0.0001716319986688,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          11,
+          16
+        ],
+        "prompt_tokens": 7040,
+        "cached_tokens": 4608,
+        "completion_tokens": 2530,
+        "cost": 0.0008949939990784,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          17
+        ],
+        "prompt_tokens": 6673,
+        "cached_tokens": 6656,
+        "completion_tokens": 596,
+        "cost": 0.00018863399866879998,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 125,
+      "text": "Género de gran importancia en las letras hispánicas, el romancero se halla presente también en la literatura popular chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 126,
+      "char_end": 286,
+      "text": "Originado a partir de los cantares de gesta medievales, el romancero llegó a ser el género más extendido en la literatura española de los siglos XV, XVI y XVII.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 287,
+      "char_end": 408,
+      "text": "Buena parte del romancero castellano de esta época llegó a Chile durante las dos primeras centurias del período colonial.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 409,
+      "char_end": 563,
+      "text": "El género arraigó sin problemas en el país y mantuvo su vigencia a pesar de la prolongada decadencia que sufrió el romancero hispano desde el siglo XVIII.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 564,
+      "char_end": 712,
+      "text": "Este hecho frenó la importación de libros de romances desde España, pero no acabó con una larga tradición que ya había echado raíces en el folklore.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 714,
+      "char_end": 857,
+      "text": "Conocido en el país como \"corrido\" (en Chiloé y México) o \"loa\" (en América), mantuvo un lugar de primera importancia en la literatura popular.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 858,
+      "char_end": 1043,
+      "text": "Sólo a principios de la siguiente centuria, surgiría el interés por el romancero popular en el mundo académico, en especial gracias al estímulo del erudito español Ramón Menéndez Pidal.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1044,
+      "char_end": 1172,
+      "text": "En Chile, su principal discípulo fue Julio Vicuña Cifuentes, quien se dio a la tarea de recopilar romances de la tradición oral.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1173,
+      "char_end": 1312,
+      "text": "Su trabajo fue uno de los que dio inicio a los estudios del folclor chileno, en conjunto con los de Rodolfo Lenz y Ramón Laval (1862-1929).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1313,
+      "char_end": 1637,
+      "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1639,
+      "char_end": 1734,
+      "text": "El romancero sufrió importantes transformaciones en su adaptación a la cultura popular chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1735,
+      "char_end": 1913,
+      "text": "La tradición oral fue seleccionando, con el paso de los años, ciertos temas que le eran predilectos, así como también se fueron creando nuevas variantes de romances ya conocidos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1914,
+      "char_end": 2047,
+      "text": "También se ha constatado la existencia de composiciones de factura netamente oral en las que no se ha podido rastrear fuente impresa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2049,
+      "char_end": 2158,
+      "text": "El romance usualmente se caracteriza por una estructura métrica bastante sencilla, a diferencia de la décima.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2159,
+      "char_end": 2237,
+      "text": "La rima es asonante y sólo entre los versos pares, dejando los impares libres.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2238,
+      "char_end": 2388,
+      "text": "Narrada o cantada con acompañamiento de guitarra, la recitación del romance puede sufrir también alteraciones de acuerdo al contexto en el que se usa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2389,
+      "char_end": 2528,
+      "text": "Además de romances de corte más o menos narrativo, existen un sinnúmero de romances que perviven a través de oraciones o juegos infantiles.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2530,
+      "char_end": 2751,
+      "text": "La música con la que se cantan los romances, como se ha recogido en numerosas grabaciones de cultores del género, puede ser la de una tonada, vals, habanera o incluso cueca, sin existir un ritmo propio que la caracterice.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 120,
+      "text": "1541\nSe difunde por América el romancero español por transmisión oral e importación de libros desde la península ibérica",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 122,
+      "char_end": 201,
+      "text": "1866\nSe imprimen por primera vez romances en Chile, a través de la Lira Popular",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 203,
+      "char_end": 317,
+      "text": "1912\nJulio Vicuña Cifuentes publica el libro Romances populares y vulgares recogidos de la tradición oral chilena.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "romancero",
+      "type": "OTHER",
+      "forms": [
+        "el romancero",
+        "romancero castellano",
+        "romancero hispano",
+        "romancero popular",
+        "romancero español",
+        "género"
+      ],
+      "known_as": null,
+      "description": "Género poético narrativo de la literatura hispánica y popular chilena, difundido también como corrido o loa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "letras hispánicas",
+      "type": "OTHER",
+      "forms": [
+        "las letras hispánicas"
+      ],
+      "known_as": null,
+      "description": "Ámbito literario de lengua española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "literatura popular chilena",
+      "type": "OTHER",
+      "forms": [
+        "la literatura popular chilena",
+        "literatura popular"
+      ],
+      "known_as": null,
+      "description": "Tradición literaria oral y popular de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "cantares de gesta medievales",
+      "type": "WORK",
+      "forms": [
+        "los cantares de gesta medievales"
+      ],
+      "known_as": null,
+      "description": "Poemas épicos medievales de los que deriva el romancero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "literatura española de los siglos XV, XVI y XVII",
+      "type": "OTHER",
+      "forms": [
+        "la literatura española de los siglos XV, XVI y XVII"
+      ],
+      "known_as": null,
+      "description": "Literatura española de los siglos XV, XVI y XVII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país"
+      ],
+      "known_as": null,
+      "description": "País donde arraigó el romancero y se desarrolló su tradición popular.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "período colonial",
+      "type": "EVENT",
+      "forms": [
+        "el período colonial",
+        "las dos primeras centurias del período colonial"
+      ],
+      "known_as": null,
+      "description": "Época colonial hispanoamericana, especialmente sus dos primeros siglos.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "las dos primeras centurias del período colonial"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "País de origen del romancero castellano y de la importación de libros de romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "siglo XVIII",
+      "type": "EVENT",
+      "forms": [
+        "el siglo XVIII"
+      ],
+      "known_as": null,
+      "description": "Siglo en que se produjo la decadencia del romancero hispano.",
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "siglo XVIII"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "folklore",
+      "type": "OTHER",
+      "forms": [
+        "el folklore"
+      ],
+      "known_as": null,
+      "description": "Tradición cultural popular en la que arraigó el romancero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "corrido",
+      "type": "OTHER",
+      "forms": [
+        "\"corrido\""
+      ],
+      "known_as": null,
+      "description": "Nombre con que se conoce el romancero en Chiloé y México.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "Chiloé"
+      ],
+      "known_as": null,
+      "description": "Archipiélago y región de Chile donde el romancero es conocido como corrido.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "México",
+      "type": "PLACE",
+      "forms": [
+        "México"
+      ],
+      "known_as": null,
+      "description": "País donde el romancero es conocido como corrido.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "loa",
+      "type": "OTHER",
+      "forms": [
+        "\"loa\""
+      ],
+      "known_as": null,
+      "description": "Nombre con que se conoce el romancero en América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "América",
+      "type": "PLACE",
+      "forms": [
+        "América"
+      ],
+      "known_as": null,
+      "description": "Continente donde el romancero se difundió y recibió el nombre de loa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "mundo académico",
+      "type": "OTHER",
+      "forms": [
+        "el mundo académico"
+      ],
+      "known_as": null,
+      "description": "Ámbito intelectual y universitario donde surgió el interés por el romancero popular.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Ramón Menéndez Pidal",
+      "type": "PERSON",
+      "forms": [
+        "el erudito español Ramón Menéndez Pidal"
+      ],
+      "known_as": null,
+      "description": "Erudito español que estimuló el interés académico por el romancero popular.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Julio Vicuña Cifuentes",
+      "type": "PERSON",
+      "forms": [
+        "Julio Vicuña Cifuentes",
+        "Vicuña"
+      ],
+      "known_as": null,
+      "description": "Folclorista chileno, principal discípulo de Menéndez Pidal y recopilador de romances de tradición oral.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "romances de la tradición oral",
+      "type": "WORK",
+      "forms": [
+        "romances de la tradición oral"
+      ],
+      "known_as": null,
+      "description": "Romances recopilados de la tradición oral chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e31"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "estudios del folclor chileno",
+      "type": "OTHER",
+      "forms": [
+        "los estudios del folclor chileno"
+      ],
+      "known_as": null,
+      "description": "Campo de estudio iniciado en Chile con trabajos como los de Vicuña Cifuentes, Lenz y Laval.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Rodolfo Lenz",
+      "type": "PERSON",
+      "forms": [
+        "Rodolfo Lenz"
+      ],
+      "known_as": null,
+      "description": "Estudioso del folclor chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Ramón Laval",
+      "type": "PERSON",
+      "forms": [
+        "Ramón Laval (1862-1929)",
+        "Ramón Laval"
+      ],
+      "known_as": null,
+      "description": "Estudioso chileno del folclor, nacido en 1862 y fallecido en 1929.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "René León Echaiz",
+      "type": "PERSON",
+      "forms": [
+        "René León Echaiz"
+      ],
+      "known_as": null,
+      "description": "Estudioso que continuó los estudios sobre el romancero chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Manuel Dannemann",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Dannemann"
+      ],
+      "known_as": null,
+      "description": "Estudioso que continuó los estudios sobre el romancero chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Raquel Barros",
+      "type": "PERSON",
+      "forms": [
+        "Raquel Barros"
+      ],
+      "known_as": null,
+      "description": "Estudiosa que continuó los estudios sobre el romancero chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Gabriela Pizarro",
+      "type": "PERSON",
+      "forms": [
+        "Gabriela Pizarro"
+      ],
+      "known_as": null,
+      "description": "Estudiosa que continuó los estudios sobre el romancero chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Patricia Chavarría",
+      "type": "PERSON",
+      "forms": [
+        "Patricia Chavarría"
+      ],
+      "known_as": null,
+      "description": "Estudiosa que continuó los estudios sobre el romancero chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional"
+      ],
+      "known_as": null,
+      "description": "Archivo dependiente de la Biblioteca Nacional que ha desarrollado labor de recopilación y estudio de literatura oral y tradiciones populares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "la Biblioteca Nacional"
+      ],
+      "known_as": null,
+      "description": "Institución chilena que contiene el Archivo de Literatura Oral y Tradiciones Populares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "cultura popular chilena",
+      "type": "OTHER",
+      "forms": [
+        "la cultura popular chilena"
+      ],
+      "known_as": null,
+      "description": "Cultura popular de Chile a la que se adaptó el romancero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "tradición oral",
+      "type": "OTHER",
+      "forms": [
+        "La tradición oral"
+      ],
+      "known_as": null,
+      "description": "Modalidad de transmisión cultural oral por la que se preservaron y transformaron los romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "romance",
+      "type": "OTHER",
+      "forms": [
+        "El romance",
+        "la recitación del romance",
+        "romances"
+      ],
+      "known_as": null,
+      "description": "Composición poética narrativa del romancero, usualmente de métrica sencilla y rima asonante.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "décima",
+      "type": "OTHER",
+      "forms": [
+        "la décima"
+      ],
+      "known_as": null,
+      "description": "Forma poética contrastada con el romance por su estructura métrica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "guitarra",
+      "type": "OTHER",
+      "forms": [
+        "guitarra"
+      ],
+      "known_as": null,
+      "description": "Instrumento con acompañamiento del cual se narra o canta el romance.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "oraciones",
+      "type": "OTHER",
+      "forms": [
+        "oraciones"
+      ],
+      "known_as": null,
+      "description": "Formas de transmisión de romances infantiles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "juegos infantiles",
+      "type": "OTHER",
+      "forms": [
+        "juegos infantiles"
+      ],
+      "known_as": null,
+      "description": "Prácticas lúdicas infantiles a través de las cuales perviven romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "tonada",
+      "type": "OTHER",
+      "forms": [
+        "una tonada"
+      ],
+      "known_as": null,
+      "description": "Forma musical con la que pueden cantarse romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "vals",
+      "type": "OTHER",
+      "forms": [
+        "vals"
+      ],
+      "known_as": null,
+      "description": "Forma musical con la que pueden cantarse romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "habanera",
+      "type": "OTHER",
+      "forms": [
+        "habanera"
+      ],
+      "known_as": null,
+      "description": "Forma musical con la que pueden cantarse romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "cueca",
+      "type": "OTHER",
+      "forms": [
+        "cueca"
+      ],
+      "known_as": null,
+      "description": "Forma musical con la que pueden cantarse romances.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "península ibérica",
+      "type": "PLACE",
+      "forms": [
+        "la península ibérica"
+      ],
+      "known_as": null,
+      "description": "Península desde la que se importaron libros y se difundió el romancero español.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Lira Popular",
+      "type": "WORK",
+      "forms": [
+        "la Lira Popular"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena a través de la que se imprimieron por primera vez romances en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Romances populares y vulgares recogidos de la tradición oral chilena",
+      "type": "WORK",
+      "forms": [
+        "el libro Romances populares y vulgares recogidos de la tradición oral chilena"
+      ],
+      "known_as": null,
+      "description": "Libro publicado por Julio Vicuña Cifuentes en 1912.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e31"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se halla presente",
+      "predicate": "hallarse presente",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La aposición inicial 'Género de gran importancia en las letras hispánicas' es una valoración/descripción del romancero y no se extrae como hecho aparte.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 125,
+        "text": "Género de gran importancia en las letras hispánicas, el romancero se halla presente también en la literatura popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Originado a partir de",
+      "predicate": "originarse a partir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "medievales"
+      },
+      "confidence": 0.85,
+      "notes": "El participio 'Originado' se convierte en predicado con sujeto elidido: el romancero. El adjetivo 'medievales' da una acotación temporal imprecisa.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 126,
+        "char_end": 286,
+        "text": "Originado a partir de los cantares de gesta medievales, el romancero llegó a ser el género más extendido en la literatura española de los siglos XV, XVI y XVII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'originarse a partir de'"
+      ]
+    },
+    {
+      "predicate_text": "llegó a ser",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el género más extendido"
+        },
+        {
+          "role": "en",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XV/XVII",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "de los siglos XV, XVI y XVII"
+      },
+      "confidence": 0.9,
+      "notes": "Se omite 'llegó a' como auxiliar que no cambia lo afirmado. El atributo no contiene entidades del inventario.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 126,
+        "char_end": 286,
+        "text": "Originado a partir de los cantares de gesta medievales, el romancero llegó a ser el género más extendido en la literatura española de los siglos XV, XVI y XVII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegó",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Buena parte del romancero castellano de esta época"
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "durante las dos primeras centurias del período colonial"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es un grupo nominal que contiene la entidad e1; se mantiene como literal porque no se ha convertido en predicado con complementos. El marcador temporal se registra en raw_mention, pero el inventario trata 'las dos primeras centurias del período colonial' como forma de e7; no aparece como argumento porque la unidad no lo introduce con marcador argumental sino como tiempo.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 287,
+        "char_end": 408,
+        "text": "Buena parte del romancero castellano de esta época llegó a Chile durante las dos primeras centurias del período colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "arraigó",
+      "predicate": "arraigar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es 'el género', forma de e1; 'el país' es Chile, e6.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 409,
+        "char_end": 563,
+        "text": "El género arraigó sin problemas en el país y mantuvo su vigencia a pesar de la prolongada decadencia que sufrió el romancero hispano desde el siglo XVIII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvo",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su vigencia"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: el género/romancero.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 409,
+        "char_end": 563,
+        "text": "El género arraigó sin problemas en el país y mantuvo su vigencia a pesar de la prolongada decadencia que sufrió el romancero hispano desde el siglo XVIII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufrió",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la prolongada decadencia"
+        }
+      ],
+      "time": {
+        "value": "XVIII/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde el siglo XVIII"
+      },
+      "confidence": 0.85,
+      "notes": "La decadencia es del romancero hispano, forma de e1. El tiempo se toma de 'desde el siglo XVIII'.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 409,
+        "char_end": 563,
+        "text": "El género arraigó sin problemas en el país y mantuvo su vigencia a pesar de la prolongada decadencia que sufrió el romancero hispano desde el siglo XVIII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "frenó",
+      "predicate": "frenar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la importación de libros de romances desde España"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'Este hecho' retoma la decadencia del romancero hispano desde el siglo XVIII; se usa e9 como sujeto por ser el período con nombre más cercano. El objeto contiene 'España', entidad e8, por lo que no puede copiarse como literal completo; se conserva aquí por ser una expresión nominal no desglosable sin forzar el texto.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 564,
+        "char_end": 712,
+        "text": "Este hecho frenó la importación de libros de romances desde España, pero no acabó con una larga tradición que ya había echado raíces en el folklore.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e8",
+        "e32"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no acabó",
+      "predicate": "no acabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "una larga tradición"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido: 'Este hecho', resuelto como la decadencia desde el siglo XVIII. La negación se conserva en el predicado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 564,
+        "char_end": 712,
+        "text": "Este hecho frenó la importación de libros de romances desde España, pero no acabó con una larga tradición que ya había echado raíces en el folklore.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había echado raíces",
+      "predicate": "echar raíces",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una larga tradición"
+        },
+        {
+          "role": "en",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "ya"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho en relativa con pluscuamperfecto, anterior a la decadencia; no toma una fecha precisa.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 564,
+        "char_end": 712,
+        "text": "Este hecho frenó la importación de libros de romances desde España, pero no acabó con una larga tradición que ya había echado raíces en el folklore.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Conocido",
+      "predicate": "conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participio con sujeto elidido: el romancero. Se conservan las dos denominaciones coordinadas con el mismo marcador 'como'. Las aclaraciones geográficas 'en Chiloé y México' y 'en América' son modificadores de esos nombres y no se extraen como hechos separados.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 714,
+        "char_end": 857,
+        "text": "Conocido en el país como \"corrido\" (en Chiloé y México) o \"loa\" (en América), mantuvo un lugar de primera importancia en la literatura popular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvo",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un lugar de primera importancia"
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: el romancero; 'la literatura popular' retoma e3.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 714,
+        "char_end": 857,
+        "text": "Conocido en el país como \"corrido\" (en Chiloé y México) o \"loa\" (en América), mantuvo un lugar de primera importancia en la literatura popular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgiría",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el interés por el romancero popular"
+        },
+        {
+          "role": "en",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "la siguiente centuria"
+      },
+      "confidence": 0.8,
+      "notes": "'La siguiente centuria' se resuelve como el siglo XIX respecto del siglo XVIII mencionado antes. El sujeto contiene e1, por lo que idealmente correspondería desglosar; se mantiene como literal por ser el núcleo 'interés' con complemento.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 858,
+        "char_end": 1043,
+        "text": "Sólo a principios de la siguiente centuria, surgiría el interés por el romancero popular en el mundo académico, en especial gracias al estímulo del erudito español Ramón Menéndez Pidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gracias al estímulo",
+      "predicate": "estimular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el interés por el romancero popular"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "la siguiente centuria"
+      },
+      "confidence": 0.65,
+      "notes": "La expresión 'gracias al estímulo del erudito español Ramón Menéndez Pidal' afirma causalmente su intervención; se normaliza como 'estimular' con e17 como sujeto.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 858,
+        "char_end": 1043,
+        "text": "Sólo a principios de la siguiente centuria, surgiría el interés por el romancero popular en el mundo académico, en especial gracias al estímulo del erudito español Ramón Menéndez Pidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "su principal discípulo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El posesivo 'su' retoma a Ramón Menéndez Pidal; el atributo no contiene entidades del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1044,
+        "char_end": 1172,
+        "text": "En Chile, su principal discípulo fue Julio Vicuña Cifuentes, quien se dio a la tarea de recopilar romances de la tradición oral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dio a la tarea de recopilar",
+      "predicate": "recopilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se omite la perífrasis 'se dio a la tarea de' porque no cambia lo afirmado. El relativo 'quien' se resuelve como Julio Vicuña Cifuentes.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1044,
+        "char_end": 1172,
+        "text": "En Chile, su principal discípulo fue Julio Vicuña Cifuentes, quien se dio a la tarea de recopilar romances de la tradición oral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Su trabajo"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "uno de los que dio inicio a los estudios del folclor chileno"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'Su trabajo' retoma la recopilación de Julio Vicuña Cifuentes. El atributo contiene e20, por lo que no debería ser literal completo; se conserva con baja confianza por no poder desglosarse sin alterar la predicación.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1173,
+        "char_end": 1312,
+        "text": "Su trabajo fue uno de los que dio inicio a los estudios del folclor chileno, en conjunto con los de Rodolfo Lenz y Ramón Laval (1862-1929).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e20"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "dio inicio",
+      "predicate": "dar inicio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Su trabajo"
+        },
+        {
+          "role": "a",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho incluido en la relativa 'los que dio inicio...'; sujeto resuelto como el trabajo de Vicuña.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1173,
+        "char_end": 1312,
+        "text": "Su trabajo fue uno de los que dio inicio a los estudios del folclor chileno, en conjunto con los de Rodolfo Lenz y Ramón Laval (1862-1929).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en conjunto con",
+      "predicate": "estar en conjunto con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Su trabajo"
+        },
+        {
+          "role": "con",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.65,
+      "notes": "Se extrae la coordinación 'en conjunto con los de Rodolfo Lenz y Ramón Laval' como participación conjunta en el inicio de los estudios.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1173,
+        "char_end": 1312,
+        "text": "Su trabajo fue uno de los que dio inicio a los estudios del folclor chileno, en conjunto con los de Rodolfo Lenz y Ramón Laval (1862-1929).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'estar en conjunto con'"
+      ]
+    },
+    {
+      "predicate_text": "vendrían",
+      "predicate": "venir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nuevos estudios"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.75,
+      "notes": "'Con los años' no permite acotar una fecha precisa; el hecho ocurre con posterioridad al trabajo de Vicuña.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nuevos estudios"
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "La entidad 'Vicuña' se resuelve como Julio Vicuña Cifuentes. El sustantivo regido 'trabajo' pasa al predicado y la entidad queda como argumento con 'de', según la regla 4.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "Los 'estudios' de René León Echaiz se expresan con el nombre del autor como participante del hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "Los 'estudios' de Manuel Dannemann se expresan con el nombre del autor como participante del hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "Los 'estudios' de Raquel Barros se expresan con el nombre de la autora como participante del hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "Los 'estudios' de Gabriela Pizarro se expresan con el nombre de la autora como participante del hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "completarían",
+      "predicate": "completar el trabajo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Con los años"
+      },
+      "confidence": 0.9,
+      "notes": "Los 'estudios' de Patricia Chavarría se expresan con el nombre de la autora como participante del hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha desarrollado",
+      "predicate": "desarrollar la labor",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "en los últimos diez años"
+      },
+      "confidence": 0.9,
+      "notes": "La expresión temporal está escrita en la unidad, pero no permite asignar un año o rango calendario concreto sin una fecha de referencia. La entidad 'Biblioteca Nacional' estaba dentro del nombre del Archivo y se separa como argumento con 'de'.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1313,
+        "char_end": 1637,
+        "text": "Con los años, vendrían nuevos estudios que completarían el trabajo de Vicuña, como los de René León Echaiz, Manuel Dannemann y Raquel Barros, Gabriela Pizarro y Patricia Chavarría; así como la labor que ha desarrollado en los últimos diez años el Archivo de Literatura Oral y Tradiciones Populares de la Biblioteca Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufrió",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "importantes transformaciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1639,
+        "char_end": 1734,
+        "text": "El romancero sufrió importantes transformaciones en su adaptación a la cultura popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "adaptación",
+      "predicate": "adaptar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Hecho nominalizado en 'en su adaptación a...'; se extrae con infinitivo breve porque la unidad no tiene verbo para ese hecho.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1639,
+        "char_end": 1734,
+        "text": "El romancero sufrió importantes transformaciones en su adaptación a la cultura popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue seleccionando",
+      "predicate": "seleccionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ciertos temas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "con el paso de los años"
+      },
+      "confidence": 0.9,
+      "notes": "'Le eran predilectos' se omite como valoración. La expresión temporal está en la unidad pero no permite una fecha concreta.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1735,
+        "char_end": 1913,
+        "text": "La tradición oral fue seleccionando, con el paso de los años, ciertos temas que le eran predilectos, así como también se fueron creando nuevas variantes de romances ya conocidos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se fueron creando",
+      "predicate": "crearse nuevas variantes de romances",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "con el paso de los años"
+      },
+      "confidence": 0.9,
+      "notes": "La entidad 'romances' estaba dentro del objeto y pasa a argumento; el sustantivo que la rige se conserva en el predicado. El participio 'ya conocidos' se conserva en el predicado como parte de lo afirmado sobre esas variantes.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1735,
+        "char_end": 1913,
+        "text": "La tradición oral fue seleccionando, con el paso de los años, ciertos temas que le eran predilectos, así como también se fueron creando nuevas variantes de romances ya conocidos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se ha constatado",
+      "predicate": "constatar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la existencia de composiciones de factura netamente oral"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "las que no se ha podido rastrear fuente impresa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.72,
+      "notes": "La pasiva refleja tiene como objeto el contenido constatado. El relativo 'en las que' se refiere a 'composiciones'; se conserva como literal con su marcador. No se extrae 'no se ha podido rastrear' como hecho separado porque el texto lo presenta dentro de una relativa especificativa y no nombra participante entidad.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1914,
+        "char_end": 2047,
+        "text": "También se ha constatado la existencia de composiciones de factura netamente oral en las que no se ha podido rastrear fuente impresa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se caracteriza",
+      "predicate": "caracterizarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "una estructura métrica bastante sencilla"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Verbo pronominal; 'usualmente' se trata como característica general, no como fecha.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2049,
+        "char_end": 2158,
+        "text": "El romance usualmente se caracteriza por una estructura métrica bastante sencilla, a diferencia de la décima.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La rima"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "asonante"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2159,
+        "char_end": 2237,
+        "text": "La rima es asonante y sólo entre los versos pares, dejando los impares libres.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La rima"
+        },
+        {
+          "role": "entre",
+          "entity": null,
+          "literal": "los versos pares"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Se separa la construcción con 'sólo entre' en dos predicaciones: ser asonante y darse entre los versos pares.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2159,
+        "char_end": 2237,
+        "text": "La rima es asonante y sólo entre los versos pares, dejando los impares libres.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "dejando",
+      "predicate": "dejar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La rima"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los impares libres"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido del gerundio se resuelve como 'La rima'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2159,
+        "char_end": 2237,
+        "text": "La rima es asonante y sólo entre los versos pares, dejando los impares libres.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "puede sufrir",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "alteraciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Se omite el auxiliar modal 'puede' porque no cambia lo afirmado; el sujeto es 'la recitación del romance', entidad e32.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2238,
+        "char_end": 2388,
+        "text": "Narrada o cantada con acompañamiento de guitarra, la recitación del romance puede sufrir también alteraciones de acuerdo al contexto en el que se usa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se usa",
+      "predicate": "usar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "el contexto"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El relativo 'en el que se usa' se refiere al contexto en que se usa la recitación del romance; se extrae como pasiva refleja con objeto e32.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2238,
+        "char_end": 2388,
+        "text": "Narrada o cantada con acompañamiento de guitarra, la recitación del romance puede sufrir también alteraciones de acuerdo al contexto en el que se usa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "existen",
+      "predicate": "existir un sinnúmero de romances",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La entidad 'romances' estaba dentro del objeto y pasa a argumento; el sustantivo que la rige se conserva en el predicado. La afirmación es de existencia general, no fechada.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2389,
+        "char_end": 2528,
+        "text": "Además de romances de corte más o menos narrativo, existen un sinnúmero de romances que perviven a través de oraciones o juegos infantiles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "perviven",
+      "predicate": "pervivir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El relativo 'que' se resuelve como 'romances'. La coordinación con 'o' mantiene el mismo marcador 'a través de'.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2389,
+        "char_end": 2528,
+        "text": "Además de romances de corte más o menos narrativo, existen un sinnúmero de romances que perviven a través de oraciones o juegos infantiles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se cantan",
+      "predicate": "cantar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los romances"
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "la música"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Se reconstruye la pasiva refleja como activa: 'se cantan los romances' => cantar {sujeto: los romances}. El complemento 'con la que' se resuelve como 'la música'; 'romances' es entidad e32 del inventario, pero el fragmento 'los romances' contiene esa forma y por fidelidad se deja como literal; el sujeto no podría ser solo 'romances' porque el texto dice 'los romances'.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2530,
+        "char_end": 2751,
+        "text": "La música con la que se cantan los romances, como se ha recogido en numerosas grabaciones de cultores del género, puede ser la de una tonada, vals, habanera o incluso cueca, sin existir un ritmo propio que la caracterice.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e32"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se ha recogido",
+      "predicate": "recoger",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la música"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva refleja sin agente: el objeto es 'la música', resuelto desde el relativo 'con la que'. No se fecha en la unidad.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2530,
+        "char_end": 2751,
+        "text": "La música con la que se cantan los romances, como se ha recogido en numerosas grabaciones de cultores del género, puede ser la de una tonada, vals, habanera o incluso cueca, sin existir un ritmo propio que la caracterice.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "puede ser",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la música"
+        },
+        {
+          "role": "atributo",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es 'la música'. Se conserva 'puede' en predicate_text, pero el auxiliar modal no cambia el predicado normalizado.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2530,
+        "char_end": 2751,
+        "text": "La música con la que se cantan los romances, como se ha recogido en numerosas grabaciones de cultores del género, puede ser la de una tonada, vals, habanera o incluso cueca, sin existir un ritmo propio que la caracterice.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no existir",
+      "predicate": "no existir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un ritmo propio"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La negación se conserva en el predicado. 'Que la caracterice' es una relativa especificativa de 'ritmo propio' y no se extrae como hecho separado.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2530,
+        "char_end": 2751,
+        "text": "La música con la que se cantan los romances, como se ha recogido en numerosas grabaciones de cultores del género, puede ser la de una tonada, vals, habanera o incluso cueca, sin existir un ritmo propio que la caracterice.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "predicate_text_not_in_unit: 'no existir'"
+      ]
+    },
+    {
+      "predicate_text": "Se difunde",
+      "predicate": "difundir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "desde",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente: el romancero español es el objeto. 'romancero español' es forma de e1; 'transmisión oral' se entiende como e31 y 'importación de libros' como e19 por el inventario y el contexto.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 120,
+        "text": "1541\nSe difunde por América el romancero español por transmisión oral e importación de libros desde la península ibérica",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se imprimen",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "por primera vez",
+          "entity": null,
+          "literal": "primera vez"
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1866"
+      },
+      "confidence": 0.93,
+      "notes": "Pasiva sin agente: los romances impresos son el objeto. 'por primera vez' se conserva como marcador 'por primera vez' con literal 'primera vez'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 122,
+        "char_end": 201,
+        "text": "1866\nSe imprimen por primera vez romances en Chile, a través de la Lira Popular",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.95,
+      "notes": "El título completo es e43; dentro del título, 'tradición oral' y 'chilena' se separan como complementos por contener entidades del inventario.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 203,
+        "char_end": 317,
+        "text": "1912\nJulio Vicuña Cifuentes publica el libro Romances populares y vulgares recogidos de la tradición oral chilena.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 21,
+    "answered": 21,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      9,
+      11,
+      16
+    ]
+  }
+}

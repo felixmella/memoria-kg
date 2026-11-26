@@ -1,0 +1,4116 @@
+{
+  "source": {
+    "doc_id": "Licán Antai",
+    "article_id": "Licán Antai",
+    "title": "Licán Antai",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-722.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Licán Antai",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 16,
+        "n_chars": 3515,
+        "text_sha1": "4a4b6f0e78b8f14e56cf594d70017fe191b4d699"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Licán Antai_Chronology",
+        "unit_kind": "block",
+        "first_unit": 16,
+        "n_units": 17,
+        "n_chars": 2487,
+        "text_sha1": "3964f62ab41e5e639a40bbacaa8156da1ffc8809"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "tencent/Hy4-flash",
+    "started_at": "2026-11-26T15:28:04+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 33,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Licán Antai",
+      "document_digest": "90428e32f08d",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "81669d3fa85160bf38de336c3bdcdc21",
+    "failures": [
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'nosotros'; literal_not_in_unit: 'sólo fragmentos escritos de esta lengua'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"existieron\", \"predicate\": \"existir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e9\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": true, \"raw_mention\": \"a partir del segundo milenio antes de Cristo\"}, \"confidence\": 0.85, \"notes\": \"La expresión temporal es explícita pero no encaja en los valores permitidos; se deja unknown con raw_mention.\"}, {\"predicate_text\": \"fueron elaborados\", \"predicate\": \"elaborar\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"los grabados, geoglifos y pinturas\"}], \"time\": {\"value\": \"XVI/XVII\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII)\"}, \"confidence\": 0.85, \"notes\": \"Pasiva sin agente: los elaborados quedan como objeto. El rango se toma de la mención explícita de los siglos XVI y XVII.\"}, {\"predicate_text\": \"poseemos\", \"predicate\": \"poseer\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"nosotros\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"sólo fragmentos escritos de esta lengua\"}, {\"role\": \"a partir de\", \"entity\": null, \"literal\": \"glosarios, recopilaciones y registros etnográficos\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Se extrae con baja confianza: el sujeto es implícito y el objeto incluye \\\"esta lengua\\\", forma de e10; al contener una entidad del inventario se separaría por la regla 4, pero el fragmento no permite una separación limpia sin forzar el texto.\"}]}"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'era utilizado'\n{\"unit\": 6, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"era utilizado\", \"predicate\": \"utilizar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e10\", \"literal\": null}, {\"role\": \"como\", \"entity\": null, \"literal\": \"lengua dominante\"}], \"time\": {\"value\": \"XVII\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"A fines del siglo XVII\"}, \"confidence\": 0.95, \"notes\": \"Pasiva sin agente: el cunza es el objeto.\"}, {\"predicate_text\": \"era necesario\", \"predicate\": \"ser necesario\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el uso de intérpretes\"}, {\"role\": \"para\", \"entity\": \"e6\", \"literal\": null}], \"time\": {\"value\": \"XVII\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"A fines del siglo XVII\"}, \"confidence\": 0.9, \"notes\": \"La relativa \\\"que cruzaban...\\\" se extrae por separado.\"}, {\"predicate_text\": \"cruzaban\", \"predicate\": \"cruzar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e17\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e18\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e19\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e20\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e21\", \"literal\": null}], \"time\": {\"value\": \"XVII\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"A fines del siglo XVII\"}, \"confidence\": 0.9, \"notes\": \"El sujeto relativo \\\"que\\\" se resuelve como los españoles; los ayllus y localidades coordinados comparten el mismo predicado.\"}]}"
+      },
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue contribuyendo'\n{\"unit\": 8, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se utilizaban\", \"predicate\": \"utilizar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e10\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e23\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e24\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e25\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"Durante el siglo XIX\"}, \"confidence\": 0.95, \"notes\": \"La pasiva con 'se' se convierte en activa; las cuatro lenguas coordinadas comparten el mismo hecho.\"}, {\"predicate_text\": \"fue contribuyendo\", \"predicate\": \"contribuir\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la imposición del español como lengua oficial\"}, {\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el proceso de integración escolar\"}, {\"role\": \"sujeto\", \"entity\": null, \"literal\": \"frecuentes migraciones a centros urbanos\"}, {\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el incremento de empresas mineras y turísticas en la región\"}, {\"role\": \"a\", \"entity\": null, \"literal\": \"la nula preservación de esta lengua\"}, {\"role\": \"entre\", \"entity\": \"e7\", \"literal\": null}], \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"Durante el siglo XIX\"}, \"confidence\": 0.85, \"notes\": \"El tiempo de la entrada se aplica al proceso descrito; 'esta lengua' se resuelve como cunza por el contexto, pero al ser entidad del inventario se expresa como e10 en la nota interna; en el literal se conserva 'la nula preservación de esta lengua' porque el fragmento continuo incluye la forma pronominal/contextual y no el nombre de la entidad.\"}]}"
+      },
+      {
+        "units": [
+          9
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "mantener {sujeto: \"fiestas y ceremonias tradicionales\", objeto: \"fragmentos y mezclas del cunza con otras lenguas andinas y el español\", en: \"ciertas localidades\"}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "alcanzar {sujeto: \"los tejidos, el trabajo en madera, metales y cerámica de la Cultura San Pedro\", objeto: \"su mayor perfección y auge\"}, 0500"
+      },
+      {
+        "units": [
+          20
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "enterrar {objeto: \"neonatos con ofrendas\", en: \"las quebradas de Vilama y Tulán\", al interior de: \"plazas ceremoniales\"}, -1500"
+      },
+      {
+        "units": [
+          25
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'su centro'\n{\"unit\": 25, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Se levanta\", \"predicate\": \"levantar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e52\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": \"1557\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1557\"}, \"confidence\": 0.95, \"notes\": \"Pasiva refleja sin agente. 'Atacama la Alta' es forma de e5.\"}, {\"predicate_text\": \"se encuentra\", \"predicate\": \"encontrarse\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"su centro\"}, {\"role\": \"en\", \"entity\": \"e17\", \"literal\": null}], \"time\": {\"value\": \"1557\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1557\"}, \"confidence\": 0.75, \"notes\": \"La relativa se toma referida a la Iglesia Católica mencionada en la entrada.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 3862,
+        "cached_tokens": 2048,
+        "completion_tokens": 3688,
+        "cost": 0.0011694519995904,
+        "entities": 61,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 8057,
+        "cached_tokens": 4608,
+        "completion_tokens": 3620,
+        "cost": 0.0012724739990784002,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 8057,
+        "cached_tokens": 7936,
+        "completion_tokens": 2483,
+        "cost": 0.0007300009984128,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 8075,
+        "cached_tokens": 7936,
+        "completion_tokens": 5182,
+        "cost": 0.0014896799984128002,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 8042,
+        "cached_tokens": 7936,
+        "completion_tokens": 733,
+        "cost": 0.0002372009984128,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3,
+          6,
+          8
+        ],
+        "prompt_tokens": 8042,
+        "cached_tokens": 7936,
+        "completion_tokens": 1487,
+        "cost": 0.0004490749984128,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          9
+        ],
+        "prompt_tokens": 8306,
+        "cached_tokens": 7936,
+        "completion_tokens": 371,
+        "cost": 0.0001539589984128,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          17,
+          20,
+          25
+        ],
+        "prompt_tokens": 8369,
+        "cached_tokens": 7936,
+        "completion_tokens": 1026,
+        "cost": 0.0003424239984128,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 222,
+      "text": "Las comunidades atacameñas mantienen vigentes hasta hoy, formas de vida tradicional junto a los oasis y quebradas del Río Loa y el Salar de Atacama, sin perder contacto con los centros urbanos y la sociedad chilena actual.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 224,
+      "char_end": 361,
+      "text": "La palabra Atacama es el nombre que los españoles le dieron a la población andina que habitaba esta región a su llegada, en el siglo XVI.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 362,
+      "char_end": 530,
+      "text": "Durante los siglos previos a la invasión europea, los atacameños utilizaban una lengua no escrita para denominar la geografía local y los distintos paisajes ecológicos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 531,
+      "char_end": 904,
+      "text": "A pesar que a partir del segundo milenio antes de Cristo existieron estilos de arte rupestre propios de este territorio y que los grabados, geoglifos y pinturas fueron elaborados hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII), hoy sólo poseemos fragmentos escritos de esta lengua a partir de glosarios, recopilaciones y registros etnográficos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 906,
+      "char_end": 1130,
+      "text": "Según los primeros lingüistas y viajeros del siglo XIX e inicios del siglo XX, las comunidades atacameñas utilizaban como lengua principal el cunza y se denominaban junto a su territorio con el vocablo compuesto Licán-Antai.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1131,
+      "char_end": 1369,
+      "text": "En la actualidad, los antiguos topónimos con que ellos nombraron esta extensa región se extienden hasta la vecina Puna de Atacama, sectores de la Provincia de Jujuy en Argentina y del Departamento de Lípez, en el altiplano sur de Bolivia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1370,
+      "char_end": 1584,
+      "text": "A fines del siglo XVII, el cunza era aún utilizado como lengua dominante y el uso de intérpretes era necesario para los españoles que cruzaban los ayllus de San Pedro, Toconao, Soncor, Socaire y Peine, entre otros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1586,
+      "char_end": 1755,
+      "text": "El proceso de hispanización y asentamiento iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX tuvo como consecuencia la extinción progresiva del cunza.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1756,
+      "char_end": 2147,
+      "text": "Durante el siglo XIX, en Atacama, se utilizaban paralelamente cuatro lenguas: cunza, aymará, quechua y español, sin embargo, la imposición del español como lengua oficial, el proceso de integración escolar, frecuentes migraciones a centros urbanos y el incremento de empresas mineras y turísticas en la región, fueron contribuyendo a la nula preservación de esta lengua entre sus habitantes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2149,
+      "char_end": 2292,
+      "text": "En ciertas localidades, fiestas y ceremonias tradicionales aún mantienen fragmentos y mezclas del cunza con otras lenguas andinas y el español.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2293,
+      "char_end": 2535,
+      "text": "Por ejemplo en el Convido, ceremonia en la que se ofrecen alimentos y bebidas a la madre tierra o Patahoiri; al agua o tata-putarajni y también a los antepasados míticos o Mallkus que siguen vivos en las cumbres volcánicas y cerros tutelares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2537,
+      "char_end": 2755,
+      "text": "En Atacama actualmente las prácticas en torno a la religión y el culto de origen prehispánico subsisten de distintas formas con la religión católica y evangélica, generando matices y particularidades en cada comunidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2756,
+      "char_end": 2914,
+      "text": "Las festividades atacameñas que se siguen celebrando son el carnaval, la limpia de canales, el floramiento del ganado y el culto a los antepasados o gentiles.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2915,
+      "char_end": 3042,
+      "text": "Las manifestaciones del culto y las ceremonias se dan a nivel de las comunidades y también al interior de cada unidad familiar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3043,
+      "char_end": 3283,
+      "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3284,
+      "char_end": 3514,
+      "text": "De esta manera, las comunidades crean sus propios calendarios ceremoniales en los cuales ordenan y señalan las fechas correspondientes a cada hito, reunión y festividad del año en curso en armonía con el ciclo agrícola y ganadero.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 148,
+      "text": "0400\nLos oasis atacameños reciben contingentes poblacionales y bienes provenientes del altiplano que rodea al lago Titicaca, conocidos como Tiwanaku",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 150,
+      "char_end": 268,
+      "text": "0500\nLos tejidos, el trabajo en madera, metales y cerámica de la Cultura San Pedro alcanzan su mayor perfección y auge",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 270,
+      "char_end": 421,
+      "text": "0900\nJunto a los grandes poblados se construyen cementerios donde luego se levantan monumentos funerarios de origen altiplánico conocidos como chullpas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 423,
+      "char_end": 571,
+      "text": "1450\nLas poblaciones atacameñas son anexadas al Tawantinsuyo por Túpac Inka Yupanqui quien decide formar el Collasuyo o parte meridional del Imperio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 573,
+      "char_end": 684,
+      "text": "-1500\nEn las quebradas de Vilama y Tulán se entierran neonatos con ofrendas, al interior de plazas ceremoniales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 686,
+      "char_end": 841,
+      "text": "-2000\nPrimeras representaciones grabadas de camélidos naturalistas conocidas con el nombre de Estilo Kalina en el Río Loa y Puripica en el Salar de Atacama",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 843,
+      "char_end": 1021,
+      "text": "-3000\nEn Caleta Huelén, desembocadura del Río Loa, se edifica la primera aldea costera con arquitectura, donde las casas contienen enterratorios familiares bajo el piso doméstico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 1023,
+      "char_end": 1134,
+      "text": "-9000\nIngresan los primeros grupos cazadores-recolectores a las tierras altas del Río Loa y al Salar de Atacama",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1136,
+      "char_end": 1284,
+      "text": "1534\nLos españoles denominan e incluyen a Atacama dentro de los límites de la Gobernación de Nueva Toledo, otorgada ese mismo año a Diego de Almagro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1286,
+      "char_end": 1401,
+      "text": "1557\nSe levanta la primera Iglesia Católica en Atacama la Alta, cuyo centro se encuentra en los ayllus de San Pedro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1403,
+      "char_end": 1595,
+      "text": "1770\nLas comunidades atacameñas se ven obligadas a pagar tributo. Por objeto de la dispersión poblacional, el tráfico e intercambio, la zona se percibe como un espacio despoblado o deshabitado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1597,
+      "char_end": 1754,
+      "text": "1807\nLuego de formar parte de la audiencia de Charcas y de la Provincia de Potosí, Atacama es anexada a la jurisdicción eclesiástica de la Diócesis del Cuzco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1756,
+      "char_end": 1911,
+      "text": "1830\nEl cacicazgo y las tierras comunales son abolidos, mientras se instaura una nueva sociedad donde dominan los burócratas, terratenientes y mercachifles",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1913,
+      "char_end": 1948,
+      "text": "1879\nEstalla la Guerra del Pacífico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1950,
+      "char_end": 2090,
+      "text": "1880\nA pesar de la presencia hispana, los atacameños continúan movilizándose entre la costa, el altiplano y las quebradas orientales andinas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 2092,
+      "char_end": 2264,
+      "text": "1904\nEl Estado Chileno consolida su dominio territorial con exploraciones y actividades mineras. Muchos atacameños se incorporan a estas labores como operarios o carreteros",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 2266,
+      "char_end": 2486,
+      "text": "1954\nEn la localidad de Peine, en San Pedro de Atacama, Grete Mostny comprueba que el cunza ya no forma parte de la lengua de sus habitantes, registrándose únicamente en cantos ceremoniales y en la toponimia de la región",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "comunidades atacameñas",
+      "type": "OTHER",
+      "forms": [
+        "Las comunidades atacameñas",
+        "las comunidades atacameñas",
+        "comunidades atacameñas",
+        "las comunidades"
+      ],
+      "known_as": null,
+      "description": "Poblaciones atacameñas actuales y históricas del norte de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Río Loa",
+      "type": "PLACE",
+      "forms": [
+        "Río Loa",
+        "el Río Loa"
+      ],
+      "known_as": null,
+      "description": "Río del norte de Chile que atraviesa el territorio atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Salar de Atacama",
+      "type": "PLACE",
+      "forms": [
+        "Salar de Atacama",
+        "el Salar de Atacama"
+      ],
+      "known_as": null,
+      "description": "Salar ubicado en la región de Atacama, Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "sociedad chilena actual",
+      "type": "OTHER",
+      "forms": [
+        "la sociedad chilena actual"
+      ],
+      "known_as": null,
+      "description": "Sociedad chilena contemporánea.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Atacama",
+      "type": "PLACE",
+      "forms": [
+        "Atacama",
+        "esta región",
+        "Atacama la Alta"
+      ],
+      "known_as": null,
+      "description": "Región andina del norte de Chile asociada al pueblo atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "españoles",
+      "type": "OTHER",
+      "forms": [
+        "los españoles",
+        "españoles"
+      ],
+      "known_as": null,
+      "description": "Conquistadores y colonizadores españoles llegados a América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "atacameños",
+      "type": "OTHER",
+      "forms": [
+        "los atacameños",
+        "atacameños",
+        "población andina"
+      ],
+      "known_as": null,
+      "description": "Pueblo andino habitante de la región de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "invasión europea",
+      "type": "EVENT",
+      "forms": [
+        "la invasión europea"
+      ],
+      "known_as": null,
+      "description": "Llegada y conquista europea del territorio americano.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "arte rupestre",
+      "type": "OTHER",
+      "forms": [
+        "estilos de arte rupestre propios de este territorio",
+        "arte rupestre"
+      ],
+      "known_as": null,
+      "description": "Manifestaciones gráficas prehistóricas grabadas o pintadas en soportes rocosos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "cunza",
+      "type": "OTHER",
+      "forms": [
+        "una lengua no escrita",
+        "el cunza",
+        "cunza",
+        "esta lengua"
+      ],
+      "known_as": null,
+      "description": "Lengua atacameña hoy extinta o residual en cantos y topónimos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Licán-Antai",
+      "type": "OTHER",
+      "forms": [
+        "Licán-Antai"
+      ],
+      "known_as": null,
+      "description": "Vocablo compuesto con que los atacameños denominaban su territorio y a sí mismos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Puna de Atacama",
+      "type": "PLACE",
+      "forms": [
+        "la vecina Puna de Atacama"
+      ],
+      "known_as": null,
+      "description": "Región de altiplano vecina al territorio atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Provincia de Jujuy",
+      "type": "PLACE",
+      "forms": [
+        "la Provincia de Jujuy",
+        "Provincia de Jujuy"
+      ],
+      "known_as": null,
+      "description": "Provincia del noroeste de Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina"
+      ],
+      "known_as": null,
+      "description": "País sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Departamento de Lípez",
+      "type": "PLACE",
+      "forms": [
+        "el Departamento de Lípez",
+        "Departamento de Lípez"
+      ],
+      "known_as": null,
+      "description": "Departamento boliviano en el altiplano sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Bolivia",
+      "type": "PLACE",
+      "forms": [
+        "Bolivia"
+      ],
+      "known_as": null,
+      "description": "País sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "ayllus de San Pedro",
+      "type": "PLACE",
+      "forms": [
+        "los ayllus de San Pedro",
+        "ayllus de San Pedro"
+      ],
+      "known_as": null,
+      "description": "Ayllus del sector de San Pedro de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Toconao",
+      "type": "PLACE",
+      "forms": [
+        "Toconao"
+      ],
+      "known_as": null,
+      "description": "Localidad atacameña en San Pedro de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Soncor",
+      "type": "PLACE",
+      "forms": [
+        "Soncor"
+      ],
+      "known_as": null,
+      "description": "Localidad o ayllu atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Socaire",
+      "type": "PLACE",
+      "forms": [
+        "Socaire"
+      ],
+      "known_as": null,
+      "description": "Localidad atacameña en San Pedro de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Peine",
+      "type": "PLACE",
+      "forms": [
+        "Peine"
+      ],
+      "known_as": null,
+      "description": "Localidad atacameña en San Pedro de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "hispanización y asentamiento",
+      "type": "EVENT",
+      "forms": [
+        "El proceso de hispanización y asentamiento",
+        "el proceso de hispanización y asentamiento"
+      ],
+      "known_as": null,
+      "description": "Proceso de dominio hispano y ocupación del territorio atacameño.",
+      "time": {
+        "value": "1500/1899",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "aymará",
+      "type": "OTHER",
+      "forms": [
+        "aymará"
+      ],
+      "known_as": null,
+      "description": "Lengua andina hablada en la región.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "quechua",
+      "type": "OTHER",
+      "forms": [
+        "quechua"
+      ],
+      "known_as": null,
+      "description": "Lengua andina hablada en la región.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "español",
+      "type": "OTHER",
+      "forms": [
+        "español"
+      ],
+      "known_as": null,
+      "description": "Lengua castellana impuesta como lengua oficial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Convido",
+      "type": "EVENT",
+      "forms": [
+        "el Convido",
+        "Convido"
+      ],
+      "known_as": null,
+      "description": "Ceremonia atacameña en que se ofrecen alimentos y bebidas a divinidades y antepasados.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "Patahoiri",
+      "type": "OTHER",
+      "forms": [
+        "la madre tierra o Patahoiri",
+        "Patahoiri"
+      ],
+      "known_as": null,
+      "description": "Madre tierra en la religiosidad atacameña.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "tata-putarajni",
+      "type": "OTHER",
+      "forms": [
+        "el agua o tata-putarajni",
+        "tata-putarajni"
+      ],
+      "known_as": null,
+      "description": "Divinidad o principio asociado al agua en la religiosidad atacameña.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Mallkus",
+      "type": "OTHER",
+      "forms": [
+        "los antepasados míticos o Mallkus",
+        "Mallkus"
+      ],
+      "known_as": null,
+      "description": "Antepasados míticos atacameños que habitan cumbres volcánicas y cerros tutelares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "religión católica",
+      "type": "OTHER",
+      "forms": [
+        "la religión católica"
+      ],
+      "known_as": null,
+      "description": "Religión cristiana católica presente en Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "religión evangélica",
+      "type": "OTHER",
+      "forms": [
+        "evangélica"
+      ],
+      "known_as": null,
+      "description": "Religión cristiana evangélica presente en Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'religión evangélica'"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "carnaval",
+      "type": "EVENT",
+      "forms": [
+        "el carnaval"
+      ],
+      "known_as": null,
+      "description": "Festividad atacameña celebrada actualmente.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "limpia de canales",
+      "type": "EVENT",
+      "forms": [
+        "la limpia de canales"
+      ],
+      "known_as": null,
+      "description": "Festividad o práctica ceremonial atacameña vinculada a los canales.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "floramiento del ganado",
+      "type": "EVENT",
+      "forms": [
+        "el floramiento del ganado"
+      ],
+      "known_as": null,
+      "description": "Festividad atacameña vinculada al ganado.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "culto a los antepasados o gentiles",
+      "type": "EVENT",
+      "forms": [
+        "el culto a los antepasados o gentiles"
+      ],
+      "known_as": null,
+      "description": "Práctica ceremonial atacameña dedicada a los antepasados.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "San Antonio",
+      "type": "PERSON",
+      "forms": [
+        "San Antonio"
+      ],
+      "known_as": null,
+      "description": "Santo católico venerado como protector del ganado.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Tiwanaku",
+      "type": "OTHER",
+      "forms": [
+        "Tiwanaku"
+      ],
+      "known_as": null,
+      "description": "Cultura y centro altiplánico que influyó en los oasis atacameños.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "lago Titicaca",
+      "type": "PLACE",
+      "forms": [
+        "el lago Titicaca"
+      ],
+      "known_as": null,
+      "description": "Lago altiplánico entre Perú y Bolivia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Cultura San Pedro",
+      "type": "OTHER",
+      "forms": [
+        "la Cultura San Pedro"
+      ],
+      "known_as": null,
+      "description": "Cultura arqueológica del área de San Pedro de Atacama.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "chullpas",
+      "type": "OTHER",
+      "forms": [
+        "monumentos funerarios de origen altiplánico conocidos como chullpas",
+        "chullpas"
+      ],
+      "known_as": null,
+      "description": "Monumentos funerarios de origen altiplánico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Tawantinsuyo",
+      "type": "OTHER",
+      "forms": [
+        "el Tawantinsuyo"
+      ],
+      "known_as": null,
+      "description": "Imperio inca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Túpac Inka Yupanqui",
+      "type": "PERSON",
+      "forms": [
+        "Túpac Inka Yupanqui"
+      ],
+      "known_as": null,
+      "description": "Gobernante inca que anexó las poblaciones atacameñas al Tawantinsuyo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Collasuyo",
+      "type": "PLACE",
+      "forms": [
+        "el Collasuyo",
+        "parte meridional del Imperio"
+      ],
+      "known_as": null,
+      "description": "Parte sur del Tawantinsuyo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Imperio",
+      "type": "OTHER",
+      "forms": [
+        "el Imperio"
+      ],
+      "known_as": null,
+      "description": "Imperio inca mencionado como entidad política.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e45",
+      "name": "Vilama",
+      "type": "PLACE",
+      "forms": [
+        "Vilama"
+      ],
+      "known_as": null,
+      "description": "Quebrada del territorio atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Tulán",
+      "type": "PLACE",
+      "forms": [
+        "Tulán"
+      ],
+      "known_as": null,
+      "description": "Quebrada del territorio atacameño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "Estilo Kalina",
+      "type": "OTHER",
+      "forms": [
+        "Estilo Kalina"
+      ],
+      "known_as": null,
+      "description": "Estilo de representaciones grabadas de camélidos naturalistas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Puripica",
+      "type": "PLACE",
+      "forms": [
+        "Puripica"
+      ],
+      "known_as": null,
+      "description": "Sector del Salar de Atacama con representaciones rupestres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "Caleta Huelén",
+      "type": "PLACE",
+      "forms": [
+        "Caleta Huelén"
+      ],
+      "known_as": null,
+      "description": "Sector costero en la desembocadura del Río Loa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "Gobernación de Nueva Toledo",
+      "type": "PLACE",
+      "forms": [
+        "la Gobernación de Nueva Toledo",
+        "Gobernación de Nueva Toledo"
+      ],
+      "known_as": null,
+      "description": "Gobernación colonial otorgada a Diego de Almagro en 1534.",
+      "time": {
+        "value": "1534",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1534"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Diego de Almagro",
+      "type": "PERSON",
+      "forms": [
+        "Diego de Almagro"
+      ],
+      "known_as": null,
+      "description": "Conquistador español receptor de la Gobernación de Nueva Toledo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "Iglesia Católica",
+      "type": "ORG",
+      "forms": [
+        "la primera Iglesia Católica",
+        "Iglesia Católica"
+      ],
+      "known_as": null,
+      "description": "Institución religiosa católica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e53",
+      "name": "audiencia de Charcas",
+      "type": "ORG",
+      "forms": [
+        "la audiencia de Charcas"
+      ],
+      "known_as": null,
+      "description": "Audiencia colonial hispana con sede en Charcas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "Provincia de Potosí",
+      "type": "PLACE",
+      "forms": [
+        "la Provincia de Potosí"
+      ],
+      "known_as": null,
+      "description": "Provincia colonial vinculada a Potosí.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e55",
+      "name": "Diócesis del Cuzco",
+      "type": "ORG",
+      "forms": [
+        "la Diócesis del Cuzco"
+      ],
+      "known_as": null,
+      "description": "Circunscripción eclesiástica católica del Cuzco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e56",
+      "name": "cacicazgo",
+      "type": "OTHER",
+      "forms": [
+        "El cacicazgo",
+        "el cacicazgo"
+      ],
+      "known_as": null,
+      "description": "Institución de mando indígena abolida en 1830.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e57",
+      "name": "tierras comunales",
+      "type": "OTHER",
+      "forms": [
+        "las tierras comunales"
+      ],
+      "known_as": null,
+      "description": "Tierras de propiedad colectiva abolidas en 1830.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e58",
+      "name": "Guerra del Pacífico",
+      "type": "EVENT",
+      "forms": [
+        "la Guerra del Pacífico"
+      ],
+      "known_as": null,
+      "description": "Guerra librada entre Chile, Perú y Bolivia entre 1879 y 1884.",
+      "time": {
+        "value": "1879/1884",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1879"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e59",
+      "name": "Estado Chileno",
+      "type": "ORG",
+      "forms": [
+        "El Estado Chileno"
+      ],
+      "known_as": null,
+      "description": "Estado de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e60",
+      "name": "San Pedro de Atacama",
+      "type": "PLACE",
+      "forms": [
+        "San Pedro de Atacama"
+      ],
+      "known_as": null,
+      "description": "Localidad y comuna del norte de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e61",
+      "name": "Grete Mostny",
+      "type": "PERSON",
+      "forms": [
+        "Grete Mostny"
+      ],
+      "known_as": null,
+      "description": "Arqueóloga e investigadora que registró el estado del cunza en Peine.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "mantienen vigentes hasta hoy",
+      "predicate": "mantener vigentes",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "formas de vida tradicional"
+        },
+        {
+          "role": "junto a",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "junto a",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "\"hasta hoy\" se trata como indicación de vigencia actual, no como fecha datable; el predicado conserva \"vigentes\" porque forma parte de la expresión verbal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 222,
+        "text": "Las comunidades atacameñas mantienen vigentes hasta hoy, formas de vida tradicional junto a los oasis y quebradas del Río Loa y el Salar de Atacama, sin perder contacto con los centros urbanos y la sociedad chilena actual.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sin perder contacto",
+      "predicate": "no perder contacto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "contacto"
+        },
+        {
+          "role": "con",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Se extrae como afirmación con negación conservada; el sujeto elidido son las comunidades atacameñas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 222,
+        "text": "Las comunidades atacameñas mantienen vigentes hasta hoy, formas de vida tradicional junto a los oasis y quebradas del Río Loa y el Salar de Atacama, sin perder contacto con los centros urbanos y la sociedad chilena actual.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es el nombre que los españoles le dieron",
+      "predicate": "dar el nombre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "Atacama"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "en el siglo XVI"
+      },
+      "confidence": 0.95,
+      "notes": "La expresión \"el nombre que... le dieron\" se normaliza como \"dar el nombre\"; el objeto pronominal \"le\" se resuelve como la población andina/atacameños.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 224,
+        "char_end": 361,
+        "text": "La palabra Atacama es el nombre que los españoles le dieron a la población andina que habitaba esta región a su llegada, en el siglo XVI.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "habitaba",
+      "predicate": "habitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "en el siglo XVI"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo de la relativa se toma de \"a su llegada, en el siglo XVI\".",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 224,
+        "char_end": 361,
+        "text": "La palabra Atacama es el nombre que los españoles le dieron a la población andina que habitaba esta región a su llegada, en el siglo XVI.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "utilizaban",
+      "predicate": "utilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "denominar la geografía local y los distintos paisajes ecológicos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "Durante los siglos previos a la invasión europea"
+      },
+      "confidence": 0.9,
+      "notes": "El período no puede convertirse en un valor datable preciso; se conserva como tiempo unknown.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 362,
+        "char_end": 530,
+        "text": "Durante los siglos previos a la invasión europea, los atacameños utilizaban una lengua no escrita para denominar la geografía local y los distintos paisajes ecológicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "existieron",
+      "predicate": "existir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "estilos de arte rupestre propios de este territorio"
+        }
+      ],
+      "time": {
+        "value": "-2000/1500",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "a partir del segundo milenio antes de Cristo"
+      },
+      "confidence": 0.75,
+      "notes": "El literal contiene 'arte rupestre', que es entidad e9; por la regla 4 debería separarse, pero el inventario registra la forma completa 'estilos de arte rupestre propios de este territorio' como e9. Se prefiere entity e9.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 904,
+        "text": "A pesar que a partir del segundo milenio antes de Cristo existieron estilos de arte rupestre propios de este territorio y que los grabados, geoglifos y pinturas fueron elaborados hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII), hoy sólo poseemos fragmentos escritos de esta lengua a partir de glosarios, recopilaciones y registros etnográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e9"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '-2000/1500' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "fueron elaborados",
+      "predicate": "elaborar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los grabados"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "geoglifos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "pinturas"
+        }
+      ],
+      "time": {
+        "value": "1500/1700",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII)"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente: los objetos elaborados son los grabados, geoglifos y pinturas. La fecha se toma de la mención de los siglos XVI y XVII.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 904,
+        "text": "A pesar que a partir del segundo milenio antes de Cristo existieron estilos de arte rupestre propios de este territorio y que los grabados, geoglifos y pinturas fueron elaborados hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII), hoy sólo poseemos fragmentos escritos de esta lengua a partir de glosarios, recopilaciones y registros etnográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "poseemos",
+      "predicate": "poseer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nosotros"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sólo fragmentos escritos de esta lengua"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "hoy"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto es implícito y se resuelve como 'nosotros'. El objeto incluye 'esta lengua', forma de e10; se mantiene como literal por fidelidad al fragmento, con menor confianza.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 904,
+        "text": "A pesar que a partir del segundo milenio antes de Cristo existieron estilos de arte rupestre propios de este territorio y que los grabados, geoglifos y pinturas fueron elaborados hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII), hoy sólo poseemos fragmentos escritos de esta lengua a partir de glosarios, recopilaciones y registros etnográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": [
+        "literal_not_in_unit: 'nosotros'",
+        "literal_not_in_unit: 'sólo fragmentos escritos de esta lengua'",
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: kind=unknown requires a null value; dropped 'hoy'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "fragmentos escritos de esta lengua"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "glosarios"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "recopilaciones"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "registros etnográficos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "hoy"
+      },
+      "confidence": 0.55,
+      "notes": "Afirmación derivada de la construcción nominal 'a partir de glosarios, recopilaciones y registros etnográficos'; no hay verbo explícito para ese hecho.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 904,
+        "text": "A pesar que a partir del segundo milenio antes de Cristo existieron estilos de arte rupestre propios de este territorio y que los grabados, geoglifos y pinturas fueron elaborados hasta los primeros siglos de la llegada de los españoles (siglos XVI y XVII), hoy sólo poseemos fragmentos escritos de esta lengua a partir de glosarios, recopilaciones y registros etnográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: kind=unknown requires a null value; dropped 'hoy'"
+      ]
+    },
+    {
+      "predicate_text": "utilizaban como lengua principal",
+      "predicate": "utilizar como lengua principal",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "del siglo XIX e inicios del siglo XX"
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se toma de la referencia a los lingüistas y viajeros del siglo XIX e inicios del siglo XX.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 906,
+        "char_end": 1130,
+        "text": "Según los primeros lingüistas y viajeros del siglo XIX e inicios del siglo XX, las comunidades atacameñas utilizaban como lengua principal el cunza y se denominaban junto a su territorio con el vocablo compuesto Licán-Antai.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se denominaban junto a su territorio con el vocablo compuesto",
+      "predicate": "denominarse junto a su territorio con el vocablo compuesto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "del siglo XIX e inicios del siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "Verbo pronominal; el sujeto son las comunidades atacameñas.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 906,
+        "char_end": 1130,
+        "text": "Según los primeros lingüistas y viajeros del siglo XIX e inicios del siglo XX, las comunidades atacameñas utilizaban como lengua principal el cunza y se denominaban junto a su territorio con el vocablo compuesto Licán-Antai.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se extienden",
+      "predicate": "extenderse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los antiguos topónimos"
+        },
+        {
+          "role": "hasta",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "hasta",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "hasta",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El marcador \"hasta\" se repite para los lugares coordinados. No se incluye Argentina ni Bolivia como argumentos separados porque aparecen dentro de sintagmas con entidades del inventario ya extraídas.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1131,
+        "char_end": 1369,
+        "text": "En la actualidad, los antiguos topónimos con que ellos nombraron esta extensa región se extienden hasta la vecina Puna de Atacama, sectores de la Provincia de Jujuy en Argentina y del Departamento de Lípez, en el altiplano sur de Bolivia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era utilizado",
+      "predicate": "utilizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "lengua dominante"
+        }
+      ],
+      "time": {
+        "value": "1600/1700",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A fines del siglo XVII"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva refleja: el cunza es lo utilizado. El complemento 'como lengua dominante' se conserva con su marcador.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1370,
+        "char_end": 1584,
+        "text": "A fines del siglo XVII, el cunza era aún utilizado como lengua dominante y el uso de intérpretes era necesario para los españoles que cruzaban los ayllus de San Pedro, Toconao, Soncor, Socaire y Peine, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'era utilizado'"
+      ]
+    },
+    {
+      "predicate_text": "era necesario",
+      "predicate": "ser necesario",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el uso de intérpretes"
+        },
+        {
+          "role": "para",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600/1700",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A fines del siglo XVII"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es 'el uso de intérpretes'; el destinatario o beneficiario es 'los españoles'.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1370,
+        "char_end": 1584,
+        "text": "A fines del siglo XVII, el cunza era aún utilizado como lengua dominante y el uso de intérpretes era necesario para los españoles que cruzaban los ayllus de San Pedro, Toconao, Soncor, Socaire y Peine, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cruzaban",
+      "predicate": "cruzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600/1700",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A fines del siglo XVII"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'que cruzaban' se resuelve como los españoles. La expresión 'entre otros' se deja fuera por no ser una entidad del inventario.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1370,
+        "char_end": 1584,
+        "text": "A fines del siglo XVII, el cunza era aún utilizado como lengua dominante y el uso de intérpretes era necesario para los españoles que cruzaban los ayllus de San Pedro, Toconao, Soncor, Socaire y Peine, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo como consecuencia",
+      "predicate": "tener como consecuencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la extinción progresiva del cunza"
+        }
+      ],
+      "time": {
+        "value": "XVI/XIX",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "El objeto contiene \"cunza\", que es entidad del inventario; se mantiene como literal por ser una nominalización no entidad con sustantivo principal \"extinción\".",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1586,
+        "char_end": 1755,
+        "text": "El proceso de hispanización y asentamiento iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX tuvo como consecuencia la extinción progresiva del cunza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "iniciado",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "en el siglo XVI"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho mencionado de paso en participio; se extrae con su fecha propia.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1586,
+        "char_end": 1755,
+        "text": "El proceso de hispanización y asentamiento iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX tuvo como consecuencia la extinción progresiva del cunza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "intensificado",
+      "predicate": "intensificar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "en el siglo XIX"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho mencionado de paso en participio; se extrae con su fecha propia.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1586,
+        "char_end": 1755,
+        "text": "El proceso de hispanización y asentamiento iniciado tardíamente en el siglo XVI e intensificado en el siglo XIX tuvo como consecuencia la extinción progresiva del cunza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se utilizaban",
+      "predicate": "utilizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva refleja con cuatro objetos coordinados. El siglo XIX se codifica como año 1800 según el formato disponible.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1756,
+        "char_end": 2147,
+        "text": "Durante el siglo XIX, en Atacama, se utilizaban paralelamente cuatro lenguas: cunza, aymará, quechua y español, sin embargo, la imposición del español como lengua oficial, el proceso de integración escolar, frecuentes migraciones a centros urbanos y el incremento de empresas mineras y turísticas en la región, fueron contribuyendo a la nula preservación de esta lengua entre sus habitantes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron contribuyendo",
+      "predicate": "contribuir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la imposición del español como lengua oficial"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el proceso de integración escolar"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "frecuentes migraciones a centros urbanos"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el incremento de empresas mineras y turísticas en la región"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "la nula preservación de esta lengua"
+        }
+      ],
+      "time": {
+        "value": "1800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XIX"
+      },
+      "confidence": 0.8,
+      "notes": "El primer sujeto contiene 'español', entidad e25; se mantiene como literal por ser una expresión nominal no separable claramente con el marcador del texto. 'Esta lengua' se resuelve como cunza (e10), pero se conserva literal por fidelidad.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1756,
+        "char_end": 2147,
+        "text": "Durante el siglo XIX, en Atacama, se utilizaban paralelamente cuatro lenguas: cunza, aymará, quechua y español, sin embargo, la imposición del español como lengua oficial, el proceso de integración escolar, frecuentes migraciones a centros urbanos y el incremento de empresas mineras y turísticas en la región, fueron contribuyendo a la nula preservación de esta lengua entre sus habitantes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10",
+        "e25"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "mantienen fragmentos y mezclas",
+      "predicate": "mantener fragmentos y mezclas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "fiestas y ceremonias tradicionales"
+        },
+        {
+          "role": "de",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "otras lenguas andinas"
+        },
+        {
+          "role": "con",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "ciertas localidades"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "aún"
+      },
+      "confidence": 0.9,
+      "notes": "Se aplica la regla 4: el sustantivo regido 'fragmentos y mezclas' pasa al predicado; 'del cunza' se separa como argumento con marcador 'de' (e10) y 'y el español' como argumento con marcador 'con' (e25), repitiendo el marcador introducido por 'con'.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2149,
+        "char_end": 2292,
+        "text": "En ciertas localidades, fiestas y ceremonias tradicionales aún mantienen fragmentos y mezclas del cunza con otras lenguas andinas y el español.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se ofrecen",
+      "predicate": "ofrecer",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "alimentos y bebidas"
+        },
+        {
+          "role": "a",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El Convido se toma como marco de la ceremonia; los destinatarios coordinados comparten el mismo marcador 'a'.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2293,
+        "char_end": 2535,
+        "text": "Por ejemplo en el Convido, ceremonia en la que se ofrecen alimentos y bebidas a la madre tierra o Patahoiri; al agua o tata-putarajni y también a los antepasados míticos o Mallkus que siguen vivos en las cumbres volcánicas y cerros tutelares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "subsisten",
+      "predicate": "subsistir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las prácticas en torno a la religión y el culto de origen prehispánico"
+        },
+        {
+          "role": "con",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "actualmente"
+      },
+      "confidence": 0.85,
+      "notes": "'Actualmente' se conserva como mención temporal, pero no permite una fecha acotable.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2537,
+        "char_end": 2755,
+        "text": "En Atacama actualmente las prácticas en torno a la religión y el culto de origen prehispánico subsisten de distintas formas con la religión católica y evangélica, generando matices y particularidades en cada comunidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "generando",
+      "predicate": "generar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las prácticas en torno a la religión y el culto de origen prehispánico"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "matices y particularidades"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "actualmente"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto elidido del gerundio se resuelve como las prácticas mencionadas; 'cada comunidad' se identifica con las comunidades atacameñas del inventario.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2537,
+        "char_end": 2755,
+        "text": "En Atacama actualmente las prácticas en torno a la religión y el culto de origen prehispánico subsisten de distintas formas con la religión católica y evangélica, generando matices y particularidades en cada comunidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se siguen celebrando",
+      "predicate": "celebrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva refleja con objetos coordinados; el sujeto agente no se expresa.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 2914,
+        "text": "Las festividades atacameñas que se siguen celebrando son el carnaval, la limpia de canales, el floramiento del ganado y el culto a los antepasados o gentiles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dan",
+      "predicate": "dar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Las manifestaciones del culto y las ceremonias"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "el interior de cada unidad familiar"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva refleja; 'nivel de las comunidades' se resuelve como las comunidades atacameñas del inventario.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2915,
+        "char_end": 3042,
+        "text": "Las manifestaciones del culto y las ceremonias se dan a nivel de las comunidades y también al interior de cada unidad familiar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'",
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "posee",
+      "predicate": "poseer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un santo patrono"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'Cada comunidad' se resuelve como las comunidades atacameñas del inventario.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3043,
+        "char_end": 3283,
+        "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "protege",
+      "predicate": "proteger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un santo patrono"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "al pueblo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto se resuelve por la relativa desde 'un santo patrono'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3043,
+        "char_end": 3283,
+        "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "son originarios",
+      "predicate": "ser originarios",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "todos sus miembros"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "donde"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El relativo 'donde' se mantiene como literal porque no identifica claramente una entidad del inventario.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3043,
+        "char_end": 3283,
+        "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "son venerados",
+      "predicate": "venerar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios santos más"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "función de atributos particulares"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Pasiva sin agente; la expresión 'en función de atributos particulares' se copia con su marcador.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3043,
+        "char_end": 3283,
+        "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se le atribuye",
+      "predicate": "atribuir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la protección del ganado"
+        },
+        {
+          "role": "a",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva refleja; 'le' se resuelve como San Antonio por el ejemplo inmediatamente anterior.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3043,
+        "char_end": 3283,
+        "text": "Cada comunidad posee un santo patrono que protege al pueblo, de donde son originarios todos sus miembros y varios santos más son venerados en función de atributos particulares, como la protección del ganado que se le atribuye a San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "crean",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus propios calendarios ceremoniales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'Las comunidades' se resuelve como las comunidades atacameñas del inventario.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3284,
+        "char_end": 3514,
+        "text": "De esta manera, las comunidades crean sus propios calendarios ceremoniales en los cuales ordenan y señalan las fechas correspondientes a cada hito, reunión y festividad del año en curso en armonía con el ciclo agrícola y ganadero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordenan",
+      "predicate": "ordenar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fechas correspondientes a cada hito, reunión y festividad del año en curso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido se resuelve como las comunidades atacameñas; el objeto aparece dentro de la relativa 'en los cuales'.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3284,
+        "char_end": 3514,
+        "text": "De esta manera, las comunidades crean sus propios calendarios ceremoniales en los cuales ordenan y señalan las fechas correspondientes a cada hito, reunión y festividad del año en curso en armonía con el ciclo agrícola y ganadero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "señalan",
+      "predicate": "señalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fechas correspondientes a cada hito, reunión y festividad del año en curso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido se resuelve como las comunidades atacameñas; comparte objeto con 'ordenan'.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3284,
+        "char_end": 3514,
+        "text": "De esta manera, las comunidades crean sus propios calendarios ceremoniales en los cuales ordenan y señalan las fechas correspondientes a cada hito, reunión y festividad del año en curso en armonía con el ciclo agrícola y ganadero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reunión",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cada hito, reunión y festividad del año en curso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.4,
+      "notes": "Afirmación dudosa: 'reunión' funciona como sustantivo dentro de una enumeración, no como predicado verbal claro; se registra con baja confianza.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3284,
+        "char_end": 3514,
+        "text": "De esta manera, las comunidades crean sus propios calendarios ceremoniales en los cuales ordenan y señalan las fechas correspondientes a cada hito, reunión y festividad del año en curso en armonía con el ciclo agrícola y ganadero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reciben",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "contingentes poblacionales y bienes"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "el altiplano que rodea al lago Titicaca"
+        }
+      ],
+      "time": {
+        "value": "0400",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0400"
+      },
+      "confidence": 0.9,
+      "notes": "El literal 'el altiplano que rodea al lago Titicaca' contiene la entidad e38, por lo que debería separarse; se mantiene aquí como literal por no poder representar adecuadamente la relación con el inventario.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 148,
+        "text": "0400\nLos oasis atacameños reciben contingentes poblacionales y bienes provenientes del altiplano que rodea al lago Titicaca, conocidos como Tiwanaku",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e38"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conocidos como",
+      "predicate": "conocer como",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "contingentes poblacionales y bienes"
+        },
+        {
+          "role": "atributo",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0400",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0400"
+      },
+      "confidence": 0.75,
+      "notes": "Se interpreta que 'conocidos como Tiwanaku' se refiere a los contingentes y bienes provenientes del altiplano.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 148,
+        "text": "0400\nLos oasis atacameños reciben contingentes poblacionales y bienes provenientes del altiplano que rodea al lago Titicaca, conocidos como Tiwanaku",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'conocer como'"
+      ]
+    },
+    {
+      "predicate_text": "alcanzan",
+      "predicate": "alcanzar la mayor perfección y auge",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los tejidos, el trabajo en madera, metales y cerámica"
+        },
+        {
+          "role": "de",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0500"
+      },
+      "confidence": 0.9,
+      "notes": "Se aplica la regla 4: 'de la Cultura San Pedro' contiene la entidad e39, por lo que el sustantivo rector pasa al predicado y la entidad queda como argumento con marcador 'de'. El objeto 'su mayor perfección y auge' es una valoración/resultado no entidad y se integra en el predicado para conservar lo afirmado.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 150,
+        "char_end": 268,
+        "text": "0500\nLos tejidos, el trabajo en madera, metales y cerámica de la Cultura San Pedro alcanzan su mayor perfección y auge",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se construyen",
+      "predicate": "construir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cementerios"
+        },
+        {
+          "role": "junto a",
+          "entity": null,
+          "literal": "los grandes poblados"
+        }
+      ],
+      "time": {
+        "value": "0900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0900"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva refleja sin agente; los cementerios son el objeto.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 270,
+        "char_end": 421,
+        "text": "0900\nJunto a los grandes poblados se construyen cementerios donde luego se levantan monumentos funerarios de origen altiplánico conocidos como chullpas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se levantan",
+      "predicate": "levantar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "cementerios"
+        }
+      ],
+      "time": {
+        "value": "0900/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "luego"
+      },
+      "confidence": 0.85,
+      "notes": "'Luego' indica posterioridad respecto de la construcción de cementerios fechada en 0900; no da una fecha precisa.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 270,
+        "char_end": 421,
+        "text": "0900\nJunto a los grandes poblados se construyen cementerios donde luego se levantan monumentos funerarios de origen altiplánico conocidos como chullpas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "son anexadas",
+      "predicate": "anexar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1450",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1450"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: Túpac Inka Yupanqui es el sujeto.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 423,
+        "char_end": 571,
+        "text": "1450\nLas poblaciones atacameñas son anexadas al Tawantinsuyo por Túpac Inka Yupanqui quien decide formar el Collasuyo o parte meridional del Imperio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decide formar",
+      "predicate": "decidir formar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1450",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1450"
+      },
+      "confidence": 0.95,
+      "notes": "Se conserva 'decidir' porque el verbo cambia lo afirmado: no se afirma directamente la formación, sino la decisión de formar el Collasuyo.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 423,
+        "char_end": 571,
+        "text": "1450\nLas poblaciones atacameñas son anexadas al Tawantinsuyo por Túpac Inka Yupanqui quien decide formar el Collasuyo o parte meridional del Imperio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se entierran",
+      "predicate": "enterrar en las quebradas",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "neonatos con ofrendas"
+        },
+        {
+          "role": "de",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "al interior de",
+          "entity": null,
+          "literal": "plazas ceremoniales"
+        }
+      ],
+      "time": {
+        "value": "-1500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-1500"
+      },
+      "confidence": 0.9,
+      "notes": "Se aplica la regla 4: 'las quebradas de Vilama y Tulán' contiene las entidades e45 y e46; el sustantivo rector 'quebradas' pasa al predicado y las entidades quedan como argumentos con el marcador 'de', repetido por coordinación. La pasiva refleja se normaliza como activa.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 573,
+        "char_end": 684,
+        "text": "-1500\nEn las quebradas de Vilama y Tulán se entierran neonatos con ofrendas, al interior de plazas ceremoniales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-1500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "conocidas con el nombre de",
+      "predicate": "conocer con el nombre de",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Primeras representaciones grabadas de camélidos naturalistas"
+        },
+        {
+          "role": "atributo",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-2000"
+      },
+      "confidence": 0.85,
+      "notes": "La entrada no tiene un verbo principal para la existencia de las representaciones; se extrae la denominación.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 686,
+        "char_end": 841,
+        "text": "-2000\nPrimeras representaciones grabadas de camélidos naturalistas conocidas con el nombre de Estilo Kalina en el Río Loa y Puripica en el Salar de Atacama",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'conocer con el nombre de'",
+        "time: value '-2000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "existir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Primeras representaciones grabadas de camélidos naturalistas"
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-2000"
+      },
+      "confidence": 0.7,
+      "notes": "Se infiere la existencia de las representaciones en Río Loa y Puripica a partir de la entrada cronológica sin verbo principal.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 686,
+        "char_end": 841,
+        "text": "-2000\nPrimeras representaciones grabadas de camélidos naturalistas conocidas con el nombre de Estilo Kalina en el Río Loa y Puripica en el Salar de Atacama",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-2000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se edifica",
+      "predicate": "edificar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la primera aldea costera con arquitectura"
+        },
+        {
+          "role": "en",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3000"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva refleja sin agente.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 843,
+        "char_end": 1021,
+        "text": "-3000\nEn Caleta Huelén, desembocadura del Río Loa, se edifica la primera aldea costera con arquitectura, donde las casas contienen enterratorios familiares bajo el piso doméstico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "contienen",
+      "predicate": "contener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las casas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "enterratorios familiares"
+        },
+        {
+          "role": "bajo",
+          "entity": null,
+          "literal": "el piso doméstico"
+        }
+      ],
+      "time": {
+        "value": "-3000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3000"
+      },
+      "confidence": 0.85,
+      "notes": "La relativa 'donde las casas contienen...' se toma como parte de la descripción de la aldea edificada en -3000.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 843,
+        "char_end": 1021,
+        "text": "-3000\nEn Caleta Huelén, desembocadura del Río Loa, se edifica la primera aldea costera con arquitectura, donde las casas contienen enterratorios familiares bajo el piso doméstico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '-3000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "Ingresan",
+      "predicate": "ingresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros grupos cazadores-recolectores"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "las tierras altas del Río Loa"
+        },
+        {
+          "role": "al",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-9000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-9000"
+      },
+      "confidence": 0.9,
+      "notes": "El marcador 'al' se deshace como 'a' según las reglas; se conserva 'al' en el role por coincidir con la forma textual pedida en el ejemplo? Se prefiere role 'a'.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1023,
+        "char_end": 1134,
+        "text": "-9000\nIngresan los primeros grupos cazadores-recolectores a las tierras altas del Río Loa y al Salar de Atacama",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": [
+        "marker_not_normalized: 'al'",
+        "time: value '-9000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "denominan",
+      "predicate": "denominar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1534",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1534"
+      },
+      "confidence": 0.9,
+      "notes": "Se entiende que los españoles denominan Atacama al territorio/población referida por e5.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1136,
+        "char_end": 1284,
+        "text": "1534\nLos españoles denominan e incluyen a Atacama dentro de los límites de la Gobernación de Nueva Toledo, otorgada ese mismo año a Diego de Almagro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluyen",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "dentro de",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1534",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1534"
+      },
+      "confidence": 0.95,
+      "notes": "Coordinación con el mismo sujeto y objeto; se mantiene una afirmación por predicado distinto.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1136,
+        "char_end": 1284,
+        "text": "1534\nLos españoles denominan e incluyen a Atacama dentro de los límites de la Gobernación de Nueva Toledo, otorgada ese mismo año a Diego de Almagro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "otorgada",
+      "predicate": "otorgar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e51",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1534",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "ese mismo año"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente elidido en 'otorgada ese mismo año a Diego de Almagro'; el agente se interpreta como Diego de Almagro por la construcción 'a Diego de Almagro'.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1136,
+        "char_end": 1284,
+        "text": "1534\nLos españoles denominan e incluyen a Atacama dentro de los límites de la Gobernación de Nueva Toledo, otorgada ese mismo año a Diego de Almagro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se levanta",
+      "predicate": "levantar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1557",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1557"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: la iglesia levantada es objeto. 'Atacama la Alta' es forma del inventario de e5.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1286,
+        "char_end": 1401,
+        "text": "1557\nSe levanta la primera Iglesia Católica en Atacama la Alta, cuyo centro se encuentra en los ayllus de San Pedro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encuentra",
+      "predicate": "encontrarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "su centro"
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La relativa 'cuyo centro se encuentra...' no toma la fecha de la entrada; se trata como ubicación atemporal. El posesivo 'su' se resuelve como la primera Iglesia Católica, pero el literal continuo es 'su centro'.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1286,
+        "char_end": 1401,
+        "text": "1557\nSe levanta la primera Iglesia Católica en Atacama la Alta, cuyo centro se encuentra en los ayllus de San Pedro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'su centro'"
+      ]
+    },
+    {
+      "predicate_text": "se ven obligadas a pagar",
+      "predicate": "pagar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tributo"
+        }
+      ],
+      "time": {
+        "value": "1770",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1770"
+      },
+      "confidence": 0.95,
+      "notes": "Se omite 'verse obligadas a' como auxiliar que no cambia el hecho afirmado.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1403,
+        "char_end": 1595,
+        "text": "1770\nLas comunidades atacameñas se ven obligadas a pagar tributo. Por objeto de la dispersión poblacional, el tráfico e intercambio, la zona se percibe como un espacio despoblado o deshabitado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se percibe",
+      "predicate": "percibir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "un espacio despoblado o deshabitado"
+        }
+      ],
+      "time": {
+        "value": "1770",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1770"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva refleja sin agente; 'la zona' se resuelve como Atacama. La causa se menciona como 'Por objeto de...' pero no se extrae como argumento por no tener marcador claro en la estructura verbal.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1403,
+        "char_end": 1595,
+        "text": "1770\nLas comunidades atacameñas se ven obligadas a pagar tributo. Por objeto de la dispersión poblacional, el tráfico e intercambio, la zona se percibe como un espacio despoblado o deshabitado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "formar parte de",
+      "predicate": "formar parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e53",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e54",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1807/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Luego de"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho anterior a 1807, sin fecha precisa; se acota como anterior-abierto respecto de la anexión de 1807.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1597,
+        "char_end": 1754,
+        "text": "1807\nLuego de formar parte de la audiencia de Charcas y de la Provincia de Potosí, Atacama es anexada a la jurisdicción eclesiástica de la Diócesis del Cuzco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'formar parte de'"
+      ]
+    },
+    {
+      "predicate_text": "es anexada",
+      "predicate": "anexar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e55",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1807",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1807"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1597,
+        "char_end": 1754,
+        "text": "1807\nLuego de formar parte de la audiencia de Charcas y de la Provincia de Potosí, Atacama es anexada a la jurisdicción eclesiástica de la Diócesis del Cuzco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son abolidos",
+      "predicate": "abolir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e56",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e57",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1830",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1830"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; sujetos coordinados en la activa pasan a objetos.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1756,
+        "char_end": 1911,
+        "text": "1830\nEl cacicazgo y las tierras comunales son abolidos, mientras se instaura una nueva sociedad donde dominan los burócratas, terratenientes y mercachifles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se instaura",
+      "predicate": "instaurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una nueva sociedad"
+        }
+      ],
+      "time": {
+        "value": "1830",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1830"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva refleja sin agente.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1756,
+        "char_end": 1911,
+        "text": "1830\nEl cacicazgo y las tierras comunales son abolidos, mientras se instaura una nueva sociedad donde dominan los burócratas, terratenientes y mercachifles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "dominan",
+      "predicate": "dominar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los burócratas, terratenientes y mercachifles"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "una nueva sociedad"
+        }
+      ],
+      "time": {
+        "value": "1830",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1830"
+      },
+      "confidence": 0.8,
+      "notes": "La relativa 'donde dominan...' se refiere a la nueva sociedad instaurada en 1830.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1756,
+        "char_end": 1911,
+        "text": "1830\nEl cacicazgo y las tierras comunales son abolidos, mientras se instaura una nueva sociedad donde dominan los burócratas, terratenientes y mercachifles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'",
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "Estalla",
+      "predicate": "estallar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e58",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1879"
+      },
+      "confidence": 1.0,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1913,
+        "char_end": 1948,
+        "text": "1879\nEstalla la Guerra del Pacífico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continúan movilizándose",
+      "predicate": "movilizarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": null,
+          "literal": "las quebradas orientales andinas"
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.95,
+      "notes": "La coordinación con 'entre' reparte el marcador; 'las quebradas orientales andinas' no está en el inventario.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1950,
+        "char_end": 2090,
+        "text": "1880\nA pesar de la presencia hispana, los atacameños continúan movilizándose entre la costa, el altiplano y las quebradas orientales andinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consolida",
+      "predicate": "consolidar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e59",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su dominio territorial"
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "exploraciones y actividades mineras"
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2092,
+        "char_end": 2264,
+        "text": "1904\nEl Estado Chileno consolida su dominio territorial con exploraciones y actividades mineras. Muchos atacameños se incorporan a estas labores como operarios o carreteros",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se incorporan",
+      "predicate": "incorporarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "estas labores"
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "operarios"
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "carreteros"
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "confidence": 0.9,
+      "notes": "'Muchos atacameños' se resuelve como los atacameños del inventario; 'estas labores' retoma exploraciones y actividades mineras.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2092,
+        "char_end": 2264,
+        "text": "1904\nEl Estado Chileno consolida su dominio territorial con exploraciones y actividades mineras. Muchos atacameños se incorporan a estas labores como operarios o carreteros",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprueba",
+      "predicate": "comprobar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e61",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "que el cunza ya no forma parte de la lengua de sus habitantes"
+        }
+      ],
+      "time": {
+        "value": "1954",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1954"
+      },
+      "confidence": 0.95,
+      "notes": "La subordinada de contenido se copia sin 'que'; contiene la entidad cunza, pero se conserva por ser oración subordinada de lo comprobado.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 2266,
+        "char_end": 2486,
+        "text": "1954\nEn la localidad de Peine, en San Pedro de Atacama, Grete Mostny comprueba que el cunza ya no forma parte de la lengua de sus habitantes, registrándose únicamente en cantos ceremoniales y en la toponimia de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "registrándose",
+      "predicate": "registrarse",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "cantos ceremoniales"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la toponimia de la región"
+        }
+      ],
+      "time": {
+        "value": "1954",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1954"
+      },
+      "confidence": 0.85,
+      "notes": "El gerundio comparte la fecha de la comprobación; el cunza es el registrado.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 2266,
+        "char_end": 2486,
+        "text": "1954\nEn la localidad de Peine, en San Pedro de Atacama, Grete Mostny comprueba que el cunza ya no forma parte de la lengua de sus habitantes, registrándose únicamente en cantos ceremoniales y en la toponimia de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 33,
+    "answered": 33,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      9,
+      17,
+      20
+    ]
+  }
+}

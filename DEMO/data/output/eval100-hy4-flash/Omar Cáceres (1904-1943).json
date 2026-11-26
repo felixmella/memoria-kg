@@ -1,0 +1,2457 @@
+{
+  "source": {
+    "doc_id": "Omar Cáceres (1904-1943)",
+    "article_id": "Omar Cáceres (1904-1943)",
+    "title": "Omar Cáceres (1904-1943)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-760.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Omar Cáceres (1904-1943)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 13,
+        "n_chars": 2494,
+        "text_sha1": "340a7faa1a47cafea68c7faa24c75339e1472a1d"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Omar Cáceres (1904-1943)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 13,
+        "n_units": 8,
+        "n_chars": 873,
+        "text_sha1": "63a7ac0b9df62363425417f188f833da15e2cc05"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "tencent/Hy4-flash",
+    "started_at": "2026-11-26T15:32:49+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 21,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Omar Cáceres (1904-1943)",
+      "document_digest": "2af1bf9d1001",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "1cfd2313ddf3abc19f94627554e6a1c4",
+    "failures": [
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'han permitido'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"resultaron\", \"predicate\": \"resultar intactos\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"sólo un par de ejemplares\"}, {\"role\": \"de\", \"entity\": null, \"literal\": \"este destino\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Se conserva el adjetivo 'intactos' como parte del predicado. No participa ninguna entidad del inventario como argumento.\"}, {\"predicate_text\": \"se cuentan\", \"predicate\": \"contarse\", \"args\": [{\"role\": \"entre\", \"entity\": null, \"literal\": \"los que hoy permanecen en la Biblioteca Nacional\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"hoy\"}, \"confidence\": 0.6, \"notes\": \"El literal contiene la entidad e6, por lo que debería separarse; al no poder extraerse sin forzar el texto, se baja la confianza.\"}, {\"predicate_text\": \"permanecen\", \"predicate\": \"permanecer\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los\"}, {\"role\": \"en\", \"entity\": \"e6\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": true, \"raw_mention\": \"hoy\"}, \"confidence\": 0.7, \"notes\": \"El pronombre 'los' retoma ejemplares del libro; no es valor válido, pero no hay una expresión nominal continua equivalente en la unidad.\"}, {\"predicate_text\": \"han permitido\", \"predicate\": \"permitir\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los que hoy permanecen en la Biblioteca Nacional\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las posteriores reediciones de esta obra\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"posteriores\"}, \"confidence\": 0.6, \"notes\": \"El sujeto contiene la entidad e6 y el objeto contiene la entidad e2; no se fuerza la separación y se baja la confianza.\"}]}"
+      },
+      {
+        "units": [
+          9
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'encuentra'\n{\"unit\": 9, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"no estuvo ajeno\", \"predicate\": \"no estar ajeno\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": null, \"literal\": \"esta profecía autocumplida\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.55, \"notes\": \"Afirmación retórica/valorativa sobre Omar Cáceres; se conserva con baja confianza. 'Esta profecía autocumplida' se resuelve por el contexto como la profecía de que la poesía envuelve a los poetas en un aura trágica.\"}, {\"predicate_text\": \"encuentra\", \"predicate\": \"encontrar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la muerte\"}], \"time\": {\"value\": \"1943\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"El sujeto es Omar Cáceres; la fecha se toma del tema y de la cronología, especialmente unidades 10 y 20.\"}, {\"predicate_text\": \"encontró\", \"predicate\": \"encontrar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la muerte\"}, {\"role\": \"en\", \"entity\": null, \"literal\": \"circunstancias aún confusas\"}, {\"role\": \"en\", \"entity\": \"e19\", \"literal\": null}, {\"role\": \"con\", \"entity\": null, \"literal\": \"la cabeza rota\"}, {\"role\": \"con\", \"entity\": null, \"literal\": \"los bolsillos vacíos\"}], \"time\": {\"value\": \"1943\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": \"La fecha se toma del tema y de la cronología; la unidad 20 precisa el parte oficial con fecha 6 de septiembre de 1943.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 3165,
+        "cached_tokens": 2048,
+        "completion_tokens": 1650,
+        "cost": 0.0005479839995904,
+        "entities": 25,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 6597,
+        "cached_tokens": 4608,
+        "completion_tokens": 4864,
+        "cost": 0.0015198379990784,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 6582,
+        "cached_tokens": 6400,
+        "completion_tokens": 913,
+        "cost": 0.00028849299872,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 6594,
+        "cached_tokens": 6400,
+        "completion_tokens": 1853,
+        "cost": 0.00055347299872,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3,
+          9
+        ],
+        "prompt_tokens": 6576,
+        "cached_tokens": 6400,
+        "completion_tokens": 964,
+        "cost": 0.00030240399871999995,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 142,
+      "text": "Hablar de Omar Cáceres es hablar de Defensa del ídolo (1934), el libro que lo situó de manera definitiva en la mitología de la poesía chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 143,
+      "char_end": 424,
+      "text": "Este libro, el único publicado por Cáceres y además prologado por Vicente Huidobro, es expresión poética de las corrientes más profundas de las vanguardias literarias, y sufrió desde el comienzo el sino trágico, incluso maldito, que acompañó a su autor durante su corta existencia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 425,
+      "char_end": 591,
+      "text": "Apenas salido de la editorial, el poeta, enfurecido por la serie de erratas contenidas en el libro, juntó todos los ejemplares y los convirtió en una inmensa hoguera.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 592,
+      "char_end": 808,
+      "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 810,
+      "char_end": 1124,
+      "text": "Cáceres, quien nació en Cauquenes el 5 de julio de 1904, comenzó a vincularse al ambiente artístico y poético en la agitada década de 1920, en que compartió con poetas como Pablo de Rokha y Ángel Cruchaga Santa María, al tiempo que comenzó a dedicarse a la crítica literaria, principalmente en el Diario ilustrado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1125,
+      "char_end": 1248,
+      "text": "Por esos años, además, Omar Cáceres se acercó al Partido Comunista, partido por el que llegó a ser precandidato a diputado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1250,
+      "char_end": 1667,
+      "text": "Incluído por Rubén Azócar en la antología La poesía chilena moderna (1931), y en la polémica Antología de poesía chilena nueva (1935) elaborada por Volodia Teitelboim y Eduardo Anguita, Omar Cáceres era un verdadero animal poético, poseedor de una lírica profunda y cuestionadora que, en una constante actitud de exploración y desintegración del Yo, se sumerge en múltiples referencias al propio quehacer del creador.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1668,
+      "char_end": 1782,
+      "text": "Diversos estudios y notas de prensa se han ocupado de este poeta lúcido y refinado, hasta enigmático en ocasiones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1784,
+      "char_end": 1911,
+      "text": "Se ha vuelto común decir que los poetas suelen estar envueltos en un aura trágica, que suele acompañarlos durante toda su vida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1912,
+      "char_end": 2187,
+      "text": "Omar Cáceres, tal vez uno de nuestros malditos por excelencia, no estuvo ajeno a esta profecía autocumplida en que muchas veces se convierte la poesía, y encontró la muerte en circunstancias aún confusas en una zanja rural de Renca, con la cabeza rota y los bolsillos vacíos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2188,
+      "char_end": 2290,
+      "text": "A fin de cuentas, esa noche de septiembre de 1943 Omar Cáceres sólo continuaba creando su propio mito.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2292,
+      "char_end": 2474,
+      "text": "En 2011, la Biblioteca Nacional adquirió una valiosa colección de documentos del autor, que incluye manuscritos inéditos, correspondencia personal y fotografías originales del autor.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2476,
+      "char_end": 2493,
+      "text": "Luis Omar Cáceres",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 56,
+      "text": "1904\n5 de julio. El poeta Omar Cáceres nace en Cauquenes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 58,
+      "char_end": 117,
+      "text": "1922\nInicia sus estudios de Leyes, los que deja inconclusos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 119,
+      "char_end": 219,
+      "text": "1925\nSe traslada al puerto de San Antonio, donde oficia como secretario del juez Eliodoro Astorquiza",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 221,
+      "char_end": 356,
+      "text": "1927\nAl asumir el gobierno Carlos Ibáñez del Campo, Cáceres pierde su empleo, debido a su actividad política junto al Partido Comunista",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 358,
+      "char_end": 458,
+      "text": "1931\nEntrega tres poemas a Rubén Azócar, quien los publica en su antología La poesía chilena moderna",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 460,
+      "char_end": 595,
+      "text": "1934\nSe publica la primera edición de Defensa del ídolo, que acaba casi íntegramente quemada por su propio autor, el poeta Omar Cáceres",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 597,
+      "char_end": 704,
+      "text": "1935\nEs incluido en la Antología de poesía chilena nueva elaborada por Volodia Teitelboim y Eduardo Anguita",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 706,
+      "char_end": 872,
+      "text": "1943\nOmar Cáceres es encontrado muerto en una zanja de Renca, en circunstancias aún no aclaradas. En el parte oficial, figura el 6 de septiembre como fecha del deceso",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Omar Cáceres",
+      "type": "PERSON",
+      "forms": [
+        "Omar Cáceres",
+        "Cáceres",
+        "el poeta Omar Cáceres",
+        "el poeta",
+        "su autor",
+        "el autor",
+        "Luis Omar Cáceres"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno (1904-1943), autor de Defensa del ídolo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Defensa del ídolo",
+      "type": "WORK",
+      "forms": [
+        "Defensa del ídolo",
+        "el libro",
+        "este libro",
+        "la obra"
+      ],
+      "known_as": null,
+      "description": "Libro de poemas de Omar Cáceres publicado en 1934.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "poesía chilena",
+      "type": "OTHER",
+      "forms": [
+        "la poesía chilena"
+      ],
+      "known_as": null,
+      "description": "Tradición poética de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Vicente Huidobro",
+      "type": "PERSON",
+      "forms": [
+        "Vicente Huidobro"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, prologuista de Defensa del ídolo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "vanguardias literarias",
+      "type": "OTHER",
+      "forms": [
+        "las vanguardias literarias"
+      ],
+      "known_as": null,
+      "description": "Corrientes literarias de comienzos del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "la Biblioteca Nacional"
+      ],
+      "known_as": null,
+      "description": "Institución bibliotecaria chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Cauquenes",
+      "type": "PLACE",
+      "forms": [
+        "Cauquenes"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena, lugar de nacimiento de Omar Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "década de 1920",
+      "type": "EVENT",
+      "forms": [
+        "la agitada década de 1920"
+      ],
+      "known_as": null,
+      "description": "Década del siglo XX en que Cáceres se vinculó al ambiente artístico y poético.",
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "década de 1920"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "Pablo de Rokha",
+      "type": "PERSON",
+      "forms": [
+        "Pablo de Rokha"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno contemporáneo de Omar Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Ángel Cruchaga Santa María",
+      "type": "PERSON",
+      "forms": [
+        "Ángel Cruchaga Santa María"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno contemporáneo de Omar Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "crítica literaria",
+      "type": "OTHER",
+      "forms": [
+        "la crítica literaria"
+      ],
+      "known_as": null,
+      "description": "Actividad intelectual a la que se dedicó Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Diario ilustrado",
+      "type": "WORK",
+      "forms": [
+        "el Diario ilustrado"
+      ],
+      "known_as": null,
+      "description": "Diario chileno en el que Cáceres realizó crítica literaria.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Partido Comunista",
+      "type": "ORG",
+      "forms": [
+        "el Partido Comunista",
+        "partido"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno al que se acercó Omar Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Rubén Azócar",
+      "type": "PERSON",
+      "forms": [
+        "Rubén Azócar"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno que incluyó poemas de Cáceres en una antología.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "La poesía chilena moderna",
+      "type": "WORK",
+      "forms": [
+        "La poesía chilena moderna",
+        "su antología"
+      ],
+      "known_as": null,
+      "description": "Antología publicada por Rubén Azócar en 1931.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Antología de poesía chilena nueva",
+      "type": "WORK",
+      "forms": [
+        "la polémica Antología de poesía chilena nueva",
+        "la Antología de poesía chilena nueva"
+      ],
+      "known_as": null,
+      "description": "Antología de 1935 elaborada por Volodia Teitelboim y Eduardo Anguita.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Volodia Teitelboim",
+      "type": "PERSON",
+      "forms": [
+        "Volodia Teitelboim"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno, coautor de la Antología de poesía chilena nueva.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Eduardo Anguita",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Anguita"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, coautor de la Antología de poesía chilena nueva.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Renca",
+      "type": "PLACE",
+      "forms": [
+        "Renca",
+        "una zanja rural de Renca",
+        "una zanja de Renca"
+      ],
+      "known_as": null,
+      "description": "Comuna de Santiago donde fue encontrado muerto Omar Cáceres.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Leyes",
+      "type": "OTHER",
+      "forms": [
+        "Leyes",
+        "sus estudios de Leyes"
+      ],
+      "known_as": null,
+      "description": "Estudios universitarios iniciados por Omar Cáceres en 1922.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "San Antonio",
+      "type": "PLACE",
+      "forms": [
+        "el puerto de San Antonio"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno al que se trasladó Cáceres en 1925.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Eliodoro Astorquiza",
+      "type": "PERSON",
+      "forms": [
+        "el juez Eliodoro Astorquiza"
+      ],
+      "known_as": null,
+      "description": "Juez para quien Cáceres trabajó como secretario.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "gobierno Carlos Ibáñez del Campo",
+      "type": "EVENT",
+      "forms": [
+        "el gobierno Carlos Ibáñez del Campo"
+      ],
+      "known_as": null,
+      "description": "Período de gobierno de Carlos Ibáñez del Campo en Chile.",
+      "time": {
+        "value": "1927/1931",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e24"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Carlos Ibáñez del Campo",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Ibáñez del Campo"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile durante cuyo gobierno Cáceres perdió su empleo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "colección de documentos del autor",
+      "type": "OTHER",
+      "forms": [
+        "una valiosa colección de documentos del autor"
+      ],
+      "known_as": null,
+      "description": "Conjunto de manuscritos, correspondencia y fotografías de Omar Cáceres adquirido por la Biblioteca Nacional en 2011.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "situó",
+      "predicate": "situar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1934"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'el libro' retoma Defensa del ídolo; 'de manera definitiva' es una valoración y no se extrae.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 142,
+        "text": "Hablar de Omar Cáceres es hablar de Defensa del ídolo (1934), el libro que lo situó de manera definitiva en la mitología de la poesía chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicado",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "por",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participio con valor pasivo: Defensa del ídolo fue publicada por Cáceres. La fecha se toma de la unidad 0/18, pero aquí no está escrita ni se afirma directamente en el participio.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 143,
+        "char_end": 424,
+        "text": "Este libro, el único publicado por Cáceres y además prologado por Vicente Huidobro, es expresión poética de las corrientes más profundas de las vanguardias literarias, y sufrió desde el comienzo el sino trágico, incluso maldito, que acompañó a su autor durante su corta existencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "prologado",
+      "predicate": "prologar",
+      "args": [
+        {
+          "role": "por",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Participio con valor pasivo: el libro fue prologado por Vicente Huidobro.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 143,
+        "char_end": 424,
+        "text": "Este libro, el único publicado por Cáceres y además prologado por Vicente Huidobro, es expresión poética de las corrientes más profundas de las vanguardias literarias, y sufrió desde el comienzo el sino trágico, incluso maldito, que acompañó a su autor durante su corta existencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser expresión poética",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Se conserva el sustantivo principal 'expresión poética' en el predicado según la regla 4; 'más profundas' es valoración.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 143,
+        "char_end": 424,
+        "text": "Este libro, el único publicado por Cáceres y además prologado por Vicente Huidobro, es expresión poética de las corrientes más profundas de las vanguardias literarias, y sufrió desde el comienzo el sino trágico, incluso maldito, que acompañó a su autor durante su corta existencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufrió",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el sino trágico"
+        },
+        {
+          "role": "desde",
+          "entity": null,
+          "literal": "el comienzo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "desde el comienzo"
+      },
+      "confidence": 0.7,
+      "notes": "El predicado conserva 'sufrir'; 'incluso maldito' y la relativa sobre el autor son valoraciones retóricas y no se extraen como hechos separados.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 143,
+        "char_end": 424,
+        "text": "Este libro, el único publicado por Cáceres y además prologado por Vicente Huidobro, es expresión poética de las corrientes más profundas de las vanguardias literarias, y sufrió desde el comienzo el sino trágico, incluso maldito, que acompañó a su autor durante su corta existencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "juntó",
+      "predicate": "juntar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "todos los ejemplares"
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'el poeta' es Omar Cáceres; la fecha se toma de la publicación de Defensa del ídolo en 1934.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 425,
+        "char_end": 591,
+        "text": "Apenas salido de la editorial, el poeta, enfurecido por la serie de erratas contenidas en el libro, juntó todos los ejemplares y los convirtió en una inmensa hoguera.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convirtió",
+      "predicate": "convertir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "todos los ejemplares"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "una inmensa hoguera"
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El objeto elidido retoma 'todos los ejemplares'; la fecha se infiere del contexto de la primera edición.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 425,
+        "char_end": 591,
+        "text": "Apenas salido de la editorial, el poeta, enfurecido por la serie de erratas contenidas en el libro, juntó todos los ejemplares y los convirtió en una inmensa hoguera.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "resultaron",
+      "predicate": "resultar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "sólo un par de ejemplares"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "este destino"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.86,
+      "notes": "El hecho se refiere a la suerte de los ejemplares de Defensa del ídolo tras la hoguera mencionada en la unidad anterior; no se da una fecha explícita para este hecho.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 592,
+        "char_end": 808,
+        "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se cuentan",
+      "predicate": "contarse",
+      "args": [
+        {
+          "role": "entre",
+          "entity": null,
+          "literal": "los que hoy permanecen en la Biblioteca Nacional"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "hoy"
+      },
+      "confidence": 0.78,
+      "notes": "La expresión contiene la entidad e6, por lo que se desglosa: predicate 'contarse' con argumento 'entre' como literal continuo que incluye la entidad; se conserva 'hoy' como referencia temporal imprecisa.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 592,
+        "char_end": 808,
+        "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "permanecen",
+      "predicate": "permanecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los"
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "hoy"
+      },
+      "confidence": 0.9,
+      "notes": "El relativo 'los' se resuelve como los ejemplares intactos de Defensa del ídolo; 'hoy' da una referencia temporal no acotable.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 592,
+        "char_end": 808,
+        "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "han sido",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "los que permitieron las posteriores reediciones de esta obra"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "han sido"
+      },
+      "confidence": 0.72,
+      "notes": "Se extrae la identificación de los ejemplares como los que permitieron reediciones; el predicado nominal se normaliza como 'ser'. El atributo incluye la obra e2, por lo que idealmente se desglosaría, pero se mantiene como literal por ser una construcción relativa continua.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 592,
+        "char_end": 808,
+        "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "permitieron",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las posteriores reediciones de esta obra"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido/relativo se resuelve como los ejemplares que permanecen en la Biblioteca Nacional; 'esta obra' es Defensa del ídolo (e2), incluida en el literal por continuidad.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 592,
+        "char_end": 808,
+        "text": "De este destino sólo un par de ejemplares resultaron intactos, entre los cuales se cuentan los que hoy permanecen en la Biblioteca Nacional y que han sido los que permitieron las posteriores reediciones de esta obra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904-07-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 5 de julio de 1904"
+      },
+      "confidence": 0.99,
+      "notes": "El relativo 'quien' retoma Omar Cáceres.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 810,
+        "char_end": 1124,
+        "text": "Cáceres, quien nació en Cauquenes el 5 de julio de 1904, comenzó a vincularse al ambiente artístico y poético en la agitada década de 1920, en que compartió con poetas como Pablo de Rokha y Ángel Cruchaga Santa María, al tiempo que comenzó a dedicarse a la crítica literaria, principalmente en el Diario ilustrado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó a vincularse",
+      "predicate": "vincularse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "al",
+          "entity": null,
+          "literal": "ambiente artístico y poético"
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la agitada década de 1920"
+      },
+      "confidence": 0.9,
+      "notes": "Se omite el auxiliar 'comenzó a' porque no cambia lo afirmado; la década de 1920 es entidad del inventario y también expresión temporal, por lo que se usa como tiempo.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 810,
+        "char_end": 1124,
+        "text": "Cáceres, quien nació en Cauquenes el 5 de julio de 1904, comenzó a vincularse al ambiente artístico y poético en la agitada década de 1920, en que compartió con poetas como Pablo de Rokha y Ángel Cruchaga Santa María, al tiempo que comenzó a dedicarse a la crítica literaria, principalmente en el Diario ilustrado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_normalized: 'al'"
+      ]
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la agitada década de 1920"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha de la relativa es la de la década de 1920.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 810,
+        "char_end": 1124,
+        "text": "Cáceres, quien nació en Cauquenes el 5 de julio de 1904, comenzó a vincularse al ambiente artístico y poético en la agitada década de 1920, en que compartió con poetas como Pablo de Rokha y Ángel Cruchaga Santa María, al tiempo que comenzó a dedicarse a la crítica literaria, principalmente en el Diario ilustrado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó a dedicarse",
+      "predicate": "dedicarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la agitada década de 1920"
+      },
+      "confidence": 0.9,
+      "notes": "Se omite el auxiliar 'comenzó a'; 'principalmente' es valoración.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 810,
+        "char_end": 1124,
+        "text": "Cáceres, quien nació en Cauquenes el 5 de julio de 1904, comenzó a vincularse al ambiente artístico y poético en la agitada década de 1920, en que compartió con poetas como Pablo de Rokha y Ángel Cruchaga Santa María, al tiempo que comenzó a dedicarse a la crítica literaria, principalmente en el Diario ilustrado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se acercó",
+      "predicate": "acercarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "al",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Por esos años"
+      },
+      "confidence": 0.9,
+      "notes": "'Por esos años' retoma la década de 1920 de la unidad anterior.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1125,
+        "char_end": 1248,
+        "text": "Por esos años, además, Omar Cáceres se acercó al Partido Comunista, partido por el que llegó a ser precandidato a diputado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_normalized: 'al'"
+      ]
+    },
+    {
+      "predicate_text": "llegó a ser",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "precandidato"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "diputado"
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Por esos años"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es Omar Cáceres; 'por el que' retoma el Partido Comunista y se usa para resolver el contexto, pero no se añade como argumento porque el predicado 'ser precandidato a diputado' no lo introduce sintácticamente en esta unidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1125,
+        "char_end": 1248,
+        "text": "Por esos años, además, Omar Cáceres se acercó al Partido Comunista, partido por el que llegó a ser precandidato a diputado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Incluído",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "por",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "Participio con valor pasivo: Omar Cáceres fue incluido por Rubén Azócar en La poesía chilena moderna.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1250,
+        "char_end": 1667,
+        "text": "Incluído por Rubén Azócar en la antología La poesía chilena moderna (1931), y en la polémica Antología de poesía chilena nueva (1935) elaborada por Volodia Teitelboim y Eduardo Anguita, Omar Cáceres era un verdadero animal poético, poseedor de una lírica profunda y cuestionadora que, en una constante actitud de exploración y desintegración del Yo, se sumerge en múltiples referencias al propio quehacer del creador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "elaborada",
+      "predicate": "elaborar",
+      "args": [
+        {
+          "role": "por",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.95,
+      "notes": "Participio con valor pasivo referido a la Antología de poesía chilena nueva.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1250,
+        "char_end": 1667,
+        "text": "Incluído por Rubén Azócar en la antología La poesía chilena moderna (1931), y en la polémica Antología de poesía chilena nueva (1935) elaborada por Volodia Teitelboim y Eduardo Anguita, Omar Cáceres era un verdadero animal poético, poseedor de una lírica profunda y cuestionadora que, en una constante actitud de exploración y desintegración del Yo, se sumerge en múltiples referencias al propio quehacer del creador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "un verdadero animal poético"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Es una valoración metafórica; se extrae con baja confianza porque el texto la predica de Omar Cáceres.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1250,
+        "char_end": 1667,
+        "text": "Incluído por Rubén Azócar en la antología La poesía chilena moderna (1931), y en la polémica Antología de poesía chilena nueva (1935) elaborada por Volodia Teitelboim y Eduardo Anguita, Omar Cáceres era un verdadero animal poético, poseedor de una lírica profunda y cuestionadora que, en una constante actitud de exploración y desintegración del Yo, se sumerge en múltiples referencias al propio quehacer del creador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se sumerge",
+      "predicate": "sumergirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una lírica profunda y cuestionadora"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "múltiples referencias al propio quehacer del creador"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "Lectura metafórica de una característica de la lírica; se baja la confianza.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1250,
+        "char_end": 1667,
+        "text": "Incluído por Rubén Azócar en la antología La poesía chilena moderna (1931), y en la polémica Antología de poesía chilena nueva (1935) elaborada por Volodia Teitelboim y Eduardo Anguita, Omar Cáceres era un verdadero animal poético, poseedor de una lírica profunda y cuestionadora que, en una constante actitud de exploración y desintegración del Yo, se sumerge en múltiples referencias al propio quehacer del creador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se han ocupado",
+      "predicate": "ocuparse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Diversos estudios y notas de prensa"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'este poeta' retoma Omar Cáceres; los calificativos son valoraciones y no se extraen.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1668,
+        "char_end": 1782,
+        "text": "Diversos estudios y notas de prensa se han ocupado de este poeta lúcido y refinado, hasta enigmático en ocasiones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "suelen estar",
+      "predicate": "estar envueltos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los poetas"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "un aura trágica"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Afirmación general y retórica introducida por 'Se ha vuelto común decir que'; no participa ninguna entidad del inventario, por lo que se registra con baja confianza.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1784,
+        "char_end": 1911,
+        "text": "Se ha vuelto común decir que los poetas suelen estar envueltos en un aura trágica, que suele acompañarlos durante toda su vida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "suele acompañarlos",
+      "predicate": "acompañar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "que"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los poetas"
+        },
+        {
+          "role": "durante",
+          "entity": null,
+          "literal": "toda su vida"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": "durante toda su vida"
+      },
+      "confidence": 0.4,
+      "notes": "El relativo 'que' retoma 'un aura trágica'; afirmación retórica general sin entidades del inventario.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1784,
+        "char_end": 1911,
+        "text": "Se ha vuelto común decir que los poetas suelen estar envueltos en un aura trágica, que suele acompañarlos durante toda su vida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "encontró",
+      "predicate": "encontrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la muerte"
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tema y la cronología permiten ubicar la muerte de Omar Cáceres en 1943; la unidad no da aquí una fecha explícita.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1912,
+        "char_end": 2187,
+        "text": "Omar Cáceres, tal vez uno de nuestros malditos por excelencia, no estuvo ajeno a esta profecía autocumplida en que muchas veces se convierte la poesía, y encontró la muerte en circunstancias aún confusas en una zanja rural de Renca, con la cabeza rota y los bolsillos vacíos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuaba",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "creando su propio mito"
+        }
+      ],
+      "time": {
+        "value": "1943-09",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.72,
+      "notes": "La unidad 10 precisa 'esa noche de septiembre de 1943'; se usa ese contexto para acotar el hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1912,
+        "char_end": 2187,
+        "text": "Omar Cáceres, tal vez uno de nuestros malditos por excelencia, no estuvo ajeno a esta profecía autocumplida en que muchas veces se convierte la poesía, y encontró la muerte en circunstancias aún confusas en una zanja rural de Renca, con la cabeza rota y los bolsillos vacíos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'creando su propio mito'",
+        "predicate_text_not_in_unit: 'continuaba'",
+        "time: value '1943-09' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "continuaba creando",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su propio mito"
+        }
+      ],
+      "time": {
+        "value": "1943-09",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "esa noche de septiembre de 1943"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es Omar Cáceres, retomado de la unidad 9. El auxiliar 'continuaba' se omite por no cambiar lo afirmado.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2188,
+        "char_end": 2290,
+        "text": "A fin de cuentas, esa noche de septiembre de 1943 Omar Cáceres sólo continuaba creando su propio mito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1943-09' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "adquirió",
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2011",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 2011"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2292,
+        "char_end": 2474,
+        "text": "En 2011, la Biblioteca Nacional adquirió una valiosa colección de documentos del autor, que incluye manuscritos inéditos, correspondencia personal y fotografías originales del autor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluye",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "manuscritos inéditos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "correspondencia personal"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "fotografías originales del autor"
+        }
+      ],
+      "time": {
+        "value": "2011/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se acota desde la adquisición en 2011; el verbo está en presente y la inclusión continúa abierta.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2292,
+        "char_end": 2474,
+        "text": "En 2011, la Biblioteca Nacional adquirió una valiosa colección de documentos del autor, que incluye manuscritos inéditos, correspondencia personal y fotografías originales del autor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nace",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904-07-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1904 5 de julio"
+      },
+      "confidence": 0.99,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 56,
+        "text": "1904\n5 de julio. El poeta Omar Cáceres nace en Cauquenes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inicia",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.98,
+      "notes": "El sujeto elidido es Omar Cáceres, según la cronología y el tema.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 58,
+        "char_end": 117,
+        "text": "1922\nInicia sus estudios de Leyes, los que deja inconclusos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "deja",
+      "predicate": "dejar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Los estudios se iniciaron en 1922 y se dejaron inconclusos en fecha no precisada; se acota desde 1922.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 58,
+        "char_end": 117,
+        "text": "1922\nInicia sus estudios de Leyes, los que deja inconclusos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se traslada",
+      "predicate": "trasladarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1925",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1925"
+      },
+      "confidence": 0.99,
+      "notes": "El sujeto elidido es Omar Cáceres.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 119,
+        "char_end": 219,
+        "text": "1925\nSe traslada al puerto de San Antonio, donde oficia como secretario del juez Eliodoro Astorquiza",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "oficia",
+      "predicate": "oficiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "secretario"
+        },
+        {
+          "role": "de",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1925",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1925"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido es Omar Cáceres; 'secretario' es ocupación genérica, no entidad.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 119,
+        "char_end": 219,
+        "text": "1925\nSe traslada al puerto de San Antonio, donde oficia como secretario del juez Eliodoro Astorquiza",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumir",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.9,
+      "notes": "Se extrae el hecho subordinado con 'al asumir'; el gobierno asumido es el período del inventario.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 221,
+        "char_end": 356,
+        "text": "1927\nAl asumir el gobierno Carlos Ibáñez del Campo, Cáceres pierde su empleo, debido a su actividad política junto al Partido Comunista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pierde",
+      "predicate": "perder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su empleo"
+        },
+        {
+          "role": "debido a",
+          "entity": null,
+          "literal": "su actividad política"
+        },
+        {
+          "role": "junto a",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es Cáceres, resolvido por el contexto de la cronología.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 221,
+        "char_end": 356,
+        "text": "1927\nAl asumir el gobierno Carlos Ibáñez del Campo, Cáceres pierde su empleo, debido a su actividad política junto al Partido Comunista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Entrega",
+      "predicate": "entregar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tres poemas"
+        },
+        {
+          "role": "a",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.98,
+      "notes": "El sujeto elidido es Omar Cáceres.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 358,
+        "char_end": 458,
+        "text": "1931\nEntrega tres poemas a Rubén Azócar, quien los publica en su antología La poesía chilena moderna",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los"
+        },
+        {
+          "role": "en",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "'quien' se resuelve como Rubén Azócar; 'los' se resuelve como los tres poemas entregados por Cáceres.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 358,
+        "char_end": 458,
+        "text": "1931\nEntrega tres poemas a Rubén Azócar, quien los publica en su antología La poesía chilena moderna",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1934"
+      },
+      "confidence": 0.99,
+      "notes": "Pasiva sin agente; la obra publicada es Defensa del ídolo.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 460,
+        "char_end": 595,
+        "text": "1934\nSe publica la primera edición de Defensa del ídolo, que acaba casi íntegramente quemada por su propio autor, el poeta Omar Cáceres",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acaba",
+      "predicate": "acabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "casi íntegramente quemada"
+        },
+        {
+          "role": "por",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1934"
+      },
+      "confidence": 0.9,
+      "notes": "La relativa se refiere a la primera edición de Defensa del ídolo; el agente es su propio autor, Omar Cáceres.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 460,
+        "char_end": 595,
+        "text": "1934\nSe publica la primera edición de Defensa del ídolo, que acaba casi íntegramente quemada por su propio autor, el poeta Omar Cáceres",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es incluido",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.99,
+      "notes": "Pasiva sin agente; el incluido es Omar Cáceres.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 597,
+        "char_end": 704,
+        "text": "1935\nEs incluido en la Antología de poesía chilena nueva elaborada por Volodia Teitelboim y Eduardo Anguita",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "elaborada",
+      "predicate": "elaborar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Participio con sentido pasivo; la fecha se toma de la entrada, que fecha la antología incluida en 1935.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 597,
+        "char_end": 704,
+        "text": "1935\nEs incluido en la Antología de poesía chilena nueva elaborada por Volodia Teitelboim y Eduardo Anguita",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es encontrado",
+      "predicate": "encontrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "muerto"
+        },
+        {
+          "role": "en",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "circunstancias aún no aclaradas"
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1943"
+      },
+      "confidence": 0.98,
+      "notes": "Pasiva sin agente; el encontrado es Omar Cáceres.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 706,
+        "char_end": 872,
+        "text": "1943\nOmar Cáceres es encontrado muerto en una zanja de Renca, en circunstancias aún no aclaradas. En el parte oficial, figura el 6 de septiembre como fecha del deceso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "figura",
+      "predicate": "figurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el 6 de septiembre"
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "fecha del deceso"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "el parte oficial"
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha del deceso se acota por la entrada de 1943; el 6 de septiembre es el contenido consignado en el parte.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 706,
+        "char_end": 872,
+        "text": "1943\nOmar Cáceres es encontrado muerto en una zanja de Renca, en circunstancias aún no aclaradas. En el parte oficial, figura el 6 de septiembre como fecha del deceso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    }
+  ],
+  "coverage": {
+    "n_units": 21,
+    "answered": 21,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}
