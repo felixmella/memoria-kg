@@ -96,3 +96,32 @@ def test_the_saved_benchmark_is_the_one_its_results_answer():
     split = lambda s: s["linked-hard"][0] + s["linked-random"][0]
     assert (split(revised), split(final)) == (13, 4)
     assert (revised["homonym"], final["homonym"]) == ((7, 126), (8, 126))
+
+
+def test_a_judge_that_reasons_can_be_given_more_room_than_the_aligner_gives(monkeypatch):
+    import types
+
+    import openai
+
+    import extraction.calls
+    import extraction.models
+    from graph.aligner import JUDGE_MAX_TOKENS, JUDGE_TIMEOUT
+
+    seen = []
+
+    def fake_call(client, model, messages, response_format, units, extra=None):
+        seen.append(extra)
+        return (types.SimpleNamespace(candidate=1, reason="la misma"),
+                types.SimpleNamespace(estimated_cost=0.0), None)
+
+    monkeypatch.setattr(openai, "OpenAI", lambda **kw: object())
+    monkeypatch.setattr(extraction.models, "endpoint", lambda: ("http://localhost", "k"))
+    monkeypatch.setattr(extraction.calls, "structured_call", fake_call)
+    [pair] = [p for p in pairs_of("homonym") if (p["a"]["doc"], p["b"]["doc"]) == ("C", "D")]
+    built = jb.judge_prompts([pair])
+    [row] = jb.ask(built, "m", budget=1.0, workers=1)
+    [again] = jb.ask(built, "m", budget=1.0, workers=1, max_tokens=16384, timeout=300)
+    # By default the aligner's cap and timeout; given, the caller's.
+    assert seen == [{"max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT},
+                    {"max_tokens": 16384, "timeout": 300}]
+    assert row["judged"] == again["judged"] == "same"

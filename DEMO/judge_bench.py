@@ -32,6 +32,8 @@ The prompt is built by the aligner's own code, so the benchmark follows its form
 
 `run --system FILE` tries other instructions than the aligner's; `--fold dev` or `test` takes
 half of the names, split by a hash of the name, to adjust on one half and confirm on the other.
+`--max-tokens` and `--timeout` raise the aligner's output cap and timeout per call, for a judge
+that reasons; the aligner itself keeps its own.
 """
 
 from __future__ import annotations
@@ -311,8 +313,11 @@ def judge_prompts(pairs: List[dict], system: Optional[str] = None) -> list:
     return built
 
 
-def ask(built: list, model: str, budget: float, workers: int = 8) -> List[dict]:
-    """The judge's answer to each prompt, until the endpoint's reported cost reaches `budget`."""
+def ask(built: list, model: str, budget: float, workers: int = 8,
+        max_tokens: Optional[int] = None, timeout: Optional[float] = None) -> List[dict]:
+    """The judge's answer to each prompt, until the endpoint's reported cost reaches `budget`.
+    Each call has the aligner's output cap and timeout unless `max_tokens` and `timeout` say
+    otherwise: a judge that reasons needs more of both than the aligner gives."""
     from openai import OpenAI
 
     from extraction.calls import structured_call
@@ -324,6 +329,7 @@ def ask(built: list, model: str, budget: float, workers: int = 8) -> List[dict]:
     # build, so they stay out of the builds' Langfuse sessions.
     base_url, api_key = endpoint()
     client = OpenAI(base_url=base_url, api_key=api_key, max_retries=6, timeout=120)
+    extra = {"max_tokens": max_tokens or JUDGE_MAX_TOKENS, "timeout": timeout or JUDGE_TIMEOUT}
     spent = {"usd": 0.0, "stopped": 0}
 
     def one(item) -> dict:
@@ -334,8 +340,7 @@ def ask(built: list, model: str, budget: float, workers: int = 8) -> List[dict]:
             spent["stopped"] += 1
             return {**row, "judged": None, "reason": None, "error": "budget"}
         answer, usage, failure = structured_call(
-            client, model, messages, EntryJudgment, units=[],
-            extra={"max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT})
+            client, model, messages, EntryJudgment, units=[], extra=extra)
         spent["usd"] += getattr(usage, "estimated_cost", None) or 0.0
         if failure is not None:
             return {**row, "judged": None, "reason": None, "error": failure.error}
@@ -406,6 +411,11 @@ def main() -> None:
     run.add_argument("--fold", choices=["dev", "test", "all"], default="all")
     run.add_argument("--budget", type=float, default=None, help="USD this run may spend")
     run.add_argument("--workers", type=int, default=8)
+    run.add_argument("--max-tokens", type=int, default=None,
+                     help="output cap per call; otherwise the aligner's (a judge that reasons "
+                          "needs more)")
+    run.add_argument("--timeout", type=float, default=None,
+                     help="seconds per call; otherwise the aligner's")
     shown = sub.add_parser("report", help="scores of saved results, one column per file")
     shown.add_argument("results", type=Path, nargs="+")
     args = parser.parse_args()
@@ -439,7 +449,8 @@ def main() -> None:
         if endpoint_problem():
             sys.exit(endpoint_problem())
         system = args.system.read_text(encoding="utf-8").rstrip("\n") if args.system else None
-        rows = ask(judge_prompts(pairs, system), model, args.budget, args.workers)
+        rows = ask(judge_prompts(pairs, system), model, args.budget, args.workers,
+                   args.max_tokens, args.timeout)
         out = args.pairs.parent / f"{args.name}.jsonl"
         out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
                        encoding="utf-8")
