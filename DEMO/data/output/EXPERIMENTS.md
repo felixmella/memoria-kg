@@ -1479,7 +1479,42 @@ containers and 7699 is kept for corpus-final, so the next loads of the evaluatio
   screening runs for 0.162. Attempts that timed out and refusals for "Model busy" were not
   billed.
 - The loads were stopped at 4 and 5 documents and resumed with the same commands; a document
-  already loaded is kept as it is.
+  already loaded is kept as it is. DeepSeek had recovered by the evening: the last documents
+  took 20 to 40 s each.
+- **The two graphs**, saved as `data/snapshots/eval100-glm-5.3-flash-100.json.gz` and
+  `eval100-glm-5.3-flash-repeat-100.json.gz` (the `-full` ones, with embeddings, are local):
+
+| | the 100, aligned by DeepSeek V4.1 Flash | the same, again |
+|---|---|---|
+| Statements loaded, of 5,445 extracted | 5,188 (257 without an entity) | 5,188 |
+| Entities | 3,165 | 3,160 |
+| in more than one minisite | 390 | 394 |
+| Names merged into another entity | 196 | 200 |
+| Names held by several entities of one type | 13 | 12 |
+| Predicates | 1,177 | 1,200 |
+| with several members | 219 | 219 |
+| Decisions with `judge:error` | 1, a predicate | 1, a predicate |
+| Facts stated in two or more texts | 258 | 252 |
+| whose times do not overlap | 38 (15%) | 34 (13%) |
+| Editors' pairs on one entity | 419 of 548 (76%) | 419 of 548 (76%) |
+| Pages whole | 98 of 116 (84%) | 98 of 116 (84%) |
+| tight links: pairs, pages whole | 87%, 99 of 112 (88%) | 87%, 99 of 112 (88%) |
+| Entities reached from different pages | 30 | 32 |
+| Judge calls | 6,384 | 6,384 |
+| USD, the load's calls in Langfuse | 0.665 | 0.461 |
+
+- **The judge's own noise is small.** The two loads agree on the editors' identities exactly
+  (419 pairs, 98 pages). They differ by 5 entities, 4 merged names and 23 predicates: one
+  run's predicate merges are another's separate predicates, since a merge depends on which
+  member came first.
+- **Only one decision in each graph was a `judge:error`:** a predicate left new after two
+  unusable answers. In the first nine documents of each load there were none (above), and
+  `validation-final-60` had two.
+- **The repeat cost less only through the prompt cache.** Run beside the baseline, it found
+  7.8 million of its input tokens cached, against 5.6. A load of the 100 costs about USD
+  0.67, so the 891 documents `corpus-final` adds would cost about 5.9.
+- `python metrics.py <the two snapshots>`; `python eval_links.py data/output/eval100-glm-5.3-flash
+  <snapshot>`.
 
 ### Step 3: the two structures
 
