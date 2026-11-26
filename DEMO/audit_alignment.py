@@ -96,39 +96,42 @@ def _sentences_from(snapshot: Path) -> Dict[Tuple[str, str], str]:
     return out
 
 
-def _session_loads(session: str) -> Iterator[Tuple[str, List[dict]]]:
-    """(document, observations) for every graph-load trace of a Langfuse session."""
-    import httpx
+def _session_loads(session: str, client=None) -> Iterator[Tuple[str, List[dict]]]:
+    """(document, observations) for every graph-load trace of a Langfuse session, in the
+    order the documents were loaded.
 
-    client = httpx.Client(base_url=os.environ["LANGFUSE_BASE_URL"].rstrip("/"), timeout=120,
-                          auth=(os.environ["LANGFUSE_PUBLIC_KEY"],
-                                os.environ["LANGFUSE_SECRET_KEY"]))
-    traces, page = [], 1
+    Langfuse retired the trace listing this used to read (`/api/public/traces` and
+    `/api/public/sessions/<id>` answer 410 Gone), so the session's observations are read
+    directly and grouped by trace; each trace is named by its root observation. A trace with
+    no root observation yet (a document still loading, or one stopped halfway) is left out."""
+    if client is None:
+        import httpx
+
+        client = httpx.Client(base_url=os.environ["LANGFUSE_BASE_URL"].rstrip("/"), timeout=120,
+                              auth=(os.environ["LANGFUSE_PUBLIC_KEY"],
+                                    os.environ["LANGFUSE_SECRET_KEY"]))
+    by_trace: Dict[str, List[dict]] = {}
+    cursor = None
     while True:
-        r = client.get("/api/public/traces",
-                       params={"sessionId": session, "limit": 100, "page": page})
+        params = {"sessionId": session, "limit": 1000, "fields": "core,basic,io"}
+        if cursor:
+            params["cursor"] = cursor
+        r = client.get("/api/public/v2/observations", params=params)
         r.raise_for_status()
         body = r.json()
-        traces += body["data"]
-        if page >= body["meta"]["totalPages"]:
+        for o in body["data"]:
+            by_trace.setdefault(o["traceId"], []).append(o)
+        cursor = (body.get("meta") or {}).get("cursor")
+        if not cursor or not body["data"]:
             break
-        page += 1
-    for t in sorted(traces, key=lambda t: t["timestamp"]):
-        if not t["name"].startswith("graph-load:"):
-            continue
-        observations, cursor = [], None
-        while True:
-            params = {"traceId": t["id"], "limit": 1000, "fields": "core,basic,io"}
-            if cursor:
-                params["cursor"] = cursor
-            r = client.get("/api/public/v2/observations", params=params)
-            r.raise_for_status()
-            body = r.json()
-            observations += body["data"]
-            cursor = (body.get("meta") or {}).get("cursor")
-            if not cursor:
-                break
-        yield t["name"].split(":", 1)[1], observations
+    loads = []
+    for observations in by_trace.values():
+        root = next((o for o in observations if o.get("isRootObservation")), None)
+        if root is not None and (root.get("name") or "").startswith("graph-load:"):
+            loads.append((root.get("startTime") or "", root["name"].split(":", 1)[1],
+                          observations))
+    for _, document, observations in sorted(loads, key=lambda t: t[0]):
+        yield document, observations
 
 
 def main() -> None:

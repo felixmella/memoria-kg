@@ -2,7 +2,7 @@
 
 import json
 
-from audit_alignment import rows_from
+from audit_alignment import _session_loads, rows_from
 
 
 def span(name, start, given, out):
@@ -38,3 +38,42 @@ def test_one_row_per_judged_decision_in_order():
     ]
     assert rows[1]["sentence"] == "1941…"  # recovered for a span that did not carry it
     assert rows[2]["score"] == 0.671 and all(r["correct"] == "" for r in rows)
+
+
+def test_a_sessions_loads_are_read_from_its_observations_in_load_order():
+    def obs(trace, name, start, root=False):
+        return {"traceId": trace, "name": name, "startTime": start, "isRootObservation": root}
+
+    pages = [
+        {"data": [obs("t1", "graph-load:Doc B", "2", root=True), obs("t1", "align-entity", "2.1"),
+                  obs("t2", "align-entity", "1.1"), obs("t3", "document-graph:Doc C", "0", root=True)],
+         "meta": {"cursor": "next"}},
+        {"data": [obs("t2", "graph-load:Doc A", "1", root=True),
+                  obs("t4", "align-entity", "3.1")],   # still loading: no root yet
+         "meta": {}},
+    ]
+    asked = []
+
+    class Client:
+        def get(self, path, params):
+            asked.append((path, dict(params)))
+            body = pages[len(asked) - 1]
+
+            class Response:
+                def raise_for_status(self):
+                    pass
+
+                def json(self):
+                    return body
+            return Response()
+
+    loads = list(_session_loads("build-x", client=Client()))
+    # Every page of the session is read, by session, not through the retired trace listing.
+    assert [p for p, _ in asked] == ["/api/public/v2/observations"] * 2
+    assert all(q["sessionId"] == "build-x" for _, q in asked) and asked[1][1]["cursor"] == "next"
+    # The loads only, named by their root and in the order they were loaded, each with all
+    # of its observations; an extraction trace and a trace without a root are left out.
+    assert [(d, sorted(o["name"] for o in obs_)) for d, obs_ in loads] == [
+        ("Doc A", ["align-entity", "graph-load:Doc A"]),
+        ("Doc B", ["align-entity", "graph-load:Doc B"]),
+    ]
