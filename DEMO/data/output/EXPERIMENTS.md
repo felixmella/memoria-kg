@@ -1185,53 +1185,58 @@ in the 991 minisites, 560,059 in the 100).
 
 #### The reference with thinking: `eval100-deepseek-v4.1-flash-thinking-low`
 
-`reasoning_effort: low`, temperature 0, room for 65,536 output tokens. 83 of the 100
+`reasoning_effort: low`, temperature 0, room for 65,536 output tokens. 84 of the 100
 minisites were written.
 
-- **On 14 of the 100 minisites, and probably on 8 more, an inventory's reasoning did not
-  end.** In the first pass 23 minisites lost their inventory to the client's timeout (300 s,
-  nine attempts each). The run was resumed with 1,800 s for this variant (`models.json`): of
-  the 15 it reached before stopping itself (three in a row failed, 8 left), 14 had an
-  inventory call write 65,536 reasoning tokens and no answer. Nine wrote nothing; three were
+- **On 21 of the 100 minisites an inventory's reasoning did not end, and 16 were lost.** In
+  the first pass 23 minisites lost their inventory to the client's timeout (300 s, nine
+  attempts each). Given 1,800 s for this variant (`models.json`), the run went back to them
+  twice: the first time it stopped itself after 15 (three in a row failed), so the last 8
+  were started together. On 21 of the 23 an inventory call wrote 65,536 reasoning tokens and
+  no answer. Sixteen wrote nothing, their inventory at the cap at both attempts; three were
   written without the narrative's inventory, their statements naming entities that are not
   in it (82 of the run's 194 statements with an error); two finished at the second attempt.
-  The inventories that finished wrote 22,230 output tokens on median and 36,902 at most.
+  The inventories that finished wrote 22,313 output tokens on median and 36,902 at most.
   Langfuse keeps no text of the calls at the cap, so whether the reasoning goes in circles is
-  not seen; temperature 0 is the process's, and was not varied.
-- **USD 2.74 in all**, the sum DeepInfra's billing shows for the model during the run: the
-  attempts that timed out were not charged. USD 0.73 of it went to minisites not written.
+  not seen. Temperature 0 is the process's and was not varied; the model's card recommends
+  temperature 1.0 and top_p 0.95 or 1.0 (huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), and
+  DeepSeek-R1's asks for 0.5 to 0.7 "to prevent endless repetitions or incoherent outputs".
+- **USD 3.03 in all**, the sum DeepInfra's billing shows for the model during the run: the
+  attempts that timed out were not charged. USD 1.00 of it went to minisites not written.
 
-On the 83, against the reference on the same 83:
+On the 84, against the reference on the same 84:
 
 | | DeepSeek V4.1 Flash (reference) | the same, again | the same, thinking at `low` | GLM-5.3-Flash |
 |---|---|---|---|---|
 | Units unanswered | 1 (0.0%) | 2 (0.1%) | 0 (0.0%) | 0 (0.0%) |
-| Failed calls | 0 of 542 (0.0%) | 1 of 547 (0.2%) | 10 of 428 (2.3%) | 1 of 479 (0.2%) |
-| Retries for a detection | 325 | 353 | 20 | 124 |
-| Statements | 4767 | 4857 | 4623 | 4562 |
+| Failed calls | 0 of 550 (0.0%) | 1 of 552 (0.2%) | 10 of 432 (2.3%) | 1 of 484 (0.2%) |
+| Retries for a detection | 328 | 355 | 20 | 125 |
+| Statements | 4809 | 4896 | 4673 | 4612 |
 | per unit | 1.59 | 1.62 | 1.55 | 1.53 |
-| with three or more participants | 33.4% | 33.2% | 36.1% | 32.9% |
-| without an entity | 14.5% | 15.3% | 0.8% | 4.6% |
-| unanchored in time | 20.9% | 21.3% | 21.8% | 15.6% |
-| with an error the checks catch | 4.3% | 5.0% | 4.2% | 4.3% |
-| with an entity inside a literal | 11.0% | 10.3% | 1.5% | 2.7% |
-| Inventory entries | 3594 | 3657 | 3852 | 3744 |
-| cited by no statement | 13.4% | 13.9% | 12.4% | 8.5% |
-| with an error the checks catch | 1.8% | 2.0% | 1.3% | 4.2% |
-| Editors' links to minisites declared | 397 of 525 (75.6%) | 406 of 525 (77.3%) | 402 of 525 (76.6%) | 401 of 525 (76.4%) |
-| tightly | 71.6% | 72.8% | 74.3% | 72.4% |
-| Output tokens | 1,080,478 | 1,137,813 | 6,681,086 | 1,483,414 |
-| USD | 0.372 | 0.362 | 2.005 | 0.590 |
+| with three or more participants | 33.3% | 33.1% | 36.0% | 32.8% |
+| without an entity | 14.4% | 15.2% | 0.8% | 4.6% |
+| unanchored in time | 20.9% | 21.3% | 21.7% | 15.6% |
+| with an error the checks catch | 4.3% | 5.0% | 4.2% | 4.4% |
+| with an entity inside a literal | 11.1% | 10.3% | 1.5% | 2.8% |
+| Inventory entries | 3630 | 3691 | 3886 | 3776 |
+| cited by no statement | 13.5% | 13.9% | 12.4% | 8.5% |
+| with an error the checks catch | 1.9% | 2.0% | 1.3% | 4.2% |
+| Editors' links to minisites declared | 404 of 535 (75.5%) | 414 of 535 (77.4%) | 410 of 535 (76.6%) | 408 of 535 (76.3%) |
+| tightly | 71.6% | 72.7% | 74.2% | 72.3% |
+| Output tokens | 1,090,980 | 1,146,994 | 6,748,791 | 1,499,828 |
+| USD | 0.376 | 0.365 | 2.026 | 0.596 |
 | USD for the corpus, projected | 4.5 | 4.4 | 24.3 | 7.1 |
-| Seconds per minisite | 98 | 96 | 1358 | 107 |
+| Seconds per minisite | 98 | 96 | 1347 | 107 |
 
 - **Thinking removes what the retries are for**: 0.8% of statements without an entity and
   1.5% with an entity inside a literal, against about 15% and 11%, and 20 retries for a
-  detection against 325. Errors, unanchored statements and links stay about where they are.
+  detection against 328. Errors, unanchored statements and links stay about where they are.
 - **At five times the cost and fourteen times the time.** 83% of its output is reasoning
-  (4,971,846 tokens, besides the 655,360 of the ten calls at the cap); its answers are as
+  (5,028,576 tokens, besides the 655,360 of the ten calls at the cap); its answers are as
   long as the reference's.
-- **It fails the rule's first condition** (17 minisites lost; 2.3% failed calls on the
-  rest), and an extraction of the corpus (about USD 24) is beyond the final run.
-  GLM-5.3-Flash, whose reasoning is a third of its output against 83%, gets most of the gain
-  on entities at less than a third of the cost.
+- **It fails the rule's first condition.** Counted on the 100, the lost minisites' units
+  unanswered and their calls failed, it leaves 16.1% of the units unanswered and 9.1% of its
+  calls failed (2.3% on the 84). An extraction of the corpus (about USD 24 at the rate of the
+  84; 26.5 counting what the lost minisites cost) is beyond the final run. GLM-5.3-Flash,
+  whose reasoning is a third of its output against 83%, gets most of the gain on entities at
+  less than a third of the cost.

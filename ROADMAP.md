@@ -252,7 +252,7 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
   and links; it extracts the corpus for about USD 7.1 instead of 4.5. Of the others within
   reach, V4 Flash 0731 and Gemma 4 are better on two measures and worse on two or three;
   Qwen3 235B came to 3.5 times the reference's cost; the Pro is not better. The reference
-  with thinking lost 17 minisites, whose inventory's reasoning did not end within 65,536
+  with thinking lost 16 minisites, whose inventory's reasoning did not end within 65,536
   tokens.
 - **Labelling is deferred.** The run files keep every statement with its sentence, so a
   labelled sample (the same units for every model) can be drawn later, if the free measures
@@ -296,7 +296,7 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models, spent (5.8 of it the ceiling, 3.1 the thinking comparison with its stopped attempts) | 13.3 |
+| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts) | 13.6 |
 | 2, judges | 1.2 |
 | 3, structures | 1.2 |
 | 4, `corpus-final`, GLM-5.3-Flash extracting | 13 |
