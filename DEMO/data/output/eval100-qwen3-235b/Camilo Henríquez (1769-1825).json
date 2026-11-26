@@ -1,0 +1,3468 @@
+{
+  "source": {
+    "doc_id": "Camilo Henríquez (1769-1825)",
+    "article_id": "Camilo Henríquez (1769-1825)",
+    "title": "Camilo Henríquez (1769-1825)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-564.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Camilo Henríquez (1769-1825)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 16,
+        "n_chars": 2579,
+        "text_sha1": "c5aa1a8aaa04d9d89d3f9fec5233de5f3a84b04a"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Camilo Henríquez (1769-1825)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 16,
+        "n_units": 17,
+        "n_chars": 2464,
+        "text_sha1": "7f984e0fc5696847a232e1877f92d77a4388e944"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "started_at": "2026-11-25T20:19:35+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 33,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Camilo Henríquez (1769-1825)",
+      "document_digest": "eb0967305d1f",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "temperature": 0
+      }
+    },
+    "trace_id": "65084fe983c38dfc7933d1bbbfb78fb5",
+    "failures": [
+      {
+        "units": [
+          4
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'tuvo contacto con'\n{\"unit\": 4, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"tuvo la posibilidad de conocer\", \"predicate\": \"conocer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"un mundo culto e ilustrado\"}], \"time\": {\"value\": \"1783/1790\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"En este lugar\"}, \"confidence\": 0.85, \"notes\": \"'En este lugar' se refiere a Lima, durante su estancia en el convento. Se extrae solo el hecho principal del verbo principal 'conocer'.\"}, {\"predicate_text\": \"tuvo contacto con\", \"predicate\": \"tener contacto con\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"con\", \"entity\": null, \"literal\": \"hombres doctos y eruditos\"}], \"time\": {\"value\": \"1783/1790\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"En este lugar\"}, \"confidence\": 0.85, \"notes\": \"Dos hechos en una unidad. 'tener contacto con' se toma como predicado compuesto.\"}]}"
+      },
+      {
+        "units": [
+          10
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue designado'\n{\"unit\": 10, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se desempeñó\", \"predicate\": \"desempeñar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"como\", \"entity\": null, \"literal\": \"uno de sus principales redactores\"}], \"time\": {\"value\": \"1812/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"tras ser designado\"}, \"confidence\": 0.85, \"notes\": \"El tiempo comienza tras su designación, que fue en 1812. 'sus principales redactores' se refiere a La Aurora de Chile, pero no se incluye como argumento porque no es el objeto directo.\"}, {\"predicate_text\": \"fue designado\", \"predicate\": \"designar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"por\", \"entity\": \"e12\", \"literal\": null}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"tras ser designado por la Junta de Gobierno\"}, \"confidence\": 0.9, \"notes\": \"Pasiva: el objeto es Camilo Henríquez, el agente es la Junta de Gobierno (e12). El tiempo se infiere de la fundación del periódico en 1812.\"}]}"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "conocer {sujeto: \"el pueblo chileno\", objeto: \"los ideales republicanos de Camilo Henríquez\"}, 1812-02-13"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'insta a sus conciudadanos a votar por la aprobación de un futuro Congreso Nacional'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"redacta la Proclama de Quirino Lemachez\", \"predicate\": \"redactar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e9\", \"literal\": null}], \"time\": {\"value\": \"1811-01-06\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"6 de enero\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"insta a sus conciudadanos a luchar por la independencia\", \"predicate\": \"instar a\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e1\", \"literal\": \"sus conciudadanos\"}, {\"role\": \"a\", \"entity\": null, \"literal\": \"luchar por la independencia\"}], \"time\": {\"value\": \"1811-01-06\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"6 de enero\"}, \"confidence\": 0.8, \"notes\": \"El contenido de la proclama se presenta como subordinada. Se extrae como hecho afirmado por Henríquez en el texto. 'luchar por la independencia' no es una entidad, por lo que se mantiene como literal.\"}, {\"predicate_text\": \"insta a sus conciudadanos a votar por la aprobación de un futuro Congreso Nacional\", \"predicate\": \"instar a\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e1\", \"literal\": \"sus conciudadanos\"}, {\"role\": \"a\", \"entity\": \"e16\", \"literal\": null}], \"time\": {\"value\": \"1811-01-06\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"6 de enero\"}, \"confidence\": 0.85, \"notes\": \"La aprobación de un futuro Congreso Nacional se asocia con e16, que es el evento mencionado en el inventario.\"}]}"
+      },
+      {
+        "units": [
+          26
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'sigue a Buenos Aires'; predicate_text_not_in_unit: 'colabora en El Censor'\n{\"unit\": 26, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"parte a Mendoza\", \"predicate\": \"partir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e24\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"sigue a Buenos Aires\", \"predicate\": \"seguir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e25\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.9, \"notes\": \"La secuencia temporal se infiere del texto, pero ambas acciones ocurren tras el Desastre de Rancagua en 1814.\"}, {\"predicate_text\": \"colabora en la redacción de La Gaceta de Buenos Aires\", \"predicate\": \"colaborar en\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e26\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"colabora en El Censor\", \"predicate\": \"colaborar en\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e27\", \"literal\": null}], \"time\": {\"value\": \"1814\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1814\"}, \"confidence\": 0.95, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          30
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'la Junta de Gobierno'; literal_not_in_unit: 'la autoridad competente'; literal_not_in_unit: 'la autoridad competente'; literal_not_in_unit: 'la edición de otro boletín sobre la estadística del país'; literal_not_in_unit: 'la edición de otro boletín sobre la estadística del país'\n{\"unit\": 30, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Regresa a Chile motivado por O'Higgins\", \"predicate\": \"regresar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": \"e8\", \"literal\": null}, {\"role\": \"motivado por\", \"entity\": \"e33\", \"literal\": null}], \"time\": {\"value\": \"1820\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1820\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"es designado bibliotecario de la Biblioteca Nacional\", \"predicate\": \"designar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la Junta de Gobierno\"}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"bibliotecario\", \"literal\": \"bibliotecario\"}, {\"role\": \"de\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1820\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"La unidad no especifica quién lo designa, pero el contexto del documento (unidad 10) indica que fue la Junta de Gobierno. El cargo 'bibliotecario' no es una forma del inventario y no tiene denominación propia, por lo tanto se trata como literal.\"}, {\"predicate_text\": \"se le encarga la edición de La Gaceta Ministerial y la de otro boletín \\\"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\\\"\", \"predicate\": \"encargar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la autoridad competente\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la edición de La Gaceta Ministerial\"}], \"time\": {\"value\": \"1820\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"No se especifica quién encarga ni quién recibe el encargo. 'La Gaceta Ministerial' es una obra (e34), pero la acción de edición no se puede atribuir directamente a Camilo Henríquez con certeza en esta oración. El sujeto y objeto se marcan como literales por falta de especificación.\"}, {\"predicate_text\": \"se le encarga la edición de La Gaceta Ministerial y la de"
+      },
+      {
+        "units": [
+          31
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'la autoridad correspondiente'; literal_not_in_unit: 'la autoridad correspondiente'\n{\"unit\": 31, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es nombrado diputado suplente por Chiloé y por Copiapó\", \"predicate\": \"nombrar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la autoridad correspondiente\"}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e36\", \"literal\": null}], \"time\": {\"value\": \"1823\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1823\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Es nombrado diputado suplente por Chiloé y por Copiapó\", \"predicate\": \"nombrar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la autoridad correspondiente\"}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e37\", \"literal\": null}], \"time\": {\"value\": \"1823\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1823\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"al año siguiente titular por Copiapó\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e38\", \"literal\": null}], \"time\": {\"value\": \"1824\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"al año siguiente\"}, \"confidence\": 0.95, \"notes\": \"El año siguiente a 1823 es 1824. Se infiere del contexto.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 3660,
+        "cached_tokens": 0,
+        "completion_tokens": 4331,
+        "cost": 0.0027114500000000002,
+        "entities": 40,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 7411,
+        "cached_tokens": 0,
+        "completion_tokens": 4173,
+        "cost": 0.00296214,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 7381,
+        "cached_tokens": 0,
+        "completion_tokens": 650,
+        "cost": 0.00102179,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 7425,
+        "cached_tokens": 0,
+        "completion_tokens": 5301,
+        "cost": 0.0035838000000000003,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 7381,
+        "cached_tokens": 0,
+        "completion_tokens": 1960,
+        "cost": 0.0017422900000000003,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          4,
+          10,
+          11
+        ],
+        "prompt_tokens": 7631,
+        "cached_tokens": 0,
+        "completion_tokens": 1087,
+        "cost": 0.0012846400000000003,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          21,
+          26,
+          30,
+          31
+        ],
+        "prompt_tokens": 7385,
+        "cached_tokens": 0,
+        "completion_tokens": 2648,
+        "cost": 0.0021210499999999998,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 58,
+      "text": "Camilo Henríquez nació el 20 de julio de 1769 en Valdivia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 59,
+      "char_end": 169,
+      "text": "A los catorce años de edad fue enviado a Lima (Perú) por sus padres, para que continuara sus estudios básicos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 170,
+      "char_end": 407,
+      "text": "En esta ciudad estuvo bajo la tutela de su tío materno, el Padre González, quien lo matriculó en el convento regido por la Orden de San Camilo de Lellis o de la Buena Muerte, cuyos frailes se encargaban de la asistencia a los moribundos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 409,
+      "char_end": 498,
+      "text": "Fue durante los años de convento que Camilo Henríquez se consolidó como hombre de letras.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 499,
+      "char_end": 627,
+      "text": "En este lugar tuvo la posibilidad de conocer un mundo culto e ilustrado, además de tener contacto con hombres doctos y eruditos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 628,
+      "char_end": 753,
+      "text": "Asimismo, fue allí donde asumió su discurso ideológico en pro de la libertad e independencia de las colonias del Nuevo Mundo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 755,
+      "char_end": 891,
+      "text": "Regresó a Chile en 1810, motivado por el movimiento emancipador que se estaba gestando, deseoso de transmitir sus ideas revolucionarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 892,
+      "char_end": 1046,
+      "text": "Se entregó por entero a la causa de la Independencia y escribió una de sus mayores obras a favor de la libertad: La Proclama de Quirino Lemáchez, en 1811.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1047,
+      "char_end": 1224,
+      "text": "Ese mismo año, redactó otro de sus famosos discursos, Sermón en la instalación del Primer Congreso Nacional con ocasión de la inauguración del Primer Congreso Nacional en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1226,
+      "char_end": 1380,
+      "text": "Tras la llegada de la imprenta a Chile en 1811, Camilo Henríquez fundó, en 1812, el primer periódico de la nueva nación independiente, la Aurora de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1381,
+      "char_end": 1565,
+      "text": "Esta publicación significó una decisiva herramienta para este hombre de letras, quien se desempeñó, tras ser designado por la Junta de Gobierno, como uno de sus principales redactores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1567,
+      "char_end": 1773,
+      "text": "Con la aparición de este primer periódico, el pueblo chileno pudo conocer los ideales republicanos de Camilo Henríquez, lo cual se evidenció desde la publicación del primer número, el 13 de febrero de 1812.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1774,
+      "char_end": 1986,
+      "text": "Este número modelo, recibió el nombre de Prospecto, y en éste Camilo Henríquez señaló en forma clara los objetivos de La Aurora de Chile: construir los valores de la nueva nación chilena y conformar su identidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1988,
+      "char_end": 2099,
+      "text": "La escritura de Camilo Henríquez se articuló a partir de la necesidad de transmitir su pensamiento e ideología.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2100,
+      "char_end": 2413,
+      "text": "De este modo, la elección de diversos géneros -entre los que cuentan los sermones, proclamas, ensayos, artículos periodísticos, textos dramáticos, poesía lírica y otros escritos- no fue sino una estrategia de su ingenio para transmitir desde diferentes soportes su causa política, haciendo de su pluma una espada.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2414,
+      "char_end": 2578,
+      "text": "Agobiado por la pobreza y las enfermedades, murió el 17 de marzo de 1824, quedando para la posteridad como uno de los ideólogos más importantes de la Independencia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 105,
+      "text": "1769\n20 de julio. Camilo Henríquez González, conocido como El fraile de la Buena Muerte, nace en Valdivia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 107,
+      "char_end": 277,
+      "text": "1782\nParte a Lima para ingresar, al año siguiente, al convento de San Camilo de Lellis. Inicia su noviciado en la orden caritativa en 1787 y es ordenado sacerdote en 1790",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 279,
+      "char_end": 364,
+      "text": "1809\nSe traslada a Quito, escapando de las acusaciones del Tribunal de la Inquisición",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 366,
+      "char_end": 431,
+      "text": "1810\nRegresa a Chile y participa activamente por la Independencia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 433,
+      "char_end": 546,
+      "text": "1811\n4 de julio. En la apertura del Congreso Nacional, pronuncia la oración inaugural, en la Catedral de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 548,
+      "char_end": 747,
+      "text": "1811\n6 de enero. Camilo Henríquez, redacta la Proclama de Quirino Lemachez. En ésta, insta a sus conciudadanos a luchar por la independencia y a votar por la aprobación de un futuro Congreso Nacional",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 749,
+      "char_end": 919,
+      "text": "1811\nNoviembre. Secunda el primer plan de enseñanza obligatoria y laica presentado al primer Congreso Nacional. En éste se reconoce la idea inicial del Instituto Nacional",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 921,
+      "char_end": 1047,
+      "text": "1812\n16 de enero. Fray Camilo Henríquez es nombrado redactor de La Aurora de Chile, el primer periódico que circula en el país",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1049,
+      "char_end": 1123,
+      "text": "1813\nJunio. Se establece como fundador ejecutivo de la Biblioteca Nacional",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1125,
+      "char_end": 1286,
+      "text": "1813\n17 de abril. Funda el Monitor Araucano para sustituir La Aurora de Chile, y queda como director. En uno de sus números publica el Catecismo de los patriotas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1288,
+      "char_end": 1509,
+      "text": "1814\nTras el Desastre de Rancagua, parte a Mendoza para luego seguir a Buenos Aires. En este lugar colabora en la redacción de La Gaceta de Buenos Aires y en El Censor, periódico publicado por el Cabildo de aquella ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1511,
+      "char_end": 1650,
+      "text": "1816\nCamilo Henríquez redacta La Camila, o, La patriota de Sudamérica, que fue impresa en Buenos Aires, en la Imprenta Benavente y Compañía",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1652,
+      "char_end": 1830,
+      "text": "1817\nIngresa a la Sociedad del Buen Gusto en el teatro, organización intelectual que le posibilitó seguir con sus preceptos de \"coadyuvar a la enseñanza e ilustración del pueblo\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1832,
+      "char_end": 1912,
+      "text": "1818\nEscribe La inocencia en el asilo de las virtudes: segundo drama sentimental",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1914,
+      "char_end": 2256,
+      "text": "1820\nRegresa a Chile motivado por O'Higgins. Una vez establecido, es designado bibliotecario de la Biblioteca Nacional. Además, se le encarga la edición de La Gaceta Ministerial y la de otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\". Este fue el origen de El Mercurio de Chile, fundado en 1822",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 2258,
+      "char_end": 2357,
+      "text": "1823\nEs nombrado diputado suplente por Chiloé y por Copiapó, y al año siguiente titular por Copiapó",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 2359,
+      "char_end": 2463,
+      "text": "1825\n16 de marzo. Camilo Henríquez muere en Santiago en su residencia ubicada en la calle Teatinos Nº 33",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Camilo Henríquez",
+      "type": "PERSON",
+      "forms": [
+        "Camilo Henríquez",
+        "Camilo Henríquez González",
+        "Fray Camilo Henríquez",
+        "el fraile de la Buena Muerte"
+      ],
+      "known_as": "Camilo Henríquez González",
+      "description": "Religioso, escritor y periodista chileno, figura clave en la Independencia de Chile.",
+      "time": {
+        "value": "1769-1825",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '1769-1825' does not match the period format"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "Valdivia",
+      "type": "PLACE",
+      "forms": [
+        "Valdivia"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile, lugar de nacimiento de Camilo Henríquez.",
+      "time": {
+        "value": "1769",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1769"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Lima",
+      "type": "PLACE",
+      "forms": [
+        "Lima"
+      ],
+      "known_as": null,
+      "description": "Capital del virreinato del Perú, donde estudió Camilo Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": "País sudamericano, entonces parte del Imperio español.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Padre González",
+      "type": "PERSON",
+      "forms": [
+        "el Padre González"
+      ],
+      "known_as": null,
+      "description": "Tío materno de Camilo Henríquez, quien lo tuteló en Lima.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Orden de San Camilo de Lellis",
+      "type": "ORG",
+      "forms": [
+        "Orden de San Camilo de Lellis",
+        "la Buena Muerte",
+        "convento de San Camilo de Lellis",
+        "orden caritativa"
+      ],
+      "known_as": null,
+      "description": "Orden religiosa dedicada a la asistencia de los moribundos, en la que se formó Camilo Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Nuevo Mundo",
+      "type": "PLACE",
+      "forms": [
+        "el Nuevo Mundo"
+      ],
+      "known_as": null,
+      "description": "Término histórico que designa América en el contexto colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País sudamericano cuya independencia promovió Camilo Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "La Proclama de Quirino Lemáchez",
+      "type": "WORK",
+      "forms": [
+        "La Proclama de Quirino Lemáchez",
+        "la Proclama de Quirino Lemachez"
+      ],
+      "known_as": null,
+      "description": "Escrito político de Camilo Henríquez que instaba a la lucha por la independencia.",
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Sermón en la instalación del Primer Congreso Nacional",
+      "type": "WORK",
+      "forms": [
+        "Sermón en la instalación del Primer Congreso Nacional",
+        "la oración inaugural"
+      ],
+      "known_as": null,
+      "description": "Discurso pronunciado por Camilo Henríquez en la apertura del Primer Congreso Nacional.",
+      "time": {
+        "value": "1811-07-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "4 de julio"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e16"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Aurora de Chile",
+      "type": "WORK",
+      "forms": [
+        "la Aurora de Chile",
+        "La Aurora de Chile"
+      ],
+      "known_as": null,
+      "description": "Primer periódico de la nación chilena, fundado por Camilo Henríquez.",
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Junta de Gobierno",
+      "type": "ORG",
+      "forms": [
+        "la Junta de Gobierno"
+      ],
+      "known_as": null,
+      "description": "Autoridad política provisional en Chile durante el proceso de independencia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Prospecto",
+      "type": "WORK",
+      "forms": [
+        "Prospecto"
+      ],
+      "known_as": null,
+      "description": "Primer número del periódico La Aurora de Chile, donde se enunciaron sus objetivos.",
+      "time": {
+        "value": "1812-02-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "13 de febrero de 1812"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Quito",
+      "type": "PLACE",
+      "forms": [
+        "Quito"
+      ],
+      "known_as": null,
+      "description": "Ciudad del actual Ecuador, adonde se trasladó Henríquez en 1809.",
+      "time": {
+        "value": "1809",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1809"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Tribunal de la Inquisición",
+      "type": "ORG",
+      "forms": [
+        "el Tribunal de la Inquisición"
+      ],
+      "known_as": null,
+      "description": "Institución religiosa encargada de perseguir la herejía en el mundo colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Primer Congreso Nacional",
+      "type": "EVENT",
+      "forms": [
+        "Primer Congreso Nacional",
+        "Congreso Nacional"
+      ],
+      "known_as": null,
+      "description": "Primer cuerpo legislativo independiente de Chile, instalado en 1811.",
+      "time": {
+        "value": "1811-07-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "4 de julio"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Catedral de Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Catedral de Santiago"
+      ],
+      "known_as": null,
+      "description": "Iglesia principal de Santiago, sede de la oración inaugural del Congreso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e39"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "primer plan de enseñanza obligatoria y laica",
+      "type": "OTHER",
+      "forms": [
+        "primer plan de enseñanza obligatoria y laica",
+        "este plan"
+      ],
+      "known_as": null,
+      "description": "Propuesta educativa presentada al Primer Congreso Nacional en 1811.",
+      "time": {
+        "value": "1811-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Noviembre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'este plan'"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Instituto Nacional",
+      "type": "ORG",
+      "forms": [
+        "Instituto Nacional"
+      ],
+      "known_as": null,
+      "description": "Institución educativa fundacional en Chile, cuya idea se reconoce en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "Biblioteca Nacional"
+      ],
+      "known_as": null,
+      "description": "Institución cultural chilena, cuyo establecimiento ejecutivo fue liderado por Henríquez.",
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Monitor Araucano",
+      "type": "WORK",
+      "forms": [
+        "Monitor Araucano",
+        "el Monitor Araucano"
+      ],
+      "known_as": null,
+      "description": "Periódico fundado por Camilo Henríquez en 1813 como sucesor de La Aurora de Chile.",
+      "time": {
+        "value": "1813-04-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "17 de abril"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Catecismo de los patriotas",
+      "type": "WORK",
+      "forms": [
+        "Catecismo de los patriotas"
+      ],
+      "known_as": null,
+      "description": "Texto político publicado por Camilo Henríquez en el Monitor Araucano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Desastre de Rancagua",
+      "type": "EVENT",
+      "forms": [
+        "el Desastre de Rancagua"
+      ],
+      "known_as": null,
+      "description": "Derrota patriota en 1814 que marcó el fin del primer periodo de gobierno independiente en Chile.",
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Mendoza",
+      "type": "PLACE",
+      "forms": [
+        "Mendoza"
+      ],
+      "known_as": null,
+      "description": "Ciudad argentina adonde se refugió Henríquez tras el Desastre de Rancagua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Capital del actual Argentina, donde colaboró en periódicos durante su exilio.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "La Gaceta de Buenos Aires",
+      "type": "WORK",
+      "forms": [
+        "La Gaceta de Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Periódico en el que colaboró Camilo Henríquez durante su estancia en Buenos Aires.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e25"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "El Censor",
+      "type": "WORK",
+      "forms": [
+        "El Censor"
+      ],
+      "known_as": null,
+      "description": "Periódico publicado por el Cabildo de Buenos Aires, en el que colaboró Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Cabildo de Buenos Aires",
+      "type": "ORG",
+      "forms": [
+        "el Cabildo de aquella ciudad"
+      ],
+      "known_as": null,
+      "description": "Autoridad municipal colonial en Buenos Aires.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e25"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Cabildo de Buenos Aires'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e29",
+      "name": "La Camila, o, La patriota de Sudamérica",
+      "type": "WORK",
+      "forms": [
+        "La Camila, o, La patriota de Sudamérica"
+      ],
+      "known_as": null,
+      "description": "Obra escrita por Camilo Henríquez en 1816 y publicada en Buenos Aires.",
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Imprenta Benavente y Compañía",
+      "type": "ORG",
+      "forms": [
+        "la Imprenta Benavente y Compañía"
+      ],
+      "known_as": null,
+      "description": "Imprenta en Buenos Aires donde se imprimió La Camila.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Sociedad del Buen Gusto en el teatro",
+      "type": "ORG",
+      "forms": [
+        "Sociedad del Buen Gusto en el teatro"
+      ],
+      "known_as": null,
+      "description": "Organización intelectual chilena que promovía la enseñanza y la ilustración.",
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "La inocencia en el asilo de las virtudes",
+      "type": "WORK",
+      "forms": [
+        "La inocencia en el asilo de las virtudes"
+      ],
+      "known_as": null,
+      "description": "Drama sentimental escrito por Camilo Henríquez en 1818.",
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "O'Higgins"
+      ],
+      "known_as": "Bernardo O'Higgins",
+      "description": "Líder de la independencia chilena, quien motivó el regreso de Henríquez en 1820.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "La Gaceta Ministerial",
+      "type": "WORK",
+      "forms": [
+        "La Gaceta Ministerial"
+      ],
+      "known_as": null,
+      "description": "Publicación oficial chilena que fue editada por Camilo Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "El Mercurio de Chile",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio de Chile"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno cuyos orígenes se remontan a un boletín estadístico encargado a Henríquez.",
+      "time": {
+        "value": "1822",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1822"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e36",
+      "name": "diputado suplente por Chiloé",
+      "type": "ROLE",
+      "forms": [
+        "diputado suplente por Chiloé"
+      ],
+      "known_as": null,
+      "description": "Cargo político que ostentó Camilo Henríquez en 1823.",
+      "time": {
+        "value": "1823",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1823"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "diputado suplente por Copiapó",
+      "type": "ROLE",
+      "forms": [
+        "diputado suplente por Copiapó"
+      ],
+      "known_as": null,
+      "description": "Cargo político que ostentó Camilo Henríquez en 1823.",
+      "time": {
+        "value": "1823",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1823"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'diputado suplente por Copiapó'",
+        "name_not_in_document: 'diputado suplente por Copiapó'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e38",
+      "name": "diputado titular por Copiapó",
+      "type": "ROLE",
+      "forms": [
+        "diputado titular por Copiapó"
+      ],
+      "known_as": null,
+      "description": "Cargo político que ostentó Camilo Henríquez en 1824.",
+      "time": {
+        "value": "1824",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "al año siguiente"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'diputado titular por Copiapó'",
+        "name_not_in_document: 'diputado titular por Copiapó'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e39",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile, donde murió Camilo Henríquez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "calle Teatinos Nº 33",
+      "type": "PLACE",
+      "forms": [
+        "calle Teatinos Nº 33"
+      ],
+      "known_as": null,
+      "description": "Dirección de la residencia de Camilo Henríquez en Santiago.",
+      "time": {
+        "value": "1825-03-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "16 de marzo"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1769-07-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 20 de julio de 1769"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 58,
+        "text": "Camilo Henríquez nació el 20 de julio de 1769 en Valdivia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue enviado",
+      "predicate": "enviar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1783",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "A los catorce años de edad"
+      },
+      "confidence": 0.9,
+      "notes": "La edad de 14 años se calcula a partir del año de nacimiento (1769), resultando 1783. El sujeto 'sus padres' no es una entidad del inventario, por lo que se asume que el sujeto es Camilo Henríquez como destinatario del envío, aunque el texto indique que fueron los padres quienes enviaron. Corrección: el sujeto de 'enviar' debería ser 'sus padres', pero como no es una entidad del inventario, no puede ser incluido. Se mantiene el objeto como e1 y se omite el sujeto real por falta de entidad. Mejor: dejar solo el objeto y el destinatario. Nota: 'por sus padres' se interpreta como agente, pero no es entidad, por lo que no se incluye.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 59,
+        "char_end": 169,
+        "text": "A los catorce años de edad fue enviado a Lima (Perú) por sus padres, para que continuara sus estudios básicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvo",
+      "predicate": "estar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "bajo",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1783/1790",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En esta ciudad"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se estima desde su llegada a Lima (1783) hasta su ordenación (1790), según cronología. 'Esta ciudad' se refiere a Lima (e3), pero no se incluye como argumento porque el hecho principal es la tutela. El Padre González (e5) es el tutor.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 170,
+        "char_end": 407,
+        "text": "En esta ciudad estuvo bajo la tutela de su tío materno, el Padre González, quien lo matriculó en el convento regido por la Orden de San Camilo de Lellis o de la Buena Muerte, cuyos frailes se encargaban de la asistencia a los moribundos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo matriculó",
+      "predicate": "matricular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1784",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "para que continuara sus estudios"
+      },
+      "confidence": 0.8,
+      "notes": "La matrícula se infiere que fue al año siguiente de llegar a Lima (1783), es decir 1784, según entrada [17]. El convento es la Orden de San Camilo de Lellis (e6).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 170,
+        "char_end": 407,
+        "text": "En esta ciudad estuvo bajo la tutela de su tío materno, el Padre González, quien lo matriculó en el convento regido por la Orden de San Camilo de Lellis o de la Buena Muerte, cuyos frailes se encargaban de la asistencia a los moribundos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se consolidó",
+      "predicate": "consolidar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "hombre de letras"
+        }
+      ],
+      "time": {
+        "value": "1783/1790",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante los años de convento"
+      },
+      "confidence": 0.9,
+      "notes": "'Durante los años de convento' se refiere al período en el convento, estimado entre 1783 y 1790. 'Hombre de letras' es un literal, no una entidad.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 409,
+        "char_end": 498,
+        "text": "Fue durante los años de convento que Camilo Henríquez se consolidó como hombre de letras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo la posibilidad de conocer",
+      "predicate": "tener la posibilidad de conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un mundo culto e ilustrado"
+        }
+      ],
+      "time": {
+        "value": "1782/1790",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del período en el convento, mencionado en unidades anteriores (1782-1790).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 499,
+        "char_end": 627,
+        "text": "En este lugar tuvo la posibilidad de conocer un mundo culto e ilustrado, además de tener contacto con hombres doctos y eruditos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo contacto con",
+      "predicate": "tener contacto con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "hombres doctos y eruditos"
+        }
+      ],
+      "time": {
+        "value": "1782/1790",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del período en el convento (1782-1790).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 499,
+        "char_end": 627,
+        "text": "En este lugar tuvo la posibilidad de conocer un mundo culto e ilustrado, además de tener contacto con hombres doctos y eruditos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'tuvo contacto con'",
+        "predicate_ends_with_marker: 'tener contacto con'"
+      ]
+    },
+    {
+      "predicate_text": "asumió",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su discurso ideológico en pro de la libertad e independencia de las colonias del Nuevo Mundo"
+        }
+      ],
+      "time": {
+        "value": "1783/1790",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "allí donde"
+      },
+      "confidence": 0.9,
+      "notes": "'Allí' se refiere al convento en Lima. El objeto es un literal por no ser una entidad del inventario. El 'Nuevo Mundo' (e7) está incluido en el literal, pero no se separa porque el todo no es una entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 628,
+        "char_end": 753,
+        "text": "Asimismo, fue allí donde asumió su discurso ideológico en pro de la libertad e independencia de las colonias del Nuevo Mundo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Regresó",
+      "predicate": "regresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1810"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 755,
+        "char_end": 891,
+        "text": "Regresó a Chile en 1810, motivado por el movimiento emancipador que se estaba gestando, deseoso de transmitir sus ideas revolucionarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se estaba gestando",
+      "predicate": "gestar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el movimiento emancipador"
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1810"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho mencionado de paso. 'El movimiento emancipador' no es una entidad del inventario, por lo que se deja como literal. No se extrae como evento con nombre propio.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 755,
+        "char_end": 891,
+        "text": "Regresó a Chile en 1810, motivado por el movimiento emancipador que se estaba gestando, deseoso de transmitir sus ideas revolucionarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "deseoso de transmitir",
+      "predicate": "desear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus ideas revolucionarias"
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1810"
+      },
+      "confidence": 0.8,
+      "notes": "El deseo se extrae como hecho, aunque sea un estado. 'Deseoso de' se convierte en 'desear'.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 755,
+        "char_end": 891,
+        "text": "Regresó a Chile en 1810, motivado por el movimiento emancipador que se estaba gestando, deseoso de transmitir sus ideas revolucionarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se entregó",
+      "predicate": "entregarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "la causa de la Independencia"
+        }
+      ],
+      "time": {
+        "value": "1810/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Se entregó por entero"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se inicia en 1810 y continúa. 'la causa de la Independencia' no es una entidad, por lo que es literal.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 892,
+        "char_end": 1046,
+        "text": "Se entregó por entero a la causa de la Independencia y escribió una de sus mayores obras a favor de la libertad: La Proclama de Quirino Lemáchez, en 1811.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1811"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 892,
+        "char_end": 1046,
+        "text": "Se entregó por entero a la causa de la Independencia y escribió una de sus mayores obras a favor de la libertad: La Proclama de Quirino Lemáchez, en 1811.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "redactó",
+      "predicate": "redactar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Ese mismo año"
+      },
+      "confidence": 0.95,
+      "notes": "'Ese mismo año' se refiere a 1811, mencionado en la unidad anterior.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1047,
+        "char_end": 1224,
+        "text": "Ese mismo año, redactó otro de sus famosos discursos, Sermón en la instalación del Primer Congreso Nacional con ocasión de la inauguración del Primer Congreso Nacional en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1812"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1226,
+        "char_end": 1380,
+        "text": "Tras la llegada de la imprenta a Chile en 1811, Camilo Henríquez fundó, en 1812, el primer periódico de la nueva nación independiente, la Aurora de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desempeñó",
+      "predicate": "desempeñarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "uno de sus principales redactores"
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La fecha se infiere del contexto: fue designado por la Junta de Gobierno tras la fundación de La Aurora de Chile en 1812.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1381,
+        "char_end": 1565,
+        "text": "Esta publicación significó una decisiva herramienta para este hombre de letras, quien se desempeñó, tras ser designado por la Junta de Gobierno, como uno de sus principales redactores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue designado",
+      "predicate": "designar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "uno de sus principales redactores"
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: la Junta de Gobierno (e12) es el sujeto. La fecha se infiere del contexto (fundación del periódico en 1812).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1381,
+        "char_end": 1565,
+        "text": "Esta publicación significó una decisiva herramienta para este hombre de letras, quien se desempeñó, tras ser designado por la Junta de Gobierno, como uno de sus principales redactores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue designado'"
+      ]
+    },
+    {
+      "predicate_text": "pudo conocer",
+      "predicate": "poder conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el pueblo chileno"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los ideales republicanos"
+        }
+      ],
+      "time": {
+        "value": "1812-02-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 13 de febrero de 1812"
+      },
+      "confidence": 0.8,
+      "notes": "No se extrae 'ideales republicanos de Camilo Henríquez' como entidad completa. 'Camilo Henríquez' (e1) no puede estar dentro de un literal. Como no hay forma de vincularlo como argumento sin crear una entidad no justificada, se mantiene como literal. El hecho no conecta a e1 directamente, pero se respeta la fidelidad al texto.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1567,
+        "char_end": 1773,
+        "text": "Con la aparición de este primer periódico, el pueblo chileno pudo conocer los ideales republicanos de Camilo Henríquez, lo cual se evidenció desde la publicación del primer número, el 13 de febrero de 1812.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "recibió",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el nombre de Prospecto"
+        }
+      ],
+      "time": {
+        "value": "1812-02-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 13 de febrero de 1812"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es 'Este número modelo', que se refiere al primer número de La Aurora de Chile, identificado como Prospecto (e13).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1774,
+        "char_end": 1986,
+        "text": "Este número modelo, recibió el nombre de Prospecto, y en éste Camilo Henríquez señaló en forma clara los objetivos de La Aurora de Chile: construir los valores de la nueva nación chilena y conformar su identidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e13"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "señaló",
+      "predicate": "señalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "en forma clara los objetivos de La Aurora de Chile: construir los valores de la nueva nación chilena y conformar su identidad"
+        }
+      ],
+      "time": {
+        "value": "1812-02-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 13 de febrero de 1812"
+      },
+      "confidence": 0.95,
+      "notes": "El objeto es un literal que resume los objetivos. No se separa porque no son entidades del inventario.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1774,
+        "char_end": 1986,
+        "text": "Este número modelo, recibió el nombre de Prospecto, y en éste Camilo Henríquez señaló en forma clara los objetivos de La Aurora de Chile: construir los valores de la nueva nación chilena y conformar su identidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e8",
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se articuló",
+      "predicate": "articularse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "la necesidad de transmitir su pensamiento e ideología"
+        }
+      ],
+      "time": {
+        "value": "1810/1824",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del período de actividad política de Camilo Henríquez, desde su regreso a Chile en 1810 hasta su muerte en 1824.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1988,
+        "char_end": 2099,
+        "text": "La escritura de Camilo Henríquez se articuló a partir de la necesidad de transmitir su pensamiento e ideología.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una estrategia de su ingenio para transmitir desde diferentes soportes su causa política"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la elección de diversos géneros"
+        }
+      ],
+      "time": {
+        "value": "1810/1824",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se acota por el período de actividad pública de Henríquez, desde 1810 hasta 1824. La oración subordina una valoración sobre su uso de géneros literarios.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2100,
+        "char_end": 2413,
+        "text": "De este modo, la elección de diversos géneros -entre los que cuentan los sermones, proclamas, ensayos, artículos periodísticos, textos dramáticos, poesía lírica y otros escritos- no fue sino una estrategia de su ingenio para transmitir desde diferentes soportes su causa política, haciendo de su pluma una espada.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "murió",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1824-03-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 17 de marzo de 1824"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2414,
+        "char_end": 2578,
+        "text": "Agobiado por la pobreza y las enfermedades, murió el 17 de marzo de 1824, quedando para la posteridad como uno de los ideólogos más importantes de la Independencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1769-07-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "20 de julio. Camilo Henríquez González, conocido como El fraile de la Buena Muerte, nace en Valdivia"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 105,
+        "text": "1769\n20 de julio. Camilo Henríquez González, conocido como El fraile de la Buena Muerte, nace en Valdivia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Parte a Lima",
+      "predicate": "partir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1782",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1782"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 107,
+        "char_end": 277,
+        "text": "1782\nParte a Lima para ingresar, al año siguiente, al convento de San Camilo de Lellis. Inicia su noviciado en la orden caritativa en 1787 y es ordenado sacerdote en 1790",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresar",
+      "predicate": "ingresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1783",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "al año siguiente"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se infiere del contexto: 'al año siguiente' a 1782.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 107,
+        "char_end": 277,
+        "text": "1782\nParte a Lima para ingresar, al año siguiente, al convento de San Camilo de Lellis. Inicia su noviciado en la orden caritativa en 1787 y es ordenado sacerdote en 1790",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Inicia su noviciado",
+      "predicate": "iniciar noviciado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1787",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1787"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 107,
+        "char_end": 277,
+        "text": "1782\nParte a Lima para ingresar, al año siguiente, al convento de San Camilo de Lellis. Inicia su noviciado en la orden caritativa en 1787 y es ordenado sacerdote en 1790",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es ordenado sacerdote",
+      "predicate": "ordenar sacerdote",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1790",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1790"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: Camilo Henríquez es el objeto afectado por la ordenación.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 107,
+        "char_end": 277,
+        "text": "1782\nParte a Lima para ingresar, al año siguiente, al convento de San Camilo de Lellis. Inicia su noviciado en la orden caritativa en 1787 y es ordenado sacerdote en 1790",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se traslada a Quito",
+      "predicate": "trasladarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1809",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1809"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 279,
+        "char_end": 364,
+        "text": "1809\nSe traslada a Quito, escapando de las acusaciones del Tribunal de la Inquisición",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escapando de las acusaciones",
+      "predicate": "escapar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1809",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1809"
+      },
+      "confidence": 0.9,
+      "notes": "La causa del traslado se expresa con una forma participial, pero el hecho de escapar se predica del sujeto en el contexto.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 279,
+        "char_end": 364,
+        "text": "1809\nSe traslada a Quito, escapando de las acusaciones del Tribunal de la Inquisición",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'escapar de'"
+      ]
+    },
+    {
+      "predicate_text": "Regresa a Chile",
+      "predicate": "regresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1810"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 366,
+        "char_end": 431,
+        "text": "1810\nRegresa a Chile y participa activamente por la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "participa activamente por la Independencia",
+      "predicate": "participar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1810"
+      },
+      "confidence": 0.85,
+      "notes": "La expresión 'por la Independencia' se interpreta como 'por la independencia de Chile', aunque el evento no está en el inventario. Se usa e8 (Chile) como aproximación contextual.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 366,
+        "char_end": 431,
+        "text": "1810\nRegresa a Chile y participa activamente por la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'participar por'"
+      ]
+    },
+    {
+      "predicate_text": "pronuncia la oración inaugural",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-07-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "4 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 433,
+        "char_end": 546,
+        "text": "1811\n4 de julio. En la apertura del Congreso Nacional, pronuncia la oración inaugural, en la Catedral de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "redacta",
+      "predicate": "redactar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-01-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "6 de enero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 548,
+        "char_end": 747,
+        "text": "1811\n6 de enero. Camilo Henríquez, redacta la Proclama de Quirino Lemachez. En ésta, insta a sus conciudadanos a luchar por la independencia y a votar por la aprobación de un futuro Congreso Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "insta",
+      "predicate": "instar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "sus conciudadanos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "luchar por la independencia"
+        }
+      ],
+      "time": {
+        "value": "1811-01-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "6 de enero"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 548,
+        "char_end": 747,
+        "text": "1811\n6 de enero. Camilo Henríquez, redacta la Proclama de Quirino Lemachez. En ésta, insta a sus conciudadanos a luchar por la independencia y a votar por la aprobación de un futuro Congreso Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "insta",
+      "predicate": "instar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "sus conciudadanos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "votar por la aprobación de un futuro Congreso Nacional"
+        }
+      ],
+      "time": {
+        "value": "1811-01-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "6 de enero"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 548,
+        "char_end": 747,
+        "text": "1811\n6 de enero. Camilo Henríquez, redacta la Proclama de Quirino Lemachez. En ésta, insta a sus conciudadanos a luchar por la independencia y a votar por la aprobación de un futuro Congreso Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e16"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Secunda el primer plan de enseñanza obligatoria y laica",
+      "predicate": "secundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 749,
+        "char_end": 919,
+        "text": "1811\nNoviembre. Secunda el primer plan de enseñanza obligatoria y laica presentado al primer Congreso Nacional. En éste se reconoce la idea inicial del Instituto Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se reconoce la idea inicial del Instituto Nacional",
+      "predicate": "reconocer",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Noviembre"
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva sin agente. El objeto es la idea del Instituto Nacional, que es una entidad del inventario. No se especifica quién la reconoce, por lo que no hay sujeto.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 749,
+        "char_end": 919,
+        "text": "1811\nNoviembre. Secunda el primer plan de enseñanza obligatoria y laica presentado al primer Congreso Nacional. En éste se reconoce la idea inicial del Instituto Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado redactor de La Aurora de Chile",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "redactor"
+        },
+        {
+          "role": "de",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812-01-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "16 de enero"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente. 'redactor' no es un cargo con denominación propia, por lo que se trata como literal en atributo.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 921,
+        "char_end": 1047,
+        "text": "1812\n16 de enero. Fray Camilo Henríquez es nombrado redactor de La Aurora de Chile, el primer periódico que circula en el país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se establece como fundador ejecutivo de la Biblioteca Nacional",
+      "predicate": "establecerse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "fundador ejecutivo"
+        },
+        {
+          "role": "de",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Junio"
+      },
+      "confidence": 0.9,
+      "notes": "'fundador ejecutivo' no es un cargo con denominación propia, por lo que se mantiene como literal. La expresión 'Se establece como' se normaliza como 'establecerse como'.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1049,
+        "char_end": 1123,
+        "text": "1813\nJunio. Se establece como fundador ejecutivo de la Biblioteca Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'establecerse como'"
+      ]
+    },
+    {
+      "predicate_text": "Funda el Monitor Araucano",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813-04-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "17 de abril"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1125,
+        "char_end": 1286,
+        "text": "1813\n17 de abril. Funda el Monitor Araucano para sustituir La Aurora de Chile, y queda como director. En uno de sus números publica el Catecismo de los patriotas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "queda como director",
+      "predicate": "quedar como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "director"
+        }
+      ],
+      "time": {
+        "value": "1813-04-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "17 de abril"
+      },
+      "confidence": 0.85,
+      "notes": "'director' es una ocupación genérica, no un cargo con denominación propia, por lo que se mantiene como literal.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1125,
+        "char_end": 1286,
+        "text": "1813\n17 de abril. Funda el Monitor Araucano para sustituir La Aurora de Chile, y queda como director. En uno de sus números publica el Catecismo de los patriotas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'quedar como'"
+      ]
+    },
+    {
+      "predicate_text": "publica el Catecismo de los patriotas",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813-04-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "17 de abril"
+      },
+      "confidence": 0.9,
+      "notes": "Aunque no se especifica en qué número, el texto afirma que lo publicó en uno de los números del Monitor Araucano. Se asume que el hecho ocurrió al fundar el periódico o poco después, pero se usa la fecha explícita de la entrada.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1125,
+        "char_end": 1286,
+        "text": "1813\n17 de abril. Funda el Monitor Araucano para sustituir La Aurora de Chile, y queda como director. En uno de sus números publica el Catecismo de los patriotas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "parte",
+      "predicate": "partir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1288,
+        "char_end": 1509,
+        "text": "1814\nTras el Desastre de Rancagua, parte a Mendoza para luego seguir a Buenos Aires. En este lugar colabora en la redacción de La Gaceta de Buenos Aires y en El Censor, periódico publicado por el Cabildo de aquella ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "parte",
+      "predicate": "partir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": "La partida a Buenos Aires sigue a la partida a Mendoza, pero no se especifica fecha distinta; se asume mismo año.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1288,
+        "char_end": 1509,
+        "text": "1814\nTras el Desastre de Rancagua, parte a Mendoza para luego seguir a Buenos Aires. En este lugar colabora en la redacción de La Gaceta de Buenos Aires y en El Censor, periódico publicado por el Cabildo de aquella ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "colabora",
+      "predicate": "colaborar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1288,
+        "char_end": 1509,
+        "text": "1814\nTras el Desastre de Rancagua, parte a Mendoza para luego seguir a Buenos Aires. En este lugar colabora en la redacción de La Gaceta de Buenos Aires y en El Censor, periódico publicado por el Cabildo de aquella ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "colabora",
+      "predicate": "colaborar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1288,
+        "char_end": 1509,
+        "text": "1814\nTras el Desastre de Rancagua, parte a Mendoza para luego seguir a Buenos Aires. En este lugar colabora en la redacción de La Gaceta de Buenos Aires y en El Censor, periódico publicado por el Cabildo de aquella ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Camilo Henríquez redacta La Camila, o, La patriota de Sudamérica",
+      "predicate": "redactar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1511,
+        "char_end": 1650,
+        "text": "1816\nCamilo Henríquez redacta La Camila, o, La patriota de Sudamérica, que fue impresa en Buenos Aires, en la Imprenta Benavente y Compañía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue impresa en Buenos Aires",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente. El objeto es la obra impresa. La fecha se toma de la unidad.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1511,
+        "char_end": 1650,
+        "text": "1816\nCamilo Henríquez redacta La Camila, o, La patriota de Sudamérica, que fue impresa en Buenos Aires, en la Imprenta Benavente y Compañía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en la Imprenta Benavente y Compañía",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "en",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.85,
+      "notes": "Se asocia con el hecho de impresión. Aunque no se repite el objeto, se entiende que es la misma obra. Se mantiene como afirmación separada por estructura del texto.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1511,
+        "char_end": 1650,
+        "text": "1816\nCamilo Henríquez redacta La Camila, o, La patriota de Sudamérica, que fue impresa en Buenos Aires, en la Imprenta Benavente y Compañía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Ingresa a la Sociedad del Buen Gusto en el teatro",
+      "predicate": "ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1652,
+        "char_end": 1830,
+        "text": "1817\nIngresa a la Sociedad del Buen Gusto en el teatro, organización intelectual que le posibilitó seguir con sus preceptos de \"coadyuvar a la enseñanza e ilustración del pueblo\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'ingresar a'"
+      ]
+    },
+    {
+      "predicate_text": "Escribe La inocencia en el asilo de las virtudes",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1832,
+        "char_end": 1912,
+        "text": "1818\nEscribe La inocencia en el asilo de las virtudes: segundo drama sentimental",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresa",
+      "predicate": "regresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.95,
+      "notes": "Motivado por O'Higgins, pero el verbo 'regresar' no incluye a O'Higgins como argumento directo.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1914,
+        "char_end": 2256,
+        "text": "1820\nRegresa a Chile motivado por O'Higgins. Una vez establecido, es designado bibliotecario de la Biblioteca Nacional. Además, se le encarga la edición de La Gaceta Ministerial y la de otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\". Este fue el origen de El Mercurio de Chile, fundado en 1822",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es designado",
+      "predicate": "designar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "bibliotecario de la Biblioteca Nacional"
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.85,
+      "notes": "El cargo 'bibliotecario de la Biblioteca Nacional' no es una entidad del inventario; es un literal. No hay forma en el inventario que lo incluya como rol.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1914,
+        "char_end": 2256,
+        "text": "1820\nRegresa a Chile motivado por O'Higgins. Una vez establecido, es designado bibliotecario de la Biblioteca Nacional. Además, se le encarga la edición de La Gaceta Ministerial y la de otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\". Este fue el origen de El Mercurio de Chile, fundado en 1822",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e20"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se le encarga",
+      "predicate": "encargar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "se"
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la edición"
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con 'se': el sujeto es impersonal. 'La edición' es un sustantivo que no es entidad, por lo que va como atributo.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1914,
+        "char_end": 2256,
+        "text": "1820\nRegresa a Chile motivado por O'Higgins. Una vez establecido, es designado bibliotecario de la Biblioteca Nacional. Además, se le encarga la edición de La Gaceta Ministerial y la de otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\". Este fue el origen de El Mercurio de Chile, fundado en 1822",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se le encarga",
+      "predicate": "encargar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "se"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\""
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la edición"
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.75,
+      "notes": "El boletín no es una obra con nombre propio en el inventario; se cita como literal. El origen de El Mercurio de Chile es un hecho mencionado, pero no se afirma que fue fundado en 1820, sino en 1822.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1914,
+        "char_end": 2256,
+        "text": "1820\nRegresa a Chile motivado por O'Higgins. Una vez establecido, es designado bibliotecario de la Biblioteca Nacional. Además, se le encarga la edición de La Gaceta Ministerial y la de otro boletín \"sobre la estadística del país, que dará a la luz pública cada ocho o quince días\". Este fue el origen de El Mercurio de Chile, fundado en 1822",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "es nombrado",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "se"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1823",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1823"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se': sujeto impersonal. 'diputado suplente por Chiloé' es una forma de e36.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2258,
+        "char_end": 2357,
+        "text": "1823\nEs nombrado diputado suplente por Chiloé y por Copiapó, y al año siguiente titular por Copiapó",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'se'"
+      ]
+    },
+    {
+      "predicate_text": "es nombrado",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "se"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1823",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1823"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se'. 'diputado suplente por Copiapó' es una forma de e37.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2258,
+        "char_end": 2357,
+        "text": "1823\nEs nombrado diputado suplente por Chiloé y por Copiapó, y al año siguiente titular por Copiapó",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'se'"
+      ]
+    },
+    {
+      "predicate_text": "titular",
+      "predicate": "quedar titular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1824",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "al año siguiente"
+      },
+      "confidence": 0.85,
+      "notes": "'al año siguiente' se refiere a 1824, tras 1823. El verbo 'quedar titular por Copiapó' se interpreta como 'quedar titular por Copiapó', con e38 como entidad. El marcador 'por' se conserva tal como está.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2258,
+        "char_end": 2357,
+        "text": "1823\nEs nombrado diputado suplente por Chiloé y por Copiapó, y al año siguiente titular por Copiapó",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Camilo Henríquez muere en Santiago en su residencia ubicada en la calle Teatinos Nº 33",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1825-03-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "16 de marzo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 2359,
+        "char_end": 2463,
+        "text": "1825\n16 de marzo. Camilo Henríquez muere en Santiago en su residencia ubicada en la calle Teatinos Nº 33",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 33,
+    "answered": 33,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      11
+    ]
+  }
+}

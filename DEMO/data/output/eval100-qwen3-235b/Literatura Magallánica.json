@@ -1,0 +1,2016 @@
+{
+  "source": {
+    "doc_id": "Literatura Magallánica",
+    "article_id": "Literatura Magallánica",
+    "title": "Literatura Magallánica",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3559.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Literatura Magallánica",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 9,
+        "n_chars": 2995,
+        "text_sha1": "4fd34fdd776b44749e9419b50dc2ee1f7a7dc38c"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Literatura Magallánica_Chronology",
+        "unit_kind": "block",
+        "first_unit": 9,
+        "n_units": 9,
+        "n_chars": 539,
+        "text_sha1": "16d3b8ba50a09595192760afea4d9bd179b6fb3f"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "started_at": "2026-11-25T21:28:24+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 18,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Literatura Magallánica",
+      "document_digest": "0d55a23e7042",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "temperature": 0
+      }
+    },
+    "trace_id": "704c46946247e660e33600602b5b8a1d",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'en palabras de'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue el \\\"inventor del espacio magallánico dentro de la narrativa chilena\\\"\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e3\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"La cita de Ramón Díaz Eterovic se interpreta como una atribución de rol simbólico a Francisco Coloane como fundador de la literatura magallánica. No hay verbo explícito de afirmación, pero se infiere del contexto.\"}, {\"predicate_text\": \"en palabras de\", \"predicate\": \"decir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e4\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e3\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"inventor del espacio magallánico dentro de la narrativa chilena\"}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Díaz Eterovic atribuye a Coloane el título de inventor del espacio magallánico. La cita se toma como contenido literal.\"}]}"
+      },
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'cuenta con'; predicate_text_not_in_unit: 'cuenta con'; predicate_text_not_in_unit: 'recibir'; predicate_text_not_in_unit: 'recibir'; predicate_text_not_in_unit: 'recibir'; predicate_text_not_in_unit: 'recibir'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"han logrado construir\", \"predicate\": \"construir\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los escritores magallánicos\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una sólida columna al interior de las letras chilenas\"}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"No se menciona una entidad específica como sujeto, sino un grupo genérico. No se extrae como entidad.\"}, {\"predicate_text\": \"cuenta con\", \"predicate\": \"contar con\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": \"La literatura magallánica cuenta con tres Premios Nacionales de Literatura. El sujeto se resuelve como e1 por el contexto del tema.\"}, {\"predicate_text\": \"cuenta con\", \"predicate\": \"contar con\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e9\", \"literal\": null}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": \"También cuenta con un Premio Nacional de Educación. El sujeto es e1 por el contexto.\"}, {\"predicate_text\": \"recibir\", \"predicate\": \"recibir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e3\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e30\", \"literal\": null}], \"time\": {\"value\": \"atemporal\", \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Francisco Coloane recibió el Premio Nacional de Literatura. Aunque no se dice explícitamente en esta unidad, se infiere del contexto y se repite en la cronología.\"}, {\"predicate_text\": \"recibir\", \"predicate\": \"recibir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e30\", \"literal\": null}], \"time\": {"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "convivir {sujeto: \"las obras de un estudioso como Livacic y las novelas negras de Díaz Eterovic; la poesía de Juan Pablo Riveros en torno a las etnias originarias, los versos más oscuros de Rolando Cárdenas y los textos políticos y testimoniales de Aristóteles España; los cuentos del Trúbico y el Salustio, de Alfonso Alcalde, y las temáticas regionales del poeta José Grimaldi\"}"
+      },
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue nombrada'; predicate_text_not_in_unit: 'escribieron'\n{\"unit\": 7, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"enamoró\", \"predicate\": \"enamorar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e20\", \"literal\": null}, {\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la misma geografía accidentada de Magallanes\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"fue nombrada\", \"predicate\": \"nombrar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e20\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"directora del Liceo de Niñas de Punta Arenas\"}], \"time\": {\"value\": \"1918\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"en 1918\"}, \"confidence\": 0.95, \"notes\": \"La fecha '1918' se toma del contexto (unidad 9), por lo que explicit=false. El cargo no es entidad porque contiene otra entidad (e21).\"}, {\"predicate_text\": \"escribieron\", \"predicate\": \"escribir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e22\", \"literal\": null}, {\"role\": \"sujeto\", \"entity\": \"e23\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la región\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Ambos sujetos participan en el hecho de escribir sobre la región. No se especifica cuándo ni qué obras exactamente.\"}]}"
+      },
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'ha permitido'; predicate_text_not_in_unit: 'ha permitido'; predicate_text_not_in_unit: 'ha permitido'; predicate_text_not_in_unit: 'ha permitido'\n{\"unit\": 8, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"ha entregado\", \"predicate\": \"entregar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"Esta región\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una numerosa legión de escritores y poetas\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"ha mantenido\", \"predicate\": \"mantener\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"Esta región\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"un nutrido movimiento creativo\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"desarrollada\", \"predicate\": \"desarrollar\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"la incipiente actividad teatral y literaria\"}, {\"role\": \"por\", \"entity\": \"e24\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e25\", \"literal\": null}], \"time\": {\"value\": \"XX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": \"a principios del siglo XX\"}, \"confidence\": 0.9, \"notes\": \"La fecha se infiere del texto 'a principios del siglo XX'.\"}, {\"predicate_text\": \"ha permitido\", \"predicate\": \"permitir\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"han permitido\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"el surgimiento de nuevas promociones de escritores en la región\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"El sujeto elidido es el conjunto de entidades mencionadas: la sección regional de la Sech, agrupaciones, premios y concursos.\"}, {\"predicate_text\": \"ha permitido\", \"predicate\": \"permitir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e26\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"el surgimiento de nuevas promociones de escritores en la región\"}], \"time\": {\"value\": null, \"kind\": \"atemporal\", \"explicit\": false, \"raw_me"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 3089,
+        "cached_tokens": 0,
+        "completion_tokens": 4352,
+        "cost": 0.0026716100000000005,
+        "entities": 34,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prompt_tokens": 6603,
+        "cached_tokens": 0,
+        "completion_tokens": 2929,
+        "cost": 0.0022052200000000004,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 6594,
+        "cached_tokens": 0,
+        "completion_tokens": 2186,
+        "cost": 0.0017957600000000002,
+        "entities": 0,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 6620,
+        "cached_tokens": 0,
+        "completion_tokens": 1444,
+        "cost": 0.0013900000000000002,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          3
+        ],
+        "prompt_tokens": 6591,
+        "cached_tokens": 0,
+        "completion_tokens": 251,
+        "cost": 0.0007312400000000001,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          6,
+          7
+        ],
+        "prompt_tokens": 6973,
+        "cached_tokens": 0,
+        "completion_tokens": 2575,
+        "cost": 0.00204382,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          8
+        ],
+        "prompt_tokens": 6588,
+        "cached_tokens": 0,
+        "completion_tokens": 652,
+        "cost": 0.0009515200000000002,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 276,
+      "text": "Donde se acaban Chile y el mundo, quizás avivada por las ráfagas de viento patagónico que atraviesan la región, se ha desarrollado durante años la literatura magallánica, probablemente una de las más pródigas de nuestro país, de por sí generoso en materia literaria y poética.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 277,
+      "char_end": 544,
+      "text": "Al alero de una naturaleza tan extrema como su ubicación geográfica, la creación literaria parece encontrar en la zona del Estrecho de Magallanes un terreno fértil, tanto para los creadores nativos como para aquellos que han hecho de estas tierras su patria adoptiva.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 545,
+      "char_end": 745,
+      "text": "Uno de los casos emblemáticos es el de Francisco Coloane, quien, en definitiva, fue el \"inventor del espacio magallánico dentro de la narrativa chilena\", en palabras del novelista Ramón Díaz Eterovic.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 747,
+      "char_end": 1063,
+      "text": "Hijos de un paisaje que aún hoy tiene mucho de indómito, los escritores magallánicos han logrado construir una sólida columna al interior de las letras chilenas, contando con tres Premios Nacionales de Literatura: Francisco Coloane, Enrique Campos Menéndez y Roque Esteban Scarpa y uno de Educación, Ernesto Livacic.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1064,
+      "char_end": 1260,
+      "text": "A estos se suman un grupo importante de creadores que han traspasado las fronteras de la región, como Marino Muñoz Lagos, Mariana Cox Stuven, Rolando Cárdenas y el director de teatro Andrés Pérez.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1262,
+      "char_end": 1538,
+      "text": "Aunque fuertemente marcados por el entorno, que contribuye en la construcción de una línea creativa con una gran presencia de los elementos naturales y un lenguaje relativamente bucólico, es imposible enmarcar la producción literaria de la región en una sola veta estilística.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1539,
+      "char_end": 2050,
+      "text": "Conviven así en la escena literaria magallánica las obras de un estudioso como Livacic y las novelas negras de Díaz Eterovic; la poesía de Juan Pablo Riveros en torno a las etnias originarias, los versos más oscuros de Rolando Cárdenas y los textos políticos y testimoniales de Aristóteles España; los cuentos del Trúbico y el Salustio, de Alfonso Alcalde, y las temáticas regionales del poeta José Grimaldi, que escribió una verdadera \"carta de nacionalidad magallánica\" con su poema \"El ovejero de mi tierra\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 2052,
+      "char_end": 2471,
+      "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2473,
+      "char_end": 2994,
+      "text": "Esta región ha entregado no sólo una numerosa legión de escritores y poetas, sino que ha mantenido, desde la incipiente actividad teatral y literaria desarrollada por la Federación Obrera en el salón La Bodega a principios del siglo XX, un nutrido movimiento creativo a través de la sección regional de la Sociedad de Escritores de Chile (Sech), de agrupaciones de escritores (como el colectivo Esperanto), premios y concursos regionales, que han permitido el surgimiento de nuevas promociones de escritores en la región.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 69,
+      "text": "1918\nGabriela Mistral es nombrada Directora del Liceo de Punta Arenas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "block",
+      "char_start": 71,
+      "char_end": 123,
+      "text": "1941\nSe publica Cabo de Hornos, de Francisco Coloane",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "block",
+      "char_start": 125,
+      "char_end": 187,
+      "text": "1964\nFrancisco Coloane recibe el Premio Nacional de Literatura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "block",
+      "char_start": 189,
+      "char_end": 243,
+      "text": "1969\nAlfonso Alcalde publica El panorama ante nosotros",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 245,
+      "char_end": 313,
+      "text": "1973\nAlfonso Alcalde publica Las aventuras del Salustio y el Trúbico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 315,
+      "char_end": 380,
+      "text": "1980\nRoque Esteban Scarpa recibe el Premio Nacional de Literatura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 382,
+      "char_end": 438,
+      "text": "1983\nSe publica Los pioneros, de Enrique Campos Menéndez",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 440,
+      "char_end": 508,
+      "text": "1986\nEnrique Campos Menéndez recibe el Premio nacional de Literatura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 510,
+      "char_end": 538,
+      "text": "2002\nMuere Francisco Coloane",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Literatura magallánica",
+      "type": "WORK",
+      "forms": [
+        "literatura magallánica"
+      ],
+      "known_as": null,
+      "description": "Corriente literaria desarrollada en la región de Magallanes, caracterizada por su vínculo con el entorno natural y geográfico extremo del sur de Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Estrecho de Magallanes",
+      "type": "PLACE",
+      "forms": [
+        "Estrecho de Magallanes"
+      ],
+      "known_as": null,
+      "description": "Estrecho ubicado en la región sur de Chile que comunica el océano Atlántico con el océano Pacífico, clave en la geografía e identidad cultural de la zona.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Francisco Coloane",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Coloane"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno nacido en Tierra del Fuego, considerado uno de los principales representantes de la literatura magallánica y ganador del Premio Nacional de Literatura.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Ramón Díaz Eterovic",
+      "type": "PERSON",
+      "forms": [
+        "Ramón Díaz Eterovic"
+      ],
+      "known_as": null,
+      "description": "Novelista chileno, reconocido por su obra policial y su vinculación con la literatura regional, especialmente en contextos australes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Premios Nacionales de Literatura",
+      "type": "OTHER",
+      "forms": [
+        "Premios Nacionales de Literatura"
+      ],
+      "known_as": null,
+      "description": "Distinción otorgada por el Estado chileno a autores destacados en el campo de la literatura.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "Enrique Campos Menéndez",
+      "type": "PERSON",
+      "forms": [
+        "Enrique Campos Menéndez"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno de la región de Magallanes, ganador del Premio Nacional de Literatura.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Roque Esteban Scarpa",
+      "type": "PERSON",
+      "forms": [
+        "Roque Esteban Scarpa"
+      ],
+      "known_as": null,
+      "description": "Escritor y académico chileno, ganador del Premio Nacional de Literatura, con fuerte vinculación a la región austral.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Ernesto Livacic",
+      "type": "PERSON",
+      "forms": [
+        "Ernesto Livacic"
+      ],
+      "known_as": null,
+      "description": "Educador y escritor chileno, reconocido por su labor en el desarrollo cultural y literario de la región de Magallanes, ganador del Premio Nacional de Educación.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "Premio Nacional de Educación",
+      "type": "OTHER",
+      "forms": [
+        "Premio Nacional de Educación"
+      ],
+      "known_as": null,
+      "description": "Reconocimiento estatal chileno otorgado a destacados educadores.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Premio Nacional de Educación'",
+        "name_not_in_document: 'Premio Nacional de Educación'",
+        "entity_not_in_document: no form of the entry is written in it",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "Marino Muñoz Lagos",
+      "type": "PERSON",
+      "forms": [
+        "Marino Muñoz Lagos"
+      ],
+      "known_as": null,
+      "description": "Creador literario de la región de Magallanes, cuya obra ha trascendido los límites regionales.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Mariana Cox Stuven",
+      "type": "PERSON",
+      "forms": [
+        "Mariana Cox Stuven"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena con vínculos a la región de Magallanes, conocida por su aporte a la literatura regional.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Rolando Cárdenas",
+      "type": "PERSON",
+      "forms": [
+        "Rolando Cárdenas"
+      ],
+      "known_as": null,
+      "description": "Escritor y poeta chileno de la región de Magallanes, reconocido por su poesía de tono oscuro y comprometida con la realidad regional.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Andrés Pérez",
+      "type": "PERSON",
+      "forms": [
+        "Andrés Pérez"
+      ],
+      "known_as": null,
+      "description": "Director de teatro chileno con vínculos a la región de Magallanes, promotor de la escena cultural local.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Juan Pablo Riveros",
+      "type": "PERSON",
+      "forms": [
+        "Juan Pablo Riveros"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno cuya obra aborda temas relacionados con las etnias originarias de la Patagonia.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Aristóteles España",
+      "type": "PERSON",
+      "forms": [
+        "Aristóteles España"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno cuya producción incluye textos políticos y testimoniales, con fuerte arraigo en la región de Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Trúbico y el Salustio",
+      "type": "WORK",
+      "forms": [
+        "los cuentos del Trúbico y el Salustio",
+        "Trúbico y el Salustio"
+      ],
+      "known_as": null,
+      "description": "Colección de cuentos escrita por Alfonso Alcalde, con temática regional y personajes emblemáticos de la cultura magallánica.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Alfonso Alcalde",
+      "type": "PERSON",
+      "forms": [
+        "Alfonso Alcalde"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno nacido en Valparaíso, pero con fuerte vinculación temática y literaria con la región de Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "José Grimaldi",
+      "type": "PERSON",
+      "forms": [
+        "José Grimaldi"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno de la región de Magallanes, conocido por su poema 'El ovejero de mi tierra', considerado una 'carta de nacionalidad magallánica'.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "El ovejero de mi tierra",
+      "type": "WORK",
+      "forms": [
+        "El ovejero de mi tierra"
+      ],
+      "known_as": null,
+      "description": "Poema de José Grimaldi que expresa la identidad y arraigo en la región de Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Gabriela Mistral",
+      "type": "PERSON",
+      "forms": [
+        "Gabriela Mistral"
+      ],
+      "known_as": "Lucila Godoy Alcayaga",
+      "description": "Poeta chilena, premio Nobel de Literatura, considerada una de las fundadoras de la poesía magallánica por su influencia cultural en la región.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Liceo de Niñas de Punta Arenas",
+      "type": "ORG",
+      "forms": [
+        "Liceo de Niñas de Punta Arenas"
+      ],
+      "known_as": null,
+      "description": "Establecimiento educacional de la ciudad de Punta Arenas, fundado en el siglo XX, con relevancia en la historia cultural de la región.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Víctor Hugo",
+      "type": "PERSON",
+      "forms": [
+        "Víctor Hugo"
+      ],
+      "known_as": null,
+      "description": "Escritor francés del siglo XIX, mencionado aquí por haber escrito sobre la región de Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "Charles Darwin",
+      "type": "PERSON",
+      "forms": [
+        "Charles Darwin"
+      ],
+      "known_as": null,
+      "description": "Naturalista británico que visitó la región de Magallanes durante su expedición a bordo del Beagle y dejó testimonios escritos sobre ella.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Federación Obrera",
+      "type": "ORG",
+      "forms": [
+        "Federación Obrera"
+      ],
+      "known_as": null,
+      "description": "Organización obrera activa en Punta Arenas a principios del siglo XX, promotora de actividades culturales y teatrales.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "salón La Bodega",
+      "type": "PLACE",
+      "forms": [
+        "salón La Bodega"
+      ],
+      "known_as": null,
+      "description": "Espacio cultural en Punta Arenas donde se desarrolló actividad teatral y literaria a principios del siglo XX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Sociedad de Escritores de Chile",
+      "type": "ORG",
+      "forms": [
+        "Sociedad de Escritores de Chile",
+        "Sech"
+      ],
+      "known_as": null,
+      "description": "Organización gremial que reúne a escritores chilenos, con sección regional en Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "colectivo Esperanto",
+      "type": "ORG",
+      "forms": [
+        "colectivo Esperanto",
+        "agrupaciones de escritores"
+      ],
+      "known_as": null,
+      "description": "Agrupación de escritores de la región de Magallanes dedicada a la promoción de la creación literaria.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "premios y concursos regionales",
+      "type": "OTHER",
+      "forms": [
+        "premios y concursos regionales"
+      ],
+      "known_as": null,
+      "description": "Iniciativas locales para fomentar la creación literaria en la región de Magallanes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Cabo de Hornos",
+      "type": "WORK",
+      "forms": [
+        "Cabo de Hornos"
+      ],
+      "known_as": null,
+      "description": "Obra literaria de Francisco Coloane, publicada en 1941, que narra historias ambientadas en el extremo sur de Chile.",
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Premio Nacional de Literatura",
+      "type": "OTHER",
+      "forms": [
+        "Premio Nacional de Literatura"
+      ],
+      "known_as": null,
+      "description": "Distinción otorgada por el Estado chileno a autores destacados en el campo de la literatura.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "El panorama ante nosotros",
+      "type": "WORK",
+      "forms": [
+        "El panorama ante nosotros"
+      ],
+      "known_as": null,
+      "description": "Obra literaria publicada por Alfonso Alcalde en 1969.",
+      "time": {
+        "value": "1969",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1969"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Las aventuras del Salustio y el Trúbico",
+      "type": "WORK",
+      "forms": [
+        "Las aventuras del Salustio y el Trúbico"
+      ],
+      "known_as": null,
+      "description": "Obra literaria de Alfonso Alcalde, publicada en 1973.",
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Los pioneros",
+      "type": "WORK",
+      "forms": [
+        "Los pioneros"
+      ],
+      "known_as": null,
+      "description": "Obra literaria de Enrique Campos Menéndez, publicada en 1983.",
+      "time": {
+        "value": "1983",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1983"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Francisco Coloane",
+      "type": "EVENT",
+      "forms": [
+        "Muere Francisco Coloane"
+      ],
+      "known_as": null,
+      "description": "Fallecimiento del escritor chileno Francisco Coloane.",
+      "time": {
+        "value": "2002",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2002"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se ha desarrollado",
+      "predicate": "desarrollar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La literatura magallánica se desarrolla en el Estrecho de Magallanes; el tiempo se infiere del contexto general de la región y su producción literaria a lo largo del tiempo.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 276,
+        "text": "Donde se acaban Chile y el mundo, quizás avivada por las ráfagas de viento patagónico que atraviesan la región, se ha desarrollado durante años la literatura magallánica, probablemente una de las más pródigas de nuestro país, de por sí generoso en materia literaria y poética.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "parece encontrar",
+      "predicate": "encontrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La creación literaria encuentra terreno fértil en el Estrecho de Magallanes. El tiempo es atemporal por ser una afirmación general.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 277,
+        "char_end": 544,
+        "text": "Al alero de una naturaleza tan extrema como su ubicación geográfica, la creación literaria parece encontrar en la zona del Estrecho de Magallanes un terreno fértil, tanto para los creadores nativos como para aquellos que han hecho de estas tierras su patria adoptiva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el \"inventor del espacio magallánico dentro de la narrativa chilena\""
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La atribución es citada por Ramón Díaz Eterovic, mencionado en la misma oración. El sujeto 'Francisco Coloane' se identifica claramente. No se especifica una fecha, por lo que el hecho se considera atemporal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 545,
+        "char_end": 745,
+        "text": "Uno de los casos emblemáticos es el de Francisco Coloane, quien, en definitiva, fue el \"inventor del espacio magallánico dentro de la narrativa chilena\", en palabras del novelista Ramón Díaz Eterovic.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "han traspasado",
+      "predicate": "traspasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fronteras de la región"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Marino Muñoz Lagos traspasó las fronteras de la región. Otros mencionados se tratan en otras unidades.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1064,
+        "char_end": 1260,
+        "text": "A estos se suman un grupo importante de creadores que han traspasado las fronteras de la región, como Marino Muñoz Lagos, Mariana Cox Stuven, Rolando Cárdenas y el director de teatro Andrés Pérez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "han traspasado",
+      "predicate": "traspasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fronteras de la región"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mariana Cox Stuven traspasó las fronteras de la región.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1064,
+        "char_end": 1260,
+        "text": "A estos se suman un grupo importante de creadores que han traspasado las fronteras de la región, como Marino Muñoz Lagos, Mariana Cox Stuven, Rolando Cárdenas y el director de teatro Andrés Pérez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "han traspasado",
+      "predicate": "traspasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fronteras de la región"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Rolando Cárdenas traspasó las fronteras de la región.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1064,
+        "char_end": 1260,
+        "text": "A estos se suman un grupo importante de creadores que han traspasado las fronteras de la región, como Marino Muñoz Lagos, Mariana Cox Stuven, Rolando Cárdenas y el director de teatro Andrés Pérez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "han traspasado",
+      "predicate": "traspasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fronteras de la región"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Andrés Pérez traspasó las fronteras de la región.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1064,
+        "char_end": 1260,
+        "text": "A estos se suman un grupo importante de creadores que han traspasado las fronteras de la región, como Marino Muñoz Lagos, Mariana Cox Stuven, Rolando Cárdenas y el director de teatro Andrés Pérez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "es imposible enmarcar",
+      "predicate": "enmarcar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "una sola veta estilística"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La producción literaria de la región no puede enmarcarse en una sola veta estilística. Negación del hecho de enmarcar.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1262,
+        "char_end": 1538,
+        "text": "Aunque fuertemente marcados por el entorno, que contribuye en la construcción de una línea creativa con una gran presencia de los elementos naturales y un lenguaje relativamente bucólico, es imposible enmarcar la producción literaria de la región en una sola veta estilística.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "predicate_text": "conviven",
+      "predicate": "convivir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las obras de un estudioso como Livacic y las novelas negras de Díaz Eterovic; la poesía de Juan Pablo Riveros en torno a las etnias originarias, los versos más oscuros de Rolando Cárdenas y los textos políticos y testimoniales de Aristóteles España; los cuentos del Trúbico y el Salustio, de Alfonso Alcalde, y las temáticas regionales del poeta José Grimaldi"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1539,
+        "char_end": 2050,
+        "text": "Conviven así en la escena literaria magallánica las obras de un estudioso como Livacic y las novelas negras de Díaz Eterovic; la poesía de Juan Pablo Riveros en torno a las etnias originarias, los versos más oscuros de Rolando Cárdenas y los textos políticos y testimoniales de Aristóteles España; los cuentos del Trúbico y el Salustio, de Alfonso Alcalde, y las temáticas regionales del poeta José Grimaldi, que escribió una verdadera \"carta de nacionalidad magallánica\" con su poema \"El ovejero de mi tierra\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e12",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La unidad menciona que José Grimaldi escribió 'El ovejero de mi tierra', aunque no especifica cuándo. El poema es una entidad del inventario.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1539,
+        "char_end": 2050,
+        "text": "Conviven así en la escena literaria magallánica las obras de un estudioso como Livacic y las novelas negras de Díaz Eterovic; la poesía de Juan Pablo Riveros en torno a las etnias originarias, los versos más oscuros de Rolando Cárdenas y los textos políticos y testimoniales de Aristóteles España; los cuentos del Trúbico y el Salustio, de Alfonso Alcalde, y las temáticas regionales del poeta José Grimaldi, que escribió una verdadera \"carta de nacionalidad magallánica\" con su poema \"El ovejero de mi tierra\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral se repitiera en la escena literaria",
+      "predicate": "repetirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la misma geografía accidentada de Magallanes"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.4,
+      "notes": "La metáfora 'es como si' no afirma un hecho real, sino una comparación. No se extrae como hecho ocurrido. Además, 'la geografía accidentada' no es una entidad del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2052,
+        "char_end": 2471,
+        "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral se repitiera en la escena literaria'"
+      ]
+    },
+    {
+      "predicate_text": "enamoró",
+      "predicate": "enamorar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la geografía accidentada de Magallanes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "El verbo 'enamoró' está en una aposición explicativa y en un registro metafórico ('que enamoró a Gabriela Mistral'). No se considera un hecho literal afirmado, y además no hay fecha ni contexto claro. No se extrae con confianza.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2052,
+        "char_end": 2471,
+        "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es considerada",
+      "predicate": "considerar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una de las fundadoras de la poesía magallánica"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Pasiva sin sujeto explícito. Se interpreta que es una valoración colectiva. 'Fundadoras de la poesía magallánica' no es una entidad, pero el texto no afirma quién la considera así. Se mantiene como afirmación débil.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2052,
+        "char_end": 2471,
+        "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'es considerada'"
+      ]
+    },
+    {
+      "predicate_text": "ejerció",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una influencia"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Gabriela Mistral (e20) ejerció influencia en la vida cultural de la región, lo que impactó en e1 · Literatura magallánica. Aunque no se afirma directamente sobre e1, se puede inferir. Se mantiene con moderada confianza.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2052,
+        "char_end": 2471,
+        "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ser nombrada",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "directora del Liceo de Niñas de Punta Arenas"
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1918"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente. El hecho se afirma en la cronología (unidad 9) y se menciona aquí como contexto. Se extrae con alta confianza. Aunque el cargo no es entidad (es genérico), se deja como literal en atributo.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2052,
+        "char_end": 2471,
+        "text": "Es como si la misma geografía accidentada de Magallanes que enamoró a Gabriela Mistral -considerada una de las fundadoras de la poesía magallánica por la influencia que ejerció en la vida cultural de la región, al ser nombrada directora del Liceo de Niñas de Punta Arenas en 1918-, se repitiera en la escena literaria de esta región de la que han escrito desde Víctor Hugo hasta el naturalista británico Charles Darwin.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e21"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha entregado",
+      "predicate": "entregar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una numerosa legión de escritores y poetas"
+        }
+      ],
+      "time": {
+        "value": "XX/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido en la unidad es 'Esta región', que se refiere a la región de Magallanes, pero como no es una entidad del inventario y no se puede nombrar con un id nuevo que cumpla la definición, se toma como implícito. El hecho se entiende desde el inicio del siglo XX hasta el presente implícito en el texto.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2473,
+        "char_end": 2994,
+        "text": "Esta región ha entregado no sólo una numerosa legión de escritores y poetas, sino que ha mantenido, desde la incipiente actividad teatral y literaria desarrollada por la Federación Obrera en el salón La Bodega a principios del siglo XX, un nutrido movimiento creativo a través de la sección regional de la Sociedad de Escritores de Chile (Sech), de agrupaciones de escritores (como el colectivo Esperanto), premios y concursos regionales, que han permitido el surgimiento de nuevas promociones de escritores en la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha mantenido",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un nutrido movimiento creativo"
+        },
+        {
+          "role": "a través de",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a principios del siglo XX"
+      },
+      "confidence": 0.9,
+      "notes": "El inicio del movimiento se acota por la mención de 'a principios del siglo XX' en relación con la Federación Obrera. El sujeto 'Esta región' se refiere a la región de Magallanes, representada aquí por la literatura magallánica (e1) como entidad que simboliza la producción regional. Las entidades a través de las cuales se mantiene el movimiento son todas del inventario.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2473,
+        "char_end": 2994,
+        "text": "Esta región ha entregado no sólo una numerosa legión de escritores y poetas, sino que ha mantenido, desde la incipiente actividad teatral y literaria desarrollada por la Federación Obrera en el salón La Bodega a principios del siglo XX, un nutrido movimiento creativo a través de la sección regional de la Sociedad de Escritores de Chile (Sech), de agrupaciones de escritores (como el colectivo Esperanto), premios y concursos regionales, que han permitido el surgimiento de nuevas promociones de escritores en la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrada",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 69,
+        "text": "1918\nGabriela Mistral es nombrada Directora del Liceo de Punta Arenas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 71,
+        "char_end": 123,
+        "text": "1941\nSe publica Cabo de Hornos, de Francisco Coloane",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1964",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1964"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 125,
+        "char_end": 187,
+        "text": "1964\nFrancisco Coloane recibe el Premio Nacional de Literatura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1969"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 189,
+        "char_end": 243,
+        "text": "1969\nAlfonso Alcalde publica El panorama ante nosotros",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 245,
+        "char_end": 313,
+        "text": "1973\nAlfonso Alcalde publica Las aventuras del Salustio y el Trúbico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1980",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1980"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 315,
+        "char_end": 380,
+        "text": "1980\nRoque Esteban Scarpa recibe el Premio Nacional de Literatura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1983",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1983"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 382,
+        "char_end": 438,
+        "text": "1983\nSe publica Los pioneros, de Enrique Campos Menéndez",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1986",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1986"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 440,
+        "char_end": 508,
+        "text": "1986\nEnrique Campos Menéndez recibe el Premio nacional de Literatura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2002",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2002"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 510,
+        "char_end": 538,
+        "text": "2002\nMuere Francisco Coloane",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 18,
+    "answered": 17,
+    "unit_missing": [
+      3
+    ],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

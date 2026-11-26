@@ -1,0 +1,3080 @@
+{
+  "source": {
+    "doc_id": "La Encomienda",
+    "article_id": "La Encomienda",
+    "title": "La Encomienda",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-685.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Encomienda",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 3652,
+        "text_sha1": "b67fc4d14a79f327fa0c4dc033d41e548684ba98"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Encomienda_Chronology",
+        "unit_kind": "block",
+        "first_unit": 21,
+        "n_units": 14,
+        "n_chars": 1156,
+        "text_sha1": "7d1a675ca5425af9c3000449a76a9fb13ca9882a"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "started_at": "2026-11-25T21:12:01+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 35,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Encomienda",
+      "document_digest": "e218bd7c5c27",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "temperature": 0
+      }
+    },
+    "trace_id": "4c71dec1d3df1c1853b31f02ef69820e",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue utilizada'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue readaptada\", \"predicate\": \"readaptar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e2\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"siglo XVI\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"fue utilizada\", \"predicate\": \"utilizar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"Europa durante la reconquista de la península ibérica\"}], \"time\": {\"value\": \"XV\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"siglo XV\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'repertimientos de indios'; predicate_text_not_in_unit: 'correspondieron'; predicate_text_not_in_unit: 'fue organizada'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"correspondieron\", \"predicate\": \"corresponder\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"a\", \"entity\": null, \"literal\": \"repertimientos de indios\"}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"El tiempo se infiere del contexto de la institución de la Encomienda en el siglo XVI.\"}, {\"predicate_text\": \"fue organizada\", \"predicate\": \"organizar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"a través de\", \"entity\": \"e7\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"La oración es una aposición explicativa. Se interpreta que la población nativa fue organizada mediante caciques o curacas.\"}]}"
+      },
+      {
+        "units": [
+          9
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ser {atributo: \"muy difícil\", sujeto: \"la obtención de tributos por parte de los indios\"}, XVI"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "transformar {sujeto: \"la obtención de una Encomienda\", en: \"un decisivo estímulo para la colonización\"}, XVI"
+      },
+      {
+        "units": [
+          13
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fueron cruelmente tratados'\n{\"unit\": 13, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fueron abusados\", \"predicate\": \"abusar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"El tiempo se infiere del contexto de la aplicación de la Encomienda en el siglo XVI.\"}, {\"predicate_text\": \"fueron cruelmente tratados\", \"predicate\": \"tratar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e6\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"El tiempo se infiere del contexto histórico de la Encomienda en el siglo XVI.\"}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"debido al temprano agotamiento\", \"predicate\": \"agotarse\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"la actividad aurífera\"}], \"time\": {\"value\": \"1580\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"temprano agotamiento\"}, \"confidence\": 0.75, \"notes\": \"Tiempo inferido de la unidad 21 (1580).\"}, {\"predicate_text\": \"derivó\", \"predicate\": \"derivar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"faenas agropecuarias\"}], \"time\": {\"value\": \"1580/1599\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Tiempo inferido tras el agotamiento aurífero (1580).\"}, {\"predicate_text\": \"fue\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"crucial para la formación del espacio rural\"}], \"time\": {\"value\": \"1580/1599\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Tiempo inferido tras el agotamiento aurífero (1580).\"}]}"
+      },
+      {
+        "units": [
+          30
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ordenar {objeto: \"eliminar el servicio personal de indígenas\"}, 1633"
+      },
+      {
+        "units": [
+          31
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "prohibir {objeto: \"hacer trabajar a los indígenas en obrajes de paños, lana, seda, o algodón\"}, 1681"
+      },
+      {
+        "units": [
+          32
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ordenar {atributo: \"que todas las encomiendas pasaran a la real hacienda\"}, 1720"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "prompt_tokens": 3524,
+        "cached_tokens": 0,
+        "completion_tokens": 4439,
+        "cost": 0.0027586100000000003,
+        "entities": 34,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 7071,
+        "cached_tokens": 0,
+        "completion_tokens": 3350,
+        "cost": 0.00247889,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 7053,
+        "cached_tokens": 0,
+        "completion_tokens": 3817,
+        "cost": 0.00273412,
+        "entities": 0,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "prompt_tokens": 7081,
+        "cached_tokens": 0,
+        "completion_tokens": 2713,
+        "cost": 0.0021294400000000002,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          5,
+          9,
+          11,
+          13,
+          18
+        ],
+        "prompt_tokens": 7332,
+        "cached_tokens": 0,
+        "completion_tokens": 1566,
+        "cost": 0.00152118,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 7366,
+        "cached_tokens": 0,
+        "completion_tokens": 898,
+        "cost": 0.0011568400000000001,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 183,
+      "text": "La colonización del Nuevo Mundo supuso la introducción de instituciones que organizaran y aseguraran el gobierno, la explotación de las nuevas riquezas y la expansión del catolicismo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 184,
+      "char_end": 215,
+      "text": "La Encomienda fue una de ellas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 216,
+      "char_end": 422,
+      "text": "De origen medieval y castellano, ampliamente utilizada en Europa durante la reconquista de la península ibérica en el siglo XV, la Encomienda fue readaptada en el contexto americano y chileno del siglo XVI.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 423,
+      "char_end": 497,
+      "text": "En teoría fue normada según las disposiciones del llamado derecho indiano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 499,
+      "char_end": 644,
+      "text": "En recompensa por los servicios militares y financieros proporcionados durante la conquista, la Corona concedió encomiendas a los conquistadores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 645,
+      "char_end": 777,
+      "text": "Estas correspondían a repartimientos de indios, es decir, un conjunto de población nativa organizada a través de caciques o curacas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 778,
+      "char_end": 858,
+      "text": "Cada encomendero estaba autorizado de percibir tributos de los indios asignados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 859,
+      "char_end": 1008,
+      "text": "A cambio estaban obligados a proteger y evangelizar a los indios, quienes eran considerados como incapaces relativos, es decir, como menores de edad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1010,
+      "char_end": 1109,
+      "text": "La implementación de la Encomienda adquirió matices distintos según cada región donde fue aplicada.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1110,
+      "char_end": 1237,
+      "text": "En Chile la obtención de tributos por parte de los indios fue muy difícil dada las condiciones económicas y sociales iniciales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1238,
+      "char_end": 1451,
+      "text": "Por esta razón predominó la llamada Encomienda de servicio que, en vez de la entrega de tributo, consistió en servicio personales que los indios realizaban como mano de obra, predominantemente en lavaderos de oro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1452,
+      "char_end": 1584,
+      "text": "La obtención de una Encomienda se transformó así en un decisivo estímulo para la colonización, deseada por numerosos conquistadores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1585,
+      "char_end": 1729,
+      "text": "Por su parte, los encomenderos debieron auxiliar con sus indios durante la Guerra de Arauco, previo a que fuera formado un ejército profesional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1731,
+      "char_end": 1867,
+      "text": "Las repercusiones de las encomiendas fueron particularmente negativas para los indígenas, quienes fueron abusados y cruelmente tratados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1868,
+      "char_end": 2159,
+      "text": "En general la Encomienda implicó el desarraigo, la concreta privación de la libertad y el descenso demográfico de los sectores indígenas, por lo que ya en pleno siglo XVI surgieron voces que cuestionaron el sistema y buscaron regularlo a través de tasas, como la de Santillán o la de Gamboa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2161,
+      "char_end": 2399,
+      "text": "Temiendo que se transformaran en beneficios hereditarios perpetuos que forjaran en América una aristocracia terrateniente poderosa, autónoma y de difícil control, la Corona limitó la herencia de la Encomienda solamente a dos generaciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2400,
+      "char_end": 2605,
+      "text": "En Nueva España y en Perú, los conquistadores se rebelaron con el fin de perpetuarlas, estableciendo un régimen de carácter señorial, participando Pedro de Valdivia por el bando monárquico en una de ellas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2607,
+      "char_end": 2799,
+      "text": "En Chile las encomiendas fueron conferidas directamente por los gobernadores, a diferencia de las mercedes de tierras que suponían el derecho de propiedad y que eran entregadas por el cabildo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2801,
+      "char_end": 3000,
+      "text": "Debido al temprano agotamiento de la actividad aurífera, la encomienda chilena, basada en la servidumbre del indio, derivó en faenas agropecuarias, siendo crucial para la formación del espacio rural.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3001,
+      "char_end": 3246,
+      "text": "En el siglo XVII el sistema de encomienda fue extendido con variantes al norte de Chile (La Serena, Copiapó), Cuyo, Chiloé y la zona central, garantizando el acceso a mano de trabajo o la recepción de una pensión para los encomenderos herederos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3247,
+      "char_end": 3651,
+      "text": "En el siglo XVIII, debido a múltiples factores ligados con la dispersión y ruralización de los indios, la mantención de los abusos, el mestizaje, entre otros, la institución fue decayendo hasta que finalmente fue abolida por Ambrosio O'Higgins mediante un edicto del 7 de febrero de 1789, en plena era borbónica, que fue ratificado por la corona en 1791, fecha en que se concretó su abolición definitiva.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 92,
+      "text": "1580\nCon la decadencia de la minería comienza la ruralización del servicio personal indígena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 94,
+      "char_end": 128,
+      "text": "1580\nSe promulga la Tasa de Gamboa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 130,
+      "char_end": 189,
+      "text": "1593\nGarcía de Loyola declara ilícita la venta de indígenas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 191,
+      "char_end": 248,
+      "text": "1598\nDestrucción de las siete ciudades al sur del Bío-Bío",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 250,
+      "char_end": 284,
+      "text": "1603\nSe promulga la Tasa de Rivera",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 286,
+      "char_end": 400,
+      "text": "1608\n26 de mayo. El rey Felipe III firma la Real Cédula que permite la esclavitud de indígenas apresados en guerra",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 402,
+      "char_end": 443,
+      "text": "1609\nEstablecimiento de la Real Audiencia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 445,
+      "char_end": 496,
+      "text": "1620\n28 de marzo. Se promulga la Tasa de Esquilache",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 498,
+      "char_end": 624,
+      "text": "1622\n17 de julio. El rey Felipe IV ordena la libertad de los indígenas de todo servicio personal a cambio de pagos de tributos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 626,
+      "char_end": 749,
+      "text": "1633\n14 de abril. Cédula real que ordena eliminar el servicio personal de indígenas. Se promulga la Tasa de Laso de la Vega",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 751,
+      "char_end": 865,
+      "text": "1681\n14 de mayo. Real Cédula que prohibe hacer trabajar a los indígenas en obrajes de paños, lana, seda, o algodón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 867,
+      "char_end": 960,
+      "text": "1720\n12 de julio. Real cédula que ordena que todas las encomiendas pasaran a la real hacienda",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 962,
+      "char_end": 1067,
+      "text": "1724\n4 de julio. El rey Luis I, ordena que las encomiendas chilenas no se incorporaran a la real hacienda",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1069,
+      "char_end": 1155,
+      "text": "1791\n10 de junio. Real cédula que incorpora a la corona todas las encomiendas de Chile",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "La Encomienda",
+      "type": "OTHER",
+      "forms": [
+        "La Encomienda",
+        "la Encomienda",
+        "Encomienda",
+        "la encomienda chilena",
+        "la Encomienda de servicio"
+      ],
+      "known_as": null,
+      "description": "Institución colonial de explotación laboral y tributaria de indígenas en América, otorgada por la Corona española a conquistadores y colonos.",
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "siglo XVI"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Nuevo Mundo",
+      "type": "PLACE",
+      "forms": [
+        "Nuevo Mundo"
+      ],
+      "known_as": null,
+      "description": "Denominación histórica que se refiere a América tras el contacto con Europa en 1492.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Corona",
+      "type": "ORG",
+      "forms": [
+        "la Corona",
+        "la Corona española"
+      ],
+      "known_as": "Corona de Castilla",
+      "description": "Institución monárquica que representaba al rey de España y ejercía autoridad sobre sus dominios en Europa y América.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'la Corona española'",
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "derecho indiano",
+      "type": "WORK",
+      "forms": [
+        "derecho indiano",
+        "el llamado derecho indiano"
+      ],
+      "known_as": null,
+      "description": "Conjunto de normas jurídicas elaboradas por la Corona española para regir sus territorios en América.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "encomendero",
+      "type": "ROLE",
+      "forms": [
+        "encomendero",
+        "cada encomendero",
+        "los encomenderos"
+      ],
+      "known_as": null,
+      "description": "Persona a la que la Corona otorgaba una encomienda, con derecho a percibir tributos o servicios de indígenas a cambio de su protección y evangelización.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "indios",
+      "type": "OTHER",
+      "forms": [
+        "indios",
+        "población nativa",
+        "indígenas",
+        "los indios asignados",
+        "los indios",
+        "indios apresados en guerra"
+      ],
+      "known_as": null,
+      "description": "Pueblos originarios de América sometidos al sistema de encomienda por la Corona española.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'indios apresados en guerra'",
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "caciques",
+      "type": "ROLE",
+      "forms": [
+        "caciques",
+        "curacas"
+      ],
+      "known_as": null,
+      "description": "Líderes o autoridades indígenas que organizaban a sus comunidades bajo el sistema de encomienda.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "Guerra de Arauco",
+      "type": "EVENT",
+      "forms": [
+        "Guerra de Arauco"
+      ],
+      "known_as": null,
+      "description": "Conflicto prolongado entre el Estado español y los pueblos mapuches en el sur de Chile durante la colonia.",
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Pedro de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, fundador de Santiago y primer gobernador de Chile.",
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "gobernadores",
+      "type": "ROLE",
+      "forms": [
+        "gobernadores",
+        "los gobernadores"
+      ],
+      "known_as": null,
+      "description": "Autoridades coloniales encargadas de administrar territorios en nombre de la Corona española.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "cabildo",
+      "type": "ORG",
+      "forms": [
+        "cabildo"
+      ],
+      "known_as": null,
+      "description": "Institución municipal colonial que administraba justicia y tierras en ciudades de América española.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "Tasa de Santillán",
+      "type": "WORK",
+      "forms": [
+        "la de Santillán",
+        "Tasa de Santillán"
+      ],
+      "known_as": null,
+      "description": "Reglamento colonial destinado a regular el tratamiento de los indígenas en Chile, promulgado por Pedro de Santillán.",
+      "time": {
+        "value": "1558",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "la de Santillán"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Tasa de Santillán'",
+        "name_not_in_document: 'Tasa de Santillán'"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "Tasa de Gamboa",
+      "type": "WORK",
+      "forms": [
+        "la de Gamboa",
+        "Tasa de Gamboa"
+      ],
+      "known_as": null,
+      "description": "Norma promulgada por el oidor Pedro Gamboa para limitar los abusos en el sistema de encomienda en Chile.",
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Nueva España",
+      "type": "PLACE",
+      "forms": [
+        "Nueva España"
+      ],
+      "known_as": null,
+      "description": "Virreinato español en América que comprendía gran parte del actual México y suroeste de Estados Unidos.",
+      "time": {
+        "value": "1535/1821",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": "Virreinato español en América que incluía gran parte de Sudamérica occidental.",
+      "time": {
+        "value": "1542/1824",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "La Serena",
+      "type": "PLACE",
+      "forms": [
+        "La Serena"
+      ],
+      "known_as": null,
+      "description": "Ciudad fundada en el norte de Chile durante la colonia, parte del espacio donde se extendió la encomienda.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Copiapó",
+      "type": "PLACE",
+      "forms": [
+        "Copiapó"
+      ],
+      "known_as": null,
+      "description": "Localidad en el norte de Chile donde se aplicó el sistema de encomienda.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "Cuyo",
+      "type": "PLACE",
+      "forms": [
+        "Cuyo"
+      ],
+      "known_as": null,
+      "description": "Región histórica en los Andes centrales, compartida entre Chile y Argentina, donde se extendió la encomienda.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "Chiloé"
+      ],
+      "known_as": null,
+      "description": "Archipiélago en el sur de Chile donde se implementó el sistema de encomienda.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e20",
+      "name": "zona central",
+      "type": "PLACE",
+      "forms": [
+        "zona central"
+      ],
+      "known_as": null,
+      "description": "Región geográfica de Chile donde se concentró gran parte de la actividad encomendera.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e21",
+      "name": "Ambrosio O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Ambrosio O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Gobernador y posterior virrey del Río de la Plata, nacido en Irlanda, que promovió reformas en Chile durante el siglo XVIII.",
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVIII"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "edicto del 7 de febrero de 1789",
+      "type": "EVENT",
+      "forms": [
+        "un edicto del 7 de febrero de 1789"
+      ],
+      "known_as": null,
+      "description": "Decreto emitido por Ambrosio O'Higgins que dispuso la abolición del sistema de encomienda en Chile.",
+      "time": {
+        "value": "1789-02-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "7 de febrero de 1789"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "era borbónica",
+      "type": "EVENT",
+      "forms": [
+        "era borbónica",
+        "plena era borbónica"
+      ],
+      "known_as": null,
+      "description": "Período de la monarquía española bajo la dinastía Borbón, caracterizado por reformas administrativas y económicas.",
+      "time": {
+        "value": "1700/1808",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Real Cédula",
+      "type": "WORK",
+      "forms": [
+        "Real Cédula",
+        "Cédula real"
+      ],
+      "known_as": null,
+      "description": "Documento oficial emitido por la Corona española que contenía órdenes o disposiciones legales.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "Felipe III",
+      "type": "PERSON",
+      "forms": [
+        "el rey Felipe III"
+      ],
+      "known_as": "Felipe III de España",
+      "description": "Rey de España entre 1598 y 1621, perteneciente a la dinastía de los Habsburgo.",
+      "time": {
+        "value": "1598/1621",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Felipe IV",
+      "type": "PERSON",
+      "forms": [
+        "el rey Felipe IV"
+      ],
+      "known_as": "Felipe IV de España",
+      "description": "Rey de España entre 1621 y 1665, continuador de la política de su padre Felipe III.",
+      "time": {
+        "value": "1621/1665",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Real Audiencia",
+      "type": "ORG",
+      "forms": [
+        "Real Audiencia"
+      ],
+      "known_as": null,
+      "description": "Tribunal superior de justicia en las colonias españolas, encargado de administrar justicia y controlar el poder local.",
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1609"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Tasa de Rivera",
+      "type": "WORK",
+      "forms": [
+        "Tasa de Rivera"
+      ],
+      "known_as": null,
+      "description": "Reglamento colonial destinado a regular el trabajo indígena, promulgado por el oidor Juan de Rivera.",
+      "time": {
+        "value": "1603",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1603"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Tasa de Esquilache",
+      "type": "WORK",
+      "forms": [
+        "Tasa de Esquilache"
+      ],
+      "known_as": null,
+      "description": "Norma promulgada por el oidor Pedro de Esquilache para regular el sistema de encomienda en Chile.",
+      "time": {
+        "value": "1620",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1620"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Tasa de Laso de la Vega",
+      "type": "WORK",
+      "forms": [
+        "Tasa de Laso de la Vega"
+      ],
+      "known_as": null,
+      "description": "Reglamento emitido por el oidor Gaspar de Zúñiga y Acevedo, conde de Monterrey, conocido como Laso de la Vega, para abolir el servicio personal indígena.",
+      "time": {
+        "value": "1633",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1633"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "Luis I",
+      "type": "PERSON",
+      "forms": [
+        "el rey Luis I"
+      ],
+      "known_as": "Luis I de España",
+      "description": "Rey efímero de España en 1724, hijo de Felipe V, cuyo reinado duró menos de un año.",
+      "time": {
+        "value": "1724",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1724"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "real hacienda",
+      "type": "ORG",
+      "forms": [
+        "real hacienda",
+        "la real hacienda"
+      ],
+      "known_as": null,
+      "description": "Administración fiscal del Estado español encargada de recaudar impuestos y gestionar recursos económicos.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e33",
+      "name": "Destrucción de las siete ciudades",
+      "type": "EVENT",
+      "forms": [
+        "Destrucción de las siete ciudades",
+        "Destrucción de las siete ciudades al sur del Bío-Bío"
+      ],
+      "known_as": null,
+      "description": "Evento histórico en el que comunidades mapuches destruyeron varias ciudades españolas al sur del río Bío-Bío en 1598-1599.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "García de Loyola",
+      "type": "PERSON",
+      "forms": [
+        "García de Loyola"
+      ],
+      "known_as": "Jerónimo de Loyola",
+      "description": "Religioso jesuita que declaró ilícita la venta de indígenas en Perú.",
+      "time": {
+        "value": "1593",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1593"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "supuso",
+      "predicate": "suponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la introducción de instituciones que organizaran y aseguraran el gobierno, la explotación de las nuevas riquezas y la expansión del catolicismo"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto histórico general del tema. El 'Nuevo Mundo' se refiere al período de la colonización en el siglo XVI.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 183,
+        "text": "La colonización del Nuevo Mundo supuso la introducción de instituciones que organizaran y aseguraran el gobierno, la explotación de las nuevas riquezas y la expansión del catolicismo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una de ellas"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El tiempo se infiere del contexto: 'una de ellas' se refiere a las instituciones de la colonización del Nuevo Mundo, en el siglo XVI.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 184,
+        "char_end": 215,
+        "text": "La Encomienda fue una de ellas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue readaptada",
+      "predicate": "readaptar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.95,
+      "notes": "La Encomienda es el sujeto del verbo 'fue readaptada'. El contexto indica que la adaptación ocurrió en el siglo XVI en América, específicamente en Chile. El 'contexto americano y chileno' se refiere al lugar, por lo que se usa 'en' como marcador.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 216,
+        "char_end": 422,
+        "text": "De origen medieval y castellano, ampliamente utilizada en Europa durante la reconquista de la península ibérica en el siglo XV, la Encomienda fue readaptada en el contexto americano y chileno del siglo XVI.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue normada",
+      "predicate": "normar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "según",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto: la Encomienda fue normada en el marco de la colonización del siglo XVI.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 423,
+        "char_end": 497,
+        "text": "En teoría fue normada según las disposiciones del llamado derecho indiano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concedió",
+      "predicate": "conceder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "los servicios militares y financieros proporcionados durante la conquista"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El tiempo se infiere del contexto histórico de la conquista en el siglo XVI.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 499,
+        "char_end": 644,
+        "text": "En recompensa por los servicios militares y financieros proporcionados durante la conquista, la Corona concedió encomiendas a los conquistadores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "correspondían",
+      "predicate": "corresponder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": "Las encomiendas (e1) correspondían a repartimientos de indios (e6). La oración no tiene verbo explícito para el hecho de 'ser un repartimiento', pero 'correspondían' funciona como predicado. El tiempo se infiere del contexto general del siglo XVI.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 645,
+        "char_end": 777,
+        "text": "Estas correspondían a repartimientos de indios, es decir, un conjunto de población nativa organizada a través de caciques o curacas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaba autorizado",
+      "predicate": "autorizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "percibir tributos de los indios asignados"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto de la institución de la Encomienda en el siglo XVI.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 778,
+        "char_end": 858,
+        "text": "Cada encomendero estaba autorizado de percibir tributos de los indios asignados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaban obligados",
+      "predicate": "obligar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "proteger y evangelizar a los indios"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto histórico de la Encomienda en el siglo XVI.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 859,
+        "char_end": 1008,
+        "text": "A cambio estaban obligados a proteger y evangelizar a los indios, quienes eran considerados como incapaces relativos, es decir, como menores de edad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "eran considerados",
+      "predicate": "considerar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "incapaces relativos"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La consideración de los indios como 'incapaces relativos' se entiende como una caracterización jurídica del sistema en el siglo XVI.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 859,
+        "char_end": 1008,
+        "text": "A cambio estaban obligados a proteger y evangelizar a los indios, quienes eran considerados como incapaces relativos, es decir, como menores de edad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "adquirió",
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "matices distintos"
+        },
+        {
+          "role": "según",
+          "entity": null,
+          "literal": "cada región donde fue aplicada"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto de la aplicación de la Encomienda en el siglo XVI.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1010,
+        "char_end": 1109,
+        "text": "La implementación de la Encomienda adquirió matices distintos según cada región donde fue aplicada.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue muy difícil",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "muy difícil"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es 'la obtención de tributos por parte de los indios', que se refiere a una acción de e6 (indios). Se aplica la regla 4: el sustantivo 'obtención' se omite y el participio 'indios' se convierte en sujeto. El atributo es 'muy difícil'. El tiempo se infiere del contexto del siglo XVI.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1110,
+        "char_end": 1237,
+        "text": "En Chile la obtención de tributos por parte de los indios fue muy difícil dada las condiciones económicas y sociales iniciales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consistió",
+      "predicate": "consistir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "servicio personales que los indios realizaban como mano de obra"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto de la Encomienda de servicio en Chile en el siglo XVI.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1238,
+        "char_end": 1451,
+        "text": "Por esta razón predominó la llamada Encomienda de servicio que, en vez de la entrega de tributo, consistió en servicio personales que los indios realizaban como mano de obra, predominantemente en lavaderos de oro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se transformó",
+      "predicate": "transformar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "un decisivo estímulo para la colonización"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": "La obtención de una Encomienda (e1) se transformó en un estímulo. Aplicando regla 4, el sustantivo 'obtención' se omite y la entidad e1 (La Encomienda) es el sujeto. El 'en' introduce el resultado. Tiempo inferido del contexto del siglo XVI.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1452,
+        "char_end": 1584,
+        "text": "La obtención de una Encomienda se transformó así en un decisivo estímulo para la colonización, deseada por numerosos conquistadores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debieron auxiliar",
+      "predicate": "auxiliar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "durante",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto de la Guerra de Arauco, que se desarrolló en el siglo XVI.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1585,
+        "char_end": 1729,
+        "text": "Por su parte, los encomenderos debieron auxiliar con sus indios durante la Guerra de Arauco, previo a que fuera formado un ejército profesional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron abusados",
+      "predicate": "abusar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: el objeto afectado es e6 (indios). El verbo 'abusar' se normaliza. El tiempo se infiere del contexto del siglo XVI.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1731,
+        "char_end": 1867,
+        "text": "Las repercusiones de las encomiendas fueron particularmente negativas para los indígenas, quienes fueron abusados y cruelmente tratados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron cruelmente tratados",
+      "predicate": "tratar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente: e6 (indios) es el objeto. El adverbio 'cruelmente' no se incluye en el predicado ni en el literal, ya que es una valoración. Tiempo inferido.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1731,
+        "char_end": 1867,
+        "text": "Las repercusiones de las encomiendas fueron particularmente negativas para los indígenas, quienes fueron abusados y cruelmente tratados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fueron cruelmente tratados'"
+      ]
+    },
+    {
+      "predicate_text": "implicó",
+      "predicate": "implicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el desarraigo"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la concreta privación de la libertad"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el descenso demográfico de los sectores indígenas"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "ya en pleno siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto 'pleno siglo XVI'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1868,
+        "char_end": 2159,
+        "text": "En general la Encomienda implicó el desarraigo, la concreta privación de la libertad y el descenso demográfico de los sectores indígenas, por lo que ya en pleno siglo XVI surgieron voces que cuestionaron el sistema y buscaron regularlo a través de tasas, como la de Santillán o la de Gamboa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgieron",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "voces"
+        },
+        {
+          "role": "que",
+          "entity": null,
+          "literal": "cuestionaron el sistema"
+        },
+        {
+          "role": "que",
+          "entity": null,
+          "literal": "buscaron regularlo a través de tasas"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "ya en pleno siglo XVI"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se infiere del contexto 'pleno siglo XVI'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1868,
+        "char_end": 2159,
+        "text": "En general la Encomienda implicó el desarraigo, la concreta privación de la libertad y el descenso demográfico de los sectores indígenas, por lo que ya en pleno siglo XVI surgieron voces que cuestionaron el sistema y buscaron regularlo a través de tasas, como la de Santillán o la de Gamboa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "regularlo",
+      "predicate": "regular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "voces"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "ya en pleno siglo XVI"
+      },
+      "confidence": 0.8,
+      "notes": "El tiempo se infiere del contexto 'pleno siglo XVI'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1868,
+        "char_end": 2159,
+        "text": "En general la Encomienda implicó el desarraigo, la concreta privación de la libertad y el descenso demográfico de los sectores indígenas, por lo que ya en pleno siglo XVI surgieron voces que cuestionaron el sistema y buscaron regularlo a través de tasas, como la de Santillán o la de Gamboa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "temiendo",
+      "predicate": "temer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "que",
+          "entity": null,
+          "literal": "se transformaran en beneficios hereditarios perpetuos que forjaran en América una aristocracia terrateniente poderosa, autónoma y de difícil control"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2161,
+        "char_end": 2399,
+        "text": "Temiendo que se transformaran en beneficios hereditarios perpetuos que forjaran en América una aristocracia terrateniente poderosa, autónoma y de difícil control, la Corona limitó la herencia de la Encomienda solamente a dos generaciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "limitó",
+      "predicate": "limitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "solamente a dos generaciones"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2161,
+        "char_end": 2399,
+        "text": "Temiendo que se transformaran en beneficios hereditarios perpetuos que forjaran en América una aristocracia terrateniente poderosa, autónoma y de difícil control, la Corona limitó la herencia de la Encomienda solamente a dos generaciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se rebelaron",
+      "predicate": "rebelarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los conquistadores"
+        },
+        {
+          "role": "con el fin de",
+          "entity": null,
+          "literal": "perpetuarlas"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI. 'Perpetuarlas' se refiere a las encomiendas.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2400,
+        "char_end": 2605,
+        "text": "En Nueva España y en Perú, los conquistadores se rebelaron con el fin de perpetuarlas, estableciendo un régimen de carácter señorial, participando Pedro de Valdivia por el bando monárquico en una de ellas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "estableciendo",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los conquistadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un régimen de carácter señorial"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2400,
+        "char_end": 2605,
+        "text": "En Nueva España y en Perú, los conquistadores se rebelaron con el fin de perpetuarlas, estableciendo un régimen de carácter señorial, participando Pedro de Valdivia por el bando monárquico en una de ellas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "participando",
+      "predicate": "participar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "una de ellas"
+        },
+        {
+          "role": "por el bando",
+          "entity": null,
+          "literal": "monárquico"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI. 'Una de ellas' se refiere a una rebelión.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2400,
+        "char_end": 2605,
+        "text": "En Nueva España y en Perú, los conquistadores se rebelaron con el fin de perpetuarlas, estableciendo un régimen de carácter señorial, participando Pedro de Valdivia por el bando monárquico en una de ellas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron conferidas",
+      "predicate": "conferir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin sujeto explícito. Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2607,
+        "char_end": 2799,
+        "text": "En Chile las encomiendas fueron conferidas directamente por los gobernadores, a diferencia de las mercedes de tierras que suponían el derecho de propiedad y que eran entregadas por el cabildo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "suponían",
+      "predicate": "suponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las mercedes de tierras"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el derecho de propiedad"
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2607,
+        "char_end": 2799,
+        "text": "En Chile las encomiendas fueron conferidas directamente por los gobernadores, a diferencia de las mercedes de tierras que suponían el derecho de propiedad y que eran entregadas por el cabildo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "eran entregadas",
+      "predicate": "entregar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las mercedes de tierras"
+        },
+        {
+          "role": "por",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1500/1599",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva. Tiempo inferido por el contexto histórico del siglo XVI.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2607,
+        "char_end": 2799,
+        "text": "En Chile las encomiendas fueron conferidas directamente por los gobernadores, a diferencia de las mercedes de tierras que suponían el derecho de propiedad y que eran entregadas por el cabildo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "derivó",
+      "predicate": "derivar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "faenas agropecuarias"
+        }
+      ],
+      "time": {
+        "value": "XVII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "siglo XVII"
+      },
+      "confidence": 0.85,
+      "notes": "La encomienda chilena (e1) derivó en faenas agropecuarias. El sujeto es e1. El 'en' introduce el resultado. El tiempo se infiere del contexto del siglo XVII, mencionado en la unidad 19, pero aplicable aquí por continuidad temática.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2801,
+        "char_end": 3000,
+        "text": "Debido al temprano agotamiento de la actividad aurífera, la encomienda chilena, basada en la servidumbre del indio, derivó en faenas agropecuarias, siendo crucial para la formación del espacio rural.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue extendido",
+      "predicate": "extender",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "variantes"
+        },
+        {
+          "role": "a",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600/1699",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En el siglo XVII"
+      },
+      "confidence": 0.95,
+      "notes": "Tiempo explícito en la unidad: 'En el siglo XVII'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3001,
+        "char_end": 3246,
+        "text": "En el siglo XVII el sistema de encomienda fue extendido con variantes al norte de Chile (La Serena, Copiapó), Cuyo, Chiloé y la zona central, garantizando el acceso a mano de trabajo o la recepción de una pensión para los encomenderos herederos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "garantizando",
+      "predicate": "garantizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el acceso a mano de trabajo"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la recepción de una pensión para los encomenderos herederos"
+        }
+      ],
+      "time": {
+        "value": "1600/1699",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En el siglo XVII"
+      },
+      "confidence": 0.85,
+      "notes": "Tiempo inferido del contexto 'En el siglo XVII'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3001,
+        "char_end": 3246,
+        "text": "En el siglo XVII el sistema de encomienda fue extendido con variantes al norte de Chile (La Serena, Copiapó), Cuyo, Chiloé y la zona central, garantizando el acceso a mano de trabajo o la recepción de una pensión para los encomenderos herederos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue decayendo",
+      "predicate": "decaer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700/1789",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En el siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": "Tiempo inferido: 'En el siglo XVIII' hasta la abolición en 1789.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3247,
+        "char_end": 3651,
+        "text": "En el siglo XVIII, debido a múltiples factores ligados con la dispersión y ruralización de los indios, la mantención de los abusos, el mestizaje, entre otros, la institución fue decayendo hasta que finalmente fue abolida por Ambrosio O'Higgins mediante un edicto del 7 de febrero de 1789, en plena era borbónica, que fue ratificado por la corona en 1791, fecha en que se concretó su abolición definitiva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue abolida",
+      "predicate": "abolir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "mediante",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "7 de febrero de 1789"
+      },
+      "confidence": 0.95,
+      "notes": "Fecha explícita en la unidad.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3247,
+        "char_end": 3651,
+        "text": "En el siglo XVIII, debido a múltiples factores ligados con la dispersión y ruralización de los indios, la mantención de los abusos, el mestizaje, entre otros, la institución fue decayendo hasta que finalmente fue abolida por Ambrosio O'Higgins mediante un edicto del 7 de febrero de 1789, en plena era borbónica, que fue ratificado por la corona en 1791, fecha en que se concretó su abolición definitiva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue ratificado",
+      "predicate": "ratificar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1791",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1791"
+      },
+      "confidence": 0.95,
+      "notes": "Fecha explícita en la unidad.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3247,
+        "char_end": 3651,
+        "text": "En el siglo XVIII, debido a múltiples factores ligados con la dispersión y ruralización de los indios, la mantención de los abusos, el mestizaje, entre otros, la institución fue decayendo hasta que finalmente fue abolida por Ambrosio O'Higgins mediante un edicto del 7 de febrero de 1789, en plena era borbónica, que fue ratificado por la corona en 1791, fecha en que se concretó su abolición definitiva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se concretó",
+      "predicate": "concretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "su abolición definitiva"
+        }
+      ],
+      "time": {
+        "value": "1791",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1791"
+      },
+      "confidence": 0.9,
+      "notes": "Fecha explícita en la unidad: 'fecha en que se concretó su abolición definitiva'.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3247,
+        "char_end": 3651,
+        "text": "En el siglo XVIII, debido a múltiples factores ligados con la dispersión y ruralización de los indios, la mantención de los abusos, el mestizaje, entre otros, la institución fue decayendo hasta que finalmente fue abolida por Ambrosio O'Higgins mediante un edicto del 7 de febrero de 1789, en plena era borbónica, que fue ratificado por la corona en 1791, fecha en que se concretó su abolición definitiva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "comienza",
+      "predicate": "comenzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la ruralización del servicio personal indígena"
+        }
+      ],
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 92,
+        "text": "1580\nCon la decadencia de la minería comienza la ruralización del servicio personal indígena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 94,
+        "char_end": 128,
+        "text": "1580\nSe promulga la Tasa de Gamboa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "declara",
+      "predicate": "declarar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "ilícita la venta"
+        }
+      ],
+      "time": {
+        "value": "1593",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1593"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 130,
+        "char_end": 189,
+        "text": "1593\nGarcía de Loyola declara ilícita la venta de indígenas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 191,
+        "char_end": 248,
+        "text": "1598\nDestrucción de las siete ciudades al sur del Bío-Bío",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1603",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1603"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 250,
+        "char_end": 284,
+        "text": "1603\nSe promulga la Tasa de Rivera",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "firma",
+      "predicate": "firmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1608",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1608"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha exacta (26 de mayo) se incluye en la unidad, pero el sistema solo registra el año como valor temporal.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 286,
+        "char_end": 400,
+        "text": "1608\n26 de mayo. El rey Felipe III firma la Real Cédula que permite la esclavitud de indígenas apresados en guerra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Establecimiento",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1609"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 402,
+        "char_end": 443,
+        "text": "1609\nEstablecimiento de la Real Audiencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1620",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1620"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha exacta (28 de marzo) se incluye en la unidad, pero el sistema solo registra el año como valor temporal.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 445,
+        "char_end": 496,
+        "text": "1620\n28 de marzo. Se promulga la Tasa de Esquilache",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena",
+      "predicate": "ordenar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la libertad de los indígenas de todo servicio personal a cambio de pagos de tributos"
+        }
+      ],
+      "time": {
+        "value": "1622",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1622"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha exacta (17 de julio) se incluye en la unidad, pero el sistema solo registra el año como valor temporal.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 498,
+        "char_end": 624,
+        "text": "1622\n17 de julio. El rey Felipe IV ordena la libertad de los indígenas de todo servicio personal a cambio de pagos de tributos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Cédula real que ordena eliminar el servicio personal de indígenas",
+      "predicate": "ordenar eliminar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "servicio personal"
+        }
+      ],
+      "time": {
+        "value": "1633",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1633"
+      },
+      "confidence": 0.9,
+      "notes": "La Real Cédula (e24) es el sujeto que ordena; el objeto es e6 (indios), y 'servicio personal' se conserva como atributo literal porque es parte del hecho regulado. El verbo compuesto 'ordenar eliminar' se mantiene como predicado único por fidelidad al texto.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 626,
+        "char_end": 749,
+        "text": "1633\n14 de abril. Cédula real que ordena eliminar el servicio personal de indígenas. Se promulga la Tasa de Laso de la Vega",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Real Cédula que prohibe hacer trabajar a los indígenas en obrajes de paños, lana, seda, o algodón",
+      "predicate": "prohibir hacer trabajar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "obrajes de paños, lana, seda, o algodón"
+        }
+      ],
+      "time": {
+        "value": "1681",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1681"
+      },
+      "confidence": 0.9,
+      "notes": "La Real Cédula (e24) es el sujeto; los indígenas (e6) son el objeto del trabajo prohibido. El lugar de trabajo se conserva como literal con el marcador 'en'. El predicado compuesto 'prohibir hacer trabajar' se mantiene por fidelidad al texto.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 751,
+        "char_end": 865,
+        "text": "1681\n14 de mayo. Real Cédula que prohibe hacer trabajar a los indígenas en obrajes de paños, lana, seda, o algodón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Real cédula que ordena que todas las encomiendas pasaran a la real hacienda",
+      "predicate": "ordenar pasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1720",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1720"
+      },
+      "confidence": 0.95,
+      "notes": "La Real Cédula (e24) ordena que las encomiendas (e1) pasen a la real hacienda (e32). Se aplica la regla 4: 'pasar a' rige a e32, que es entidad. El predicado compuesto 'ordenar pasar' se mantiene para no perder fidelidad.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 867,
+        "char_end": 960,
+        "text": "1720\n12 de julio. Real cédula que ordena que todas las encomiendas pasaran a la real hacienda",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena",
+      "predicate": "ordenar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "que las encomiendas chilenas no se incorporaran a la real hacienda"
+        }
+      ],
+      "time": {
+        "value": "1724",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1724"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha exacta (4 de julio) se incluye en la unidad, pero el sistema solo registra el año como valor temporal.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 962,
+        "char_end": 1067,
+        "text": "1724\n4 de julio. El rey Luis I, ordena que las encomiendas chilenas no se incorporaran a la real hacienda",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e32"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Real cédula que incorpora",
+      "predicate": "incorporar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1791",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1791"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto no se menciona explícitamente; se infiere que es la Corona. El texto menciona 'Real cédula', por lo que el acto de incorporar se atribuye implícitamente a la Corona.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1069,
+        "char_end": 1155,
+        "text": "1791\n10 de junio. Real cédula que incorpora a la corona todas las encomiendas de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 35,
+    "answered": 35,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      9,
+      11,
+      30,
+      31,
+      32
+    ]
+  }
+}

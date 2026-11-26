@@ -1,0 +1,3680 @@
+{
+  "source": {
+    "doc_id": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)",
+    "article_id": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)",
+    "title": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-547182.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 22,
+        "n_chars": 3790,
+        "text_sha1": "37c8555ad0698e2a8eb62f52a42113a8d107ea44"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 22,
+        "n_units": 18,
+        "n_chars": 2175,
+        "text_sha1": "7a7b89799859b3353be624fa56003f48531dbf3c"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "started_at": "2026-11-25T21:15:10+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 40,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Federación de Estudiantes de la Universidad de Chile (1906-1984)",
+      "document_digest": "8b8c3688c9eb",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "temperature": 0
+      }
+    },
+    "trace_id": "db2df1efe34ce834927b403e72ac59c4",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "destacar {sujeto: \"las revistas Juventud (1911-1951) y Claridad (1920-1932)\"}, 1911/1951"
+      },
+      {
+        "units": [
+          4
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'estuvo'\n{\"unit\": 4, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"estuvo\", \"predicate\": \"estar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"estrechó sus lazos con el movimiento obrero\"}], \"time\": {\"value\": \"1920/1929\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"La década de 1920 se toma como rango 1920-1929. La FECH estrechó sus lazos con el movimiento obrero.\"}, {\"predicate_text\": \"compartía\", \"predicate\": \"compartir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e6\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una férrea oposición al gobierno de Juan Luis Sanfuentes\"}], \"time\": {\"value\": \"1920/1929\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"El movimiento obrero compartía la oposición al gobierno de Sanfuentes. El sujeto se resuelve con el contexto ('con quien' se refiere al movimiento obrero).\"}]}"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "derivar {sujeto: \"Dichas tensiones\", en: \"que, el 21 de julio de 1920, un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH\"}, 1920; concluir {sujeto: \"incidente\", con: \"el apresamiento del poeta José Domingo Gómez Rojas\"}, 1920-07-21"
+      },
+      {
+        "units": [
+          9
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "agudizar {sujeto: \"La oposición de la Federación al intervencionismo estadounidense\"}, 1948/1957"
+      },
+      {
+        "units": [
+          15
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue reemplazada'\n{\"unit\": 15, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue proscrita\", \"predicate\": \"proscribir\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1973\"}, \"confidence\": 0.95, \"notes\": \"Pasiva sin agente: la FECH es el objeto. El sujeto implícito son las Fuerzas Armadas, pero no se menciona explícitamente en esta oración.\"}, {\"predicate_text\": \"fue reemplazada\", \"predicate\": \"reemplazar\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"por\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1973\"}, \"confidence\": 0.95, \"notes\": \"Pasiva con agente: 'por' introduce a la FECECH como reemplazo. La FECH es el objeto.\"}]}"
+      },
+      {
+        "units": [
+          28
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "detener {objeto: \"La aparición mensual de Juventud\"}, 1920-07-21"
+      },
+      {
+        "units": [
+          29
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Carlos Ibáñez del Campo renuncia a la presidencia de la República'\n{\"unit\": 29, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Carlos Ibáñez del Campo renuncia a la presidencia de la República\", \"predicate\": \"renunciar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e31\", \"literal\": null}, {\"role\": \"a\", \"entity\": null, \"literal\": \"la presidencia de la República\"}], \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1931\"}, \"confidence\": 0.95, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "prompt_tokens": 3864,
+        "cached_tokens": 0,
+        "completion_tokens": 5356,
+        "cost": 0.0032935599999999996,
+        "entities": 41,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 8028,
+        "cached_tokens": 0,
+        "completion_tokens": 4662,
+        "cost": 0.00328662,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "prompt_tokens": 8030,
+        "cached_tokens": 0,
+        "completion_tokens": 3730,
+        "cost": 0.0027742,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "prompt_tokens": 8054,
+        "cached_tokens": 0,
+        "completion_tokens": 4169,
+        "cost": 0.00301781,
+        "entities": 0,
+        "statements": 19,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          38,
+          39
+        ],
+        "prompt_tokens": 7998,
+        "cached_tokens": 0,
+        "completion_tokens": 451,
+        "cost": 0.0009678700000000001,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          4,
+          5,
+          9
+        ],
+        "prompt_tokens": 8483,
+        "cached_tokens": 0,
+        "completion_tokens": 2153,
+        "cost": 0.00194762,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          15
+        ],
+        "prompt_tokens": 7994,
+        "cached_tokens": 0,
+        "completion_tokens": 441,
+        "cost": 0.0009620099999999999,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          28,
+          29
+        ],
+        "prompt_tokens": 8238,
+        "cached_tokens": 0,
+        "completion_tokens": 534,
+        "cost": 0.0010351199999999998,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 159,
+      "text": "La Federación de Estudiantes de la Universidad de Chile (FECH), fundada el 21 de octubre de 1906, es la organización estudiantil más antigua de América Latina.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 160,
+      "char_end": 333,
+      "text": "En su primera década de existencia estuvo constituida ideológicamente por principios liberales y antioligárquicos, que quedaron plasmados en su primera publicación: El Pito.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 334,
+      "char_end": 472,
+      "text": "Dicha revista fue el inicio de un extenso desarrollo editorial, donde destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 473,
+      "char_end": 613,
+      "text": "Asimismo, la organización se destacó por el compromiso con la difusión cultural, cuya expresión más destacada fue la Fiesta de la Primavera.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 615,
+      "char_end": 772,
+      "text": "Durante la década de 1920, la FECH estrechó sus lazos con el movimiento obrero, con quien compartía una férrea oposición al gobierno de Juan Luis Sanfuentes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 773,
+      "char_end": 1001,
+      "text": "Dichas tensiones derivaron en que, el 21 de julio de 1920, un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH, incidente que concluyó con el apresamiento del poeta José Domingo Gómez Rojas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1003,
+      "char_end": 1119,
+      "text": "A nivel gremial, la FECH fortaleció sus vínculos con organizaciones estudiantiles de diversas partes del continente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1120,
+      "char_end": 1233,
+      "text": "En este proceso, uno de los hitos más destacados fue la organización del Congreso General de Estudiantes de 1937.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1234,
+      "char_end": 1383,
+      "text": "En este encuentro, que reunió a estudiantes de casi todos los países de la región, la FECH defendió posturas latinoamericanistas y antiimperialistas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1385,
+      "char_end": 1723,
+      "text": "La oposición de la Federación al intervencionismo estadounidense se agudizó con la promulgación de la Ley de Defensa Permanente a la Democracia y posteriormente por la aplicación de las medidas económicas propuestas por la Misión Klein Saks durante el segundo gobierno de Ibáñez, en el contexto de las jornadas del 1 y 2 de abril de 1957.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1725,
+      "char_end": 1816,
+      "text": "Entre 1957 y 1970, la Federación estuvo liderada por la Democracia Cristiana Universitaria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1817,
+      "char_end": 1927,
+      "text": "En este contexto, la organización apoyó el programa de reformas sociales del presidente Eduardo Frei Montalva.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1928,
+      "char_end": 2135,
+      "text": "Además, tuvo un rol protagónico tanto en la formulación de propuestas como en las movilizaciones que entre 1966 y 1968 se expandieron a nivel nacional en favor de la democratización de la educación superior.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2136,
+      "char_end": 2208,
+      "text": "Estas quedaron finalmente plasmadas en la Reforma Universitaria de 1968.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2210,
+      "char_end": 2495,
+      "text": "El proceso de polarización ideológica que vivía el país se reprodujo al interior del movimiento, agudizándose a inicios de la década de 1970, donde la FECH se encontró dividida en dos mayorías antagónicas: las facciones universitarias de la Unidad Popular y de la Democracia Cristiana.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2496,
+      "char_end": 2746,
+      "text": "Cuando se produjo el golpe de Estado de 1973, la FECH, debilitada por sus conflictos internos, fue proscrita y reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH), organismo controlado por agentes de la dictadura cívico-militar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2748,
+      "char_end": 2830,
+      "text": "Su clausura no significó, sin embargo, la desaparición del movimiento estudiantil.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2831,
+      "char_end": 3025,
+      "text": "A finales de la década de los setenta, la resistencia de los estudiantes contra el régimen se expresó a través de festivales culturales realizados por la Agrupación Cultural Universitaria (ACU).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3026,
+      "char_end": 3226,
+      "text": "Esta última organización representó la pervivencia de la FECH durante la dictadura, la que mantuvo un carácter político y opositor, al desafiar la censura y la represión que caracterizaron al periodo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3227,
+      "char_end": 3450,
+      "text": "En 1984, la FECH pudo celebrar las primeras elecciones democráticas desde su proscripción, un evento que le permitió, junto con otras organizaciones civiles, participar de un movimiento por la recuperación de la democracia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3452,
+      "char_end": 3728,
+      "text": "En las últimas décadas, la FECH ha encauzado una serie de movilizaciones sociales de alcance nacional que han tenido por fin la desmercantilización de los derechos sociales bajo un programa cuyo eje es la recuperación de un sistema de educación público, gratuito y de calidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 3730,
+      "char_end": 3789,
+      "text": "Minisitio desarrollado en colaboración con el Archivo FECH.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 122,
+      "text": "1906\nA los pies del monumento a los hermanos Amunátegui, se funda la Federación de Estudiantes de la Universidad de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 124,
+      "char_end": 220,
+      "text": "1911\n15 de agosto. Aparece el primer número de la revista Juventud, dirigida por Arturo Peralta.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 222,
+      "char_end": 325,
+      "text": "1918\nSantiago Labarca es elegido presidente de la Federación de Estudiantes de la Universidad de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 327,
+      "char_end": 404,
+      "text": "1918\nSe realiza el Primer Congreso de Estudiantes de la Universidad de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 406,
+      "char_end": 535,
+      "text": "1920\n12 al 16 de junio. La Federación realiza la Primera Convención de Estudiantes, de la que emana su Declaración de principios.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 537,
+      "char_end": 717,
+      "text": "1920\n15 de julio. Llamado a la movilización de tropas hacia el norte con motivo de una presunta ofensiva militar del Perú a Chile, evento conocido como la \"Guerra de Don Ladislao\".",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 719,
+      "char_end": 846,
+      "text": "1920\n21 de julio. La sede de la Federación de estudiantes es asaltada y destruida. La aparición mensual de Juventud se detiene.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 848,
+      "char_end": 966,
+      "text": "1931\nLuego de las movilizaciones en contra de Carlos Ibáñez del Campo, este renuncia a la presidencia de la República.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 968,
+      "char_end": 1120,
+      "text": "1957\nDurante las protestas derivadas de la aplicación de las medidas económicas propuestas por la Misión Klein Saks, muere la estudiante Alicia Ramírez.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1122,
+      "char_end": 1177,
+      "text": "1968\nSe promulga la ley de Reforma Educacional de 1968.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1179,
+      "char_end": 1306,
+      "text": "1970\nLa madrugada del 5 de noviembre, Salvador Allende Gossens pronuncia su discurso de victoria desde los balcones de la FECH.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1308,
+      "char_end": 1489,
+      "text": "1973\nLa FECH es intervenida y proscrita por las Fuerzas Armadas tras el Golpe de Estado. La institución es reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH).",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1491,
+      "char_end": 1568,
+      "text": "1984\nSe realizan las primeras elecciones de la FECH tras su clausura en 1973.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1570,
+      "char_end": 1705,
+      "text": "1987\nSe realiza un paro general de estudiantes en la Universidad de Chile contra José Luis Federici, rector designado por la dictadura.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1707,
+      "char_end": 1824,
+      "text": "1993\nEn las elecciones de directiva, la FECH no reúne el quórum mínimo para validar los resultados de las votaciones.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 1826,
+      "char_end": 1936,
+      "text": "1997\nMarisol Prado es elegida presidenta de la FECH, convirtiéndose en la primera mujer en ocupar dicho cargo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 1938,
+      "char_end": 2040,
+      "text": "2005\nLa FECH encabezó las protestas estudiantiles contra la imposición del Crédito con Aval del Estado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 2042,
+      "char_end": 2174,
+      "text": "2011\nEl movimiento estudiantil se organiza a nivel nacional para protestar contra la mercantilización de la educación universitaria.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Federación de Estudiantes de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "La Federación de Estudiantes de la Universidad de Chile",
+        "FECH",
+        "la Federación de Estudiantes de la Universidad de Chile",
+        "la Federación",
+        "la sede de la Federación de estudiantes",
+        "la institución"
+      ],
+      "known_as": "Federación de Estudiantes de la Universidad de Chile (FECH)",
+      "description": "Organización estudiantil fundada en 1906 en la Universidad de Chile, considerada la más antigua de América Latina.",
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "El Pito",
+      "type": "WORK",
+      "forms": [
+        "El Pito",
+        "su primera publicación: El Pito"
+      ],
+      "known_as": null,
+      "description": "Primera revista publicada por la FECH, fundada en su primera década.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "revista Juventud",
+      "type": "WORK",
+      "forms": [
+        "revista Juventud",
+        "Juventud"
+      ],
+      "known_as": null,
+      "description": "Revista estudiantil publicada por la FECH entre 1911 y 1951.",
+      "time": {
+        "value": "1911-1951",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1911-1951"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '1911-1951' does not match the period format"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "revista Claridad",
+      "type": "WORK",
+      "forms": [
+        "revista Claridad",
+        "Claridad"
+      ],
+      "known_as": null,
+      "description": "Revista estudiantil publicada por la FECH entre 1920 y 1932.",
+      "time": {
+        "value": "1920-1932",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1920-1932"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'revista Claridad'",
+        "name_not_in_document: 'revista Claridad'",
+        "time: value '1920-1932' does not match the period format"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Fiesta de la Primavera",
+      "type": "EVENT",
+      "forms": [
+        "Fiesta de la Primavera"
+      ],
+      "known_as": null,
+      "description": "Evento cultural organizado por la FECH como expresión de difusión cultural.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped 'atemporal'"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "movimiento obrero",
+      "type": "ORG",
+      "forms": [
+        "movimiento obrero",
+        "el movimiento obrero"
+      ],
+      "known_as": null,
+      "description": "Conjunto de organizaciones y sectores trabajadores con los que la FECH estrechó lazos en la década de 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "Juan Luis Sanfuentes",
+      "type": "PERSON",
+      "forms": [
+        "Juan Luis Sanfuentes",
+        "el presidente Sanfuentes"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile entre 1915 y 1920, cuyo gobierno fue objeto de oposición por parte de la FECH.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'el presidente Sanfuentes'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "sede de la FECH",
+      "type": "PLACE",
+      "forms": [
+        "sede de la FECH",
+        "la sede de la Federación de estudiantes",
+        "la sede de la Federación de Estudiantes de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Instalaciones físicas donde operaba la FECH en Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'la sede de la Federación de Estudiantes de la Universidad de Chile'"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "José Domingo Gómez Rojas",
+      "type": "PERSON",
+      "forms": [
+        "José Domingo Gómez Rojas",
+        "el poeta José Domingo Gómez Rojas"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, estudiante y militante anarquista, apresado tras el asalto a la sede de la FECH en 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Congreso General de Estudiantes de 1937",
+      "type": "EVENT",
+      "forms": [
+        "Congreso General de Estudiantes de 1937",
+        "este encuentro"
+      ],
+      "known_as": null,
+      "description": "Encuentro continental de estudiantes organizado por la FECH en 1937, con participación de representantes de casi todos los países de América Latina.",
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Ley de Defensa Permanente a la Democracia",
+      "type": "WORK",
+      "forms": [
+        "Ley de Defensa Permanente a la Democracia"
+      ],
+      "known_as": null,
+      "description": "Ley chilena de 1948 que prohibió el Partido Comunista y fue criticada por la FECH como medida autoritaria.",
+      "time": {
+        "value": "1948",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Misión Klein Saks",
+      "type": "ORG",
+      "forms": [
+        "Misión Klein Saks",
+        "la Misión Klein Saks"
+      ],
+      "known_as": "Misión Klein-Saks",
+      "description": "Equipo de expertos económicos estadounidenses que asesoró al gobierno de Carlos Ibáñez del Campo en 1955, proponiendo medidas de ajuste económico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Ibáñez",
+      "type": "PERSON",
+      "forms": [
+        "Ibáñez",
+        "Carlos Ibáñez del Campo",
+        "el segundo gobierno de Ibáñez"
+      ],
+      "known_as": "Carlos Ibáñez del Campo",
+      "description": "Político y militar chileno, presidente de la República en dos períodos, incluyendo el segundo entre 1952 y 1958.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "jornadas del 1 y 2 de abril de 1957",
+      "type": "EVENT",
+      "forms": [
+        "jornadas del 1 y 2 de abril de 1957"
+      ],
+      "known_as": null,
+      "description": "Protestas estudiantiles y sociales en Chile contra las medidas económicas de la Misión Klein Saks.",
+      "time": {
+        "value": "1957-04-01/1957-04-02",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1 y 2 de abril de 1957"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Democracia Cristiana Universitaria",
+      "type": "ORG",
+      "forms": [
+        "Democracia Cristiana Universitaria",
+        "la Democracia Cristiana"
+      ],
+      "known_as": null,
+      "description": "Agrupación estudiantil vinculada a la Democracia Cristiana chilena, que lideró la FECH entre 1957 y 1970.",
+      "time": {
+        "value": "1957-1970",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Entre 1957 y 1970"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '1957-1970' does not match the period format"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Eduardo Frei Montalva",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Frei Montalva",
+        "el presidente Eduardo Frei Montalva"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile entre 1964 y 1970, cuyo programa de reformas sociales fue apoyado por la FECH.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Reforma Universitaria de 1968",
+      "type": "EVENT",
+      "forms": [
+        "Reforma Universitaria de 1968",
+        "la Reforma Universitaria de 1968"
+      ],
+      "known_as": null,
+      "description": "Proceso de transformación de la educación superior en Chile, impulsado por movilizaciones estudiantiles y sancionado legalmente en 1968.",
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Unidad Popular",
+      "type": "ORG",
+      "forms": [
+        "Unidad Popular",
+        "la Unidad Popular"
+      ],
+      "known_as": null,
+      "description": "Concertación de partidos de izquierda chilena que apoyó a Salvador Allende, representada en la FECH por una de sus facciones en la década de 1970.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "golpe de Estado de 1973",
+      "type": "EVENT",
+      "forms": [
+        "golpe de Estado de 1973",
+        "el golpe de Estado de 1973"
+      ],
+      "known_as": null,
+      "description": "Derrocamiento del gobierno de Salvador Allende el 11 de septiembre de 1973, mediante un levantamiento militar liderado por Augusto Pinochet.",
+      "time": {
+        "value": "1973-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e20",
+      "name": "Federación de Centros de Estudiantes de Chile",
+      "type": "ORG",
+      "forms": [
+        "Federación de Centros de Estudiantes de Chile",
+        "FECECH",
+        "la Federación de Centros de Estudiantes de Chile (FECECH)"
+      ],
+      "known_as": "Federación de Centros de Estudiantes de Chile (FECECH)",
+      "description": "Organismo estudiantil creado durante la dictadura militar para reemplazar a la FECH, controlado por agentes del régimen.",
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "dictadura cívico-militar",
+      "type": "EVENT",
+      "forms": [
+        "dictadura cívico-militar"
+      ],
+      "known_as": "dictadura militar de Chile (1973-1990)",
+      "description": "Régimen autoritario instaurado en Chile tras el golpe de Estado de 1973, liderado por Augusto Pinochet.",
+      "time": {
+        "value": "1973-1990",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '1973-1990' does not match the period format",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e22",
+      "name": "Agrupación Cultural Universitaria",
+      "type": "ORG",
+      "forms": [
+        "Agrupación Cultural Universitaria",
+        "ACU",
+        "la Agrupación Cultural Universitaria (ACU)"
+      ],
+      "known_as": "Agrupación Cultural Universitaria (ACU)",
+      "description": "Organización estudiantil que operó durante la dictadura militar, expresando resistencia cultural y política en continuidad con la FECH.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "elecciones democráticas",
+      "type": "EVENT",
+      "forms": [
+        "elecciones democráticas",
+        "las primeras elecciones democráticas desde su proscripción"
+      ],
+      "known_as": null,
+      "description": "Proceso electoral interno de la FECH realizado en 1984, tras 11 años de clausura durante la dictadura.",
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Archivó FECH",
+      "type": "ORG",
+      "forms": [
+        "Archivó FECH",
+        "el Archivo FECH"
+      ],
+      "known_as": "Archivo de la Federación de Estudiantes de la Universidad de Chile",
+      "description": "Depósito documental especializado en la historia de la FECH, colaborador en la elaboración del minisitio.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Archivó FECH'",
+        "name_not_in_document: 'Archivó FECH'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "monumento a los hermanos Amunátegui",
+      "type": "PLACE",
+      "forms": [
+        "monumento a los hermanos Amunátegui",
+        "a los pies del monumento a los hermanos Amunátegui"
+      ],
+      "known_as": null,
+      "description": "Lugar en Santiago de Chile donde se fundó la FECH en 1906.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Arturo Peralta",
+      "type": "PERSON",
+      "forms": [
+        "Arturo Peralta",
+        "Arturo Peralta"
+      ],
+      "known_as": null,
+      "description": "Estudiante y director de la revista Juventud, fundada en 1911.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Santiago Labarca",
+      "type": "PERSON",
+      "forms": [
+        "Santiago Labarca"
+      ],
+      "known_as": null,
+      "description": "Estudiante elegido presidente de la FECH en 1918.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Primer Congreso de Estudiantes de la Universidad de Chile",
+      "type": "EVENT",
+      "forms": [
+        "Primer Congreso de Estudiantes de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Encuentro interno de estudiantes de la Universidad de Chile realizado en 1918.",
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Primera Convención de Estudiantes",
+      "type": "EVENT",
+      "forms": [
+        "Primera Convención de Estudiantes",
+        "La Primera Convención de Estudiantes"
+      ],
+      "known_as": null,
+      "description": "Encuentro nacional de estudiantes organizado por la FECH en junio de 1920, del que surgió su Declaración de principios.",
+      "time": {
+        "value": "1920-06-12/1920-06-16",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "12 al 16 de junio"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Guerra de Don Ladislao",
+      "type": "EVENT",
+      "forms": [
+        "Guerra de Don Ladislao",
+        "la \"Guerra de Don Ladislao\""
+      ],
+      "known_as": null,
+      "description": "Episodio de tensión militar entre Chile y Perú en 1920, que derivó en movilización de tropas chilenas.",
+      "time": {
+        "value": "1920-07-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "15 de julio"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "Carlos Ibáñez del Campo",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Ibáñez del Campo"
+      ],
+      "known_as": null,
+      "description": "Militar y político chileno, dos veces presidente, cuya renuncia en 1931 fue producto de movilizaciones estudiantiles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e13"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Alicia Ramírez",
+      "type": "PERSON",
+      "forms": [
+        "Alicia Ramírez",
+        "la estudiante Alicia Ramírez"
+      ],
+      "known_as": null,
+      "description": "Estudiante fallecida durante las protestas contra las medidas económicas de la Misión Klein Saks en 1957.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "ley de Reforma Educacional de 1968",
+      "type": "WORK",
+      "forms": [
+        "ley de Reforma Educacional de 1968",
+        "la ley de Reforma Educacional de 1968"
+      ],
+      "known_as": null,
+      "description": "Norma legal que sancionó formalmente la Reforma Universitaria en Chile en 1968.",
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Salvador Allende Gossens",
+      "type": "PERSON",
+      "forms": [
+        "Salvador Allende Gossens",
+        "Salvador Allende Gossens"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile entre 1970 y 1973, quien pronunció su discurso de victoria desde la FECH en noviembre de 1970.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Fuerzas Armadas",
+      "type": "ORG",
+      "forms": [
+        "Fuerzas Armadas",
+        "las Fuerzas Armadas"
+      ],
+      "known_as": null,
+      "description": "Instituciones militares de Chile que intervinieron y proscribieron la FECH tras el golpe de Estado de 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "paro general de estudiantes",
+      "type": "EVENT",
+      "forms": [
+        "paro general de estudiantes",
+        "un paro general de estudiantes"
+      ],
+      "known_as": null,
+      "description": "Movilización estudiantil en 1987 contra el rector José Luis Federici, designado por la dictadura.",
+      "time": {
+        "value": "1987",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1987"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "José Luis Federici",
+      "type": "PERSON",
+      "forms": [
+        "José Luis Federici",
+        "José Luis Federici"
+      ],
+      "known_as": null,
+      "description": "Rector de la Universidad de Chile designado durante la dictadura militar, objeto de protestas estudiantiles en 1987.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e38",
+      "name": "Marisol Prado",
+      "type": "PERSON",
+      "forms": [
+        "Marisol Prado"
+      ],
+      "known_as": null,
+      "description": "Estudiante elegida presidenta de la FECH en 1997, primera mujer en ocupar ese cargo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Crédito con Aval del Estado",
+      "type": "WORK",
+      "forms": [
+        "Crédito con Aval del Estado",
+        "la imposición del Crédito con Aval del Estado"
+      ],
+      "known_as": null,
+      "description": "Sistema de financiamiento estudiantil en Chile, objeto de protestas estudiantiles en 2005.",
+      "time": {
+        "value": "2005",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2005"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "movimiento estudiantil",
+      "type": "ORG",
+      "forms": [
+        "movimiento estudiantil",
+        "el movimiento estudiantil"
+      ],
+      "known_as": null,
+      "description": "Conjunto de organizaciones y acciones colectivas de estudiantes chilenos, con participación destacada de la FECH.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "mercantilización de la educación universitaria",
+      "type": "OTHER",
+      "forms": [
+        "mercantilización de la educación universitaria",
+        "contra la mercantilización de la educación universitaria"
+      ],
+      "known_as": null,
+      "description": "Problema social denunciado por el movimiento estudiantil en 2011, relacionado con el carácter comercial del sistema educativo.",
+      "time": {
+        "value": "2011",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2011"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la organización estudiantil más antigua de América Latina"
+        }
+      ],
+      "time": {
+        "value": "1906/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La entidad e1 (FECH) fue fundada en 1906, por lo que el rango temporal comienza ese año y se extiende indefinidamente hacia el futuro (continúa existiendo).",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 159,
+        "text": "La Federación de Estudiantes de la Universidad de Chile (FECH), fundada el 21 de octubre de 1906, es la organización estudiantil más antigua de América Latina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundada",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906-10-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de octubre de 1906"
+      },
+      "confidence": 0.95,
+      "notes": "La forma pasiva 'fundada' se convierte en activa: la FECH es el objeto. La fecha está explícita en la unidad.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 159,
+        "text": "La Federación de Estudiantes de la Universidad de Chile (FECH), fundada el 21 de octubre de 1906, es la organización estudiantil más antigua de América Latina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvo constituida",
+      "predicate": "constituir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "principios liberales y antioligárquicos"
+        }
+      ],
+      "time": {
+        "value": "1906/1916",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El lapso se infiere a partir de 'primera década de existencia' (1906-1916). La FECH es el objeto de la pasiva sin agente.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 160,
+        "char_end": 333,
+        "text": "En su primera década de existencia estuvo constituida ideológicamente por principios liberales y antioligárquicos, que quedaron plasmados en su primera publicación: El Pito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quedaron plasmados",
+      "predicate": "plasmar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "principios liberales y antioligárquicos"
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906/1916",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Los principios se plasmaron en 'El Pito', que fue la primera publicación. El tiempo se acota por la primera década de la FECH.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 160,
+        "char_end": 333,
+        "text": "En su primera década de existencia estuvo constituida ideológicamente por principios liberales y antioligárquicos, que quedaron plasmados en su primera publicación: El Pito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue el inicio de un extenso desarrollo editorial",
+      "predicate": "ser inicio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "un extenso desarrollo editorial"
+        }
+      ],
+      "time": {
+        "value": "1906/1911",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El Pito es fundado tras la creación de la FECH en 1906 y precede a Juventud en 1911. Se infiere que su aparición marca el inicio del desarrollo editorial.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 334,
+        "char_end": 472,
+        "text": "Dicha revista fue el inicio de un extenso desarrollo editorial, donde destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'ser inicio de'"
+      ]
+    },
+    {
+      "predicate_text": "destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932)",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1911/1951",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Juventud (1911-1951)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 334,
+        "char_end": 472,
+        "text": "Dicha revista fue el inicio de un extenso desarrollo editorial, donde destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932)",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920/1932",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Claridad (1920-1932)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 334,
+        "char_end": 472,
+        "text": "Dicha revista fue el inicio de un extenso desarrollo editorial, donde destacaron las revistas Juventud (1911-1951) y Claridad (1920-1932).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se destacó",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "el compromiso con la difusión cultural"
+        }
+      ],
+      "time": {
+        "value": "1906/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El compromiso es una característica general de la FECH, por lo que se ubica desde su fundación. No se extrae 'difusión cultural' como entidad porque no tiene nombre propio.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 473,
+        "char_end": 613,
+        "text": "Asimismo, la organización se destacó por el compromiso con la difusión cultural, cuya expresión más destacada fue la Fiesta de la Primavera.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la expresión más destacada"
+        }
+      ],
+      "time": {
+        "value": "1906/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La Fiesta de la Primavera se presenta como expresión del compromiso cultural, pero no se indica cuándo comenzó. Se asume que ocurrió durante la vigencia de la FECH.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 473,
+        "char_end": 613,
+        "text": "Asimismo, la organización se destacó por el compromiso con la difusión cultural, cuya expresión más destacada fue la Fiesta de la Primavera.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la organización se destacó por el compromiso con la difusión cultural",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "el compromiso con la difusión cultural"
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La unidad se refiere a la década de 1920, por lo que el rango se acota a ese periodo.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 615,
+        "char_end": 772,
+        "text": "Durante la década de 1920, la FECH estrechó sus lazos con el movimiento obrero, con quien compartía una férrea oposición al gobierno de Juan Luis Sanfuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'por'",
+        "literal_not_in_unit: 'el compromiso con la difusión cultural'",
+        "predicate_text_not_in_unit: 'la organización se destacó por el compromiso con la difusión cultural'"
+      ]
+    },
+    {
+      "predicate_text": "cuya expresión más destacada fue la Fiesta de la Primavera",
+      "predicate": "ser expresión más destacada de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "el compromiso con la difusión cultural"
+        }
+      ],
+      "time": {
+        "value": "1920/1929",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La Fiesta de la Primavera es presentada como la expresión más destacada del compromiso con la difusión cultural, que se desarrolla en la década de 1920.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 615,
+        "char_end": 772,
+        "text": "Durante la década de 1920, la FECH estrechó sus lazos con el movimiento obrero, con quien compartía una férrea oposición al gobierno de Juan Luis Sanfuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'el compromiso con la difusión cultural'",
+        "predicate_text_not_in_unit: 'cuya expresión más destacada fue la Fiesta de la Primavera'",
+        "predicate_ends_with_marker: 'ser expresión más destacada de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "Dichas tensiones derivaron en que, el 21 de julio de 1920, un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH",
+      "predicate": "derivar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Dichas tensiones"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH"
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La unidad se refiere a tensiones ideológicas con el gobierno de Sanfuentes, que se intensifican en 1920. El hecho de asalto a la sede se menciona en la unidad 28 con fecha explícita.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 773,
+        "char_end": 1001,
+        "text": "Dichas tensiones derivaron en que, el 21 de julio de 1920, un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH, incidente que concluyó con el apresamiento del poeta José Domingo Gómez Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e8"
+      ],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "predicate_ends_with_marker: 'derivar en'"
+      ]
+    },
+    {
+      "predicate_text": "el incidente que concluyó con el apresamiento del poeta José Domingo Gómez Rojas",
+      "predicate": "concluir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el incidente"
+        },
+        {
+          "role": "con",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920-07-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "21 de julio de 1920"
+      },
+      "confidence": 0.95,
+      "notes": "El incidente es el asalto a la sede de la FECH, que ocurre el 21 de julio de 1920. El apresamiento de Gómez Rojas es un hecho directo de ese evento.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 773,
+        "char_end": 1001,
+        "text": "Dichas tensiones derivaron en que, el 21 de julio de 1920, un grupo de manifestantes afines al presidente asaltaran y destruyeran la sede de la FECH, incidente que concluyó con el apresamiento del poeta José Domingo Gómez Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'concluir con'"
+      ]
+    },
+    {
+      "predicate_text": "fortaleció",
+      "predicate": "fortalecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus vínculos con organizaciones estudiantiles de diversas partes del continente"
+        }
+      ],
+      "time": {
+        "value": "1906/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El fortalecimiento de vínculos es un proceso general de la FECH. No se especifica cuándo, por lo que se acota desde su fundación.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1003,
+        "char_end": 1119,
+        "text": "A nivel gremial, la FECH fortaleció sus vínculos con organizaciones estudiantiles de diversas partes del continente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "uno de los hitos más destacados"
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El Congreso General de Estudiantes de 1937 es el hecho mencionado. La unidad dice 'en este proceso', refiriéndose al fortalecimiento de vínculos. El año se infiere del nombre del evento.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1120,
+        "char_end": 1233,
+        "text": "En este proceso, uno de los hitos más destacados fue la organización del Congreso General de Estudiantes de 1937.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organización",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La FECH organizó el Congreso. El año se infiere del nombre del evento (e10).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1120,
+        "char_end": 1233,
+        "text": "En este proceso, uno de los hitos más destacados fue la organización del Congreso General de Estudiantes de 1937.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reunió",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "estudiantes de casi todos los países de la región"
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El encuentro (e10) reunió a estudiantes. El sujeto es el Congreso, el objeto es un literal.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1234,
+        "char_end": 1383,
+        "text": "En este encuentro, que reunió a estudiantes de casi todos los países de la región, la FECH defendió posturas latinoamericanistas y antiimperialistas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "defendió",
+      "predicate": "defender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "posturas latinoamericanistas y antiimperialistas"
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La FECH defendió posturas durante el Congreso de 1937. El tiempo se infiere del contexto.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1234,
+        "char_end": 1383,
+        "text": "En este encuentro, que reunió a estudiantes de casi todos los países de la región, la FECH defendió posturas latinoamericanistas y antiimperialistas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La oposición de la Federación al intervencionismo estadounidense se agudizó",
+      "predicate": "agudizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la oposición al intervencionismo estadounidense"
+        }
+      ],
+      "time": {
+        "value": "1948/1957",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La Ley de Defensa Permanente a la Democracia se promulgó en 1948. La unidad menciona que la oposición se agudizó con esa ley y luego por las medidas Klein Saks en 1957. El rango se acota entre esos eventos.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1385,
+        "char_end": 1723,
+        "text": "La oposición de la Federación al intervencionismo estadounidense se agudizó con la promulgación de la Ley de Defensa Permanente a la Democracia y posteriormente por la aplicación de las medidas económicas propuestas por la Misión Klein Saks durante el segundo gobierno de Ibáñez, en el contexto de las jornadas del 1 y 2 de abril de 1957.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la oposición al intervencionismo estadounidense'"
+      ]
+    },
+    {
+      "predicate_text": "se agudizó con la promulgación de la Ley de Defensa Permanente a la Democracia",
+      "predicate": "agudizar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1948",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La Ley de Defensa Permanente a la Democracia fue promulgada en 1948. El texto no da la fecha, pero se infiere del contexto histórico.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1385,
+        "char_end": 1723,
+        "text": "La oposición de la Federación al intervencionismo estadounidense se agudizó con la promulgación de la Ley de Defensa Permanente a la Democracia y posteriormente por la aplicación de las medidas económicas propuestas por la Misión Klein Saks durante el segundo gobierno de Ibáñez, en el contexto de las jornadas del 1 y 2 de abril de 1957.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'agudizar con'"
+      ]
+    },
+    {
+      "predicate_text": "posteriormente por la aplicación de las medidas económicas propuestas por la Misión Klein Saks",
+      "predicate": "agudizar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1957",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "durante el segundo gobierno de Ibáñez, en el contexto de las jornadas del 1 y 2 de abril de 1957"
+      },
+      "confidence": 0.95,
+      "notes": "La unidad menciona explícitamente el contexto de 1957 y las jornadas de abril. La Misión Klein Saks se asocia a ese periodo.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1385,
+        "char_end": 1723,
+        "text": "La oposición de la Federación al intervencionismo estadounidense se agudizó con la promulgación de la Ley de Defensa Permanente a la Democracia y posteriormente por la aplicación de las medidas económicas propuestas por la Misión Klein Saks durante el segundo gobierno de Ibáñez, en el contexto de las jornadas del 1 y 2 de abril de 1957.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'agudizar con'"
+      ]
+    },
+    {
+      "predicate_text": "estuvo liderada",
+      "predicate": "liderar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1957/1970",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Entre 1957 y 1970"
+      },
+      "confidence": 0.95,
+      "notes": "La FECH fue liderada por la Democracia Cristiana Universitaria entre 1957 y 1970. La pasiva sin agente: la FECH es objeto, la DCU es el agente (por).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1725,
+        "char_end": 1816,
+        "text": "Entre 1957 y 1970, la Federación estuvo liderada por la Democracia Cristiana Universitaria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoyó",
+      "predicate": "apoyar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el programa de reformas sociales del presidente Eduardo Frei Montalva"
+        }
+      ],
+      "time": {
+        "value": "1964/1970",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Eduardo Frei Montalva fue presidente entre 1964 y 1970. El apoyo se sitúa en ese lapso.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1817,
+        "char_end": 1927,
+        "text": "En este contexto, la organización apoyó el programa de reformas sociales del presidente Eduardo Frei Montalva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e16"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo un rol protagónico tanto en la formulación de propuestas como en las movilizaciones",
+      "predicate": "tener un rol protagónico en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la formulación de propuestas"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "las movilizaciones"
+        }
+      ],
+      "time": {
+        "value": "1966/1968",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "entre 1966 y 1968"
+      },
+      "confidence": 0.9,
+      "notes": "El lapso 'entre 1966 y 1968' se extrae del texto para acotar temporalmente las movilizaciones. La formulación de propuestas no tiene fecha explícita, pero se asocia al mismo periodo.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1928,
+        "char_end": 2135,
+        "text": "Además, tuvo un rol protagónico tanto en la formulación de propuestas como en las movilizaciones que entre 1966 y 1968 se expandieron a nivel nacional en favor de la democratización de la educación superior.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'tener un rol protagónico en'"
+      ]
+    },
+    {
+      "predicate_text": "quedaron finalmente plasmadas",
+      "predicate": "plasmar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Estas"
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido 'Estas' se refiere a las propuestas y movilizaciones mencionadas en la unidad anterior, que culminan en la Reforma Universitaria de 1968. El texto no afirma que la FECH promulgó la reforma, solo que quedó plasmada.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2136,
+        "char_end": 2208,
+        "text": "Estas quedaron finalmente plasmadas en la Reforma Universitaria de 1968.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encontró dividida",
+      "predicate": "dividir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "dos mayorías antagónicas"
+        }
+      ],
+      "time": {
+        "value": "1970/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a inicios de la década de 1970"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se acota como inicio de la década de 1970. La división se da entre facciones no nombradas como entidades, por lo que no se incluyen como tales.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2210,
+        "char_end": 2495,
+        "text": "El proceso de polarización ideológica que vivía el país se reprodujo al interior del movimiento, agudizándose a inicios de la década de 1970, donde la FECH se encontró dividida en dos mayorías antagónicas: las facciones universitarias de la Unidad Popular y de la Democracia Cristiana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encontró dividida",
+      "predicate": "dividir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a inicios de la década de 1970"
+      },
+      "confidence": 0.8,
+      "notes": "Una de las dos mayorías antagónicas es identificada como la Unidad Popular, que sí es entidad.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2210,
+        "char_end": 2495,
+        "text": "El proceso de polarización ideológica que vivía el país se reprodujo al interior del movimiento, agudizándose a inicios de la década de 1970, donde la FECH se encontró dividida en dos mayorías antagónicas: las facciones universitarias de la Unidad Popular y de la Democracia Cristiana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encontró dividida",
+      "predicate": "dividir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a inicios de la década de 1970"
+      },
+      "confidence": 0.8,
+      "notes": "La otra mayoría antagónica es la Democracia Cristiana Universitaria.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2210,
+        "char_end": 2495,
+        "text": "El proceso de polarización ideológica que vivía el país se reprodujo al interior del movimiento, agudizándose a inicios de la década de 1970, donde la FECH se encontró dividida en dos mayorías antagónicas: las facciones universitarias de la Unidad Popular y de la Democracia Cristiana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue proscrita",
+      "predicate": "proscribir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Cuando se produjo el golpe de Estado de 1973"
+      },
+      "confidence": 0.95,
+      "notes": "La FECH es el objeto de la pasiva 'fue proscrita'. La fecha se infiere del evento 'golpe de Estado de 1973', mencionado en la misma oración, aunque no es explícita en la unidad 15 por sí sola; se resuelve con el contexto del documento.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2746,
+        "text": "Cuando se produjo el golpe de Estado de 1973, la FECH, debilitada por sus conflictos internos, fue proscrita y reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH), organismo controlado por agentes de la dictadura cívico-militar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue reemplazada",
+      "predicate": "reemplazar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Cuando se produjo el golpe de Estado de 1973"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin sujeto agente explícito; el objeto es la FECH y el reemplazo es la FECECH. La fecha se infiere del contexto del golpe de 1973.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2496,
+        "char_end": 2746,
+        "text": "Cuando se produjo el golpe de Estado de 1973, la FECH, debilitada por sus conflictos internos, fue proscrita y reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH), organismo controlado por agentes de la dictadura cívico-militar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue reemplazada'"
+      ]
+    },
+    {
+      "predicate_text": "la resistencia de los estudiantes contra el régimen se expresó",
+      "predicate": "expresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la resistencia de los estudiantes contra el régimen"
+        },
+        {
+          "role": "a través de",
+          "entity": null,
+          "literal": "festivales culturales"
+        }
+      ],
+      "time": {
+        "value": "1970/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A finales de la década de los setenta"
+      },
+      "confidence": 0.8,
+      "notes": "No hay entidad para 'festivales culturales'. El sujeto es un grupo nominal sin entidad. El tiempo se acota por 'finales de la década de los setenta'.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2831,
+        "char_end": 3025,
+        "text": "A finales de la década de los setenta, la resistencia de los estudiantes contra el régimen se expresó a través de festivales culturales realizados por la Agrupación Cultural Universitaria (ACU).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "realizados",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "festivales culturales"
+        },
+        {
+          "role": "por",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A finales de la década de los setenta"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente: la ACU realiza los festivales. El objeto es un literal.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2831,
+        "char_end": 3025,
+        "text": "A finales de la década de los setenta, la resistencia de los estudiantes contra el régimen se expresó a través de festivales culturales realizados por la Agrupación Cultural Universitaria (ACU).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "representó la pervivencia",
+      "predicate": "representar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la pervivencia de la FECH durante la dictadura"
+        }
+      ],
+      "time": {
+        "value": "1973/1984",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la dictadura"
+      },
+      "confidence": 0.9,
+      "notes": "La ACU representa la continuidad simbólica de la FECH. El tiempo se acota por la dictadura cívico-militar (e21), que comienza en 1973 y cuya clausura de la FECH se menciona en 1973, y la reapertura en 1984.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3026,
+        "char_end": 3226,
+        "text": "Esta última organización representó la pervivencia de la FECH durante la dictadura, la que mantuvo un carácter político y opositor, al desafiar la censura y la represión que caracterizaron al periodo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvo un carácter político y opositor",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "un carácter político y opositor"
+        }
+      ],
+      "time": {
+        "value": "1973/1984",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la dictadura"
+      },
+      "confidence": 0.85,
+      "notes": "Atributo literal. Tiempo implícito por el contexto de la dictadura.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3026,
+        "char_end": 3226,
+        "text": "Esta última organización representó la pervivencia de la FECH durante la dictadura, la que mantuvo un carácter político y opositor, al desafiar la censura y la represión que caracterizaron al periodo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "al desafiar la censura y la represión",
+      "predicate": "desafiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la censura"
+        }
+      ],
+      "time": {
+        "value": "1973/1984",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la dictadura"
+      },
+      "confidence": 0.8,
+      "notes": "La acción de desafiar se infiere del texto. 'La represión' también es objeto, pero no se repite el marcador en el literal.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3026,
+        "char_end": 3226,
+        "text": "Esta última organización representó la pervivencia de la FECH durante la dictadura, la que mantuvo un carácter político y opositor, al desafiar la censura y la represión que caracterizaron al periodo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "al desafiar la censura y la represión",
+      "predicate": "desafiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la represión"
+        }
+      ],
+      "time": {
+        "value": "1973/1984",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la dictadura"
+      },
+      "confidence": 0.8,
+      "notes": "Segunda instancia del verbo implícito 'desafiar' para el segundo objeto coordinado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3026,
+        "char_end": 3226,
+        "text": "Esta última organización representó la pervivencia de la FECH durante la dictadura, la que mantuvo un carácter político y opositor, al desafiar la censura y la represión que caracterizaron al periodo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pudo celebrar",
+      "predicate": "celebrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.95,
+      "notes": "La FECH celebra las primeras elecciones democráticas tras su clausura. El objeto es una entidad (elecciones democráticas).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3227,
+        "char_end": 3450,
+        "text": "En 1984, la FECH pudo celebrar las primeras elecciones democráticas desde su proscripción, un evento que le permitió, junto con otras organizaciones civiles, participar de un movimiento por la recuperación de la democracia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permitió",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "participar de un movimiento por la recuperación de la democracia"
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.85,
+      "notes": "El evento de las elecciones permite a la FECH participar en un movimiento más amplio. El atributo es un literal.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3227,
+        "char_end": 3450,
+        "text": "En 1984, la FECH pudo celebrar las primeras elecciones democráticas desde su proscripción, un evento que le permitió, junto con otras organizaciones civiles, participar de un movimiento por la recuperación de la democracia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha encauzado",
+      "predicate": "encauzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una serie de movilizaciones sociales de alcance nacional"
+        }
+      ],
+      "time": {
+        "value": "1984/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En las últimas décadas"
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se acota desde 1984 (última década del siglo XX y principios del XXI). El objeto es un literal.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3452,
+        "char_end": 3728,
+        "text": "En las últimas décadas, la FECH ha encauzado una serie de movilizaciones sociales de alcance nacional que han tenido por fin la desmercantilización de los derechos sociales bajo un programa cuyo eje es la recuperación de un sistema de educación público, gratuito y de calidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "han tenido por fin",
+      "predicate": "tener por fin",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una serie de movilizaciones sociales de alcance nacional"
+        },
+        {
+          "role": "fin",
+          "entity": null,
+          "literal": "la desmercantilización de los derechos sociales"
+        }
+      ],
+      "time": {
+        "value": "1984/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En las últimas décadas"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es el mismo de la oración anterior. El fin es un literal.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3452,
+        "char_end": 3728,
+        "text": "En las últimas décadas, la FECH ha encauzado una serie de movilizaciones sociales de alcance nacional que han tenido por fin la desmercantilización de los derechos sociales bajo un programa cuyo eje es la recuperación de un sistema de educación público, gratuito y de calidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "bajo un programa cuyo eje es la recuperación de un sistema de educación público, gratuito y de calidad",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un programa"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la recuperación de un sistema de educación público, gratuito y de calidad"
+        }
+      ],
+      "time": {
+        "value": "1984/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En las últimas décadas"
+      },
+      "confidence": 0.75,
+      "notes": "Descripción del programa. No se extrae como hecho central, pero se incluye por su relevancia en el contexto.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3452,
+        "char_end": 3728,
+        "text": "En las últimas décadas, la FECH ha encauzado una serie de movilizaciones sociales de alcance nacional que han tenido por fin la desmercantilización de los derechos sociales bajo un programa cuyo eje es la recuperación de un sistema de educación público, gratuito y de calidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 122,
+        "text": "1906\nA los pies del monumento a los hermanos Amunátegui, se funda la Federación de Estudiantes de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1911-08-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "15 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 124,
+        "char_end": 220,
+        "text": "1911\n15 de agosto. Aparece el primer número de la revista Juventud, dirigida por Arturo Peralta.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dirigida por",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1911-08-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "15 de agosto"
+      },
+      "confidence": 0.9,
+      "notes": "La revista Juventud es el objeto de 'dirigida por'.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 124,
+        "char_end": 220,
+        "text": "1911\n15 de agosto. Aparece el primer número de la revista Juventud, dirigida por Arturo Peralta.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es elegido",
+      "predicate": "elegir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "presidente de la Federación de Estudiantes de la Universidad de Chile"
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 222,
+        "char_end": 325,
+        "text": "1918\nSantiago Labarca es elegido presidente de la Federación de Estudiantes de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": [
+        "marker_not_in_unit: 'como'"
+      ]
+    },
+    {
+      "predicate_text": "Se realiza",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 327,
+        "char_end": 404,
+        "text": "1918\nSe realiza el Primer Congreso de Estudiantes de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La Federación realiza",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920-06-12/1920-06-16",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "12 al 16 de junio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 406,
+        "char_end": 535,
+        "text": "1920\n12 al 16 de junio. La Federación realiza la Primera Convención de Estudiantes, de la que emana su Declaración de principios.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "emana",
+      "predicate": "emanar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920-06-12/1920-06-16",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "12 al 16 de junio"
+      },
+      "confidence": 0.9,
+      "notes": "La Declaración de principios emana del evento, aunque no se menciona explícitamente en el texto. Se infiere que 'de la que emana' se refiere a la Convención.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 406,
+        "char_end": 535,
+        "text": "1920\n12 al 16 de junio. La Federación realiza la Primera Convención de Estudiantes, de la que emana su Declaración de principios.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llamado a la movilización de tropas hacia el norte",
+      "predicate": "llamar a la movilización",
+      "args": [
+        {
+          "role": "causa",
+          "entity": null,
+          "literal": "una presunta ofensiva militar del Perú a Chile"
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto no está explícito; el hecho se presenta como un evento. El 'llamado' es un sustantivo derivado del verbo. Se interpreta como un hecho con causa.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 537,
+        "char_end": 717,
+        "text": "1920\n15 de julio. Llamado a la movilización de tropas hacia el norte con motivo de una presunta ofensiva militar del Perú a Chile, evento conocido como la \"Guerra de Don Ladislao\".",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'causa'",
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "La sede de la Federación de estudiantes es asaltada y destruida",
+      "predicate": "asaltar y destruir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920-07-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "21 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 719,
+        "char_end": 846,
+        "text": "1920\n21 de julio. La sede de la Federación de estudiantes es asaltada y destruida. La aparición mensual de Juventud se detiene.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La aparición mensual de Juventud se detiene",
+      "predicate": "detener la aparición",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920-07-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "21 de julio"
+      },
+      "confidence": 0.9,
+      "notes": "La revista Juventud (e3) es mencionada explícitamente en el contexto de la detención de su aparición mensual. Se aplica regla 4: 'la aparición' rige a e3, que pasa a argumento con marcador 'de'.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 719,
+        "char_end": 846,
+        "text": "1920\n21 de julio. La sede de la Federación de estudiantes es asaltada y destruida. La aparición mensual de Juventud se detiene.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Carlos Ibáñez del Campo renuncia a la presidencia de la República",
+      "predicate": "renunciar a la presidencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 848,
+        "char_end": 966,
+        "text": "1931\nLuego de las movilizaciones en contra de Carlos Ibáñez del Campo, este renuncia a la presidencia de la República.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Carlos Ibáñez del Campo renuncia a la presidencia de la República'"
+      ]
+    },
+    {
+      "predicate_text": "muere la estudiante Alicia Ramírez",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1957",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1957"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 968,
+        "char_end": 1120,
+        "text": "1957\nDurante las protestas derivadas de la aplicación de las medidas económicas propuestas por la Misión Klein Saks, muere la estudiante Alicia Ramírez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga la ley de Reforma Educacional de 1968",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: la ley es el objeto.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1122,
+        "char_end": 1177,
+        "text": "1968\nSe promulga la ley de Reforma Educacional de 1968.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Salvador Allende Gossens pronuncia su discurso de victoria",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su discurso de victoria"
+        }
+      ],
+      "time": {
+        "value": "1970-11-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "5 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": "La locación 'desde los balcones de la FECH' se omite como marcador no relevante para roles clave.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1179,
+        "char_end": 1306,
+        "text": "1970\nLa madrugada del 5 de noviembre, Salvador Allende Gossens pronuncia su discurso de victoria desde los balcones de la FECH.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La FECH es intervenida y proscrita por las Fuerzas Armadas",
+      "predicate": "intervenir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: 'por las Fuerzas Armadas' => sujeto.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1308,
+        "char_end": 1489,
+        "text": "1973\nLa FECH es intervenida y proscrita por las Fuerzas Armadas tras el Golpe de Estado. La institución es reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La FECH es intervenida y proscrita por las Fuerzas Armadas",
+      "predicate": "proscribir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": "Hecho coordinado con 'intervenida'. Se separa en dos afirmaciones.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1308,
+        "char_end": 1489,
+        "text": "1973\nLa FECH es intervenida y proscrita por las Fuerzas Armadas tras el Golpe de Estado. La institución es reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La institución es reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH)",
+      "predicate": "reemplazar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: 'por la FECECH' => sujeto.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1308,
+        "char_end": 1489,
+        "text": "1973\nLa FECH es intervenida y proscrita por las Fuerzas Armadas tras el Golpe de Estado. La institución es reemplazada por la Federación de Centros de Estudiantes de Chile (FECECH).",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se realizan las primeras elecciones de la FECH tras su clausura en 1973",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.95,
+      "notes": "El objeto es 'elecciones democráticas', que es una forma de e23.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1491,
+        "char_end": 1568,
+        "text": "1984\nSe realizan las primeras elecciones de la FECH tras su clausura en 1973.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se realiza un paro general de estudiantes",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1987",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1987"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente. El lugar implícito es la Universidad de Chile, pero no se menciona explícitamente en esta unidad.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1570,
+        "char_end": 1705,
+        "text": "1987\nSe realiza un paro general de estudiantes en la Universidad de Chile contra José Luis Federici, rector designado por la dictadura.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la FECH no reúne el quórum mínimo para validar los resultados de las votaciones",
+      "predicate": "no reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el quórum mínimo para validar los resultados de las votaciones"
+        }
+      ],
+      "time": {
+        "value": "1993",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1993"
+      },
+      "confidence": 0.9,
+      "notes": "Negación explícita. El objeto es un literal porque no es una entidad.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1707,
+        "char_end": 1824,
+        "text": "1993\nEn las elecciones de directiva, la FECH no reúne el quórum mínimo para validar los resultados de las votaciones.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Marisol Prado es elegida presidenta de la FECH",
+      "predicate": "elegir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "presidenta de la FECH"
+        }
+      ],
+      "time": {
+        "value": "1997",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1997"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente. Marisol Prado es el objeto de la elección.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1826,
+        "char_end": 1936,
+        "text": "1997\nMarisol Prado es elegida presidenta de la FECH, convirtiéndose en la primera mujer en ocupar dicho cargo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": [
+        "marker_not_in_unit: 'como'"
+      ]
+    },
+    {
+      "predicate_text": "Marisol Prado es elegida presidenta de la FECH, convirtiéndose en la primera mujer en ocupar dicho cargo",
+      "predicate": "convertirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la primera mujer en ocupar dicho cargo"
+        }
+      ],
+      "time": {
+        "value": "1997",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1997"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho implícito en la subordinada 'convirtiéndose'.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1826,
+        "char_end": 1936,
+        "text": "1997\nMarisol Prado es elegida presidenta de la FECH, convirtiéndose en la primera mujer en ocupar dicho cargo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "encabezó las protestas estudiantiles",
+      "predicate": "encabezar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las protestas estudiantiles"
+        },
+        {
+          "role": "contra",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2005",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2005"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 1938,
+        "char_end": 2040,
+        "text": "2005\nLa FECH encabezó las protestas estudiantiles contra la imposición del Crédito con Aval del Estado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se organiza a nivel nacional para protestar",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "protestar"
+        },
+        {
+          "role": "contra",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2011",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2011"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'el movimiento estudiantil' se resuelve como e40 por la forma 'el movimiento estudiantil' en el inventario.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2042,
+        "char_end": 2174,
+        "text": "2011\nEl movimiento estudiantil se organiza a nivel nacional para protestar contra la mercantilización de la educación universitaria.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 40,
+    "answered": 40,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      2,
+      5,
+      9,
+      28
+    ]
+  }
+}

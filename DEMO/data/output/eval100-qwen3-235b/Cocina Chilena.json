@@ -1,0 +1,3814 @@
+{
+  "source": {
+    "doc_id": "Cocina Chilena",
+    "article_id": "Cocina Chilena",
+    "title": "Cocina Chilena",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3340.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Cocina Chilena",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 4608,
+        "text_sha1": "e8517b87f2e21b7ec71fc58b13a1b598d7bd52ba"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Cocina Chilena_Chronology",
+        "unit_kind": "block",
+        "first_unit": 21,
+        "n_units": 12,
+        "n_chars": 577,
+        "text_sha1": "1fe9aebb3d1a618c8be3b108948a40ae85520548"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "started_at": "2026-11-25T20:27:53+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 33,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Cocina Chilena",
+      "document_digest": "82318aab9657",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "temperature": 0
+      }
+    },
+    "trace_id": "a4d6ae2d12c6a774f36f1c77e798ef65",
+    "failures": [
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'conservaban algunos recetarios impresos extranjeros'\n{\"unit\": 6, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"conservaban algunos recetarios impresos extranjeros\", \"predicate\": \"conservar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e16\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e17\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": \"El sujeto es e16 ('conventos de monjas'). El objeto es e17 ('recetarios impresos extranjeros').\"}]}"
+      },
+      {
+        "units": [
+          10
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'avanzó'; predicate_text_not_in_unit: 'avanzó'\n{\"unit\": 10, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue aumentando\", \"predicate\": \"aumentar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1800/1899\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Durante las décadas posteriores\"}, \"confidence\": 0.9, \"notes\": \"El aumento se refiere a la difusión de recetarios impresos, mencionada en unidades anteriores. El lapso se infiere del contexto cronológico (después de 1851 y antes de finales del siglo XIX).\"}, {\"predicate_text\": \"avanzó\", \"predicate\": \"avanzar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e19\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e18\", \"literal\": null}], \"time\": {\"value\": \"1800/1899\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Durante las décadas posteriores\"}, \"confidence\": 0.85, \"notes\": \"El avance de la industria editorial se asocia con la difusión de la imprenta. El tiempo se infiere del contexto.\"}, {\"predicate_text\": \"avanzó\", \"predicate\": \"avanzar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e13\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e18\", \"literal\": null}], \"time\": {\"value\": \"1800/1899\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Durante las décadas posteriores\"}, \"confidence\": 0.85, \"notes\": \"La alfabetización se asocia con la imprenta. El sujeto 'la alfabetización' no es entidad, pero 'recetarios manuscritos' (e13) se usa como metonimia por su difusión. Alternativamente, podría no extraerse, pero se mantiene por coherencia con el hecho principal.\"}]}"
+      },
+      {
+        "units": [
+          12
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'incluir'; predicate_text_not_in_unit: 'incluir'\n{\"unit\": 12, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fueron\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e27\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e28\", \"literal\": null}], \"time\": {\"value\": \"1898\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1898\"}, \"confidence\": 0.9, \"notes\": \"La oración compara popularidad, pero afirma que ambos fueron populares. Se extrae como igualdad de estatus. Atributo: Enciclopedia del hogar de la Tía Pepa (e28).\"}, {\"predicate_text\": \"fueron\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e28\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e27\", \"literal\": null}], \"time\": {\"value\": \"1898\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1898\"}, \"confidence\": 0.9, \"notes\": \"Relación simétrica de popularidad.\"}, {\"predicate_text\": \"ofrecer\", \"predicate\": \"ofrecer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e27\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1898\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1898\"}, \"confidence\": 0.95, \"notes\": \"El Libro de las familias ofrecía recetas de cocina.\"}, {\"predicate_text\": \"ofrecer\", \"predicate\": \"ofrecer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e28\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1898\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1898\"}, \"confidence\": 0.95, \"notes\": \"La Enciclopedia del hogar ofrecía recetas de cocina.\"}, {\"predicate_text\": \"incluir\", \"predicate\": \"incluir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e27\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e11\", \"literal\": null}], \"time\": {\"value\": \"1898\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1898\"}, \"confidence\": 0.8, \"notes\": \"Incluían consejos de higiene, medicina doméstica, etc., que se agrupan bajo 'cultura francesa' como modelo, aunque no es exacto. Mejor sería un literal, pero se interpreta como contenido práctico asociado a la mo"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e39\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": \"e40\", \"literal\": null}], \"time\": {\"value\": \"1935\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1935\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"residió\", \"predicate\": \"residir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e40\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e11\", \"literal\": null}, {\"role\": \"por\", \"entity\": null, \"literal\": \"largas temporadas\"}, {\"role\": \"en compañía de\", \"entity\": \"e41\", \"literal\": null}], \"time\": {\"value\": \"1935\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"por largas temporadas en compañía de su esposo\"}, \"confidence\": 0.85, \"notes\": \"El tiempo se infiere del contexto de la publicación del libro en 1935, aunque la residencia en Europa ocurrió antes. Se asocia implícitamente por la cohesión del enunciado.\"}]}"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fueron\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e42\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"mujeres de la alta sociedad chilena\"}], \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"1931\"}, \"confidence\": 0.8, \"notes\": \"El tiempo se toma del ejemplo de Lucía Vergara de Smith, cuya obra se menciona en 1931. La oración generaliza, pero el tiempo se acota por el caso específico citado.\"}, {\"predicate_text\": \"fueron\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e43\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"mujeres de la alta sociedad chilena\"}], \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"1931\"}, \"confidence\": 0.8, \"notes\": \"Igual que en el caso anterior, el tiempo se infiere del contexto de la publicación del manual en 1931.\"}, {\"predicate_text\": \"fueron\", \"predicate\": \"ser\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e44\", \"literal\": null}, {\"role\": \"atributo\", \"entity\": null, \"literal\": \"mujeres de la alta sociedad chilena\"}], \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1931\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"decidieron dar a conocer\", \"predicate\": \"dar a conocer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e42\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"sus secretos gastronómicos\"}, {\"role\": \"por medio de\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": \"1931\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"1931\"}, \"confidence\": 0.85, \"notes\": \"El tiempo se asocia al caso específico de Lucía Vergara de Smith, que es el único fechado en la oración.\"}, {\"predicate_text\": \"decidieron dar a conocer\", \"predicate\": \"dar a conocer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e43\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"sus secretos gastronómicos\"}, {\"ro"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 3667,
+        "cached_tokens": 0,
+        "completion_tokens": 5939,
+        "cost": 0.0035964800000000004,
+        "entities": 48,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "prompt_tokens": 7591,
+        "cached_tokens": 0,
+        "completion_tokens": 3283,
+        "cost": 0.00248884,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 7593,
+        "cached_tokens": 0,
+        "completion_tokens": 5569,
+        "cost": 0.0037463199999999996,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 7573,
+        "cached_tokens": 0,
+        "completion_tokens": 2090,
+        "cost": 0.0018310700000000002,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 7609,
+        "cached_tokens": 0,
+        "completion_tokens": 2050,
+        "cost": 0.0018123100000000001,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          6,
+          10,
+          12,
+          18
+        ],
+        "prompt_tokens": 7576,
+        "cached_tokens": 0,
+        "completion_tokens": 2294,
+        "cost": 0.0019435400000000003,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          19
+        ],
+        "prompt_tokens": 7565,
+        "cached_tokens": 0,
+        "completion_tokens": 686,
+        "cost": 0.00105815,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 148,
+      "text": "Los trabajos historiográficos acerca de la cocina chilena coinciden en señalar que esta es el resultado de la fusión de tres tradiciones culinarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 149,
+      "char_end": 377,
+      "text": "En primer lugar, el sustrato indígena, que aportó las materias primas, especies vegetales autóctonas como el maíz, la papa, el poroto, el zapallo y el ají, que hasta la actualidad conforman la base de las preparaciones criollas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 378,
+      "char_end": 602,
+      "text": "Por su parte, los conquistadores introdujeron una serie de productos, técnicas y prácticas culinarios que, asociados a los ingredientes locales, dieron origen a una cocina mestiza, que se consolidó durante la época colonial.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 603,
+      "char_end": 798,
+      "text": "Posteriormente, a fines del siglo XIX, el influjo de la cultura francesa sobre los hábitos de las élites locales se tradujo en la adopción de nuevas recetas procedentes de la gastronomía europea.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 800,
+      "char_end": 1083,
+      "text": "Aunque los saberes culinarios se traspasan habitualmente a través de la transmisión oral o de la simple imitación dentro del espacio doméstico de la cocina, muchas familias tienen por costumbre plasmar sus recetas por escrito en cuadernos o tarjetas, para así protegerlas del olvido.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1084,
+      "char_end": 1539,
+      "text": "Sin embargo, hasta el siglo XIX eran pocas las personas que sabían leer y escribir, por lo que los recetarios manuscritos estaban reservados a un exiguo número de hogares, a algunos sibaritas ilustrados -notable es el caso del abate Juan Ignacio de Molina, de entre cuyos apuntes el historiador Walter Hanisch rescató una interesante colección de recetas de cocina- y a los conventos de monjas, reconocidas depositarias de antiguas tradiciones culinarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1540,
+      "char_end": 1704,
+      "text": "Sus bibliotecas conservaban, asimismo, algunos recetarios impresos extranjeros, de origen español, francés o inglés, los primeros que llegaron a nuestro territorio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1706,
+      "char_end": 1863,
+      "text": "Con la difusión de la imprenta y el progresivo desarrollo de la industria editorial, comenzaron a circular los primeros manuales de cocina editados en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1864,
+      "char_end": 1941,
+      "text": "El primero de ellos, publicado en Santiago en 1851, fue Ciencia gastronómica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1942,
+      "char_end": 2011,
+      "text": "Recetas de guisos y potajes para postres, atribuido a Eulogio Martín.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2012,
+      "char_end": 2353,
+      "text": "Durante las décadas posteriores, la difusión de recetarios impresos fue aumentando, de la mano del lento pero sostenido avance de la alfabetización -especialmente entre las mujeres- y de la incorporación de la economía doméstica en los programas de las escuelas primarias (Sciolla, C. y R. Couyoumdjian, \"La letra y la comida\", pp. 282-283).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2354,
+      "char_end": 2603,
+      "text": "Entre los títulos publicados durante la segunda mitad del siglo XIX destacan el Cuaderno de guisos y postres (1865), El cocinero chileno (1867), El confitero chileno (1872) y el Manual del cocinero práctico (1882), que llegó a tener cinco ediciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2604,
+      "char_end": 2928,
+      "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2930,
+      "char_end": 3076,
+      "text": "En los primeros años del siglo XX, a las sucesivas reediciones de los títulos ya mencionados se sumaron el exitoso 365 recetas de cocina práctica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3077,
+      "char_end": 3179,
+      "text": "Una para cada día (1900), firmado por María Cenicienta, y La Negrita Doddy (1911), entre muchos otros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3180,
+      "char_end": 3593,
+      "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3595,
+      "char_end": 3801,
+      "text": "En la década de 1930, comenzaron a aparecer nuevas publicaciones de gran formato e impecable edición, en los que se advierte la penetración de la cocina francesa como modelo de refinamiento y sofisticación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3802,
+      "char_end": 3924,
+      "text": "El primero fue La hermanita hormiga: tratado de arte culinario (1931), recopilación de la conocida escritora Marta Brunet.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3925,
+      "char_end": 4087,
+      "text": "El segundo, La Buena Mesa (1935), formidable obra de Olga Budge, quien residió en Europa por largas temporadas en compañía de su esposo, Agustín Edwards MacClure.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 4088,
+      "char_end": 4374,
+      "text": "Como ella, fueron varias las mujeres de la alta sociedad chilena -entre otras, Lucía Larraín Bulnes, Matilde Rengifo y Lucía Vergara de Smith, con su Manual de cocina vegetariana chilena (1931)- quienes decidieron dar a conocer sus secretos gastronómicos por medio de manuales impresos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 4375,
+      "char_end": 4607,
+      "text": "Lo mismo hizo en 1951 el extinto Hotel Crillón, cuyo restorán -uno de los más afamados exponentes de la culinaria francesa en nuestro país- editó una recopilación de sus más Famosas recetas, para deleite de su distinguida clientela.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 73,
+      "text": "1851\nSe publica el Libro de recetas Ciencia Gastronómica de Eulogio Marín",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 75,
+      "char_end": 126,
+      "text": "1865\nLibro de recetas Cuadernos de guisos y postres",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 128,
+      "char_end": 170,
+      "text": "1872\nLibro de recetas El Confitero chileno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 172,
+      "char_end": 221,
+      "text": "1878\nLibro de recetas Manual de cocinero práctico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 223,
+      "char_end": 256,
+      "text": "1880\nLibro Manual de las Familias",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 258,
+      "char_end": 311,
+      "text": "1900\nSe publica Enciclopedia del Hogar de la tía Pepa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 313,
+      "char_end": 357,
+      "text": "1900\nAuge de folletines de recetas de cocina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 359,
+      "char_end": 396,
+      "text": "1900\nInfluencia de la cocina francesa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 398,
+      "char_end": 446,
+      "text": "1930\nSurgen libros de cocina con edición de lujo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 448,
+      "char_end": 481,
+      "text": "1931\nManual de Cocina Vegetariana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 483,
+      "char_end": 534,
+      "text": "1935\nSe publica la segunda edición de La buena mesa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 536,
+      "char_end": 576,
+      "text": "1950\nAuge de la cocina del Hotel Crillón",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "cocina chilena",
+      "type": "OTHER",
+      "forms": [
+        "la cocina chilena"
+      ],
+      "known_as": null,
+      "description": "Tradición culinaria del Chile histórico, resultado de la fusión de influencias indígenas, españolas y europeas.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "sustrato indígena",
+      "type": "OTHER",
+      "forms": [
+        "el sustrato indígena"
+      ],
+      "known_as": null,
+      "description": "Base culinaria originaria de los pueblos indígenas de Chile, que aportó ingredientes como el maíz, la papa y el ají.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "maíz",
+      "type": "OTHER",
+      "forms": [
+        "el maíz"
+      ],
+      "known_as": null,
+      "description": "Cereal autóctono fundamental en la alimentación tradicional chilena.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "papa",
+      "type": "OTHER",
+      "forms": [
+        "la papa"
+      ],
+      "known_as": null,
+      "description": "Tubérculo originario de América del Sur, base de la cocina chilena tradicional.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "poroto",
+      "type": "OTHER",
+      "forms": [
+        "el poroto"
+      ],
+      "known_as": null,
+      "description": "Legumbre autóctona ampliamente utilizada en la cocina criolla chilena.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "zapallo",
+      "type": "OTHER",
+      "forms": [
+        "el zapallo"
+      ],
+      "known_as": null,
+      "description": "Verdura tradicional en la cocina chilena, usada en guisos y potajes.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "ají",
+      "type": "OTHER",
+      "forms": [
+        "el ají"
+      ],
+      "known_as": null,
+      "description": "Condimento picante autóctono, usado en preparaciones tradicionales chilenas.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "conquistadores",
+      "type": "OTHER",
+      "forms": [
+        "los conquistadores"
+      ],
+      "known_as": null,
+      "description": "Españoles que introdujeron productos y técnicas culinarias durante la colonización de Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "cocina mestiza",
+      "type": "OTHER",
+      "forms": [
+        "una cocina mestiza"
+      ],
+      "known_as": null,
+      "description": "Síntesis culinaria entre tradiciones indígenas y europeas, consolidada en la época colonial chilena.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "época colonial",
+      "type": "EVENT",
+      "forms": [
+        "la época colonial"
+      ],
+      "known_as": null,
+      "description": "Período histórico de Chile bajo dominio español, entre el siglo XVI y principios del XIX.",
+      "time": {
+        "value": "1540/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "cultura francesa",
+      "type": "OTHER",
+      "forms": [
+        "la cultura francesa"
+      ],
+      "known_as": null,
+      "description": "Influencia gastronómica y cultural que impactó en las élites chilenas desde el siglo XIX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "gastronomía europea",
+      "type": "OTHER",
+      "forms": [
+        "la gastronomía europea"
+      ],
+      "known_as": null,
+      "description": "Tradición culinaria del continente europeo que influyó en la cocina chilena del siglo XIX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "recetarios manuscritos",
+      "type": "WORK",
+      "forms": [
+        "recetarios manuscritos"
+      ],
+      "known_as": null,
+      "description": "Colecciones de recetas escritas a mano, comúnmente en cuadernos o tarjetas, por familias chilenas.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "abate Juan Ignacio de Molina",
+      "type": "PERSON",
+      "forms": [
+        "el abate Juan Ignacio de Molina"
+      ],
+      "known_as": "Juan Ignacio Molina",
+      "description": "Naturalista, historiador y sacerdote chileno del siglo XVIII, conocido por sus estudios sobre la historia natural y la cultura de Chile.",
+      "time": {
+        "value": "1740/1829",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Walter Hanisch",
+      "type": "PERSON",
+      "forms": [
+        "Walter Hanisch"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno conocido por su trabajo sobre la historia cultural y social de Chile.",
+      "time": {
+        "value": "1920/2008",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "conventos de monjas",
+      "type": "ORG",
+      "forms": [
+        "los conventos de monjas"
+      ],
+      "known_as": null,
+      "description": "Instituciones religiosas femeninas que preservaron tradiciones culinarias durante la colonia y el siglo XIX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "recetarios impresos extranjeros",
+      "type": "WORK",
+      "forms": [
+        "recetarios impresos extranjeros"
+      ],
+      "known_as": null,
+      "description": "Libros de cocina publicados fuera de Chile, de origen español, francés o inglés, que llegaron al país en el siglo XIX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "imprenta",
+      "type": "OTHER",
+      "forms": [
+        "la imprenta"
+      ],
+      "known_as": null,
+      "description": "Tecnología de impresión que permitió la difusión de manuales de cocina en Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "industria editorial",
+      "type": "OTHER",
+      "forms": [
+        "la industria editorial"
+      ],
+      "known_as": null,
+      "description": "Sector dedicado a la producción y distribución de libros y publicaciones en Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e20",
+      "name": "manuales de cocina",
+      "type": "WORK",
+      "forms": [
+        "manuales de cocina"
+      ],
+      "known_as": null,
+      "description": "Publicaciones que recopilan recetas y técnicas culinarias, editadas en Chile desde el siglo XIX.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e21",
+      "name": "Ciencia gastronómica",
+      "type": "WORK",
+      "forms": [
+        "Ciencia gastronómica",
+        "el Libro de recetas Ciencia Gastronómica"
+      ],
+      "known_as": null,
+      "description": "Primer manual de cocina editado en Chile, publicado en Santiago en 1851.",
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Eulogio Martín",
+      "type": "PERSON",
+      "forms": [
+        "Eulogio Martín",
+        "Eulogio Marín"
+      ],
+      "known_as": null,
+      "description": "Presunto autor del primer manual de cocina publicado en Chile, Ciencia gastronómica (1851).",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "Cuaderno de guisos y postres",
+      "type": "WORK",
+      "forms": [
+        "Cuaderno de guisos y postres",
+        "Libro de recetas Cuadernos de guisos y postres"
+      ],
+      "known_as": null,
+      "description": "Recetario chileno publicado en 1865.",
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "El cocinero chileno",
+      "type": "WORK",
+      "forms": [
+        "El cocinero chileno"
+      ],
+      "known_as": null,
+      "description": "Manual de cocina publicado en Chile en 1867.",
+      "time": {
+        "value": "1867",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "El confitero chileno",
+      "type": "WORK",
+      "forms": [
+        "El confitero chileno",
+        "Libro de recetas El Confitero chileno"
+      ],
+      "known_as": null,
+      "description": "Recetario chileno especializado en repostería, publicado en 1872.",
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Manual del cocinero práctico",
+      "type": "WORK",
+      "forms": [
+        "Manual del cocinero práctico",
+        "Libro de recetas Manual de cocinero práctico"
+      ],
+      "known_as": null,
+      "description": "Manual de cocina chileno publicado originalmente en 1882, con múltiples ediciones.",
+      "time": {
+        "value": "1882",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Libro de las familias",
+      "type": "WORK",
+      "forms": [
+        "Libro de las familias",
+        "Manual de las Familias"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena de 1876 que incluía recetas y consejos domésticos.",
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Enciclopedia del hogar de la Tía Pepa",
+      "type": "WORK",
+      "forms": [
+        "Enciclopedia del hogar de la Tía Pepa",
+        "la Enciclopedia del Hogar de la tía Pepa"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena de 1898, escrita por Rafael Egaña, que incluía recetas y consejos domésticos.",
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Rafael Egaña",
+      "type": "PERSON",
+      "forms": [
+        "Rafael Egaña"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno autor de la Enciclopedia del hogar de la Tía Pepa (1898).",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e30",
+      "name": "365 recetas de cocina práctica",
+      "type": "WORK",
+      "forms": [
+        "365 recetas de cocina práctica"
+      ],
+      "known_as": null,
+      "description": "Recetario chileno publicado en 1900, conocido por su formato diario.",
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "María Cenicienta",
+      "type": "PERSON",
+      "forms": [
+        "María Cenicienta"
+      ],
+      "known_as": null,
+      "description": "Seudónimo de una autora de recetarios chilenos del siglo XX.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "La Negrita Doddy",
+      "type": "WORK",
+      "forms": [
+        "La Negrita Doddy"
+      ],
+      "known_as": null,
+      "description": "Recetario chileno publicado en 1911.",
+      "time": {
+        "value": "1911",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1911"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "empresas periodísticas",
+      "type": "ORG",
+      "forms": [
+        "empresas periodísticas"
+      ],
+      "known_as": null,
+      "description": "Organizaciones dedicadas a la producción de medios impresos en Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "Familia",
+      "type": "WORK",
+      "forms": [
+        "Familia"
+      ],
+      "known_as": null,
+      "description": "Revista chilena que incluía secciones de cocina y consejos domésticos.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "Zig-Zag",
+      "type": "WORK",
+      "forms": [
+        "Zig-Zag"
+      ],
+      "known_as": null,
+      "description": "Revista chilena de corte misceláneo que incluyó secciones de cocina.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e36",
+      "name": "Pacífico Magazine",
+      "type": "WORK",
+      "forms": [
+        "Pacífico Magazine"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena que incluyó contenidos sobre cocina y vida doméstica.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e37",
+      "name": "La hermanita hormiga: tratado de arte culinario",
+      "type": "WORK",
+      "forms": [
+        "La hermanita hormiga: tratado de arte culinario"
+      ],
+      "known_as": null,
+      "description": "Libro de cocina publicado en 1931, recopilado por Marta Brunet.",
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Marta Brunet",
+      "type": "PERSON",
+      "forms": [
+        "Marta Brunet"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena conocida por su obra literaria y por recopilar recetas en 'La hermanita hormiga'.",
+      "time": {
+        "value": "1897/1967",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e39",
+      "name": "La Buena Mesa",
+      "type": "WORK",
+      "forms": [
+        "La Buena Mesa",
+        "la segunda edición de La buena mesa"
+      ],
+      "known_as": null,
+      "description": "Obra culinaria de Olga Budge, publicada en 1935, con influencia francesa.",
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Olga Budge",
+      "type": "PERSON",
+      "forms": [
+        "Olga Budge"
+      ],
+      "known_as": null,
+      "description": "Autora chilena de La Buena Mesa, con experiencia en Europa.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e41",
+      "name": "Agustín Edwards MacClure",
+      "type": "PERSON",
+      "forms": [
+        "Agustín Edwards MacClure"
+      ],
+      "known_as": null,
+      "description": "Empresario y diplomático chileno, esposo de Olga Budge.",
+      "time": {
+        "value": "1876/1941",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Lucía Larraín Bulnes",
+      "type": "PERSON",
+      "forms": [
+        "Lucía Larraín Bulnes"
+      ],
+      "known_as": null,
+      "description": "Mujer de la alta sociedad chilena interesada en la difusión de conocimientos gastronómicos.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e43",
+      "name": "Matilde Rengifo",
+      "type": "PERSON",
+      "forms": [
+        "Matilde Rengifo"
+      ],
+      "known_as": null,
+      "description": "Mujer de la élite chilena que participó en la difusión de recetas culinarias.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e44",
+      "name": "Lucía Vergara de Smith",
+      "type": "PERSON",
+      "forms": [
+        "Lucía Vergara de Smith"
+      ],
+      "known_as": null,
+      "description": "Autora chilena del Manual de cocina vegetariana chilena (1931).",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e45",
+      "name": "Manual de cocina vegetariana chilena",
+      "type": "WORK",
+      "forms": [
+        "Manual de cocina vegetariana chilena",
+        "Manual de Cocina Vegetariana"
+      ],
+      "known_as": null,
+      "description": "Recetario chileno de cocina vegetariana, publicado en 1931 por Lucía Vergara de Smith.",
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Hotel Crillón",
+      "type": "ORG",
+      "forms": [
+        "Hotel Crillón",
+        "el extinto Hotel Crillón"
+      ],
+      "known_as": null,
+      "description": "Hotel chileno con uno de los restaurantes más prestigiosos del país, especializado en cocina francesa.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e47",
+      "name": "restorán del Hotel Crillón",
+      "type": "ORG",
+      "forms": [
+        "restorán",
+        "uno de los más afamados exponentes de la culinaria francesa en nuestro país"
+      ],
+      "known_as": null,
+      "description": "Restaurante del Hotel Crillón, reconocido por su cocina francesa en Chile.",
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'restorán del Hotel Crillón'",
+        "time: kind=atemporal requires a null value; dropped '..'"
+      ]
+    },
+    {
+      "id": "e48",
+      "name": "Famosas recetas del Hotel Crillón",
+      "type": "WORK",
+      "forms": [
+        "una recopilación de sus más Famosas recetas"
+      ],
+      "known_as": null,
+      "description": "Recetario editado por el Hotel Crillón en 1951, con sus platos más destacados.",
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Famosas recetas del Hotel Crillón'"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "coinciden en señalar que esta es el resultado de la fusión de tres tradiciones culinarias",
+      "predicate": "señalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "esta es el resultado de la fusión de tres tradiciones culinarias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'los trabajos historiográficos' no es una entidad del inventario, por lo que se toma como implícito. El objeto es una subordinada sustantiva que expresa lo señalado.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 148,
+        "text": "Los trabajos historiográficos acerca de la cocina chilena coinciden en señalar que esta es el resultado de la fusión de tres tradiciones culinarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aportó las materias primas, especies vegetales autóctonas como el maíz, la papa, el poroto, el zapallo y el ají",
+      "predicate": "aportar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las materias primas, especies vegetales autóctonas como el maíz, la papa, el poroto, el zapallo y el ají"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto 'el sustrato indígena' es e2. El objeto es un literal porque contiene elementos que no son entidades independientes en el inventario (como 'materias primas'), aunque menciona entidades específicas (e3, e4, e5, e6, e7), que están incluidas dentro de una descripción más amplia.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 149,
+        "char_end": 377,
+        "text": "En primer lugar, el sustrato indígena, que aportó las materias primas, especies vegetales autóctonas como el maíz, la papa, el poroto, el zapallo y el ají, que hasta la actualidad conforman la base de las preparaciones criollas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "introdujeron una serie de productos, técnicas y prácticas culinarios",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una serie de productos, técnicas y prácticas culinarios"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'los conquistadores' es e8. El objeto es un literal que describe lo introducido.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 378,
+        "char_end": 602,
+        "text": "Por su parte, los conquistadores introdujeron una serie de productos, técnicas y prácticas culinarios que, asociados a los ingredientes locales, dieron origen a una cocina mestiza, que se consolidó durante la época colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dieron origen a una cocina mestiza",
+      "predicate": "dar origen",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto sigue siendo e8. El marcador 'a' introduce a e9 ('una cocina mestiza').",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 378,
+        "char_end": 602,
+        "text": "Por su parte, los conquistadores introdujeron una serie de productos, técnicas y prácticas culinarios que, asociados a los ingredientes locales, dieron origen a una cocina mestiza, que se consolidó durante la época colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se consolidó durante la época colonial",
+      "predicate": "consolidar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "durante",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin sujeto explícito. El objeto es e9. El marcador 'durante' introduce e10.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 378,
+        "char_end": 602,
+        "text": "Por su parte, los conquistadores introdujeron una serie de productos, técnicas y prácticas culinarios que, asociados a los ingredientes locales, dieron origen a una cocina mestiza, que se consolidó durante la época colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se tradujo en la adopción de nuevas recetas procedentes de la gastronomía europea",
+      "predicate": "traducirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la adopción de nuevas recetas procedentes de la gastronomía europea"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "fines del siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es e11 ('la cultura francesa'). El verbo es pronominal. El complemento con 'en' es un literal. La fecha se toma de la unidad.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 603,
+        "char_end": 798,
+        "text": "Posteriormente, a fines del siglo XIX, el influjo de la cultura francesa sobre los hábitos de las élites locales se tradujo en la adopción de nuevas recetas procedentes de la gastronomía europea.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se traspasan habitualmente a través de la transmisión oral o de la simple imitación",
+      "predicate": "traspasarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a través de",
+          "entity": null,
+          "literal": "la transmisión oral"
+        },
+        {
+          "role": "a través de",
+          "entity": null,
+          "literal": "la simple imitación"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es e1 ('la cocina chilena'). El verbo es pronominal. Los marcadores 'a través de' se repiten para los dos modos de transmisión.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 800,
+        "char_end": 1083,
+        "text": "Aunque los saberes culinarios se traspasan habitualmente a través de la transmisión oral o de la simple imitación dentro del espacio doméstico de la cocina, muchas familias tienen por costumbre plasmar sus recetas por escrito en cuadernos o tarjetas, para así protegerlas del olvido.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tienen por costumbre plasmar sus recetas por escrito en cuadernos o tarjetas",
+      "predicate": "plasmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "muchas familias"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus recetas"
+        },
+        {
+          "role": "por escrito",
+          "entity": null,
+          "literal": "por escrito"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "cuadernos o tarjetas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'muchas familias' no es una entidad. El objeto y los complementos son literales. El marcador 'por escrito' se toma tal como está.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 800,
+        "char_end": 1083,
+        "text": "Aunque los saberes culinarios se traspasan habitualmente a través de la transmisión oral o de la simple imitación dentro del espacio doméstico de la cocina, muchas familias tienen por costumbre plasmar sus recetas por escrito en cuadernos o tarjetas, para así protegerlas del olvido.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "eran pocas las personas que sabían leer y escribir",
+      "predicate": "saber",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las personas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "leer y escribir"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "hasta el siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto y objeto son literales. La acción se sitúa en el siglo XIX por la mención explícita.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1084,
+        "char_end": 1539,
+        "text": "Sin embargo, hasta el siglo XIX eran pocas las personas que sabían leer y escribir, por lo que los recetarios manuscritos estaban reservados a un exiguo número de hogares, a algunos sibaritas ilustrados -notable es el caso del abate Juan Ignacio de Molina, de entre cuyos apuntes el historiador Walter Hanisch rescató una interesante colección de recetas de cocina- y a los conventos de monjas, reconocidas depositarias de antiguas tradiciones culinarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "estaban reservados a un exiguo número de hogares",
+      "predicate": "reservar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "un exiguo número de hogares"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "hasta el siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente. El objeto es e13 ('recetarios manuscritos'). El destinatario es un literal.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1084,
+        "char_end": 1539,
+        "text": "Sin embargo, hasta el siglo XIX eran pocas las personas que sabían leer y escribir, por lo que los recetarios manuscritos estaban reservados a un exiguo número de hogares, a algunos sibaritas ilustrados -notable es el caso del abate Juan Ignacio de Molina, de entre cuyos apuntes el historiador Walter Hanisch rescató una interesante colección de recetas de cocina- y a los conventos de monjas, reconocidas depositarias de antiguas tradiciones culinarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "rescató una interesante colección de recetas de cocina",
+      "predicate": "rescatar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una interesante colección de recetas de cocina"
+        },
+        {
+          "role": "de entre",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es e15 ('Walter Hanisch'). El objeto es un literal. El marcador 'de entre' introduce a e14 ('el abate Juan Ignacio de Molina').",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1084,
+        "char_end": 1539,
+        "text": "Sin embargo, hasta el siglo XIX eran pocas las personas que sabían leer y escribir, por lo que los recetarios manuscritos estaban reservados a un exiguo número de hogares, a algunos sibaritas ilustrados -notable es el caso del abate Juan Ignacio de Molina, de entre cuyos apuntes el historiador Walter Hanisch rescató una interesante colección de recetas de cocina- y a los conventos de monjas, reconocidas depositarias de antiguas tradiciones culinarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conservaban",
+      "predicate": "conservar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto: los conventos conservaban recetarios extranjeros que llegaron durante el siglo XIX, mencionado en la oración anterior.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1540,
+        "char_end": 1704,
+        "text": "Sus bibliotecas conservaban, asimismo, algunos recetarios impresos extranjeros, de origen español, francés o inglés, los primeros que llegaron a nuestro territorio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzaron a circular los primeros manuales de cocina editados en Chile",
+      "predicate": "circular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es e20 ('manuales de cocina'). El hecho ocurre tras la difusión de la imprenta y la industria editorial, pero no se da una fecha explícita en esta unidad.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1706,
+        "char_end": 1863,
+        "text": "Con la difusión de la imprenta y el progresivo desarrollo de la industria editorial, comenzaron a circular los primeros manuales de cocina editados en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue Ciencia gastronómica",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El primero de ellos"
+        },
+        {
+          "role": "atributo",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "publicado en Santiago en 1851"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es un pronombre elidido ('el primero de ellos') que se refiere a 'los primeros manuales de cocina'. El atributo es e21. La fecha se toma de la unidad.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1864,
+        "char_end": 1941,
+        "text": "El primero de ellos, publicado en Santiago en 1851, fue Ciencia gastronómica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "atribuido a Eulogio Martín",
+      "predicate": "atribuir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin sujeto. El objeto es e21 ('Ciencia gastronómica'). El destinatario es e22 ('Eulogio Martín').",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1942,
+        "char_end": 2011,
+        "text": "Recetas de guisos y potajes para postres, atribuido a Eulogio Martín.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue aumentando",
+      "predicate": "aumentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1867/1882",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El aumento en la difusión de recetarios impresos se sitúa entre las décadas posteriores a 1867 y 1882, fechas de publicación de algunos manuales mencionados en la oración anterior.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2012,
+        "char_end": 2353,
+        "text": "Durante las décadas posteriores, la difusión de recetarios impresos fue aumentando, de la mano del lento pero sostenido avance de la alfabetización -especialmente entre las mujeres- y de la incorporación de la economía doméstica en los programas de las escuelas primarias (Sciolla, C. y R. Couyoumdjian, \"La letra y la comida\", pp. 282-283).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "avance",
+      "predicate": "avanzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1867/1882",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El avance de la industria editorial se asocia al período de difusión de recetarios impresos, acotado por las fechas de publicación de obras citadas.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2012,
+        "char_end": 2353,
+        "text": "Durante las décadas posteriores, la difusión de recetarios impresos fue aumentando, de la mano del lento pero sostenido avance de la alfabetización -especialmente entre las mujeres- y de la incorporación de la economía doméstica en los programas de las escuelas primarias (Sciolla, C. y R. Couyoumdjian, \"La letra y la comida\", pp. 282-283).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "avance",
+      "predicate": "avanzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1867/1882",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El avance de la alfabetización, especialmente entre mujeres, se asocia al mismo período. La cocina chilena se toma como entidad por el tema, pero el avance real es de la alfabetización, no de la cocina. Esta afirmación es débil: el texto no dice que la cocina chilena avance, sino que los recetarios se difunden. Por fidelidad, se omite esta afirmación.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2012,
+        "char_end": 2353,
+        "text": "Durante las décadas posteriores, la difusión de recetarios impresos fue aumentando, de la mano del lento pero sostenido avance de la alfabetización -especialmente entre las mujeres- y de la incorporación de la economía doméstica en los programas de las escuelas primarias (Sciolla, C. y R. Couyoumdjian, \"La letra y la comida\", pp. 282-283).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1850/1899",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la segunda mitad del siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es 'los títulos publicados', representado por 'recetarios impresos extranjeros' (e17) como categoría general. Mejor sería un nuevo tipo, pero se ajusta por proximidad temática.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2354,
+        "char_end": 2603,
+        "text": "Entre los títulos publicados durante la segunda mitad del siglo XIX destacan el Cuaderno de guisos y postres (1865), El cocinero chileno (1867), El confitero chileno (1872) y el Manual del cocinero práctico (1882), que llegó a tener cinco ediciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1850/1899",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la segunda mitad del siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo sujeto y tiempo que anterior.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2354,
+        "char_end": 2603,
+        "text": "Entre los títulos publicados durante la segunda mitad del siglo XIX destacan el Cuaderno de guisos y postres (1865), El cocinero chileno (1867), El confitero chileno (1872) y el Manual del cocinero práctico (1882), que llegó a tener cinco ediciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1850/1899",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la segunda mitad del siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo sujeto y tiempo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2354,
+        "char_end": 2603,
+        "text": "Entre los títulos publicados durante la segunda mitad del siglo XIX destacan el Cuaderno de guisos y postres (1865), El cocinero chileno (1867), El confitero chileno (1872) y el Manual del cocinero práctico (1882), que llegó a tener cinco ediciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1850/1899",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la segunda mitad del siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo sujeto y tiempo. Se repite el marcador 'objeto' para cada obra.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2354,
+        "char_end": 2603,
+        "text": "Entre los títulos publicados durante la segunda mitad del siglo XIX destacan el Cuaderno de guisos y postres (1865), El cocinero chileno (1867), El confitero chileno (1872) y el Manual del cocinero práctico (1882), que llegó a tener cinco ediciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851/1898",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Los títulos destacan durante la segunda mitad del siglo XIX y comienzos del XX. Se acota el tiempo entre la primera publicación mencionada (1851) y la última (1898).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2604,
+        "char_end": 2928,
+        "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'destacan'"
+      ]
+    },
+    {
+      "predicate_text": "ofrecer",
+      "predicate": "ofrecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El Libro de las familias ofrecía recetas de cocina. La fecha se estima por su publicación en 1876.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2604,
+        "char_end": 2928,
+        "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ofrecer",
+      "predicate": "ofrecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La Enciclopedia del hogar de la Tía Pepa ofrecía recetas de cocina. La fecha se estima por su publicación en 1898.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2604,
+        "char_end": 2928,
+        "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluir",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El Libro de las familias incluía consejos de higiene, medicina doméstica, etc. La fecha se estima por su publicación en 1876.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2604,
+        "char_end": 2928,
+        "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'incluir'"
+      ]
+    },
+    {
+      "predicate_text": "incluir",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La Enciclopedia del hogar de la Tía Pepa incluía consejos prácticos. La fecha se estima por su publicación en 1898.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2604,
+        "char_end": 2928,
+        "text": "Tan populares como este último fueron el Libro de las familias (1876) y -ya en el umbral de nuevo siglo- la Enciclopedia del hogar de la Tía Pepa (1898), de Rafael Egaña, los cuales junto con ofrecer recetas de cocina incluían consejos de higiene, medicina doméstica, cosmética y otros datos prácticos para la dueña de casa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'incluir'"
+      ]
+    },
+    {
+      "predicate_text": "se sumaron",
+      "predicate": "sumar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1909",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En los primeros años del siglo XX"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es '365 recetas de cocina práctica'. 'Se sumaron' implica incorporación a un conjunto existente (reediciones).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2930,
+        "char_end": 3076,
+        "text": "En los primeros años del siglo XX, a las sucesivas reediciones de los títulos ya mencionados se sumaron el exitoso 365 recetas de cocina práctica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "firmado",
+      "predicate": "firmar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el objeto es la obra, el agente (por) es la autora. 'Firmado' se normaliza a 'firmar'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3077,
+        "char_end": 3179,
+        "text": "Una para cada día (1900), firmado por María Cenicienta, y La Negrita Doddy (1911), entre muchos otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "firmado",
+      "predicate": "firmar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1911",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1911"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo predicado para La Negrita Doddy.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3077,
+        "char_end": 3179,
+        "text": "Una para cada día (1900), firmado por María Cenicienta, y La Negrita Doddy (1911), entre muchos otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "La oración dice que con el surgimiento de las empresas periodísticas nació una serie de revistas. Se interpreta que las revistas nacieron, no las empresas. El sujeto es 'una serie de revistas', representada por ejemplos como Familia (e34).",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "Mismo caso para Zig-Zag.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "Mismo caso para Pacífico Magazine.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dieron cabida",
+      "predicate": "dar cabida",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Las publicaciones dieron cabida a la cocina en su pauta editorial.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dieron cabida",
+      "predicate": "dar cabida",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo caso para Zig-Zag.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dieron cabida",
+      "predicate": "dar cabida",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo caso para Pacífico Magazine.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaron",
+      "predicate": "contar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Tuvieron secciones fijas de recetas.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaron",
+      "predicate": "contar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo caso para Zig-Zag.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaron",
+      "predicate": "contar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.95,
+      "notes": "Mismo caso para Pacífico Magazine.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instruían",
+      "predicate": "instruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "Instruían sobre cocina y otros temas. Se extrae solo el hecho principal.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instruían",
+      "predicate": "instruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "Mismo caso para Zig-Zag.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instruían",
+      "predicate": "instruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Con el surgimiento de las empresas periodísticas"
+      },
+      "confidence": 0.9,
+      "notes": "Mismo caso para Pacífico Magazine.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3180,
+        "char_end": 3593,
+        "text": "Asimismo, con el surgimiento de la empresas periodísticas nació una serie de revistas de corte misceláneo que dieron cabida a la cocina a su pauta editorial; así, publicaciones como Familia, Zig-Zag y Pacífico Magazine contaron con secciones fijas de recetas, donde también instruían sobre el modo de presentar los platos, de preservar los alimentos o de hacer rendir el presupuesto familiar con menús económicos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzaron",
+      "predicate": "comenzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En la década de 1930"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es 'nuevas publicaciones', representado por 'manuales de cocina' (e20) como categoría general.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3595,
+        "char_end": 3801,
+        "text": "En la década de 1930, comenzaron a aparecer nuevas publicaciones de gran formato e impecable edición, en los que se advierte la penetración de la cocina francesa como modelo de refinamiento y sofisticación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se advierte",
+      "predicate": "advertir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En la década de 1930"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente: el objeto es lo advertido (penetración de la cocina francesa), y el atributo es el modelo (cocina chilena). Mejor sería 'penetración de la cocina francesa', pero no es entidad. Se ajusta con baja confianza.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3595,
+        "char_end": 3801,
+        "text": "En la década de 1930, comenzaron a aparecer nuevas publicaciones de gran formato e impecable edición, en los que se advierte la penetración de la cocina francesa como modelo de refinamiento y sofisticación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "La obra fue recopilación de Marta Brunet. 'Recopilación' se toma como atributo (rol).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3802,
+        "char_end": 3924,
+        "text": "El primero fue La hermanita hormiga: tratado de arte culinario (1931), recopilación de la conocida escritora Marta Brunet.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.95,
+      "notes": "La oración dice que 'La Buena Mesa (1935), formidable obra de Olga Budge', lo que implica que ella es la autora. El sujeto es la obra, el atributo es la autora.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3925,
+        "char_end": 4087,
+        "text": "El segundo, La Buena Mesa (1935), formidable obra de Olga Budge, quien residió en Europa por largas temporadas en compañía de su esposo, Agustín Edwards MacClure.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue'"
+      ]
+    },
+    {
+      "predicate_text": "residió",
+      "predicate": "residir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Olga Budge residió en Europa por largas temporadas antes de publicar en 1935. Se acota el tiempo entre 1900 (inicio aproximado) y 1935.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3925,
+        "char_end": 4087,
+        "text": "El segundo, La Buena Mesa (1935), formidable obra de Olga Budge, quien residió en Europa por largas temporadas en compañía de su esposo, Agustín Edwards MacClure.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acompañía",
+      "predicate": "acompañar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Olga Budge acompañó a su esposo Agustín Edwards MacClure durante sus residencias en Europa. El tiempo se acota igual que su residencia.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3925,
+        "char_end": 4087,
+        "text": "El segundo, La Buena Mesa (1935), formidable obra de Olga Budge, quien residió en Europa por largas temporadas en compañía de su esposo, Agustín Edwards MacClure.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'",
+        "predicate_text_not_in_unit: 'acompañía'"
+      ]
+    },
+    {
+      "predicate_text": "fueron varias las mujeres",
+      "predicate": "fueron",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto: la oración sigue a una serie de publicaciones de la década de 1930. Las mujeres mencionadas son ejemplos de quienes dieron a conocer sus secretos gastronómicos.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4088,
+        "char_end": 4374,
+        "text": "Como ella, fueron varias las mujeres de la alta sociedad chilena -entre otras, Lucía Larraín Bulnes, Matilde Rengifo y Lucía Vergara de Smith, con su Manual de cocina vegetariana chilena (1931)- quienes decidieron dar a conocer sus secretos gastronómicos por medio de manuales impresos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_not_infinitive: 'fueron'"
+      ]
+    },
+    {
+      "predicate_text": "decidieron dar a conocer",
+      "predicate": "decidir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dar a conocer sus secretos gastronómicos por medio de manuales impresos"
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo se infiere del contexto de la década de 1930. Las tres mujeres son sujetos coordinados que comparten la acción.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4088,
+        "char_end": 4374,
+        "text": "Como ella, fueron varias las mujeres de la alta sociedad chilena -entre otras, Lucía Larraín Bulnes, Matilde Rengifo y Lucía Vergara de Smith, con su Manual de cocina vegetariana chilena (1931)- quienes decidieron dar a conocer sus secretos gastronómicos por medio de manuales impresos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con su Manual de cocina vegetariana chilena (1931)",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha está explícita en la aposición. Se interpreta que Lucía Vergara de Smith publicó el manual mencionado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 4088,
+        "char_end": 4374,
+        "text": "Como ella, fueron varias las mujeres de la alta sociedad chilena -entre otras, Lucía Larraín Bulnes, Matilde Rengifo y Lucía Vergara de Smith, con su Manual de cocina vegetariana chilena (1931)- quienes decidieron dar a conocer sus secretos gastronómicos por medio de manuales impresos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hizo",
+      "predicate": "hacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "lo mismo"
+        }
+      ],
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1951"
+      },
+      "confidence": 0.85,
+      "notes": "\"Lo mismo\" se refiere a dar a conocer secretos gastronómicos mediante una publicación impresa, como se mencionó en la unidad anterior. El sujeto elidido es el Hotel Crillón, recuperado del contexto.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 4375,
+        "char_end": 4607,
+        "text": "Lo mismo hizo en 1951 el extinto Hotel Crillón, cuyo restorán -uno de los más afamados exponentes de la culinaria francesa en nuestro país- editó una recopilación de sus más Famosas recetas, para deleite de su distinguida clientela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editó",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1951"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto de 'editó' es el restorán del Hotel Crillón, identificado como e47 por la aposición en el texto.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 4375,
+        "char_end": 4607,
+        "text": "Lo mismo hizo en 1951 el extinto Hotel Crillón, cuyo restorán -uno de los más afamados exponentes de la culinaria francesa en nuestro país- editó una recopilación de sus más Famosas recetas, para deleite de su distinguida clientela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 73,
+        "text": "1851\nSe publica el Libro de recetas Ciencia Gastronómica de Eulogio Marín",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no tiene verbo explícito, pero implica la publicación del libro.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 75,
+        "char_end": 126,
+        "text": "1865\nLibro de recetas Cuadernos de guisos y postres",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no tiene verbo explícito, pero implica la publicación del libro.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 128,
+        "char_end": 170,
+        "text": "1872\nLibro de recetas El Confitero chileno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no tiene verbo explícito, pero implica la publicación del libro.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 172,
+        "char_end": 221,
+        "text": "1878\nLibro de recetas Manual de cocinero práctico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no tiene verbo explícito, pero implica la publicación del libro.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 223,
+        "char_end": 256,
+        "text": "1880\nLibro Manual de las Familias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 258,
+        "char_end": 311,
+        "text": "1900\nSe publica Enciclopedia del Hogar de la tía Pepa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Auge",
+      "predicate": "tener auge",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.85,
+      "notes": "El sustantivo 'Auge' se convierte en predicado 'tener auge'.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 313,
+        "char_end": 357,
+        "text": "1900\nAuge de folletines de recetas de cocina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Influencia",
+      "predicate": "tener influencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.85,
+      "notes": "El sustantivo 'Influencia' se convierte en predicado 'tener influencia'.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 359,
+        "char_end": 396,
+        "text": "1900\nInfluencia de la cocina francesa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Surgen",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto principal es 'libros de cocina con edición de lujo', que se asocia a e20. 'La hermanita hormiga' se menciona como ejemplo en la unidad 17, pero no se publica en 1930 según el texto (sí en 1931), por lo que no se incluye como objeto directo aquí.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 398,
+        "char_end": 446,
+        "text": "1930\nSurgen libros de cocina con edición de lujo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no tiene verbo explícito, pero implica la publicación del manual.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 448,
+        "char_end": 481,
+        "text": "1931\nManual de Cocina Vegetariana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.95,
+      "notes": "La unidad indica la publicación de la segunda edición de 'La Buena Mesa'.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 483,
+        "char_end": 534,
+        "text": "1935\nSe publica la segunda edición de La buena mesa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Auge",
+      "predicate": "tener auge",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1950"
+      },
+      "confidence": 0.85,
+      "notes": "El sustantivo 'Auge' se convierte en predicado 'tener auge'. Se asocia al restorán del Hotel Crillón (e47), no al hotel como organización.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 536,
+        "char_end": 576,
+        "text": "1950\nAuge de la cocina del Hotel Crillón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 33,
+    "answered": 33,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}
