@@ -301,14 +301,27 @@ against documents loaded, for both methods; the projection of the n-ary statemen
 triples, free. The triples are extracted (`eval100-glm-5.3-flash-triples`, all 100, 7,452
 triples, USD 0.585); their load waits for DeepSeek.
 
-### 8.5 Step 4: `corpus-final`
+### 8.5 Step 4: the whole corpus, in both structures
 
-The chosen pair on the whole corpus: about USD 13 with GLM-5.3-Flash extracting (7.1) and
-DeepSeek V4.1 Flash aligning (6); 11 with DeepSeek for both. Measured against `corpus-v3-01`: the indicators, the editors' links over the corpus,
-names held by several entities, discrepancies in the three kinds, the competency questions
-in the application, and a labelled sample if one is decided. The full triple run is left
-out: step 3 compares the structures on held-out texts, and the application can show the two
-100-document graphs side by side.
+Decided on 2026-11-26: two graphs of the whole corpus, both extracted by GLM-5.3-Flash and
+aligned by DeepSeek V4.1 Flash, so the application can compare the two structures at full
+scale.
+- **`corpus-final`, the document graph.** The 100 of `eval100-glm-5.3-flash` are reused:
+  same frozen process, model and settings, and each document is extracted on its own. The
+  other 891 are extracted, for about USD 6.4. The graph starts from step 2's 100-document
+  graph, restored from its snapshot, and the 891 are loaded on top, for about 5.4. Port 7699.
+- **`corpus-final-triples`.** The triple method, from `corpus-final`'s inventories. The 100 of
+  `eval100-glm-5.3-flash-triples` are reused and the other 891 extracted, for about 5.3. The
+  graph starts from step 3's 100-document triple graph and loads the 891, for about 7.1:
+  1.3 times the document graph's, as on the 60 of the validation. Port 7684.
+- **The order.** Each graph loads its 100 first, then the 891 in file-name order. The two are
+  built alike. The order is arbitrary as to content, and `corpus-v3-01` was built in stages
+  too.
+- **Measured** against `corpus-v3-01` and against each other: the indicators, the editors'
+  links over the corpus, names held by several entities, discrepancies in the three kinds,
+  the competency questions in the application, and a labelled sample if one is decided.
+- **Before it starts:** the 100-document graphs are saved as snapshots with embeddings. They
+  stay as they are, for steps 2 and 3 and for the application.
 
 ### 8.6 Cost
 
@@ -317,8 +330,8 @@ out: step 3 compares the structures on held-out texts, and the application can s
 | 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards, 0.9 Hy4-flash with thinking) | 15.2 |
 | 2, judges (0.7 spent on the screening; the two loads about 1.1) | 1.8 |
 | 3, structures (0.6 spent on the triples; their load about 0.6) | 1.2 |
-| 4, `corpus-final`, GLM-5.3-Flash extracting | 13.3 |
-| In all | 31.5 |
+| 4, the two corpus graphs: `corpus-final` (11.8) and `corpus-final-triples` (12.4), the 891 each | 24.2 |
+| In all | 42.4 |
 
 ### 8.7 How to run them
 
@@ -326,9 +339,9 @@ out: step 3 compares the structures on held-out texts, and the application can s
   records its load.
 - **One order for every graph.** A load takes a folder's files by name. Every graph that is
   compared is loaded that way, whole, into a database of its own, on a port below 7701 (the
-  application's databases start there). Ports 7687 to 7698 are taken by earlier containers,
-  7699 is kept for `corpus-final`, and 7700 and 7686 hold step 2's loads; the next take 7681
-  to 7685.
+  application's databases start there). Ports 7687 to 7698 are taken by earlier containers.
+  7699 is kept for `corpus-final` and 7684 for `corpus-final-triples`. Step 2's loads hold
+  7700 and 7686, and step 3's 7685.
 - **The results, and how to make them again:** `EXPERIMENTS.md`, "How the evaluation's
   numbers are made". The tools are `compare_runs.py`, `judge_bench.py report`, `billing.py`,
   `langfuse_report.py` and `audit_alignment.py`, plus the audit folders' scripts.
@@ -342,13 +355,22 @@ out: step 3 compares the structures on held-out texts, and the application can s
       --budget 1.0 --ids $(python -c "import json; print(*json.load(open('data/samples/eval-100.json'))['article_ids'])")
   python metrics.py data/output/eval100-deepseek-v4.1-flash data/output/eval100-glm-5.3-flash
   python eval_links.py data/output/eval100-glm-5.3-flash
-  # step 4
+  # step 4, once the 100-document loads end and their snapshots are saved.
+  # The 100 extractions of each structure are reused; the batch skips files that exist.
+  mkdir -p data/output/corpus-final data/output/corpus-final-triples
+  cp data/output/eval100-glm-5.3-flash/*.json data/output/corpus-final/
+  cp data/output/eval100-glm-5.3-flash-triples/*.json data/output/corpus-final-triples/
+  python batch.py --run corpus-final --model zai-org/GLM-5.3-Flash --budget 7.5 --workers 8
+  python batch.py --run corpus-final-triples --triples-from corpus-final \
+      --model zai-org/GLM-5.3-Flash --budget 6.5 --workers 8
+  # Each graph from its 100-document snapshot, then the rest of its folder (the 100 are skipped):
   export NEO4J_LOCAL_URI=bolt://127.0.0.1:7699 NEO4J_LOCAL_PASSWORD=...
-  python batch.py --run corpus-final --budget 5.50 --workers 8 --model <extractor>
-  python load.py --align --judge-model <judge> --judge-workers 8 \
+  python snapshot.py import data/snapshots/eval100-glm-5.3-flash-100-full.json.gz --to local --reset
+  python load.py --align --judge-model deepseek-ai/DeepSeek-V4.1-Flash-1017 --judge-workers 8 \
       --session corpus-final-load data/output/corpus-final > corpus-final-load.log 2>&1
   python snapshot.py export --out data/snapshots/corpus-final-991-full.json.gz
   python snapshot.py export --no-embeddings --out data/snapshots/corpus-final-991.json.gz
+  # The same for corpus-final-triples on 7684, from eval100-glm-5.3-flash-triples-100-full.json.gz.
   ```
 
 ### 8.8 What the evaluation adds (section 4)
