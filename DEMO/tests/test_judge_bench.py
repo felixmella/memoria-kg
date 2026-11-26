@@ -111,8 +111,10 @@ def test_a_judge_that_reasons_can_be_given_more_room_than_the_aligner_gives(monk
 
     def fake_call(client, model, messages, response_format, units, extra=None):
         seen.append(extra)
-        return (types.SimpleNamespace(candidate=1, reason="la misma"),
-                types.SimpleNamespace(estimated_cost=0.0), None)
+        usage = types.SimpleNamespace(
+            estimated_cost=0.0, completion_tokens=180,
+            completion_tokens_details=types.SimpleNamespace(reasoning_tokens=120))
+        return types.SimpleNamespace(candidate=1, reason="la misma"), usage, None
 
     monkeypatch.setattr(openai, "OpenAI", lambda **kw: object())
     monkeypatch.setattr(extraction.models, "endpoint", lambda: ("http://localhost", "k"))
@@ -125,3 +127,5 @@ def test_a_judge_that_reasons_can_be_given_more_room_than_the_aligner_gives(monk
     assert seen == [{"max_tokens": JUDGE_MAX_TOKENS, "timeout": JUDGE_TIMEOUT},
                     {"max_tokens": 16384, "timeout": 300}]
     assert row["judged"] == again["judged"] == "same"
+    # Each answer keeps what it wrote, so a judge's length can be set against the cap.
+    assert (row["tokens"], row["reasoning"]) == (180, 120)

@@ -342,6 +342,11 @@ def ask(built: list, model: str, budget: float, workers: int = 8,
         answer, usage, failure = structured_call(
             client, model, messages, EntryJudgment, units=[], extra=extra)
         spent["usd"] += getattr(usage, "estimated_cost", None) or 0.0
+        # What the call wrote, reasoning included, and how much of it was reasoning: what
+        # tells whether a judge would fit the aligner's own cap.
+        details = getattr(usage, "completion_tokens_details", None)
+        row["tokens"] = getattr(usage, "completion_tokens", None)
+        row["reasoning"] = getattr(details, "reasoning_tokens", None) if details else None
         if failure is not None:
             return {**row, "judged": None, "reason": None, "error": failure.error}
         chosen = None
