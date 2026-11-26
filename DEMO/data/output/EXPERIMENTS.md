@@ -1122,3 +1122,116 @@ Every other run of the evaluation has thinking off, as the process does. With it
   tokens at every level, `none` included; Qwen3 235B Instruct 2507 does not think; Gemma 4
   thinks when given a level, and DeepInfra returns its reasoning in `reasoning_content`
   without counting it apart in the usage.
+
+### Step 1: the extraction models on the 100
+
+The seven runs with thinking off (GLM-5.3-Flash reasons all the same, below), each on the
+whole of `eval-100`, extraction only; the reference twice, for the noise. The measures are
+those of the pilots' table; "USD for the corpus" scales a run's cost by characters (5,617,803
+in the 991 minisites, 560,059 in the 100).
+
+| | DeepSeek V4.1 Flash (reference) | the same, again | GLM-5.3-Flash | DeepSeek V4 Flash 0731 | Gemma 4 26B A4B | Qwen3 235B A22B 2507 | DeepSeek V4 Pro 0813 |
+|---|---|---|---|---|---|---|---|
+| Units unanswered | 1 (0.0%) | 2 (0.1%) | 0 (0.0%) | 19 (0.5%) | 22 (0.6%) | 19 (0.5%) | 0 (0.0%) |
+| Failed calls | 0 of 656 (0.0%) | 1 of 656 (0.2%) | 1 of 577 (0.2%) | 4 of 610 (0.7%) | 2 of 700 (0.3%) | 0 of 693 (0.0%) | 0 of 662 (0.0%) |
+| Retries for a detection | 387 | 412 | 147 | 254 | 641 | 467 | 459 |
+| Statements | 5663 | 5794 | 5445 | 5552 | 4725 | 6219 | 6004 |
+| per unit | 1.57 | 1.61 | 1.51 | 1.54 | 1.31 | 1.73 | 1.67 |
+| with three or more participants | 32.8% | 32.0% | 32.5% | 20.9% | 29.3% | 19.2% | 29.4% |
+| without an entity | 15.5% | 15.8% | 4.7% | 10.1% | 4.5% | 8.1% | 20.6% |
+| unanchored in time | 20.1% | 20.1% | 15.2% | 24.5% | 23.9% | 7.1% | 26.5% |
+| with an error the checks catch | 4.6% | 5.4% | 4.6% | 7.6% | 41.1% | 14.6% | 2.9% |
+| with an entity inside a literal | 10.7% | 9.9% | 2.8% | 5.0% | 12.5% | 6.2% | 13.6% |
+| Inventory entries | 4268 | 4332 | 4499 | 4622 | 4525 | 4586 | 4466 |
+| cited by no statement | 13.4% | 13.6% | 8.7% | 17.8% | 15.8% | 14.9% | 16.9% |
+| with an error the checks catch | 1.9% | 2.1% | 4.5% | 1.4% | 3.6% | 22.2% | 2.4% |
+| Editors' links to minisites declared | 477 of 647 (73.7%) | 487 of 647 (75.3%) | 484 of 647 (74.8%) | 489 of 647 (75.6%) | 498 of 647 (77.0%) | 500 of 647 (77.3%) | 480 of 647 (74.2%) |
+| tightly | 70.5% | 71.4% | 71.4% | 72.6% | 73.9% | 72.8% | 71.3% |
+| Output tokens | 1,297,583 | 1,346,633 | 1,781,941 | 1,302,714 | 1,265,906 | 2,007,101 | 1,672,651 |
+| USD | 0.447 | 0.429 | 0.707 | 0.337 | 0.758 | 1.553 | 5.642 |
+| USD for the corpus, projected | 4.5 | 4.3 | 7.1 | 3.4 | 7.6 | 15.6 | 56.6 |
+| Seconds per minisite | 97 | 96 | 107 | 93 | 213 | 873 | 181 |
+
+- **The noise.** The reference and its repeat differ by 1.6 points on the links declared,
+  0.8 on errors and on entities inside literals, 0.3 on statements without an entity, and
+  not at all on unanchored statements.
+- **The rule** (`ROADMAP.md` 8.2). All seven answer 99.4% of the units or more, with at most
+  0.7% failed calls. Within reach of the final run (an extraction of the corpus at most about
+  2.5 times the reference's): V4 Flash 0731, GLM-5.3-Flash and Gemma 4; Qwen3 235B came to
+  3.5 times, and the Pro is the ceiling. **GLM-5.3-Flash replaces the reference**: it is
+  better than both of the reference's runs, by more than they differ, on three of the five
+  measures with a direction (entities inside literals 2.8%, statements without an entity
+  4.7%, unanchored statements 15.2%), and level on the other two (errors 4.6%, links 74.8%).
+  V4 Flash 0731 is better on two and worse on two (errors 7.6%, unanchored 24.5%); Gemma 4
+  better on two and worse on three, with 41.1% of its statements carrying an error.
+- **What GLM-5.3-Flash does differently.** It dates more statements (84.8% against 79.9%)
+  with the same share of the dates written in the text (72.9% against 73.9%), and leaves
+  fewer entries that no statement cites (8.7% against 13.4%). Its inventories have more names
+  that are not in the document (172 entries against 74): names put in order («Ovando,
+  Patricio» as Patricio Ovando), a misspelling mended (Univeridad de Chile), events named by
+  their year («el décimo censo de población» as censo de 1930), which takes knowledge from
+  outside the text. It reasons on every call although asked not to: 574,788 of its 1,765,557
+  output tokens (33%; Langfuse counts none for the reference, V4 Flash 0731, the Pro, Gemma 4
+  or Qwen3). Most of what it costs over the reference, 1.6 times, is that.
+- **The ceiling is not higher.** DeepSeek V4 Pro 0813 has the fewest errors (2.9%), but more
+  statements without an entity (20.6%), more entities inside literals (13.6%) and more
+  unanchored statements (26.5%) than the reference, at 12.6 times its cost.
+- **Qwen3 235B dates nearly everything** (92.9% of its statements, 53.7% of those dates
+  written in the text) and declares the most links, with three times the reference's errors
+  (14.6%; 251 predicates that are not in their sentence) and a time anomaly on 17.7% of its
+  inventory entries; nine times slower.
+- **V4 Flash 0731 splits facts**: 20.9% of its statements have three or more participants,
+  against 32.8%.
+
+#### The reference with thinking: `eval100-deepseek-v4.1-flash-thinking-low`
+
+`reasoning_effort: low`, temperature 0, room for 65,536 output tokens. 83 of the 100
+minisites were written.
+
+- **On 14 of the 100 minisites, and probably on 8 more, an inventory's reasoning did not
+  end.** In the first pass 23 minisites lost their inventory to the client's timeout (300 s,
+  nine attempts each). The run was resumed with 1,800 s for this variant (`models.json`): of
+  the 15 it reached before stopping itself (three in a row failed, 8 left), 14 had an
+  inventory call write 65,536 reasoning tokens and no answer. Nine wrote nothing; three were
+  written without the narrative's inventory, their statements naming entities that are not
+  in it (82 of the run's 194 statements with an error); two finished at the second attempt.
+  The inventories that finished wrote 22,230 output tokens on median and 36,902 at most.
+  Langfuse keeps no text of the calls at the cap, so whether the reasoning goes in circles is
+  not seen; temperature 0 is the process's, and was not varied.
+- **USD 2.74 in all**, the sum DeepInfra's billing shows for the model during the run: the
+  attempts that timed out were not charged. USD 0.73 of it went to minisites not written.
+
+On the 83, against the reference on the same 83:
+
+| | DeepSeek V4.1 Flash (reference) | the same, again | the same, thinking at `low` | GLM-5.3-Flash |
+|---|---|---|---|---|
+| Units unanswered | 1 (0.0%) | 2 (0.1%) | 0 (0.0%) | 0 (0.0%) |
+| Failed calls | 0 of 542 (0.0%) | 1 of 547 (0.2%) | 10 of 428 (2.3%) | 1 of 479 (0.2%) |
+| Retries for a detection | 325 | 353 | 20 | 124 |
+| Statements | 4767 | 4857 | 4623 | 4562 |
+| per unit | 1.59 | 1.62 | 1.55 | 1.53 |
+| with three or more participants | 33.4% | 33.2% | 36.1% | 32.9% |
+| without an entity | 14.5% | 15.3% | 0.8% | 4.6% |
+| unanchored in time | 20.9% | 21.3% | 21.8% | 15.6% |
+| with an error the checks catch | 4.3% | 5.0% | 4.2% | 4.3% |
+| with an entity inside a literal | 11.0% | 10.3% | 1.5% | 2.7% |
+| Inventory entries | 3594 | 3657 | 3852 | 3744 |
+| cited by no statement | 13.4% | 13.9% | 12.4% | 8.5% |
+| with an error the checks catch | 1.8% | 2.0% | 1.3% | 4.2% |
+| Editors' links to minisites declared | 397 of 525 (75.6%) | 406 of 525 (77.3%) | 402 of 525 (76.6%) | 401 of 525 (76.4%) |
+| tightly | 71.6% | 72.8% | 74.3% | 72.4% |
+| Output tokens | 1,080,478 | 1,137,813 | 6,681,086 | 1,483,414 |
+| USD | 0.372 | 0.362 | 2.005 | 0.590 |
+| USD for the corpus, projected | 4.5 | 4.4 | 24.3 | 7.1 |
+| Seconds per minisite | 98 | 96 | 1358 | 107 |
+
+- **Thinking removes what the retries are for**: 0.8% of statements without an entity and
+  1.5% with an entity inside a literal, against about 15% and 11%, and 20 retries for a
+  detection against 325. Errors, unanchored statements and links stay about where they are.
+- **At five times the cost and fourteen times the time.** 83% of its output is reasoning
+  (4,971,846 tokens, besides the 655,360 of the ten calls at the cap); its answers are as
+  long as the reference's.
+- **It fails the rule's first condition** (17 minisites lost; 2.3% failed calls on the
+  rest), and an extraction of the corpus (about USD 24) is beyond the final run.
+  GLM-5.3-Flash, whose reasoning is a third of its output against 83%, gets most of the gain
+  on entities at less than a third of the cost.

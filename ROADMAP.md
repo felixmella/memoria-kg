@@ -210,7 +210,7 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
   alone exceeds a 16,384-token answer: at `medium` on the three models whose switch works on
   DeepInfra (DeepSeek V4.1 Flash, V4 Flash 0731, Gemma 4; runs stopped,
   `*-thinking-medium-stopped`), and at `low` already in the inventory. The comparison is
-  therefore the reference at `low` with room (about four times the cost and twelve times the
+  therefore the reference at `low` with room (about five times the cost and fourteen times the
   time of the same run without thinking); V4 Flash 0731 and Gemma 4 thought longer still and
   are left out. GLM-5.3-Flash ignores the switch and Qwen3 235B Instruct 2507 cannot think
   (`EXPERIMENTS.md`, "Thinking"). The vendors' benchmarks are run with thinking on; without
@@ -245,6 +245,15 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
   inside literals, statements without an entity, unanchored times: fewer; links declared:
   more) by more than the two runs of the reference differ, or as good at half the price or
   less. Statements per unit are reported, not ranked: more is not better by itself.
+- **The outcome** (`EXPERIMENTS.md`, "Step 1"): GLM-5.3-Flash replaces the reference as the
+  extractor. It is better than both runs of the reference, by more than they differ, on
+  entities inside literals (2.8% against 9.9 and 10.7), statements without an entity (4.7%
+  against 15.5 and 15.8) and unanchored statements (15.2% against 20.1), and level on errors
+  and links; it extracts the corpus for about USD 7.1 instead of 4.5. Of the others within
+  reach, V4 Flash 0731 and Gemma 4 are better on two measures and worse on two or three;
+  Qwen3 235B came to 3.5 times the reference's cost; the Pro is not better. The reference
+  with thinking lost 17 minisites, whose inventory's reasoning did not end within 65,536
+  tokens.
 - **Labelling is deferred.** The run files keep every statement with its sentence, so a
   labelled sample (the same units for every model) can be drawn later, if the free measures
   do not settle the choice or the report needs a correctness figure.
@@ -276,8 +285,8 @@ triples, free.
 
 ### 8.5 Step 4: `corpus-final`
 
-The chosen pair on the whole corpus: about USD 11 with DeepSeek V4.1 Flash for both (4.7 and
-6). Measured against `corpus-v3-01`: the indicators, the editors' links over the corpus,
+The chosen pair on the whole corpus: about USD 13 with GLM-5.3-Flash extracting (7.1) and
+DeepSeek V4.1 Flash aligning (6); 11 with DeepSeek for both. Measured against `corpus-v3-01`: the indicators, the editors' links over the corpus,
 names held by several entities, discrepancies in the three kinds, the competency questions
 in the application, and a labelled sample if one is decided. The full triple run is left
 out: step 3 compares the structures on held-out texts, and the application can show the two
@@ -287,11 +296,11 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models (4.6 of it the ceiling, 2.2 the thinking comparison with its stopped attempts) | 10.6 |
+| 1, extraction models, spent (5.8 of it the ceiling, 3.1 the thinking comparison with its stopped attempts) | 13.3 |
 | 2, judges | 1.2 |
 | 3, structures | 1.2 |
-| 4, `corpus-final` | 11 |
-| In all | 24 |
+| 4, `corpus-final`, GLM-5.3-Flash extracting | 13 |
+| In all | 29 |
 
 ### 8.7 How to run them
 
