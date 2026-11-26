@@ -1465,8 +1465,11 @@ containers and 7699 is kept for corpus-final, so the next loads of the evaluatio
 - **DeepSeek V4.1 Flash was overloaded at DeepInfra on 2026-11-26.**
   - Its judge calls took a median of 17 to 20 s, against the few seconds the aligner's timeout
     assumes, and 16 to 18% ran past the 45 s timeout and were asked again.
-  - From 16:00 to 17:27 UTC, 7 of 792 failed for good: 2 "Model busy", 4 runaways at the cap,
-    1 timeout.
+  - From 16:00 to 17:27 UTC, 7 of the 792 calls failed, and no decision was lost; neither load
+    has a `judge:error` decision (537 and 580 judged decisions in their first 9 documents,
+    `audit_alignment.py`). After the 2 "Model busy" and the 1 timeout, the aligner stopped
+    the document and `load.py` tried it again: an unserved call is not a judgment. The 4
+    runaways cut at the cap were asked again and answered.
   - A document took 10 to 25 minutes to load, where a document of corpus-v3-01 took about
     36 s.
   - Neither DeepInfra's status page (the model "Operational", no downtime) nor OpenRouter's
