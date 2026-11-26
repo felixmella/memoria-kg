@@ -1545,8 +1545,16 @@ These texts were not the ones the prompts were written on.
 | tight links: pairs, pages whole | 87%, 88% | 87%, 89% |
 | Judge calls: entities, predicates (relabelling) | 3,794, 2,371 (219) | 3,816, 3,968 (368) |
 | Decisions with `judge:error` | 1 predicate | 2 predicates |
-| USD: extraction, alignment | 0.707, 0.665 | 0.585 (+0.153 of inventory), 0.857 |
+| Extraction by step: the inventory (step 1), step 2 | 119 calls, USD 0.153; 458 calls, 1,388,752 output tokens, USD 0.554 | the same inventory, not asked again; 509 calls, 1,474,138 output tokens, USD 0.585 |
+| USD: extraction, alignment | 0.707, 0.665 | 0.738 (0.585 + the inventory's 0.153), 0.857 |
 
+- **The shared inventory, accounted for.** The triple method reads each unit and its document
+  as the document graph's step 2 does, and writes triples from them. Only step 1, the entity
+  inventory, is reused, so both graphs start from the same entities. Costs compare step 2
+  with step 2 (USD 0.554 and 0.585, 6% more for the triples), or each extraction whole, with
+  the inventory added to both (0.707 and 0.738). A triple pipeline of its own would make its
+  own inventory; sharing one is the design that isolates the structure, and the report should
+  say so.
 - **What the triple cannot hold, it splits.** 32% of the statements have three or more
   participants. As triples each becomes several, and the link between the participants
   besides the subject is gone, as with «senador por Tarapacá» in the validation.
