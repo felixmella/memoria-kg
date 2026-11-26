@@ -281,6 +281,16 @@ No judge and no Neo4j: the judge stays out of the comparison of what the models 
 - The choice: DeepSeek V4.1 Flash stays unless a judge is at least 25% cheaper and within 2
   points of it on both error rates of the benchmark and 3 points on whole pages, or better on
   all three.
+- **The outcome** (`EXPERIMENTS.md`, "Step 2"): no judge passes the screening, so DeepSeek
+  V4.1 Flash stays and no other judge gets a load.
+  - Gemma 4 and the current judge with thinking were screened too, and DeepSeek's thinking
+    judge is better by one to three pairs per set, at twice the cost.
+  - Hy4-flash with thinking would outrun the aligner's 1,024-token cap in 46% of its calls.
+  - The cap stays: it is what stops the runaway answers.
+- **The loads.** GLM-5.3-Flash's extraction is loaded twice with the current judge, the
+  second time for the noise, into `memoria-neo4j-eval100-glm` (7700) and `-repeat` (7686).
+  DeepSeek's overload at DeepInfra on 2026-11-26 slowed them about twentyfold, at no cost:
+  timed-out attempts are not billed.
 
 ### 8.4 Step 3: the two structures
 
@@ -288,7 +298,8 @@ The triple method from the chosen run's inventories (`batch.py --triples-from`),
 the chosen judge (`eval100-<extractor>-triples`): about USD 1.2. Measured: the structure
 table on texts the prompts were not written on, with the final aligner; canonical predicates
 against documents loaded, for both methods; the projection of the n-ary statements to
-triples, free.
+triples, free. The triples are extracted (`eval100-glm-5.3-flash-triples`, all 100, 7,452
+triples, USD 0.585); their load waits for DeepSeek.
 
 ### 8.5 Step 4: `corpus-final`
 
@@ -303,11 +314,11 @@ out: step 3 compares the structures on held-out texts, and the application can s
 
 | Step | USD, about |
 |---|---|
-| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards) | 14.3 |
-| 2, judges | 1.2 |
-| 3, structures | 1.2 |
-| 4, `corpus-final`, GLM-5.3-Flash extracting | 13 |
-| In all | 29 |
+| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards, 0.9 Hy4-flash with thinking) | 15.2 |
+| 2, judges (0.7 spent on the screening; the two loads about 1.1) | 1.8 |
+| 3, structures (0.6 spent on the triples; their load about 0.6) | 1.2 |
+| 4, `corpus-final`, GLM-5.3-Flash extracting | 13.3 |
+| In all | 31.5 |
 
 ### 8.7 How to run them
 
@@ -315,7 +326,12 @@ out: step 3 compares the structures on held-out texts, and the application can s
   records its load.
 - **One order for every graph.** A load takes a folder's files by name. Every graph that is
   compared is loaded that way, whole, into a database of its own, on a port below 7701 (the
-  application's databases start there).
+  application's databases start there). Ports 7687 to 7698 are taken by earlier containers,
+  7699 is kept for `corpus-final`, and 7700 and 7686 hold step 2's loads; the next take 7681
+  to 7685.
+- **The results, and how to make them again:** `EXPERIMENTS.md`, "How the evaluation's
+  numbers are made". The tools are `compare_runs.py`, `judge_bench.py report`, `billing.py`,
+  `langfuse_report.py` and `audit_alignment.py`, plus the audit folders' scripts.
 - **A load of the corpus takes about ten hours** with `--judge-workers 8`, and can be left
   alone: it waits out an outage, a stopped document is finished without asking anything
   twice, and running the same command again continues it. Send its output to a file.

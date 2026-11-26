@@ -1360,7 +1360,147 @@ is the model's default, with the room and the timeout of DeepSeek's `@thinking-l
   unit is silent. It has the most wrong roles and dates. Most of the dates are taken from
   context the text does not give, such as 1837 for a reason the narrative gives about the
   celebrations before that year.
-- **Thinking makes Hy4-flash's output clean** (1.5% of statements with an error, nothing
-  retried) at 5.7 times the cost and 8 times the time. On the 100 that is about USD 3.2 and
-  four hours; an extraction of the corpus would cost about USD 32, beyond the final run.
+- **In the pilot, thinking makes Hy4-flash's output clean** (1.5% of statements with an
+  error, nothing retried) at 5.7 times the cost and 8 times the time. Its run on the 100 was
+  stopped after 15 minisites; see the next section.
 - The two models cost USD 0.71 (Ling-3.0-flash 0.08, Hy4-flash 0.63), DeepInfra's billing.
+
+#### Thinking on and off, on the same texts
+
+`eval100-hy4-flash-thinking` is Hy4-flash with its default thinking, given the room and the
+timeout of DeepSeek's `@thinking-low-64k`. It was stopped by choice after 15 minisites.
+- **On the 100 it would have cost about USD 4.7 and ten hours.** Its 15 minisites cost USD
+  0.79 at 1,526 s each, against Hy4-flash's 0.08 and 161 s without thinking. That is about
+  10 times the cost; an extraction of the corpus would cost about USD 52.
+- **12% of its calls ran to the 65,536-token cap.** In three, the reasoning never ended. In
+  the rest, the answer itself ran on after 23,000 to 30,000 tokens of reasoning. Counting the
+  attempts lost on the minisites it did not finish, the run cost about USD 0.90.
+- **Twelve minisites were written by both thinking runs**, the reference's and Hy4-flash's,
+  so all four runs, and GLM-5.3-Flash, can be measured on the same texts:
+
+| | DeepSeek V4.1 Flash (reference) | the same, thinking at `low` | Hy4-flash | Hy4-flash, thinking | GLM-5.3-Flash |
+|---|---|---|---|---|---|
+| Failed calls | 0 of 85 (0.0%) | 1 of 61 (1.6%) | 0 of 80 (0.0%) | 7 of 78 (9.0%) | 0 of 71 (0.0%) |
+| Statements | 719 | 701 | 851 | 790 | 704 |
+| with three or more participants | 36.6% | 38.2% | 33.8% | 43.7% | 35.4% |
+| without an entity | 12.0% | 0.7% | 10.8% | 3.8% | 5.5% |
+| unanchored in time | 18.1% | 20.1% | 17.3% | 10.4% | 16.5% |
+| with an error the checks catch | 5.3% | 2.6% | 10.1% | 3.0% | 4.8% |
+| with an entity inside a literal | 10.8% | 1.0% | 10.3% | 0.9% | 1.6% |
+| Editors' links to minisites declared | 39 of 54 (72.2%) | 40 of 54 (74.1%) | 42 of 54 (77.8%) | 40 of 54 (74.1%) | 40 of 54 (74.1%) |
+| Output tokens | 164,585 | 959,890 | 213,889 | 2,043,710 | 222,611 |
+| USD | 0.058 | 0.289 | 0.068 | 0.584 | 0.090 |
+| USD for the corpus, projected | 4.8 | 23.7 | 5.6 | 47.8 | 7.4 |
+| Seconds per minisite | 98 | 1039 | 164 | 1430 | 112 |
+
+- **Thinking does the same for both models.** Entities inside literals fall from about 10% to
+  1%, statements without an entity and the errors the checks catch by half or more. The cost
+  is 5 to 9 times the money and 9 to 11 times the time. GLM-5.3-Flash without thinking gets
+  most of the gain at a fraction of the cost.
+- **The limits, for the report.**
+  - Neither thinking run finished the 100. The reference lost 16 minisites even with 65,536
+    tokens of room, and 9 to 12% of Hy4-flash's calls failed.
+  - The generations run away at temperature 0, the process's setting for repeatable answers,
+    while the models' cards recommend 1.0 (DeepSeek V4.1 Flash) or 0.5 to 0.7 (DeepSeek-R1)
+    for thinking. That confound was not tested.
+  - Twelve minisites are enough for differences like 10% against 1%, not for small ones. They
+    are the texts both thinking runs finished, which favours thinking.
+- `python compare_runs.py <the five runs> --markdown --only
+  data/output/eval100-hy4-flash-thinking data/output/eval100-deepseek-v4.1-flash-thinking-low`.
+
+### Step 2: the judges
+
+#### The screening test: `data/audit/judge-same-name/final-*.jsonl`
+
+These are the 506 pairs of the same-name benchmark (above, "The entity judge on pairs of one
+name"), asked of each candidate once, as the aligner asks them in a load. The test does not
+involve the 100: its questions come from corpus-v3-01, and every judge gets the same ones.
+`final.jsonl` is the current judge under the final instructions (2026-11-25); the rest were
+run on 2026-11-26.
+
+| Judge | Linked pairs split | Homonyms merged | Places, a town and its province kept apart | USD for the 506 |
+|---|---|---|---|---|
+| DeepSeek V4.1 Flash (current) | 4 of 300 (1.3%) | 8 of 126 (6.3%) | 7 of 44 | not measured |
+| the same, again | 4 of 296 (1.4%) | 9 of 125 (7.2%) | 7 of 44 | 0.055 |
+| the same, thinking at `low` | 3 of 298 (1.0%) | 6 of 126 (4.8%) | 5 of 44 | 0.107 |
+| DeepSeek V4 Flash 0731 | 3 of 300 (1.0%) | 12 of 126 (9.5%) | 11 of 44 | 0.039 |
+| Hy4-flash | 10 of 300 (3.3%) | 9 of 126 (7.1%) | 3 of 44 | 0.048 |
+| Hy4-flash, thinking | 5 of 300 (1.7%) | 10 of 126 (7.9%) | 4 of 44 | 0.240 |
+| GLM-5.3-Flash | 6 of 300 (2.0%) | 7 of 126 (5.6%) | 5 of 44 | 0.094 |
+| Ling-3.0-flash | 12 of 300 (4.0%) | 23 of 126 (18.3%) | 8 of 44 | 0.047 |
+| Gemma 4 26B A4B | 24 of 300 (8.0%) | 6 of 126 (4.8%) | 10 of 44 | 0.075 |
+
+- **The rule** (`ROADMAP.md` 8.3): DeepSeek V4.1 Flash stays unless a judge is at least 25%
+  cheaper and within 2 points of it on both error rates, or better on all three. The third,
+  whole pages, is measured in a load. No judge passes, so the current judge stays and no other
+  judge gets a load.
+  - V4 Flash 0731 is 29% cheaper and splits fewer pairs, but merges 9.5% of homonyms: 2.75
+    points over the current judge's 6.75.
+  - Hy4-flash is within the margins (3.3% and 7.1%) but only 13% cheaper.
+  - GLM-5.3-Flash and Gemma 4 cost more and are not better on both errors; Ling-3.0-flash is
+    worse on both.
+- **The current judge's noise.** Its two runs differ by 0.1 points on splits and 0.9 on
+  merges. Five calls of the repeat and two of the thinking run failed at the endpoint: they
+  shared DeepSeek with the two loads below. The counts leave them out.
+- **Thinking, as a judge.**
+  - DeepSeek's thinking judge is better on all three sets, but by one to three pairs each,
+    which 506 pairs cannot reliably tell from noise, at twice the cost.
+  - Hy4-flash's writes 978 tokens per call on median (p90 2,961, max 14,840), most of it
+    reasoning. 46% of its calls are longer than the aligner's cap of 1,024 tokens, and with
+    room it is no better than the current judge.
+  - A thinking judge in a load would need that cap raised, which is a change to the process;
+    neither gain justifies it.
+- **The cap stays.** In the loads below, the current judge wrote runaway answers that the cap
+  stopped at 1,024 tokens (4 of 507 predicate-judge calls); that is what it is for.
+- The screening cost USD 0.71. `judge_bench.py run --max-tokens --timeout` gave the thinking
+  judges room (16,384 tokens, 300 s). Since 2026-11-26 the results keep each call's tokens.
+
+#### The loads of GLM-5.3-Flash's extraction
+
+`eval100-glm-5.3-flash` is aligned by DeepSeek V4.1 Flash twice, each time into a database of
+its own: `memoria-neo4j-eval100-glm` (Bolt 7700) and `memoria-neo4j-eval100-glm-repeat` (7686,
+the repeat). The password is not in the repository. Ports 7687 to 7698 belong to earlier
+containers and 7699 is kept for corpus-final, so the next loads of the evaluation take 7681 to
+7685.
+- **DeepSeek V4.1 Flash was overloaded at DeepInfra on 2026-11-26.**
+  - Its judge calls took a median of 17 to 20 s, against the few seconds the aligner's timeout
+    assumes, and 16 to 18% ran past the 45 s timeout and were asked again.
+  - From 16:00 to 17:27 UTC, 7 of 792 failed for good: 2 "Model busy", 4 runaways at the cap,
+    1 timeout.
+  - A document took 10 to 25 minutes to load, where a document of corpus-v3-01 took about
+    36 s.
+  - Neither DeepInfra's status page (the model "Operational", no downtime) nor OpenRouter's
+    endpoint data (100% uptime, no latency figures) showed it.
+- **Nothing was charged for the waiting.** From 16:00 to 17:27 UTC DeepInfra billed USD 0.228
+  for the model. The loads' 792 judge calls in Langfuse account for 0.065, and the two
+  screening runs for 0.162. Attempts that timed out and refusals for "Model busy" were not
+  billed.
+- The loads were stopped at 4 and 5 documents and resumed with the same commands; a document
+  already loaded is kept as it is.
+
+### Step 3: the two structures
+
+`eval100-glm-5.3-flash-triples` is the triple method on the 100, by GLM-5.3-Flash, from its
+own inventories of `eval100-glm-5.3-flash` (`batch.py --triples-from`), so the entities are
+the same as the document graph's.
+- All 100 minisites were written: 509 calls, none failed, every unit answered.
+- 7,452 triples, against the document graph's 5,445 statements, for USD 0.585.
+- Its load waits for DeepSeek.
+
+### How the evaluation's numbers are made
+
+From `DEMO/`, offline unless noted:
+- **The extraction tables:** `python compare_runs.py <run folders> --markdown`, with
+  `--only <folders>` for the same texts (`tests/test_compare_runs.py`).
+- **The anomalies and the editors' links:** `python metrics.py <run folders>` for the
+  anomalies; `python eval_links.py <run>` for the links.
+- **The accuracy check:** `data/audit/step1-accuracy/` (`tally.py`, `tally2.py`).
+- **The judge screening:** `python judge_bench.py report data/audit/judge-same-name/final*.jsonl`.
+- **What a run cost, as DeepInfra billed it** (free, online): `python billing.py` for the
+  month, `--from --to` for a window.
+- **Langfuse readings** (free, online): `python langfuse_report.py reasoning <run>` for a run's
+  reasoning tokens; `python langfuse_report.py calls --from <UTC> --to <UTC> --names
+  entity-judge predicate-judge --every 10` for the calls of a window.
+- **The judged decisions of a load, as a sheet to label:** `python audit_alignment.py
+  <session>`. It reads the session's observations, because Langfuse retired the trace
+  listing it used.

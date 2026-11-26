@@ -1,0 +1,5497 @@
+{
+  "source": {
+    "doc_id": "Arica (1540-1929)",
+    "article_id": "Arica (1540-1929)",
+    "title": "Arica (1540-1929)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-554.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Arica (1540-1929)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 14,
+        "n_chars": 3268,
+        "text_sha1": "2e897904c70698afb1bc53f87b12e63cb103b240"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Arica (1540-1929)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 14,
+        "n_units": 19,
+        "n_chars": 4302,
+        "text_sha1": "f14d3065712bd969554d33a70037cd1a5ec8c59f"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T17:16:43+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 33,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Arica (1540-1929)",
+      "document_digest": "f6118038a221",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "f54b42af714e00c87f5e057a4e018f89",
+        "started_at": "2026-11-25T20:59:04+00:00",
+        "cost": 0.002064,
+        "run": "eval100-glm-5.3-flash"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 5,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "219110c358ce734e085ea324ef4cacd9",
+    "failures": [
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'dando lugar a'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"La declinación de las culturas Tiahuanaco\", \"predicate\": \"declinar\", \"sujeto\": {\"entity\": \"e32\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1350\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1350\"}, \"confidence\": 0.85, \"notes\": \"El hecho va en un sustantivo ('la declinación'); se expresa como verbo sin objeto.\"}, {\"predicate_text\": \"permite\", \"predicate\": \"permitir\", \"sujeto\": {\"entity\": \"e32\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el desarrollo autónomo de los grupos étnicos locales\"}, \"time\": {\"value\": \"1350\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1350\"}, \"confidence\": 0.85, \"notes\": \"El sujeto gramatical es 'la declinación de las culturas Tiahuanaco'.\"}, {\"predicate_text\": \"dando lugar a\", \"predicate\": \"dar lugar a\", \"sujeto\": {\"entity\": \"e32\", \"literal\": null}, \"objeto\": {\"entity\": \"e35\", \"literal\": null}, \"time\": {\"value\": \"1350\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1350\"}, \"confidence\": 0.8, \"notes\": \"El sujeto gramatical es 'la declinación de las culturas Tiahuanaco'; 'el período que los antropólogos han denominado culturas regionales' se resuelve como la entidad e35.\"}]}"
+      },
+      {
+        "units": [
+          31
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'construido ... como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904'; predicate_text_not_in_unit: 'las obligaciones suscritas ... en el Tratado de Paz de 1904'\n{\"unit\": 31, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Entra en servicio\", \"predicate\": \"entrar en servicio\", \"sujeto\": {\"entity\": \"e29\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1914\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1914\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"construido por el gobierno chileno\", \"predicate\": \"construir\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e29\", \"literal\": null}, \"time\": {\"value\": \"1914\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1914\"}, \"confidence\": 0.9, \"notes\": \"Pasiva con agente: el constructor es el gobierno chileno, entidad nueva.\"}, {\"predicate_text\": \"construido ... como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904\", \"predicate\": \"suscribir obligaciones con\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e23\", \"literal\": null}, \"time\": {\"value\": \"1904\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"el Tratado de Paz de 1904\"}, \"confidence\": 0.8, \"notes\": \"\\\"su par boliviano\\\" resuelto como Bolivia (e23).\"}, {\"predicate_text\": \"las obligaciones suscritas ... en el Tratado de Paz de 1904\", \"predicate\": \"suscribir\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1904\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"el Tratado de Paz de 1904\"}, \"confidence\": 0.8, \"notes\": \"Las obligaciones fueron suscritas en el Tratado de Paz de 1904.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 7283,
+        "cached_tokens": 0,
+        "completion_tokens": 4250,
+        "cost": 0.0019304700000000003,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 7277,
+        "cached_tokens": 7040,
+        "completion_tokens": 3400,
+        "cost": 0.0011680500000000001,
+        "entities": 1,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "prompt_tokens": 7334,
+        "cached_tokens": 7040,
+        "completion_tokens": 8319,
+        "cost": 0.0026488800000000006,
+        "entities": 3,
+        "statements": 30,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "prompt_tokens": 7407,
+        "cached_tokens": 7168,
+        "completion_tokens": 6848,
+        "cost": 0.0022049340000000004,
+        "entities": 0,
+        "statements": 37,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          31,
+          32
+        ],
+        "prompt_tokens": 7386,
+        "cached_tokens": 7168,
+        "completion_tokens": 1645,
+        "cost": 0.0006421440000000001,
+        "entities": 1,
+        "statements": 4,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          17,
+          31
+        ],
+        "prompt_tokens": 7406,
+        "cached_tokens": 7168,
+        "completion_tokens": 1634,
+        "cost": 0.0006406440000000001,
+        "entities": 0,
+        "statements": 6,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 281,
+      "text": "La ciudad de Arica está emplazada entre las desembocaduras de los ríos Lluta y Azapa, en un territorio que, por la calidad de sus suelos y la disponibilidad de agua, contrasta con la aridez predominante en el paisaje, constituyendo un ambiente propicio para el asentamiento humano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 282,
+      "char_end": 451,
+      "text": "Debido a estas condiciones, las etnias locales asentadas en este territorio mostraban a la llegada de los españoles, hacia 1540, un elevado nivel de desarrollo cultural.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 453,
+      "char_end": 696,
+      "text": "Durante el período colonial, Arica adquirió una importante función articuladora en el circuito de circulación de la plata, a partir del cual se organizaba la economía del Virreinato del Perú y de todo el monopolio comercial hispano en América.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 697,
+      "char_end": 1059,
+      "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1060,
+      "char_end": 1201,
+      "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1203,
+      "char_end": 1393,
+      "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1394,
+      "char_end": 1570,
+      "text": "La prosperidad se prolongó hasta la década de 1770, cuando la creación del Virreinato de la Plata desvió la ruta del mineral hacia el Océano Atlántico a través de Buenos Aires.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1571,
+      "char_end": 1846,
+      "text": "Aunque seriamente lesionada en su base económica, la ciudad logró conservar parte de su actividad gracias a que continuó atendiendo la demanda por servicios portuarios de provincias vecinas, especialmente aquella originada en las emergentes industrias del guano y el salitre.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1848,
+      "char_end": 2164,
+      "text": "Luego de la emancipación de España, Arica pasó a formar parte del estado peruano, aunque sin las atribuciones administrativas que había ostentado en el pasado, pues por su lealtad a la causa realista durante las guerras de independencia, la ciudad debió ceder a Tacna la calidad de capital del Departamento de Arica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2165,
+      "char_end": 2347,
+      "text": "En relación con el comercio, Perú privilegió sus exportaciones por El Callao; Bolivia decidió desarrollar un puerto propio en Cobija; y al sur, Iquique le arrebató el mercado minero.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2348,
+      "char_end": 2540,
+      "text": "La declinación ariqueña alcanzó su nivel más bajo con el terremoto de 1868 que, seguido de un tsunami, destruyó parte importante de sus construcciones e inutilizó las instalaciones portuarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2542,
+      "char_end": 2786,
+      "text": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2787,
+      "char_end": 3094,
+      "text": "La administración chilena permitió a la ciudad recuperar algunas vinculaciones comerciales perdidas, ya que la entrada en servicio del Ferrocarril Arica-La Paz en 1914 -como parte de los acuerdos de 1904 entre Chile y Bolivia- le devolvieron el acceso al traslado del comercio exterior del país altiplánico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3095,
+      "char_end": 3267,
+      "text": "El advenimiento de la soberanía chilena abrió una nueva etapa en la historia de la ciudad, a partir de la introducción de políticas especiales para su desarrollo económico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 432,
+      "text": "0500\nPeríodo agroalfarero (Chinchorro). El desarrollo de la agricultura y la ganadería permite la estabilización de los asentamientos en la parte inferior de los valles de Azapa y Lluta. Las comunidades que allí habitan comienzan a producir artefactos cerámicos que emplean en asuntos cotidianos y para fines rituales. El desarrollo cultural de estas etnias es afianzado por la influencia de grupos atacameños que llegan a la región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 434,
+      "char_end": 682,
+      "text": "0800\nLlegan al sector de Arica colonos de las culturas Tiahuanaco, provenientes de la cuenca del lago Titicaca. Su influencia se manifiesta en el refinamiento de las técnicas cerámicas y en el perfeccionamiento de las técnicas agrícolas y ganaderas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 684,
+      "char_end": 935,
+      "text": "-0800\nPeríodo preagroalfarero. Las bandas de cazadores recolectores logran domesticar algunas especies vegetales y se asientan en la desembocadura de los ríos Lluta y Azapa, combinando una incipiente actividad agrícola con la caza, pesca y recolección",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 937,
+      "char_end": 1124,
+      "text": "1350\nLa declinación de las culturas Tiahuanaco permite el desarrollo autónomo de los grupos étnicos locales, dando lugar al período que los antropólogos han denominado culturas regionales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 1126,
+      "char_end": 1216,
+      "text": "1450\nLos incas del Cuzco dominan la región e integran las culturas regionales a su imperio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 1218,
+      "char_end": 1451,
+      "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 1453,
+      "char_end": 1665,
+      "text": "1536\nDiego de Almagro y su hueste son los primeros occidentales en llegar a Arica, en su camino de regreso al Perú desde Chile. Cuatro años más tarde pasa la hueste de Pedro de Valdivia, aunque en sentido inverso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 1667,
+      "char_end": 1982,
+      "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 1984,
+      "char_end": 2230,
+      "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 2232,
+      "char_end": 2289,
+      "text": "1570\nEl rey Felipe II concede a Arica el título de ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 2291,
+      "char_end": 2634,
+      "text": "1587\nLa importancia de Arica en el flujo de circulación de la plata entre el Alto y el Bajo Perú queda en evidencia con la creación de las Cajas Reales en ese puerto, entidad encargada de recaudar el 20% (o quinto real) a la producción de metales preciosos. En este establecimiento se acuña el mineral con el mercurio que llega desde El Callao",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 2636,
+      "char_end": 2855,
+      "text": "1608\nEl considerable tráfico a través del circuito Potosí-Arica-El Callao, mueve a las autoridades virreinales a disponer la creación de Almacenes Reales en el puerto de Arica, institución que cumple funciones de aduana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 2857,
+      "char_end": 3204,
+      "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 3206,
+      "char_end": 3388,
+      "text": "1828\nIntegrada al territorio peruano, Arica pierde su calidad de capital del departamento frente a la vecina Tacna, debido a su lealtad al rey durante las guerras de la independencia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 3390,
+      "char_end": 3491,
+      "text": "1868\n13 de agosto. Un fuerte terremoto, seguido de un tsunami, destruye parte importante de la ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 3493,
+      "char_end": 3629,
+      "text": "1880\n7 de junio. Arica queda bajo soberanía chilena, luego de que sus tropas vencieran a los defensores peruanos parapetados en el morro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 3631,
+      "char_end": 3933,
+      "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 3935,
+      "char_end": 4117,
+      "text": "1914\nEntra en servicio el ferrocarril de Arica a La Paz, construido por el gobierno chileno como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 4119,
+      "char_end": 4301,
+      "text": "1929\n3 de junio. Tratado entre Perú y Chile que resuelve los límites entre ambas naciones, según el cual Arica queda bajo soberanía chilena y Tacna se reintegra al territorio peruano",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Arica",
+      "type": "PLACE",
+      "forms": [
+        "la ciudad de Arica",
+        "Arica",
+        "el puerto de Arica",
+        "ese puerto"
+      ],
+      "known_as": null,
+      "description": "Ciudad del extremo norte de Chile, fundada en época colonial, chilena desde 1929.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "río Lluta",
+      "type": "PLACE",
+      "forms": [
+        "los ríos Lluta y Azapa",
+        "los ríos Azapa y Lluta",
+        "dichos valles"
+      ],
+      "known_as": null,
+      "description": "Río del norte de Chile cuya desembocadura está cerca de Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Lluta'"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "río Azapa",
+      "type": "PLACE",
+      "forms": [
+        "los ríos Lluta y Azapa",
+        "los ríos Azapa y Lluta",
+        "dichos valles"
+      ],
+      "known_as": null,
+      "description": "Río del norte de Chile cuyo valle colinda con Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Azapa'"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "Virreinato del Perú",
+      "type": "ORG",
+      "forms": [
+        "el Virreinato del Perú"
+      ],
+      "known_as": null,
+      "description": "Virreinato español con capital en Lima, creado en 1542.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e20"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "minas de Potosí",
+      "type": "PLACE",
+      "forms": [
+        "las minas de Potosí",
+        "Potosí"
+      ],
+      "known_as": null,
+      "description": "Famosas minas de plata del Alto Perú (hoy Bolivia).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Cajas Reales de Arica",
+      "type": "ORG",
+      "forms": [
+        "las Cajas Reales de Arica",
+        "las Cajas Reales",
+        "ese establecimiento"
+      ],
+      "known_as": null,
+      "description": "Entidad colonial creada en 1587 para recaudar el quinto real y acuñar la plata en el puerto de Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'ese establecimiento'"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "El Callao",
+      "type": "PLACE",
+      "forms": [
+        "El Callao"
+      ],
+      "known_as": null,
+      "description": "Puerto de Lima, Perú.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Panamá",
+      "type": "PLACE",
+      "forms": [
+        "Panamá",
+        "el istmo"
+      ],
+      "known_as": null,
+      "description": "Istmo centroamericano, paso de la ruta de la plata colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "La Habana",
+      "type": "PLACE",
+      "forms": [
+        "La Habana"
+      ],
+      "known_as": null,
+      "description": "Puerto de Cuba, escala de la ruta colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Sevilla",
+      "type": "PLACE",
+      "forms": [
+        "Sevilla"
+      ],
+      "known_as": null,
+      "description": "Puerto español receptor del comercio colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Cádiz",
+      "type": "PLACE",
+      "forms": [
+        "Cádiz"
+      ],
+      "known_as": null,
+      "description": "Puerto español receptor del comercio colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Arequipa",
+      "type": "PLACE",
+      "forms": [
+        "Arequipa"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur del Perú.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "La Paz",
+      "type": "PLACE",
+      "forms": [
+        "La Paz"
+      ],
+      "known_as": null,
+      "description": "Ciudad del altiplano boliviano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Cochabamba",
+      "type": "PLACE",
+      "forms": [
+        "Cochabamba"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Bolivia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Virreinato de La Plata",
+      "type": "ORG",
+      "forms": [
+        "el Virreinato de la Plata",
+        "el Virreinato de La Plata"
+      ],
+      "known_as": null,
+      "description": "Virreinato español creado en 1776 con capital en Buenos Aires.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Puerto del Río de la Plata, luego capital del Virreinato de La Plata.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Océano Atlántico",
+      "type": "PLACE",
+      "forms": [
+        "el Océano Atlántico"
+      ],
+      "known_as": null,
+      "description": "Océano por donde se desvió la ruta del mineral tras 1776.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "Metrópoli colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú",
+        "el estado peruano"
+      ],
+      "known_as": null,
+      "description": "Estado sudamericano al que perteneció Arica tras la emancipación.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Tacna",
+      "type": "PLACE",
+      "forms": [
+        "Tacna"
+      ],
+      "known_as": null,
+      "description": "Ciudad vecina de Arica, capital del departamento y peruana desde 1929.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Departamento de Arica",
+      "type": "PLACE",
+      "forms": [
+        "el Departamento de Arica",
+        "el departamento de Arica",
+        "el departamento"
+      ],
+      "known_as": null,
+      "description": "División administrativa peruana cuya capital pasó a Tacna en 1828.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Bolivia",
+      "type": "PLACE",
+      "forms": [
+        "Bolivia",
+        "el país altiplánico",
+        "su par boliviano"
+      ],
+      "known_as": null,
+      "description": "País altiplánico vecino de Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Cobija",
+      "type": "PLACE",
+      "forms": [
+        "Cobija"
+      ],
+      "known_as": null,
+      "description": "Puerto que Bolivia desarrolló como salida marítima propia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Iquique",
+      "type": "PLACE",
+      "forms": [
+        "Iquique"
+      ],
+      "known_as": null,
+      "description": "Puerto salitrero del norte que arrebató a Arica el mercado minero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "terremoto de 1868",
+      "type": "EVENT",
+      "forms": [
+        "el terremoto de 1868",
+        "un fuerte terremoto"
+      ],
+      "known_as": null,
+      "description": "Terremoto seguido de tsunami que destruyó parte de Arica el 13 de agosto de 1868.",
+      "time": {
+        "value": "1868-08-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "13 de agosto"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Guerra del Pacífico",
+      "type": "EVENT",
+      "forms": [
+        "la Guerra del Pacífico"
+      ],
+      "known_as": null,
+      "description": "Guerra entre Chile y la alianza Perú-Bolivia (1879-1883), en la que Chile ocupó Arica.",
+      "time": {
+        "value": "1879/1883",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "tratado de 1929",
+      "type": "EVENT",
+      "forms": [
+        "el tratado de 1929",
+        "Tratado entre Perú y Chile"
+      ],
+      "known_as": null,
+      "description": "Tratado del 3 de junio de 1929 que fijó los límites entre Perú y Chile y dejó Arica bajo soberanía chilena.",
+      "time": {
+        "value": "1929-06-03",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "3 de junio"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Ferrocarril Arica-La Paz",
+      "type": "OTHER",
+      "forms": [
+        "el Ferrocarril Arica-La Paz",
+        "el ferrocarril de Arica a La Paz"
+      ],
+      "known_as": null,
+      "description": "Ferrocarril construido por Chile, en servicio desde 1914, que conecta Arica con La Paz.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e13"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Tratado de Paz de 1904",
+      "type": "EVENT",
+      "forms": [
+        "los acuerdos de 1904 entre Chile y Bolivia",
+        "el Tratado de Paz de 1904"
+      ],
+      "known_as": null,
+      "description": "Tratado de 1904 entre Chile y Bolivia que incluyó la obligación de construir el ferrocarril Arica-La Paz.",
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Tratado de Paz de 1904"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Período agroalfarero",
+      "type": "EVENT",
+      "forms": [
+        "Período agroalfarero (Chinchorro)",
+        "Chinchorro"
+      ],
+      "known_as": null,
+      "description": "Período prehispánico (desde ca. 500) de desarrollo agrícola y cerámico en los valles de Arica.",
+      "time": {
+        "value": "500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0500"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '500' does not match the year format"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "culturas Tiahuanaco",
+      "type": "ORG",
+      "forms": [
+        "las culturas Tiahuanaco"
+      ],
+      "known_as": null,
+      "description": "Cultura andina originaria de la cuenca del Titicaca que influyó en Arica hacia 800.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "lago Titicaca",
+      "type": "PLACE",
+      "forms": [
+        "el lago Titicaca"
+      ],
+      "known_as": null,
+      "description": "Lago andino, cuna de la cultura Tiahuanaco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Período preagroalfarero",
+      "type": "EVENT",
+      "forms": [
+        "Período preagroalfarero"
+      ],
+      "known_as": null,
+      "description": "Período prehispánico (ca. 800 a.C.) de cazadores recolectores con agricultura incipiente.",
+      "time": {
+        "value": "-800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-0800"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '-800' does not match the year format",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "culturas regionales",
+      "type": "EVENT",
+      "forms": [
+        "culturas regionales"
+      ],
+      "known_as": null,
+      "description": "Período de desarrollo autónomo de los grupos étnicos locales tras la declinación de Tiahuanaco.",
+      "time": {
+        "value": "1350",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1350"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "incas del Cuzco",
+      "type": "ORG",
+      "forms": [
+        "Los incas del Cuzco",
+        "los incas"
+      ],
+      "known_as": null,
+      "description": "Imperio andino que dominó la región de Arica hacia 1450.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e37"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Cuzco",
+      "type": "PLACE",
+      "forms": [
+        "el Cuzco"
+      ],
+      "known_as": null,
+      "description": "Capital del imperio inca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e38",
+      "name": "Período arcaico",
+      "type": "EVENT",
+      "forms": [
+        "Período arcaico"
+      ],
+      "known_as": null,
+      "description": "Período prehispánico (ca. 3500 a.C.) de cazadores recolectores en la zona de Arica.",
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e39",
+      "name": "Diego de Almagro",
+      "type": "PERSON",
+      "forms": [
+        "Diego de Almagro",
+        "su hueste"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, primer occidental en llegar a Arica en 1536.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Pedro de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "Pedro de Valdivia",
+        "la hueste de Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Conquistador español que pasó por Arica hacia 1540 en camino a Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Corregimiento de Arica",
+      "type": "PLACE",
+      "forms": [
+        "el Corregimiento de Arica"
+      ],
+      "known_as": null,
+      "description": "División administrativa colonial creada en 1565, entre las quebradas de Sama y Camarones.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Lucas Martínez Vegazo",
+      "type": "PERSON",
+      "forms": [
+        "el español Lucas Martínez Vegazo"
+      ],
+      "known_as": null,
+      "description": "Encomendero español vecino de Arequipa, receptor de las comunidades indígenas del Corregimiento de Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Felipe II",
+      "type": "PERSON",
+      "forms": [
+        "El rey Felipe II"
+      ],
+      "known_as": null,
+      "description": "Rey de España que concedió a Arica el título de ciudad en 1570.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Almacenes Reales",
+      "type": "ORG",
+      "forms": [
+        "Almacenes Reales en el puerto de Arica",
+        "institución"
+      ],
+      "known_as": null,
+      "description": "Institución virreinal creada en 1608 que cumplía funciones de aduana en Arica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "morro de Arica",
+      "type": "PLACE",
+      "forms": [
+        "el morro"
+      ],
+      "known_as": null,
+      "description": "Elevación de Arica donde se parapetaron los defensores peruanos en 1880.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'morro de Arica'"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "Tratado de Ancón",
+      "type": "EVENT",
+      "forms": [
+        "el Tratado de Ancón"
+      ],
+      "known_as": null,
+      "description": "Tratado del 20 de octubre de 1883 que puso fin a la guerra entre Chile y Perú.",
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "20 de octubre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "guerras de independencia",
+      "type": "EVENT",
+      "forms": [
+        "las guerras de independencia",
+        "las guerras de la independencia"
+      ],
+      "known_as": null,
+      "description": "Guerras hispanoamericanas de emancipación de España, en las que Arica se mantuvo leal a la causa realista.",
+      "time": {
+        "value": "1810/1824",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e48",
+      "name": "ejército chileno",
+      "type": "ORG",
+      "forms": [
+        "el ejército chileno",
+        "sus tropas"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "grupos atacameños",
+      "type": "ORG",
+      "forms": [
+        "grupos atacameños"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "bandas de cazadores recolectores",
+      "type": "ORG",
+      "forms": [
+        "bandas de cazadores recolectores",
+        "Bandas de cazadores recolectores"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Lima",
+      "type": "PLACE",
+      "forms": [
+        "Lima"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "gobierno chileno",
+      "type": "ORG",
+      "forms": [
+        "el gobierno chileno"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "está emplazada entre",
+      "predicate": "estar emplazado entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Hecho geográfico sin ubicación temporal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 281,
+        "text": "La ciudad de Arica está emplazada entre las desembocaduras de los ríos Lluta y Azapa, en un territorio que, por la calidad de sus suelos y la disponibilidad de agua, contrasta con la aridez predominante en el paisaje, constituyendo un ambiente propicio para el asentamiento humano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "está emplazada entre",
+      "predicate": "estar emplazado entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 281,
+        "text": "La ciudad de Arica está emplazada entre las desembocaduras de los ríos Lluta y Azapa, en un territorio que, por la calidad de sus suelos y la disponibilidad de agua, contrasta con la aridez predominante en el paisaje, constituyendo un ambiente propicio para el asentamiento humano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "adquirió",
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una importante función articuladora en el circuito de circulación de la plata"
+        }
+      ],
+      "time": {
+        "value": "1540/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante el período colonial"
+      },
+      "confidence": 0.85,
+      "notes": "El período colonial se acota por las fechas del documento (llegada española 1540, emancipación).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 453,
+        "char_end": 696,
+        "text": "Durante el período colonial, Arica adquirió una importante función articuladora en el circuito de circulación de la plata, a partir del cual se organizaba la economía del Virreinato del Perú y de todo el monopolio comercial hispano en América.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se extraía en",
+      "predicate": "ser extraído en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Hecho del período colonial, acotado por el circuito Potosí-Arica descrito en el documento.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era trasladada",
+      "predicate": "ser trasladado hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era refinada",
+      "predicate": "ser refinado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"donde\" remite a las Cajas Reales de Arica.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acuñada",
+      "predicate": "ser acuñado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gravada",
+      "predicate": "ser gravado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ser embarcada",
+      "predicate": "ser embarcado hacia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la plata en bruto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 697,
+        "char_end": 1059,
+        "text": "Para resguardar los derechos de la corona sobre la producción de metales (quinto real), la plata en bruto que se extraía en las minas de Potosí era trasladada en caravanas de mulas hasta las Cajas Reales de Arica, donde era refinada, acuñada y gravada, para luego ser embarcada hacia El Callao y atender las necesidades financieras de la administración colonial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "seguía a",
+      "predicate": "seguir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La ruta"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Ruta de la plata del período colonial descrita en la unidad anterior.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1060,
+        "char_end": 1201,
+        "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "atravesaba",
+      "predicate": "atravesar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La ruta"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"el istmo\" es Panamá según el inventario.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1060,
+        "char_end": 1201,
+        "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuaba hacia",
+      "predicate": "continuar hacia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La ruta"
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1060,
+        "char_end": 1201,
+        "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dirigía a",
+      "predicate": "dirigirse a los puertos españoles de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La ruta"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo \"los puertos españoles de\" pasa al predicado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1060,
+        "char_end": 1201,
+        "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dirigía a",
+      "predicate": "dirigirse a los puertos españoles de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La ruta"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1060,
+        "char_end": 1201,
+        "text": "La ruta seguía a Panamá, atravesaba el istmo y continuaba hacia La Habana, desde donde se dirigía a los puertos españoles de Sevilla y Cádiz.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "generó",
+      "predicate": "generar una intensa actividad en torno a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Este flujo"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: \"una intensa actividad en torno al\" pasa al predicado; \"el puerto de Arica\" es e1.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1203,
+        "char_end": 1393,
+        "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sostenía vínculos comerciales con",
+      "predicate": "sostener vínculos comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "\"el que\" remite al puerto de Arica.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1203,
+        "char_end": 1393,
+        "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sostenía vínculos comerciales con",
+      "predicate": "sostener vínculos comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1203,
+        "char_end": 1393,
+        "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sostenía vínculos comerciales con",
+      "predicate": "sostener vínculos comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1203,
+        "char_end": 1393,
+        "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sostenía vínculos comerciales con",
+      "predicate": "sostener vínculos comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545/1770",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1203,
+        "char_end": 1393,
+        "text": "Este flujo generó una intensa actividad en torno al puerto de Arica, el que además sostenía vínculos comerciales con regiones tan distantes como Arequipa, La Paz, Cochabamba e incluso Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se prolongó",
+      "predicate": "prolongarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La prosperidad"
+        }
+      ],
+      "time": {
+        "value": "1770/1779",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "hasta la década de 1770"
+      },
+      "confidence": 0.85,
+      "notes": "La expresión temporal va en time, no como participante.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1570,
+        "text": "La prosperidad se prolongó hasta la década de 1770, cuando la creación del Virreinato de la Plata desvió la ruta del mineral hacia el Océano Atlántico a través de Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "desvió",
+      "predicate": "desviar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la ruta del mineral"
+        }
+      ],
+      "time": {
+        "value": "1770/1779",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la década de 1770"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1570,
+        "text": "La prosperidad se prolongó hasta la década de 1770, cuando la creación del Virreinato de la Plata desvió la ruta del mineral hacia el Océano Atlántico a través de Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desvió",
+      "predicate": "desviar hacia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1770/1779",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la década de 1770"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1570,
+        "text": "La prosperidad se prolongó hasta la década de 1770, cuando la creación del Virreinato de la Plata desvió la ruta del mineral hacia el Océano Atlántico a través de Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desvió",
+      "predicate": "desviar a través de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1770/1779",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la década de 1770"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1570,
+        "text": "La prosperidad se prolongó hasta la década de 1770, cuando la creación del Virreinato de la Plata desvió la ruta del mineral hacia el Océano Atlántico a través de Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "logró conservar",
+      "predicate": "conservar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "parte de su actividad"
+        }
+      ],
+      "time": {
+        "value": "1770/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"la ciudad\" es Arica; \"logró\" se omite; el hecho sigue a la década de 1770 descrita en la unidad anterior.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1571,
+        "char_end": 1846,
+        "text": "Aunque seriamente lesionada en su base económica, la ciudad logró conservar parte de su actividad gracias a que continuó atendiendo la demanda por servicios portuarios de provincias vecinas, especialmente aquella originada en las emergentes industrias del guano y el salitre.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuó atendiendo",
+      "predicate": "continuar atendiendo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la demanda por servicios portuarios de provincias vecinas"
+        }
+      ],
+      "time": {
+        "value": "1770/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El literal no contiene entidades del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1571,
+        "char_end": 1846,
+        "text": "Aunque seriamente lesionada en su base económica, la ciudad logró conservar parte de su actividad gracias a que continuó atendiendo la demanda por servicios portuarios de provincias vecinas, especialmente aquella originada en las emergentes industrias del guano y el salitre.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasó a formar parte del estado peruano",
+      "predicate": "pasar a formar parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La cronología [27] fecha la integración al territorio peruano en 1828.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1848,
+        "char_end": 2164,
+        "text": "Luego de la emancipación de España, Arica pasó a formar parte del estado peruano, aunque sin las atribuciones administrativas que había ostentado en el pasado, pues por su lealtad a la causa realista durante las guerras de independencia, la ciudad debió ceder a Tacna la calidad de capital del Departamento de Arica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debió ceder a Tacna",
+      "predicate": "ceder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el objeto completo es 'la calidad de capital del Departamento de Arica'; se separa en dos tripletas. La cronología [27] fecha el hecho en 1828.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1848,
+        "char_end": 2164,
+        "text": "Luego de la emancipación de España, Arica pasó a formar parte del estado peruano, aunque sin las atribuciones administrativas que había ostentado en el pasado, pues por su lealtad a la causa realista durante las guerras de independencia, la ciudad debió ceder a Tacna la calidad de capital del Departamento de Arica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debió ceder",
+      "predicate": "ceder la calidad de capital de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'la calidad de capital del Departamento de Arica'.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1848,
+        "char_end": 2164,
+        "text": "Luego de la emancipación de España, Arica pasó a formar parte del estado peruano, aunque sin las atribuciones administrativas que había ostentado en el pasado, pues por su lealtad a la causa realista durante las guerras de independencia, la ciudad debió ceder a Tacna la calidad de capital del Departamento de Arica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "privilegió sus exportaciones por",
+      "predicate": "privilegiar sus exportaciones por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828/1879",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Contexto posterior a la emancipación y anterior a la Guerra del Pacífico.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2165,
+        "char_end": 2347,
+        "text": "En relación con el comercio, Perú privilegió sus exportaciones por El Callao; Bolivia decidió desarrollar un puerto propio en Cobija; y al sur, Iquique le arrebató el mercado minero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decidió desarrollar un puerto propio en",
+      "predicate": "decidir desarrollar un puerto propio en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828/1879",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'un puerto propio' pasa al predicado; el verbo 'decidió' se conserva porque es una decisión.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2165,
+        "char_end": 2347,
+        "text": "En relación con el comercio, Perú privilegió sus exportaciones por El Callao; Bolivia decidió desarrollar un puerto propio en Cobija; y al sur, Iquique le arrebató el mercado minero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "arrebató el mercado minero",
+      "predicate": "arrebatar el mercado minero a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828/1879",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El pronombre 'le' se resuelve como Arica, sujeto del párrafo sobre la declinación ariqueña.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2165,
+        "char_end": 2347,
+        "text": "En relación con el comercio, Perú privilegió sus exportaciones por El Callao; Bolivia decidió desarrollar un puerto propio en Cobija; y al sur, Iquique le arrebató el mercado minero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruyó",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "parte importante de sus construcciones"
+        }
+      ],
+      "time": {
+        "value": "1868",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el terremoto de 1868"
+      },
+      "confidence": 0.95,
+      "notes": "'sus construcciones' se refiere a Arica.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2348,
+        "char_end": 2540,
+        "text": "La declinación ariqueña alcanzó su nivel más bajo con el terremoto de 1868 que, seguido de un tsunami, destruyó parte importante de sus construcciones e inutilizó las instalaciones portuarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inutilizó",
+      "predicate": "inutilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las instalaciones portuarias"
+        }
+      ],
+      "time": {
+        "value": "1868",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el terremoto de 1868"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2348,
+        "char_end": 2540,
+        "text": "La declinación ariqueña alcanzó su nivel más bajo con el terremoto de 1868 que, seguido de un tsunami, destruyó parte importante de sus construcciones e inutilizó las instalaciones portuarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "seguido de",
+      "predicate": "ser seguido de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un tsunami"
+        }
+      ],
+      "time": {
+        "value": "1868",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el terremoto de 1868"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2348,
+        "char_end": 2540,
+        "text": "La declinación ariqueña alcanzó su nivel más bajo con el terremoto de 1868 que, seguido de un tsunami, destruyó parte importante de sus construcciones e inutilizó las instalaciones portuarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue ocupada por",
+      "predicate": "ser ocupado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879/1883",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante la Guerra del Pacífico"
+      },
+      "confidence": 0.9,
+      "notes": "La ocupación ocurre durante la Guerra del Pacífico; la cronología la fecha en 1880.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2542,
+        "char_end": 2786,
+        "text": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se integró definitivamente al territorio nacional",
+      "predicate": "integrarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'el territorio nacional' es Chile; la fecha viene del tratado de 1929.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2542,
+        "char_end": 2786,
+        "text": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fijaron",
+      "predicate": "fijar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los límites entre ambas naciones"
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Fecha tomada del tratado de 1929.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2542,
+        "char_end": 2786,
+        "text": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fijaron",
+      "predicate": "fijar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los límites entre ambas naciones"
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Fecha tomada del tratado de 1929.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2542,
+        "char_end": 2786,
+        "text": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le devolvieron el acceso",
+      "predicate": "devolver el acceso a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1914"
+      },
+      "confidence": 0.85,
+      "notes": "El pronombre 'le' se resuelve como la ciudad de Arica.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2787,
+        "char_end": 3094,
+        "text": "La administración chilena permitió a la ciudad recuperar algunas vinculaciones comerciales perdidas, ya que la entrada en servicio del Ferrocarril Arica-La Paz en 1914 -como parte de los acuerdos de 1904 entre Chile y Bolivia- le devolvieron el acceso al traslado del comercio exterior del país altiplánico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le devolvieron",
+      "predicate": "devolver",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el acceso al traslado del comercio exterior del país altiplánico"
+        }
+      ],
+      "time": {
+        "value": "1914",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1914"
+      },
+      "confidence": 0.85,
+      "notes": "'el país altiplánico' es Bolivia, pero el objeto completo es un literal que no contiene formas del inventario.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2787,
+        "char_end": 3094,
+        "text": "La administración chilena permitió a la ciudad recuperar algunas vinculaciones comerciales perdidas, ya que la entrada en servicio del Ferrocarril Arica-La Paz en 1914 -como parte de los acuerdos de 1904 entre Chile y Bolivia- le devolvieron el acceso al traslado del comercio exterior del país altiplánico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e23"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "como parte de",
+      "predicate": "formar parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1914"
+      },
+      "confidence": 0.85,
+      "notes": "'los acuerdos de 1904 entre Chile y Bolivia' es el Tratado de Paz de 1904.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2787,
+        "char_end": 3094,
+        "text": "La administración chilena permitió a la ciudad recuperar algunas vinculaciones comerciales perdidas, ya que la entrada en servicio del Ferrocarril Arica-La Paz en 1914 -como parte de los acuerdos de 1904 entre Chile y Bolivia- le devolvieron el acceso al traslado del comercio exterior del país altiplánico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permitió a la ciudad recuperar",
+      "predicate": "recuperar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "algunas vinculaciones comerciales perdidas"
+        }
+      ],
+      "time": {
+        "value": "1914",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto 'la administración chilena' no es entidad del inventario; se extrae el hecho de Arica como recuperador, fechado por la entrada en servicio del ferrocarril.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2787,
+        "char_end": 3094,
+        "text": "La administración chilena permitió a la ciudad recuperar algunas vinculaciones comerciales perdidas, ya que la entrada en servicio del Ferrocarril Arica-La Paz en 1914 -como parte de los acuerdos de 1904 entre Chile y Bolivia- le devolvieron el acceso al traslado del comercio exterior del país altiplánico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permite la estabilización",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la estabilización de los asentamientos en la parte inferior de los valles de Azapa y Lluta"
+        }
+      ],
+      "time": {
+        "value": "500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0500"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto gramatical es 'el desarrollo de la agricultura y la ganadería', sin entidad; el hecho se atribuye al período que encabeza la entrada.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 432,
+        "text": "0500\nPeríodo agroalfarero (Chinchorro). El desarrollo de la agricultura y la ganadería permite la estabilización de los asentamientos en la parte inferior de los valles de Azapa y Lluta. Las comunidades que allí habitan comienzan a producir artefactos cerámicos que emplean en asuntos cotidianos y para fines rituales. El desarrollo cultural de estas etnias es afianzado por la influencia de grupos atacameños que llegan a la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "es afianzado por",
+      "predicate": "afianzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e49",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el desarrollo cultural de estas etnias"
+        }
+      ],
+      "time": {
+        "value": "500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0500"
+      },
+      "confidence": 0.8,
+      "notes": "Los grupos atacameños no estaban en el inventario; se declaran como n1.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 432,
+        "text": "0500\nPeríodo agroalfarero (Chinchorro). El desarrollo de la agricultura y la ganadería permite la estabilización de los asentamientos en la parte inferior de los valles de Azapa y Lluta. Las comunidades que allí habitan comienzan a producir artefactos cerámicos que emplean en asuntos cotidianos y para fines rituales. El desarrollo cultural de estas etnias es afianzado por la influencia de grupos atacameños que llegan a la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "Llegan al sector de Arica",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0800"
+      },
+      "confidence": 0.95,
+      "notes": "'colonos de las culturas Tiahuanaco': el sujeto son las culturas Tiahuanaco; 'el sector de Arica' se resuelve como Arica.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 434,
+        "char_end": 682,
+        "text": "0800\nLlegan al sector de Arica colonos de las culturas Tiahuanaco, provenientes de la cuenca del lago Titicaca. Su influencia se manifiesta en el refinamiento de las técnicas cerámicas y en el perfeccionamiento de las técnicas agrícolas y ganaderas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "provenientes de",
+      "predicate": "provenir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0800"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 434,
+        "char_end": 682,
+        "text": "0800\nLlegan al sector de Arica colonos de las culturas Tiahuanaco, provenientes de la cuenca del lago Titicaca. Su influencia se manifiesta en el refinamiento de las técnicas cerámicas y en el perfeccionamiento de las técnicas agrícolas y ganaderas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se manifiesta en",
+      "predicate": "manifestarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el refinamiento de las técnicas cerámicas"
+        }
+      ],
+      "time": {
+        "value": "800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0800"
+      },
+      "confidence": 0.9,
+      "notes": "'Su influencia' se resuelve como la de las culturas Tiahuanaco.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 434,
+        "char_end": 682,
+        "text": "0800\nLlegan al sector de Arica colonos de las culturas Tiahuanaco, provenientes de la cuenca del lago Titicaca. Su influencia se manifiesta en el refinamiento de las técnicas cerámicas y en el perfeccionamiento de las técnicas agrícolas y ganaderas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se manifiesta en",
+      "predicate": "manifestarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el perfeccionamiento de las técnicas agrícolas y ganaderas"
+        }
+      ],
+      "time": {
+        "value": "800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0800"
+      },
+      "confidence": 0.9,
+      "notes": "'Su influencia' se resuelve como la de las culturas Tiahuanaco.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 434,
+        "char_end": 682,
+        "text": "0800\nLlegan al sector de Arica colonos de las culturas Tiahuanaco, provenientes de la cuenca del lago Titicaca. Su influencia se manifiesta en el refinamiento de las técnicas cerámicas y en el perfeccionamiento de las técnicas agrícolas y ganaderas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "logran domesticar",
+      "predicate": "domesticar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "algunas especies vegetales"
+        }
+      ],
+      "time": {
+        "value": "-800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-0800"
+      },
+      "confidence": 0.85,
+      "notes": "'Bandas de cazadores recolectores' no estaban en el inventario; se declaran como n2. 'logran' se omite.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 684,
+        "char_end": 935,
+        "text": "-0800\nPeríodo preagroalfarero. Las bandas de cazadores recolectores logran domesticar algunas especies vegetales y se asientan en la desembocadura de los ríos Lluta y Azapa, combinando una incipiente actividad agrícola con la caza, pesca y recolección",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se asientan en",
+      "predicate": "asentarse en la desembocadura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-0800"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la desembocadura de' pasa al predicado; una tripleta por cada río coordinado.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 684,
+        "char_end": 935,
+        "text": "-0800\nPeríodo preagroalfarero. Las bandas de cazadores recolectores logran domesticar algunas especies vegetales y se asientan en la desembocadura de los ríos Lluta y Azapa, combinando una incipiente actividad agrícola con la caza, pesca y recolección",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se asientan en",
+      "predicate": "asentarse en la desembocadura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-0800"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la desembocadura de' pasa al predicado; una tripleta por cada río coordinado.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 684,
+        "char_end": 935,
+        "text": "-0800\nPeríodo preagroalfarero. Las bandas de cazadores recolectores logran domesticar algunas especies vegetales y se asientan en la desembocadura de los ríos Lluta y Azapa, combinando una incipiente actividad agrícola con la caza, pesca y recolección",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "combinando",
+      "predicate": "combinar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una incipiente actividad agrícola con la caza, pesca y recolección"
+        }
+      ],
+      "time": {
+        "value": "-800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-0800"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 684,
+        "char_end": 935,
+        "text": "-0800\nPeríodo preagroalfarero. Las bandas de cazadores recolectores logran domesticar algunas especies vegetales y se asientan en la desembocadura de los ríos Lluta y Azapa, combinando una incipiente actividad agrícola con la caza, pesca y recolección",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-800' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "permite",
+      "predicate": "permitir la declinación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el desarrollo autónomo de los grupos étnicos locales"
+        }
+      ],
+      "time": {
+        "value": "1350",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1350"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sujeto 'la declinación de las culturas Tiahuanaco' pasa su sustantivo principal al predicado y la entidad e32 queda como participante.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 937,
+        "char_end": 1124,
+        "text": "1350\nLa declinación de las culturas Tiahuanaco permite el desarrollo autónomo de los grupos étnicos locales, dando lugar al período que los antropólogos han denominado culturas regionales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dando lugar al período que los antropólogos han denominado",
+      "predicate": "dar lugar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1350",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1350"
+      },
+      "confidence": 0.8,
+      "notes": "Lo que da lugar a las culturas regionales es la declinación de las culturas Tiahuanaco; se resuelve el sujeto elidido del gerundio como e32.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 937,
+        "char_end": 1124,
+        "text": "1350\nLa declinación de las culturas Tiahuanaco permite el desarrollo autónomo de los grupos étnicos locales, dando lugar al período que los antropólogos han denominado culturas regionales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dominan",
+      "predicate": "dominar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la región"
+        }
+      ],
+      "time": {
+        "value": "1450",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1450"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1126,
+        "char_end": 1216,
+        "text": "1450\nLos incas del Cuzco dominan la región e integran las culturas regionales a su imperio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "integran",
+      "predicate": "integrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1450",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1450"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1126,
+        "char_end": 1216,
+        "text": "1450\nLos incas del Cuzco dominan la región e integran las culturas regionales a su imperio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "integran",
+      "predicate": "integrar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su imperio"
+        }
+      ],
+      "time": {
+        "value": "1450",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1450"
+      },
+      "confidence": 0.8,
+      "notes": "Tercer participante del hecho de integración; 'su' remite a los incas.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 1126,
+        "char_end": 1216,
+        "text": "1450\nLos incas del Cuzco dominan la región e integran las culturas regionales a su imperio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recorren",
+      "predicate": "recorrer la zona de la desembocadura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la zona de la desembocadura de' pasa al predicado; una tripleta por cada río coordinado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "recorren",
+      "predicate": "recorrer la zona de la desembocadura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la zona de la desembocadura de' pasa al predicado; una tripleta por cada río coordinado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "pescando",
+      "predicate": "pescar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho de un solo participante, en gerundio.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "recolectando",
+      "predicate": "recolectar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "mariscos y algas"
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se internan por",
+      "predicate": "internarse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto gramatical es 'algunos de sus miembros', sin entidad; se atribuye a las bandas. 'dichos valles' se resuelve por los ríos Azapa y Lluta.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se internan por",
+      "predicate": "internarse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto gramatical es 'algunos de sus miembros', sin entidad; se atribuye a las bandas. 'dichos valles' se resuelve por los ríos Azapa y Lluta.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "cazando",
+      "predicate": "cazar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "animales"
+        }
+      ],
+      "time": {
+        "value": "-3500",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "-3500"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto gramatical es 'algunos de sus miembros', sin entidad; se atribuye a las bandas.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1218,
+        "char_end": 1451,
+        "text": "-3500\nPeríodo arcaico. Bandas de cazadores recolectores recorren la zona de la desembocadura de los ríos Azapa y Lluta, pescando y recolectando mariscos y algas. Algunos de sus miembros se internan por dichos valles, cazando animales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '-3500' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "son los primeros occidentales en llegar a Arica",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1536",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1536"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto coordinado 'Diego de Almagro y su hueste'; el inventario une ambas formas a e39.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1453,
+        "char_end": 1665,
+        "text": "1536\nDiego de Almagro y su hueste son los primeros occidentales en llegar a Arica, en su camino de regreso al Perú desde Chile. Cuatro años más tarde pasa la hueste de Pedro de Valdivia, aunque en sentido inverso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en su camino de regreso al Perú desde Chile",
+      "predicate": "regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1536",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1536"
+      },
+      "confidence": 0.8,
+      "notes": "El hecho va en una aposición ('en su camino de regreso al Perú desde Chile').",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1453,
+        "char_end": 1665,
+        "text": "1536\nDiego de Almagro y su hueste son los primeros occidentales en llegar a Arica, en su camino de regreso al Perú desde Chile. Cuatro años más tarde pasa la hueste de Pedro de Valdivia, aunque en sentido inverso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en su camino de regreso al Perú desde Chile",
+      "predicate": "regresar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1536",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1536"
+      },
+      "confidence": 0.8,
+      "notes": "El hecho va en una aposición ('en su camino de regreso al Perú desde Chile').",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1453,
+        "char_end": 1665,
+        "text": "1536\nDiego de Almagro y su hueste son los primeros occidentales en llegar a Arica, en su camino de regreso al Perú desde Chile. Cuatro años más tarde pasa la hueste de Pedro de Valdivia, aunque en sentido inverso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa",
+      "predicate": "pasar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Cuatro años más tarde"
+      },
+      "confidence": 0.75,
+      "notes": "El lugar de paso (Arica) está elidido y se resuelve por el contexto de la entrada; 1540 = 1536 + cuatro años.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1453,
+        "char_end": 1665,
+        "text": "1536\nDiego de Almagro y su hueste son los primeros occidentales en llegar a Arica, en su camino de regreso al Perú desde Chile. Cuatro años más tarde pasa la hueste de Pedro de Valdivia, aunque en sentido inverso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'por'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser fundado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.9,
+      "notes": "Convención nominal sin verbo ('Fundación del puerto de Arica'); el fundador no se menciona.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permite emerger como",
+      "predicate": "emerger como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un eje de las comunicaciones"
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto gramatical es 'su localización', atributo de Arica; 'le' remite al puerto.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permite emerger como",
+      "predicate": "emerger como un eje del traslado de bienes entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'las minas de Potosí' es entidad y se separa del literal; Lima no estaba en el inventario y se declara como n3.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permite emerger como",
+      "predicate": "emerger como un eje del traslado de bienes entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e51",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: Lima no estaba en el inventario y se declara como n3.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convierten al lugar en",
+      "predicate": "ser convertido en una escala obligada en la ruta terrestre entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto gramatical es 'la producción agrícola de sus valles y su disposición de agua', sin entidad; 'al lugar' es Arica. Regla 4: 'Perú' se separa del literal.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convierten al lugar en",
+      "predicate": "ser convertido en una escala obligada en la ruta terrestre entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto gramatical es 'la producción agrícola de sus valles y su disposición de agua', sin entidad; 'al lugar' es Arica. Regla 4: 'Chile' se separa del literal.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1667,
+        "char_end": 1982,
+        "text": "1545\nFundación del puerto de Arica. Su localización le permite emerger como un eje de las comunicaciones y el traslado de bienes entre las minas de Potosí y Lima. Además, la producción agrícola de sus valles y su disposición de agua convierten al lugar en una escala obligada en la ruta terrestre entre Perú y Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se crea",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1565",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1565"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1984,
+        "char_end": 2230,
+        "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las quebradas de Sama"
+        }
+      ],
+      "time": {
+        "value": "1565",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1565"
+      },
+      "confidence": 0.9,
+      "notes": "Las quebradas de Sama no son entidades del inventario.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1984,
+        "char_end": 2230,
+        "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprende",
+      "predicate": "comprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las quebradas de Sama por el norte y Camarones por el sur"
+        }
+      ],
+      "time": {
+        "value": "1565",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1565"
+      },
+      "confidence": 0.7,
+      "notes": "Alternativa: solo la primera quebrada como objeto; Camarones tampoco es entidad.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1984,
+        "char_end": 2230,
+        "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son entregadas en encomienda",
+      "predicate": "ser entregado en encomienda a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Las comunidades indígenas que habitan el territorio"
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1565",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1565"
+      },
+      "confidence": 0.9,
+      "notes": "Las comunidades indígenas no son una entidad del inventario.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1984,
+        "char_end": 2230,
+        "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vecino de",
+      "predicate": "ser vecino de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Dato de paso en aposición; la unidad no lo fecha.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1984,
+        "char_end": 2230,
+        "text": "1565\nSe crea el Corregimiento de Arica, que comprende las quebradas de Sama por el norte y Camarones por el sur. Las comunidades indígenas que habitan el territorio son entregadas en encomienda al español Lucas Martínez Vegazo, vecino de Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concede a",
+      "predicate": "conceder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1570",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1570"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 2232,
+        "char_end": 2289,
+        "text": "1570\nEl rey Felipe II concede a Arica el título de ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concede",
+      "predicate": "conceder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el título de ciudad"
+        }
+      ],
+      "time": {
+        "value": "1570",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1570"
+      },
+      "confidence": 0.9,
+      "notes": "El título de ciudad no es entidad.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 2232,
+        "char_end": 2289,
+        "text": "1570\nEl rey Felipe II concede a Arica el título de ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la creación de las Cajas Reales en ese puerto",
+      "predicate": "ser creado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1587",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1587"
+      },
+      "confidence": 0.9,
+      "notes": "Creación expresada como sustantivo; 'ese puerto' es Arica.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 2291,
+        "char_end": 2634,
+        "text": "1587\nLa importancia de Arica en el flujo de circulación de la plata entre el Alto y el Bajo Perú queda en evidencia con la creación de las Cajas Reales en ese puerto, entidad encargada de recaudar el 20% (o quinto real) a la producción de metales preciosos. En este establecimiento se acuña el mineral con el mercurio que llega desde El Callao",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entidad encargada de recaudar",
+      "predicate": "ser encargado de recaudar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el 20% (o quinto real) a la producción de metales preciosos"
+        }
+      ],
+      "time": {
+        "value": "1587",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1587"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 2291,
+        "char_end": 2634,
+        "text": "1587\nLa importancia de Arica en el flujo de circulación de la plata entre el Alto y el Bajo Perú queda en evidencia con la creación de las Cajas Reales en ese puerto, entidad encargada de recaudar el 20% (o quinto real) a la producción de metales preciosos. En este establecimiento se acuña el mineral con el mercurio que llega desde El Callao",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se acuña",
+      "predicate": "ser acuñado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el mineral"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1587",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1587"
+      },
+      "confidence": 0.85,
+      "notes": "'Este establecimiento' son las Cajas Reales.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 2291,
+        "char_end": 2634,
+        "text": "1587\nLa importancia de Arica en el flujo de circulación de la plata entre el Alto y el Bajo Perú queda en evidencia con la creación de las Cajas Reales en ese puerto, entidad encargada de recaudar el 20% (o quinto real) a la producción de metales preciosos. En este establecimiento se acuña el mineral con el mercurio que llega desde El Callao",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega desde",
+      "predicate": "llegar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el mercurio"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Dato de paso en relativa; no fechado por la entrada.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 2291,
+        "char_end": 2634,
+        "text": "1587\nLa importancia de Arica en el flujo de circulación de la plata entre el Alto y el Bajo Perú queda en evidencia con la creación de las Cajas Reales en ese puerto, entidad encargada de recaudar el 20% (o quinto real) a la producción de metales preciosos. En este establecimiento se acuña el mineral con el mercurio que llega desde El Callao",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disponer la creación de Almacenes Reales en el puerto de Arica",
+      "predicate": "disponer la creación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las autoridades virreinales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1608",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1608"
+      },
+      "confidence": 0.85,
+      "notes": "Las autoridades virreinales no son entidad del inventario.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 2636,
+        "char_end": 2855,
+        "text": "1608\nEl considerable tráfico a través del circuito Potosí-Arica-El Callao, mueve a las autoridades virreinales a disponer la creación de Almacenes Reales en el puerto de Arica, institución que cumple funciones de aduana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la creación de Almacenes Reales en el puerto de Arica",
+      "predicate": "ser creado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1608",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1608"
+      },
+      "confidence": 0.9,
+      "notes": "'El puerto de Arica' es Arica.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 2636,
+        "char_end": 2855,
+        "text": "1608\nEl considerable tráfico a través del circuito Potosí-Arica-El Callao, mueve a las autoridades virreinales a disponer la creación de Almacenes Reales en el puerto de Arica, institución que cumple funciones de aduana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cumple",
+      "predicate": "cumplir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "funciones de aduana"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Dato de paso en relativa; la unidad no lo fecha.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 2636,
+        "char_end": 2855,
+        "text": "1608\nEl considerable tráfico a través del circuito Potosí-Arica-El Callao, mueve a las autoridades virreinales a disponer la creación de Almacenes Reales en el puerto de Arica, institución que cumple funciones de aduana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La creación del Virreinato de La Plata aparta",
+      "predicate": "apartar el flujo de la plata de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.8,
+      "notes": "La creación del virreinato como agente; regla 4 sobre 'el flujo de la plata del puerto de Arica'.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La creación del Virreinato de La Plata",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tiene a",
+      "predicate": "tener como lugar de transferencia a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: Arica, a partir de entonces.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hacia España",
+      "predicate": "tener como lugar de transferencia hacia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.6,
+      "notes": "Segundo participante del mismo hecho de transferencia.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entra en",
+      "predicate": "entrar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un período de decadencia"
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gracias a sus vinculaciones comerciales con",
+      "predicate": "tener vinculaciones comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a lo largo del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gracias a sus vinculaciones comerciales con",
+      "predicate": "tener vinculaciones comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a lo largo del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gracias a sus vinculaciones comerciales con",
+      "predicate": "tener vinculaciones comerciales con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a lo largo del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 2857,
+        "char_end": 3204,
+        "text": "1767\nLa creación del Virreinato de La Plata aparta el flujo de la plata del puerto de Arica; a partir de entonces, tiene a Buenos Aires como lugar de transferencia hacia España. Arica entra en un período de decadencia que se mitiga a lo largo del siglo XIX, gracias a sus vinculaciones comerciales con las regiones de La Paz, Cochabamba y Arequipa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Integrada al territorio peruano",
+      "predicate": "ser integrado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1828"
+      },
+      "confidence": 0.9,
+      "notes": "'El territorio peruano' es Perú.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 3206,
+        "char_end": 3388,
+        "text": "1828\nIntegrada al territorio peruano, Arica pierde su calidad de capital del departamento frente a la vecina Tacna, debido a su lealtad al rey durante las guerras de la independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pierde",
+      "predicate": "perder su calidad de capital de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1828"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'su calidad de capital del departamento'.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 3206,
+        "char_end": 3388,
+        "text": "1828\nIntegrada al territorio peruano, Arica pierde su calidad de capital del departamento frente a la vecina Tacna, debido a su lealtad al rey durante las guerras de la independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "frente a la vecina Tacna",
+      "predicate": "perder frente a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1828",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1828"
+      },
+      "confidence": 0.7,
+      "notes": "Tacna como beneficiaria de la pérdida; el texto la presenta como 'frente a'.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 3206,
+        "char_end": 3388,
+        "text": "1828\nIntegrada al territorio peruano, Arica pierde su calidad de capital del departamento frente a la vecina Tacna, debido a su lealtad al rey durante las guerras de la independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debido a su lealtad al rey",
+      "predicate": "tener lealtad a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el rey"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La lealtad es de las guerras de la independencia, anteriores a 1828; no puedo acotar mejor.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 3206,
+        "char_end": 3388,
+        "text": "1828\nIntegrada al territorio peruano, Arica pierde su calidad de capital del departamento frente a la vecina Tacna, debido a su lealtad al rey durante las guerras de la independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruye",
+      "predicate": "destruir parte importante de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1868-08-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1868 13 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'parte importante de la ciudad'.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 3390,
+        "char_end": 3491,
+        "text": "1868\n13 de agosto. Un fuerte terremoto, seguido de un tsunami, destruye parte importante de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "seguido de",
+      "predicate": "ser seguido de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un tsunami"
+        }
+      ],
+      "time": {
+        "value": "1868-08-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1868 13 de agosto"
+      },
+      "confidence": 0.9,
+      "notes": "El tsunami no es entidad con nombre propio.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 3390,
+        "char_end": 3491,
+        "text": "1868\n13 de agosto. Un fuerte terremoto, seguido de un tsunami, destruye parte importante de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "queda bajo soberanía",
+      "predicate": "quedar bajo soberanía de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880-06-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1880 7 de junio"
+      },
+      "confidence": 0.95,
+      "notes": "'Soberanía chilena' => Chile.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 3493,
+        "char_end": 3629,
+        "text": "1880\n7 de junio. Arica queda bajo soberanía chilena, luego de que sus tropas vencieran a los defensores peruanos parapetados en el morro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vencieran a",
+      "predicate": "vencer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los defensores peruanos"
+        }
+      ],
+      "time": {
+        "value": "1880-06-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1880 7 de junio"
+      },
+      "confidence": 0.9,
+      "notes": "'Sus tropas' son las del ejército chileno; los defensores peruanos no son entidad.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 3493,
+        "char_end": 3629,
+        "text": "1880\n7 de junio. Arica queda bajo soberanía chilena, luego de que sus tropas vencieran a los defensores peruanos parapetados en el morro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "parapetados en",
+      "predicate": "estar parapetado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los defensores peruanos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880-06-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1880 7 de junio"
+      },
+      "confidence": 0.8,
+      "notes": "Dato de paso en participio, fechado por el hecho que narra la entrada.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 3493,
+        "char_end": 3629,
+        "text": "1880\n7 de junio. Arica queda bajo soberanía chilena, luego de que sus tropas vencieran a los defensores peruanos parapetados en el morro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se firma",
+      "predicate": "ser firmado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina con las hostilidades entre",
+      "predicate": "terminar con las hostilidades entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: Chile y Perú como participantes coordinados del mismo hecho.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina con las hostilidades entre",
+      "predicate": "terminar con las hostilidades entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "queda provisoriamente bajo dominio",
+      "predicate": "quedar bajo dominio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.9,
+      "notes": "'Dominio chileno' => Chile.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se resuelve efectuar",
+      "predicate": "resolver efectuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un plebiscito"
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: lo resuelto en el tratado; el plebiscito mismo es solo proyectado.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para decidir",
+      "predicate": "resolver efectuar un plebiscito para decidir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "qué nación tendrá la soberanía definitiva sobre el territorio"
+        }
+      ],
+      "time": {
+        "value": "1883-10-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1883 20 de octubre"
+      },
+      "confidence": 0.6,
+      "notes": "Subordinada de contenido como literal.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3933,
+        "text": "1883\n20 de octubre. Se firma el Tratado de Ancón que termina con las hostilidades entre Chile y Perú. El departamento de Arica queda provisoriamente bajo dominio chileno, pero se resuelve efectuar un plebiscito en diez años más para decidir qué nación tendrá la soberanía definitiva sobre el territorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Entra en servicio",
+      "predicate": "entrar en servicio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1914"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 3935,
+        "char_end": 4117,
+        "text": "1914\nEntra en servicio el ferrocarril de Arica a La Paz, construido por el gobierno chileno como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "construido por",
+      "predicate": "construir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904/1914",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente ('construido por el gobierno chileno') escrita en activa. La construcción no está fechada; se acota entre el tratado de 1904 y la entrada en servicio en 1914.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 3935,
+        "char_end": 4117,
+        "text": "1914\nEntra en servicio el ferrocarril de Arica a La Paz, construido por el gobierno chileno como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "suscritas con",
+      "predicate": "suscribir obligaciones con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el Tratado de Paz de 1904"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'las obligaciones suscritas con su par boliviano' deja 'obligaciones' en el predicado; 'su par boliviano' se resuelve como Bolivia (e23) y el sujeto elidido es el gobierno chileno.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 3935,
+        "char_end": 4117,
+        "text": "1914\nEntra en servicio el ferrocarril de Arica a La Paz, construido por el gobierno chileno como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "suscritas ... en",
+      "predicate": "suscribir obligaciones en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el Tratado de Paz de 1904"
+      },
+      "confidence": 0.8,
+      "notes": "Las obligaciones fueron suscritas en el Tratado de Paz de 1904; el sujeto elidido es el gobierno chileno.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 3935,
+        "char_end": 4117,
+        "text": "1914\nEntra en servicio el ferrocarril de Arica a La Paz, construido por el gobierno chileno como parte de las obligaciones suscritas con su par boliviano en el Tratado de Paz de 1904",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'suscritas ... en'"
+      ]
+    },
+    {
+      "predicate_text": "resuelve los límites entre ambas naciones",
+      "predicate": "resolver los límites entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.9,
+      "notes": "\"ambas naciones\" son Perú y Chile; una tripleta por participante.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 4119,
+        "char_end": 4301,
+        "text": "1929\n3 de junio. Tratado entre Perú y Chile que resuelve los límites entre ambas naciones, según el cual Arica queda bajo soberanía chilena y Tacna se reintegra al territorio peruano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "resuelve los límites entre ambas naciones",
+      "predicate": "resolver los límites entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.9,
+      "notes": "\"ambas naciones\" son Perú y Chile; una tripleta por participante.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 4119,
+        "char_end": 4301,
+        "text": "1929\n3 de junio. Tratado entre Perú y Chile que resuelve los límites entre ambas naciones, según el cual Arica queda bajo soberanía chilena y Tacna se reintegra al territorio peruano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "queda bajo soberanía chilena",
+      "predicate": "quedar bajo soberanía de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": "Según el tratado, Arica queda bajo soberanía chilena.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 4119,
+        "char_end": 4301,
+        "text": "1929\n3 de junio. Tratado entre Perú y Chile que resuelve los límites entre ambas naciones, según el cual Arica queda bajo soberanía chilena y Tacna se reintegra al territorio peruano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se reintegra al territorio peruano",
+      "predicate": "reintegrarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": "Verbo pronominal; \"el territorio peruano\" resuelto como Perú (e20).",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 4119,
+        "char_end": 4301,
+        "text": "1929\n3 de junio. Tratado entre Perú y Chile que resuelve los límites entre ambas naciones, según el cual Arica queda bajo soberanía chilena y Tacna se reintegra al territorio peruano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 33,
+    "answered": 33,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}
