@@ -342,14 +342,14 @@ since alignment asks a model.
 **Aura.** `import <file> --to aura --reset` restores a snapshot into the instance named by
 `NEO4J_URI`, `NEO4J_USERNAME` and `NEO4J_PASSWORD` in `.env`. A free instance that goes
 unused is paused, and a paused one does not even resolve in DNS ("could not connect": resume
-it from the Aura console). Since 2026-11-19 it holds the whole corpus,
-`corpus-v3-01-991.json.gz`, restored in about 7 minutes. A free instance holds 200,000
-nodes, 400,000 relationships and 1 GB, against that graph's 68,811 and 212,649; the snapshot
-without vectors is the one to restore there unless vector search is wanted.
+it from the Aura console). A free instance holds 200,000 nodes, 400,000 relationships and
+1 GB: `corpus-final` (79,602 nodes and 247,902 relationships) fits, and so does its triple
+graph (104,972 and 312,926). Restore the snapshot without vectors there unless vector search
+is wanted; a whole-corpus graph takes a few minutes to restore.
 
 `export --no-embeddings` leaves out the vectors of entities and predicates, most of a
-snapshot's size (a 400-minisite graph is about 100 MB with them, more than GitHub takes in
-one file). Such a snapshot reads, measures and imports like any other, but no aligned load
+snapshot's size: `corpus-final-991.json.gz` is 20 MB without them and 311 MB with them,
+over GitHub's limit of 100 MB for a file in git. Such a snapshot reads, measures and imports like any other, but no aligned load
 can continue on the graph it restores; `load.py` refuses to try. Keep the full snapshot, or
 the database, for that.
 
@@ -358,7 +358,7 @@ For reading and querying, the vector-free snapshot is also the better one. Measu
 restored without vectors, both with 512 MB of page cache): queries that return the
 properties they need took 23 to 51 ms with the vectors and 15 to 28 ms without. Queries
 that return whole entities or predicates, as the Neo4j interface does, took 0.8 to 3.3 s
-against 32 to 54 ms, and carried 12 to 17 MB of vectors. The database takes 722 MB on disk
+against 32 to 54 ms, and carried 11 to 16 MB of vectors. The database takes 722 MB on disk
 with them and 162 MB without, and restoring `corpus-final-991.json.gz` takes about 30 s.
 
 ## Audit alignment: `audit_alignment.py`
@@ -430,9 +430,9 @@ versions of one fact stated by different sentences. A prototype for the query ch
 
 ## Show a graph in Neo4j: `queries/showcase.cypher`
 
-27 Cypher queries for the whole-corpus graph, each preceded by a `// === <title>` line and a
-comment on what it shows, tested on Aura (0.1 to 3 s each). They go from one statement to
-the whole corpus and back to a sentence:
+27 Cypher queries for the whole-corpus graphs, each preceded by a `// === <title>` line and a
+comment on what it shows, checked on a local `corpus-final` (under 1 s each). They go from
+one statement to the whole corpus and back to a sentence:
 
 - a statement with several participants;
 - a life assembled from many minisites;

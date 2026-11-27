@@ -1,15 +1,13 @@
 // Showcase queries for the whole-corpus graphs: corpus-final (991 minisites) and
-// corpus-v3-01, the first full run, which the Aura copy holds.
+// corpus-v3-01, the first full run.
 //
-// Written on corpus-v3-01's Aura copy (Query or Browser) and checked on corpus-final on
-// 2026-11-27: all but #15 and #25-#27, which need APOC, also run on a local Neo4j. The
+// Written on corpus-v3-01 and checked on corpus-final on 2026-11-27: all but #15 and
+// #25-#27, which need the APOC plugin, run on a local Neo4j, each in under a second. The
 // numbers in the comments are corpus-v3-01's; corpus-final's are close (Pedro Aguirre Cerda:
 // 125 statements in the same 43 minisites). Every query is anchored on an entity, a
-// predicate or a year, or aggregates: none renders the whole graph. Times measured on Aura
-// Free: 0.1-3 s; on a local corpus-final, under 1 s.
+// predicate or a year, or aggregates: none renders the whole graph.
 //
-// Before a demo:
-// - Resume the Aura instance a day early: a paused instance does not resolve in DNS.
+// In Neo4j's interface:
 // - Captions, set once from the result legend (click a label or a relationship type):
 //     Entity -> canonical_name    Statement -> predicate    Predicate -> label
 //     Source -> title             ARG -> role
@@ -174,7 +172,7 @@ RETURN m.name AS written, m.candidate AS rejected_candidate, round(m.score, 3) A
 ORDER BY similarity DESC
 LIMIT 30
 
-// === 15. The triple view is a projection of the statement graph  [graph, Aura only: APOC]
+// === 15. The triple view is a projection of the statement graph  [graph; needs APOC]
 // Each statement drawn as sujeto -[PREDICATE_ROLE]-> other participant, as virtual
 // relationships (nothing is written). Only 62 of Aguirre Cerda's 110 statements survive:
 // the others have no entity subject or a single participant. A triple graph would lose
@@ -269,7 +267,7 @@ ORDER BY century
 
 
 // ---------------------------------------------------------------------------------------
-// The whole graph, in views that can be drawn (Aura only: APOC)
+// The whole graph, in views that can be drawn (they need APOC)
 // ---------------------------------------------------------------------------------------
 
 // === 25. Everything in one picture  [graph]
