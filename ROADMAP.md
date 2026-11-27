@@ -1,20 +1,30 @@
 # Roadmap: the final runs, the evaluation, the application, the report
 
-Written 2026-11-24, brought up to date with the freeze on 2026-11-25. This file records what
-was decided about everything that follows the process revision (`REVISION_PLAN.md`): which graphs get built, how they are evaluated, the
+Written 2026-11-24, brought up to date with the freeze on 2026-11-25 and with the final runs
+on 2026-11-27. This file records what was decided about everything that follows the process
+revision (`REVISION_PLAN.md`): which graphs get built, how they are evaluated, the
 application for exploring and querying them, and the report. It also records the outcome
 of the November supervisor meeting, so the decisions do not live only in a conversation.
 
 ## 1. Where things stand
 
-- **`corpus-v3-01`** is the whole corpus as a document graph: 991 minisites extracted, 990
-  of them with statements in the graph. 47,199 statements, 18,216 entities (4,369 in more
-  than one minisite), 2,406 canonical predicates; about USD 5.9 in all. It is in
-  `EXPERIMENTS.md`, tagged `corpus-v3-01`, and on Aura.
+- **The final graphs are built** (2026-11-27, git tag `corpus-final`; section 8.5):
+  `corpus-final`, the whole corpus as a document graph, and `corpus-final-triples`, the
+  triple method from its inventories. Both were extracted by GLM-5.3-Flash and aligned by
+  DeepSeek V4.1 Flash. `corpus-final` has 53,331 statements and 19,531 entities, and
+  `corpus-final-triples` has 75,266 triples and 19,729 entities. No further graph-building
+  run is planned.
+- **The evaluation's runs are done** (sections 8.1 to 8.4): the extraction models, the
+  judges and the two structures on the sample `eval-100`. What is left of the evaluation
+  needs reading by hand or the application (section 8.8).
+- **`corpus-v3-01`** is the first full run, kept as built: 47,199 statements, 18,216
+  entities (4,369 in more than one minisite), 2,406 canonical predicates, about USD 5.9 in
+  all. It is in `EXPERIMENTS.md`, tagged `corpus-v3-01`, and on Aura.
 - **The process is frozen** (git tag `process-final`, 2026-11-25), after a review that
   changed alignment and the load (`REVISION_PLAN.md`, section 10). Its prompts are recorded
   as `final`; its validation graph is `validation-final-60`.
-- **The application and the report** live in `../memoria_app` since 2026-11-24.
+- **The application and the report** live in `../memoria_app` since 2026-11-24. All the
+  graphs above are catalogued there.
 - **Showing it:**
   - `DEMO/queries/showcase.cypher`: 27 Cypher queries tested on Aura. They cover a tour
     from one statement to the whole corpus, discrepancies, the judge's decisions, the
@@ -52,9 +62,9 @@ All in the same graph schema, so the same tools apply to each.
 |---|---|---|
 | `corpus-v3-01` | first full run, v3 as it was | built; never modified |
 | validation graphs | the 60 sample under the revision (`validation-v4-60`, `realign-v4-60`, `validation-triples-60`) and under the final process (`validation-final-60`) | built |
-| `eval100-*` | the final process on the sample `eval-100`: extraction models, judges, both structures | first (sections 8.1 to 8.4) |
-| `corpus-final` | the final process on the whole corpus, with the chosen models | last (8.5) |
-| full triple run | the triple method from `corpus-final`'s inventories | left out (8.5) |
+| `eval100-*` | the final process on the sample `eval-100`: extraction models, judges, both structures | built (sections 8.1 to 8.4) |
+| `corpus-final` | the final process on the whole corpus, with the chosen models | built (8.5) |
+| `corpus-final-triples` | the triple method from `corpus-final`'s inventories | built (8.5) |
 | pilot graphs | `pilot-v2-01`, `pilot-v3-01` (4 minisites) | built; the first comparison |
 
 ## 4. Evaluation plan
@@ -156,11 +166,13 @@ the graph and the stored texts.
 
 ## 6. The report
 
-- The report is in `../memoria_app/informe/`. Chapters 1–5 are drafted; chapters 4 and 5
-  get the final numbers.
+- The report is in `../memoria_app/informe/`. Chapters 4 and 5 describe the frozen process,
+  with its development in annexes B and C; chapters 7 and 8 have the results of every run,
+  the two corpus graphs included (2026-11-27).
 - **Chapter 6** (queries and visualization) is written from the application as built, with
   the figures (`DEMO/data/figures/`, `overview_figure.py`) and the showcase queries.
-- **Chapter 7** (evaluation) follows section 4 above, once the final graphs exist.
+- **Chapter 7** (evaluation) follows section 4 above. The labelling, the competency questions
+  and the classification of discrepancies are still to do (section 8.8).
 - **Chapter 8** (conclusion) covers:
   - discrepancies as questions, in the three kinds;
   - the declared limits (statements without entities, homonyms, what the revision did not
@@ -397,10 +409,10 @@ minisites each, for USD 26.7 against the 25.2 planned.
 - **The judge, measured.** `judge_bench.py` gives the two error rates of the question
   alignment turns on (one entity kept apart, two homonyms joined), with the editors' links
   as the answer. It belongs next to `eval_links.py` in chapter 7.
-- **The names held by several entities of one type** (`metrics.py`). At the corpus they will
-  be a few hundred: homonyms rightly apart, and entities the judge split. Read a sample of
-  30 and report the share of each.
-- **Write the competency questions before the final graph exists.**
+- **The names held by several entities of one type** (`metrics.py`). At the corpus they are
+  a few hundred, 255 in `corpus-final` and 245 in the triples: homonyms rightly apart, and
+  entities the judge split. Read a sample of 30 and report the share of each.
+- **Write the competency questions before looking at the final graphs' answers.**
 - **If labelling is done**: faithful, roles and time per statement, and per unit whether
   every fact it states is there with all its participants and how they relate (the direct
   test of the thesis's claim: «senador por Tarapacá» split into two triples fails it). The
@@ -409,9 +421,10 @@ minisites each, for USD 26.7 against the 25.2 planned.
 
 ### 8.9 For the application
 
-- **The graphs it shows**: `corpus-final` and `corpus-v3-01` (the corpus before and after the
-  revision), and the sample's graphs (the two structures over the same texts). The
-  validation graphs of the 60 are there too, for the record.
+- **The graphs it shows**: `corpus-final` and `corpus-final-triples` (the two structures over
+  the whole corpus), `corpus-v3-01` (the corpus before the revision), and the sample's graphs.
+  The validation graphs of the 60 are there too, for the record. All of them are in
+  `../memoria_app/data/graphs.json` since 2026-11-27.
 - **An entity's display name.** `canonical_name` is the name of the first entry that reached
   the entity, which can be a short form. The most frequent `MENTIONED_IN.name` reads better.
 - **Entities of one name** need what tells them apart next to the name: type, the years of

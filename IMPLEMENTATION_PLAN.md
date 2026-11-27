@@ -23,7 +23,8 @@ here are suggestions unless section 1 says they exist.
 gaps the whole-corpus build showed (open decisions 3, 4 and 5 of section 15 among them),
 build a fair triple method next to it, and freeze both for the final runs. `ROADMAP.md`
 covers what follows: the runs, the evaluation, the application, the report. This document
-stays the reference for the design.
+stays the reference for the design. Both are done: the process was frozen on 2026-11-25 (git
+tag `process-final`) and the final graphs were built on 2026-11-27 (git tag `corpus-final`).
 
 ## 0. Ground rules
 

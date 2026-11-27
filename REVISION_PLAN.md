@@ -5,7 +5,8 @@ This is the work document for the next sessions: revise the document-graph proce
 build a fair triple method next to it, and freeze both for the final runs. What comes after
 the freeze (runs, evaluation, the application, the report) is in `ROADMAP.md`. The design
 of record stays in `IMPLEMENTATION_PLAN.md`; where they differ about *what to do next*, this
-file holds.
+file holds. It is done: the process was frozen on 2026-11-25 (git tag `process-final`), and
+this file is now the record of how it got there.
 
 Read `CLAUDE.md` first. The rules that matter most here: no paid call without the author's
 go-ahead for that run (with a cost estimate first), never modify a saved run or snapshot,
