@@ -174,8 +174,9 @@ indicators instead: entities, merges, alignment routes, predicates, for either g
 Its docstring defines each indicator.
 
 ```bash
-python compare_runs.py data/output/eval100-* --markdown           # the evaluation's tables
-python compare_runs.py data/output/eval100-* --only data/output/eval100-hy4-flash-thinking
+python compare_runs.py data/output/eval100-deepseek-v4.1-flash data/output/eval100-glm-5.3-flash --markdown
+python compare_runs.py data/output/eval100-hy4-flash data/output/eval100-hy4-flash-thinking \
+    --only data/output/eval100-hy4-flash-thinking                # the 15 minisites both wrote
 python billing.py --from 2026-11-26T23:00 --to 2026-11-27T08:00    # what DeepInfra billed
 python langfuse_report.py reasoning eval100-glm-5.3-flash         # reasoning tokens of a run
 ```
