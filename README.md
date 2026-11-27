@@ -6,8 +6,8 @@ Universidad de Chile.
 
 Author: Félix Mella · Supervisor: Prof. Claudio Gutiérrez
 
-> The report is in Spanish and being written; this README summarizes the project in English.
-> The approved proposal is `Propuesta_Inicial.pdf`, and the first-stage report
+> The report (in Spanish) describes and evaluates this work; this README summarizes it in
+> English. The approved proposal is `Propuesta_Inicial.pdf`, and the first-stage report
 > `Informe_Final(propuesta).pdf`.
 
 ## What this is
@@ -16,7 +16,7 @@ A pipeline that turns the prose of [Memoria Chilena](https://www.memoriachilena.
 Biblioteca Nacional de Chile's site on the country's history and culture, into a knowledge
 graph in which every statement can be traced to the sentence, and the page, it came from.
 The site publishes 991 *minisitios*; each has a narrative presentation and a chronology. The
-graph built from all of them is in this repository as a snapshot.
+graphs built from all of them are in this repository as snapshots.
 
 ## Design
 
@@ -58,12 +58,68 @@ What matters most in it:
   person and an event, "gobierno de X" and X, two different years). Every decision is stored
   with its route, score and reason.
 - **Open-weight models only**, served by [DeepInfra](https://deepinfra.com) or a local server:
-  `deepseek-ai/DeepSeek-V4.1-Flash-1017` extracts and judges, `BAAI/bge-m3` embeds.
+  `zai-org/GLM-5.3-Flash` extracts the final graphs (chosen among eight models in the
+  evaluation), `deepseek-ai/DeepSeek-V4.1-Flash-1017` judges the alignment (and extracted the
+  earlier runs), `BAAI/bge-m3` embeds.
+- **A fair triple baseline.** The triple method writes subject–predicate–object triples from
+  the same inventories, into the same graph schema, aligned by the same aligner, so the two
+  structures differ only in what the extraction may write.
 
 ## Results
 
-**Why the structure changed.** A first version extracted subject–predicate–object triples. On
-a pilot of four minisites, extracted both ways with the same model and loaded the same way:
+**The final graphs** (2026-11-27): the whole corpus with the frozen process (git tag
+`process-final`), in both structures, against the first full run:
+
+| | `corpus-final` (document graph) | `corpus-final-triples` | `corpus-v3-01` (first full run) |
+|---|---|---|---|
+| Items extracted | 55,571 statements | 76,318 triples | 58,354 statements |
+| with three or more participants | 32% | none possible | 30% |
+| without any entity (not loaded) | 4% | 1% | 19% |
+| with an entity left inside a literal | 2% | 2% | 15% |
+| without a time anchor | 12% | 13% | 22% |
+| Predicates ending in a preposition | 0.3% | 57% | 0.7% |
+| In the graph: statements; entities | 53,331; 19,531 | 75,266; 19,729 | 47,199; 18,216 |
+| entities in more than one minisite | 4,822 | 4,870 | 4,369 |
+| canonical predicates | 5,749 | 8,986 | 2,406 |
+| Editors' links: pairs of mentions on one entity | 91% | 91% | 85% |
+| pages with all their mentions on one entity | 78% | 78% | 77% |
+| Cost in USD: extraction + alignment | 7.31 + 7.50 | 7.47 + 8.79 | 4.25 + about 1.6 |
+
+The triples' extraction cost includes the inventory they share with `corpus-final` (USD 1.55).
+The editors' links are an outside reference: the site's editors link a mention in one
+minisite to the page about what it names (16,081 links), so mentions linked to one page should
+be one entity (`eval_links.py`).
+
+- **The triple cannot hold what a third of the facts are.** 32% of the statements have three
+  or more participants. As triples each is split, and the link between the participants
+  besides the subject is lost: `corpus-final`'s statements project to 82,731 triples, but
+  triples cannot be put back together into their facts.
+- **The triples' predicate vocabulary is 74% larger** (17,165 distinct predicates against
+  9,868), since the preposition joins the predicate in 57% of them, and aligning them costs
+  1.16 times as much. Entity identity is as good in both.
+- **The revision fixed what the first full run showed.** Against `corpus-v3-01`, statements
+  without an entity fall from 19% to 4%, entities left inside literals from 15% to 2%, and
+  unanchored ones from 22% to 12%; 91% of the editors' linked pairs land on one entity,
+  against 85%.
+
+**The evaluation** (2026-11-25 to 27) used a sample of 100 minisites that no instruction or
+rule of the process had seen (`eval-100`):
+
+- eight open-weight extraction models under the same process: `GLM-5.3-Flash` left fewer
+  statements without an entity and fewer entities inside literals than DeepSeek V4.1 Flash,
+  the reference, at 1.6 times its cost; a much larger model of the reference's generation,
+  at 12.6 times its cost, was not better;
+- extended reasoning on two models: it fixes the same defects, at 5 to 9 times the cost;
+- nine judge configurations on 506 pairs of one name with a known answer: none beat
+  DeepSeek V4.1 Flash by the rule fixed beforehand;
+- the two structures on the same texts and inventories, then both on the whole corpus.
+
+All of it, the two corpus graphs included, cost USD 45.2. Every run, build and figure is
+recorded in [`DEMO/data/output/EXPERIMENTS.md`](DEMO/data/output/EXPERIMENTS.md), the plan
+and its outcome in [`ROADMAP.md`](ROADMAP.md), section 8.
+
+**The first comparison**, on a pilot of four minisites extracted both ways with the same model,
+is what motivated the document graph:
 
 | | Triples | Document graph |
 |---|---|---|
@@ -73,47 +129,32 @@ a pilot of four minisites, extracted both ways with the same model and loaded th
 | Entity decisions sent to the judge | 151 | 44 |
 | Merges across entity types | 10 | 0 |
 
-**The whole corpus** (build `corpus-v3-01`, November 2026):
+**What is still open**, and measured where it can be: faithfulness to the text is labelled by
+hand, with the application, on the final graphs (an informal check on 50 units confirmed
+the model choice); 255 names of `corpus-final` are held by several entities of one type,
+mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the judge did not make;
+statements that name no entity (4%) are not loaded. The gaps the first full run showed, and
+how the revision closed them, are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
 
-| | |
-|---|---|
-| Source text | 991 minisites, 5.6 million characters |
-| Statements extracted / loaded | 58,354 / 47,199 (units covered: 95%) |
-| with three or more participants | 30% |
-| Entities | 18,216, of them 4,369 in more than one minisite |
-| Canonical predicates | 2,406; 92% of statements matched one by exact normalized form |
-| Graph | 68,811 nodes, 212,649 relationships |
-| Cost | about USD 5.9 (extraction 4.25, alignment about 1.6) |
+## Where the graphs are
 
-**Against an outside reference.** The site's editors link a mention in one minisite to the
-page about what it names (16,081 links). Of the pages linked from several minisites, 77% have
-all their mentions on one entity of the graph (`eval_links.py`).
+- `DEMO/data/snapshots/`, as gzipped JSON without their vectors:
+  - `corpus-final-991.json.gz` and `corpus-final-triples-991.json.gz`, the final graphs (21
+    and 22 MB);
+  - `corpus-v3-01-991.json.gz`, the first full run, kept as built (14 MB);
+  - the evaluation's graphs of the sample (`eval100-*`) and the validation graphs of 60
+    minisites.
 
-**What is still weak**, and measured: 19% of the extracted statements name no entity (facts
-about processes or unnamed institutions) and are not loaded; 15% keep an entity inside a
-literal; 22% have no time anchor. Entities joined across minisites by an identical name
-skipped the judge, and some are homonyms («Revista de Santiago» of 1848 and of 1899). This
-build is kept as the first full run. The gaps it showed are fixed in the final process,
-frozen at git tag `process-final`, with a triple method built for a fair comparison: same
-texts, same inventories, same aligner. The gap table, the decisions, the validation and the
-review before the freeze are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
-Faithfulness to the text is still to be measured ([`ROADMAP.md`](ROADMAP.md)).
-
-Every run, build and figure is recorded in
-[`DEMO/data/output/EXPERIMENTS.md`](DEMO/data/output/EXPERIMENTS.md).
-
-## Where the graph is
-
-- `DEMO/data/snapshots/corpus-v3-01-991.json.gz`: the whole graph without its vectors (14 MB).
-  `python snapshot.py import <file> --to local` restores it into a Neo4j database.
-- A copy on Neo4j Aura, for queries. `DEMO/queries/showcase.cypher` holds 27 tested ones:
-  one statement and its participants, a life assembled from 43 minisites, who appointed whom
-  to what, where the sources disagree, the alignment judge's reasons, and drawable views of
-  the whole graph.
+  `python snapshot.py import <file> --to local` restores one into a Neo4j database. The
+  snapshots with vectors, which an aligned load needs to continue a graph, stay local.
+- A copy of `corpus-v3-01` on Neo4j Aura, for queries. `DEMO/queries/showcase.cypher` holds
+  27 queries tested there: one statement and its participants, a life assembled from 43
+  minisites, who appointed whom to what, where the sources disagree, the alignment judge's
+  reasons, and drawable views of the whole graph.
 - `DEMO/explorer/build.py` makes a self-contained page from a snapshot: entity search, a
   timeline with the role of the entity in each statement, each statement's sentence and
   minisite, a date filter, the neighbourhood, and versions of one fact across sentences.
-- `DEMO/data/figures/`: the whole graph in two pictures (`DEMO/overview_figure.py`).
+- `DEMO/data/figures/`: the first full run in two pictures (`DEMO/overview_figure.py`).
 
 ## Repository layout
 
@@ -121,44 +162,51 @@ Every run, build and figure is recorded in
 DEMO/
   corpus.py         collect the corpus: listing, pages, texts, the editors' links
   run.py            extract one minisite (document graph) or one text (triples)
-  batch.py          extract many minisites under a budget, resumably
+  batch.py          extract many minisites under a budget, resumably; --triples-from for the triple method
   load.py           load extractions into Neo4j, aligned, resumably
   snapshot.py       copy a graph between databases through a file
   metrics.py        indicators of runs and of graphs, the same for both structures
+  compare_runs.py   the extraction tables of several runs, side by side
   eval_links.py     score alignment against the editors' links
   judge_bench.py    measure the entity judge on pairs of one name, with a known answer
+  billing.py        what DeepInfra billed, per model (read-only)
+  langfuse_report.py   reasoning tokens and calls from the traces (read-only)
   audit_statements.py, audit_alignment.py   sheets to label by hand, and their scores
   explorer/         the static explorer: build.py and its page template
   queries/          Cypher queries for showing a graph (showcase.cypher)
   overview_figure.py   a picture of a whole graph from its snapshot
+  models.json       the request parameters per model
   extraction/
     segment.py      sentences and chronology entries with offsets
     docgraph.py     the document-graph contract (schema version 3) and its checks
-    prompts_v3.py   the extraction instructions (Spanish)
+    prompts_v3.py   the extraction instructions (Spanish; recorded as `final`)
+    prompts_triples.py   the triple method's step 2 (recorded as `triples-final`)
     two_step.py     inventory, then statements, with retries and miscopy detection
-    schema.py, prompts.py, extract.py, sequential.py, whole.py   the triple version (2)
+    schema.py, prompts.py, extract.py, sequential.py, whole.py   the first triple version (2)
     reader.py       opens a saved extraction of either version
     calls.py        one structured call; a failure is recorded, not raised
     models.py, tracing.py, sources.py   endpoint, client and Langfuse, attribution
   graph/
-    doc_loader.py, doc_aligner.py   loading and aligning document graphs
-    loader.py, aligner.py           the same for triples, and the shared judge machinery
+    doc_loader.py, doc_aligner.py   loading and aligning document graphs (and the triple method)
+    loader.py, aligner.py           the first triple version, and the shared judge machinery
     connection.py, model.py, embeddings.py
   tests/            offline test suite (pytest); Neo4j integration tests on a throwaway database
   data/corpus/      the 991 minisites as collected, manifest.json, links.json
   data/input/       the pilot and development texts, collected by hand
+  data/samples/     the evaluation sample (eval-100.json: how it was drawn, its ids)
   data/output/      named runs, indexed in EXPERIMENTS.md
   data/snapshots/   graph snapshots
-  data/audit/       labelling sheets
+  data/audit/       labelling sheets, the judge's bench of 506 pairs, the informal check
   data/figures/     pictures of graphs, for the report
 IMPLEMENTATION_PLAN.md   the design of record: what exists, decisions
 REVISION_PLAN.md         the revision and the review before the freeze: gaps, fixes, validation
-ROADMAP.md               after the freeze: the runs, the evaluation, the application, the report
+ROADMAP.md               after the freeze: the runs and their outcome, the evaluation, the application, the report
 ```
 
 ## Running it
 
-Setup and every command are in [`DEMO/README.md`](DEMO/README.md). In short:
+Setup and every command are in [`DEMO/README.md`](DEMO/README.md); the commands of the final
+runs are in [`ROADMAP.md`](ROADMAP.md), section 8.7. In short:
 
 ```bash
 cd DEMO
@@ -179,7 +227,11 @@ facts with more than two participants, turns descriptions into nodes, and leaves
 decisions to alignment that the reading of the text should make; those defects reached the
 graph as wrong merges and a predicate vocabulary that did not converge. That motivated the
 document graph. The project then moved to open-weight models, and the corpus was collected
-and built in November 2026.
+and built in November 2026 (`corpus-v3-01`, git tag of the same name). The gaps that build
+showed were closed in a revision, validated on 60 minisites and reviewed before the process
+was frozen (git tag `process-final`, 2026-11-25). The evaluation then chose the models on a
+sample of 100 other minisites, and the final runs built the whole corpus in both structures
+(git tag `corpus-final`, 2026-11-27).
 
 ## Sources and licensing
 
