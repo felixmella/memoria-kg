@@ -139,8 +139,8 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
 ## Where the graphs are
 
 - `DEMO/data/snapshots/`, as gzipped JSON without their vectors:
-  - `corpus-final-991.json.gz` and `corpus-final-triples-991.json.gz`, the final graphs (21
-    and 22 MB);
+  - `corpus-final-991.json.gz` and `corpus-final-triples-991.json.gz`, the final graphs (20
+    and 21 MB);
   - `corpus-v3-01-991.json.gz`, the first full run, kept as built (14 MB);
   - the evaluation's graphs of the sample (`eval100-*`) and the validation graphs of 60
     minisites.
@@ -149,7 +149,7 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
   "Running it"). These vector-free files are the ones to read and query. The vectors only
   serve to align more documents onto a graph, and they make results that return whole nodes,
   as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
-  snapshots with vectors (326 and 409 MB) are over GitHub's file limit for git, so they are
+  snapshots with vectors (311 and 390 MB) are over GitHub's file limit for git, so they are
   attached to the release
   [`corpus-final`](https://github.com/felixmella/memoria-chilena-kg/releases/tag/corpus-final)
   instead.
@@ -264,7 +264,7 @@ LICENSE             MIT, for the code
 ## History
 
 The first stage (2026-1) extracted triples with OpenAI models on five minisites and was
-presented to the department. Its analysis showed that the triple splits, distorts or drops
+presented in the preliminary work. Its analysis showed that the triple splits, distorts or drops
 facts with more than two participants, turns descriptions into nodes, and leaves identity
 decisions to alignment that the reading of the text should make; those defects reached the
 graph as wrong merges and a predicate vocabulary that did not converge. That motivated the
