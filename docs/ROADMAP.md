@@ -406,6 +406,12 @@ minisites each, for USD 26.7 against the 25.2 planned.
 
 ### 8.8 What the evaluation adds (section 4)
 
+**Decided on 2026-11-27:** what follows is done in this repository, with sheets
+(`audit_statements.py` for the labelling, as for the pilot), not in the application. The
+application only explores and queries the graphs (its repository is
+`felixmella/memoria-chilena-kg-app`), so sections 4 and 5 no longer hold where they make it
+the evaluation's instrument.
+
 - **The judge, measured.** `judge_bench.py` gives the two error rates of the question
   alignment turns on (one entity kept apart, two homonyms joined), with the editors' links
   as the answer. It belongs next to `eval_links.py` in chapter 7.

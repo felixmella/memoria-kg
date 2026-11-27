@@ -26,11 +26,14 @@ Read first:
   development's names: v3 and v4, and v5 for the alignment prompts that became final.
   Changing the process now makes a new version: new prompt names, a validation run and a new
   tag.
-- **What is left:** the labelling, the competency questions and the classification of
-  discrepancies (`docs/ROADMAP.md`, section 8.8). It belongs to the companion project
-  `../memoria_app`, on GitHub as `felixmella/memoria-chilena-kg-app`. That project holds the
-  web app that explores the graphs (its brief is `docs/BRIEF.md` there) and the report
-  (`informe/`, LaTeX).
+- **What is left of the evaluation:** labelling a sample of statements against their
+  sentences, the competency questions, the classification of discrepancies, and reading the
+  names held by several entities (`docs/ROADMAP.md`, section 8.8). It is done here, with
+  sheets (`audit_statements.py` for the labelling), and only when the author asks.
+- **The application** is the companion project `../memoria_app`, on GitHub as
+  `felixmella/memoria-chilena-kg-app`: the web app that explores the graphs, and nothing
+  else (its brief is `docs/BRIEF.md` there). The thesis report's LaTeX sits in its folder,
+  untracked, for context.
 - **Graphs reach the app** as a snapshot copied into `../memoria_app/data/snapshots/`, with an
   entry in its `data/graphs.json`. Every graph of the evaluation and the final runs is there
   since 2026-11-27.
