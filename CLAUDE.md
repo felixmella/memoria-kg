@@ -28,9 +28,9 @@ Read first:
   tag.
 - **What is left:** the labelling, the competency questions and the classification of
   discrepancies (`docs/ROADMAP.md`, section 8.8). It belongs to the companion project
-  `../memoria_app`, which is local and has no remote. That project holds the web app that
-  explores the graphs (its brief is `docs/BRIEF.md` there) and the report (`informe/`,
-  LaTeX).
+  `../memoria_app`, on GitHub as `felixmella/memoria-chilena-kg-app`. That project holds the
+  web app that explores the graphs (its brief is `docs/BRIEF.md` there) and the report
+  (`informe/`, LaTeX).
 - **Graphs reach the app** as a snapshot copied into `../memoria_app/data/snapshots/`, with an
   entry in its `data/graphs.json`. Every graph of the evaluation and the final runs is there
   since 2026-11-27.

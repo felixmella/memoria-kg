@@ -162,6 +162,10 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
   each statement's sentence and minisite, a date filter, the neighbourhood, and versions of
   one fact across sentences.
 - `DEMO/data/figures/`: the first full run in two pictures (`DEMO/overview_figure.py`).
+- An application to explore and query the graphs, with every statement shown on its source
+  sentence, is developed in its own repository,
+  [memoria-chilena-kg-app](https://github.com/felixmella/memoria-chilena-kg-app). It reads
+  the snapshots above and does not change them.
 
 ## Running it
 
