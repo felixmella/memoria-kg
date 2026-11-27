@@ -1576,6 +1576,134 @@ These texts were not the ones the prompts were written on.
   then again on the two snapshots; `python eval_links.py data/output/eval100-glm-5.3-flash-triples
   <snapshot>`.
 
+### Step 4: the whole corpus, in both structures
+
+Two graphs of the 991 minisites, both extracted by GLM-5.3-Flash with the final prompts and
+aligned by DeepSeek V4.1 Flash with the final aligner (ROADMAP.md, section 8.5). Each reuses the
+100 of the evaluation sample byte for byte: `corpus-final` holds the files of
+`eval100-glm-5.3-flash` and `corpus-final-triples` those of `eval100-glm-5.3-flash-triples`.
+Each graph starts from its 100-document graph, restored from its snapshot, and the other 891
+are loaded on top in file-name order.
+
+- **The extractions** (2026-11-26, 8 calls at a time; no minisite failed):
+  - `corpus-final`: the 891 for USD 6.60 (7.31 with the 100's 0.707).
+  - `corpus-final-triples`: the triple method from `corpus-final`'s inventories, in passes as
+    the document graphs were written, done 40 minutes after them. The 891 cost USD 5.33 (5.92
+    with the 100's 0.585).
+  - DeepInfra billed USD 11.93 for GLM-5.3-Flash from 19:00 UTC to the end of both, the sum
+    the two runs recorded.
+- **The triples load as the document graph does.** `--triples-from` writes contract version 3
+  with one or two participants per statement, so `load.py` skips a document already in the
+  graph and runs the judge 8 at a time for both.
+- **The containers:** `memoria-neo4j-corpus-final` (Bolt 7699) and
+  `memoria-neo4j-corpus-final-triples` (7684); the password is not in the repository. Docker's
+  VM has 11.7 GB, so `memoria-neo4j-eval100-glm-repeat` and `memoria-neo4j-eval100-glm-triples`
+  were stopped to leave room for both. Their data stays in their volumes and snapshots.
+- **`corpus-final` loaded in 6 hours** (23:05 to 05:04 UTC, against the ten planned), with no
+  network wait: 891 documents loaded and the 100 skipped.
+  - Entity decisions: 35,790 judged, 19,773 matched, 260 vetoed, no judge error.
+  - Predicate decisions: 15,026 judged, 9,933 matched, 43 inverse, 1,162 predicates
+    redefined. 3 failed twice and stayed new (`judge:error`, on 6 statements; the graph has 7
+    with the 100's one).
+  - 33 judge answers ran to the 1,024-token cap and were asked again.
+  - Judge tokens: 70.1 M prompt (37.7 M cached) and 5.5 M completion for the entities,
+    19.2 M (8.3 M) and 2.8 M for the predicates. That is about USD 6.8 at the model's prices,
+    against the 5.9 planned: a document costs more to align as the graph grows (more
+    candidates per entry), and the plan scaled the 100 linearly.
+  - Saved as `data/snapshots/corpus-final-991.json.gz` (21 MB; the `-full` one, 326 MB, is
+    local).
+- **`corpus-final-triples` loaded in 7.6 hours** (23:38 to 07:16 UTC, beside the other), with
+  no network wait: 891 documents loaded and the 100 skipped.
+  - Entity decisions: 35,941 judged, 19,793 matched, 293 vetoed, no judge error.
+  - Predicate decisions: 25,736 judged, 18,090 matched, 240 inverse, 2,124 predicates
+    redefined. 7 failed twice and stayed new (`judge:error`, on 15 statements; the graph has
+    17 with the 100's 2).
+  - 64 judge answers ran to the cap and were asked again.
+  - Judge tokens: 67.4 M prompt (39.3 M cached) and 5.5 M completion for the entities,
+    35.1 M (14.9 M) and 4.9 M for the predicates. That is about USD 7.9, against the 7.6
+    planned.
+  - 31 triples repeated within their document were folded into one (2 in the 100), so the
+    graph has 33 fewer than the 75,299 with an entity.
+  - Saved as `data/snapshots/corpus-final-triples-991.json.gz` (22 MB; the `-full` one,
+    409 MB, is local).
+- **What DeepInfra billed:** USD 14.77 for DeepSeek V4.1 Flash from 23:00 UTC to the end of
+  both loads, the sum of their judge tokens at the model's prices (6.83 and 7.93). The 0.38 it
+  billed from 19:00 to 23:00, before either began, is the end of the loads of steps 2 and 3
+  (the last ended at 19:31). Step 4 cost USD 26.7 in all (11.93 the extractions, 14.77 the
+  loads, 0.01 the embeddings), against the 25.2 planned, and left a balance of USD 0.49.
+
+| | corpus-v3-01 | corpus-final | corpus-final-triples |
+|---|---|---|---|
+| Extracted by; aligner | DeepSeek V4.1 Flash, prompts v3; the aligner before the revision | GLM-5.3-Flash, prompts `final`; the final aligner | the same, from `corpus-final`'s inventories |
+| Items extracted | 58,354 statements | 55,571 statements | 76,318 triples |
+| with three or more participants | 17,273 (30%) | 17,870 (32%) | 0 |
+| without any entity (not loaded) | 11,133 (19%) | 2,239 (4%) | 1,019 (1%) |
+| with an entity inside a literal | 8,854 (15%) | 1,264 (2%) | 1,532 (2%) |
+| unanchored in time | 12,811 (22%) | 6,892 (12%) | 9,811 (13%) |
+| Units with at least one item, of 35,929 | 34,023 (95%) | 32,430 (90%) | 32,213 (90%) |
+| Inventory entries cited by none | 7,063 of 42,557 (17%) | 3,751 of 44,019 (9%) | 3,544 of 44,008 (8%) |
+| Distinct predicates | 4,231 | 9,868 | 17,165 |
+| ending in a preposition | 401 (1%) | 161 (0%) | 43,432 (57%) |
+| In the graph: sources, statements, entities | 990, 47,199, 18,216 | 991, 53,331, 19,531 | 991, 75,266, 19,729 |
+| entities in more than one minisite | 4,369 (24%) | 4,822 (25%) | 4,870 (25%) |
+| names merged into another entity | 1,983 | 3,705 | 3,731 |
+| type-crossing merges | 253 | 390 | 412 |
+| names held by several entities of one type | 0 | 255 | 245 |
+| statements that name one entity twice | 50 | 247 | 122 |
+| statements on a `judge:error` predicate | 4 | 7 | 17 |
+| Canonical predicates (used once; with several members) | 2,406 (1,132; 451) | 5,749 (3,587; 1,203) | 8,986 (5,003; 2,188) |
+| Facts in two or more texts, times not overlapping | 628 of 3,756 (17%) | 568 of 4,196 (14%) | 989 of 6,459 (15%) |
+| Editors' links: pairs on one entity | 44,074 of 52,069 (85%) | 58,371 of 64,498 (91%) | 59,311 of 65,011 (91%) |
+| pages whole | 886 of 1,148 (77%) | 982 of 1,261 (78%) | 983 of 1,267 (78%) |
+| tight links: pairs, pages whole | 94%, 888 of 1,096 (81%) | 94%, 987 of 1,197 (82%) | 95%, 987 of 1,204 (82%) |
+| Extraction by step: the inventory (step 1), step 2 | 1,188 calls, USD 1.278; 4,584 calls, 8,576,366 output tokens, USD 2.966 | 1,189 calls, USD 1.548; 4,597 calls, 14,513,916 output tokens, USD 5.759 | the same inventory, not asked again; 5,180 calls, 15,061,645 output tokens, USD 5.919 |
+| Judged in the 891's load: entities, predicates (redefined) | – | 35,790, 15,026 (1,162) | 35,941, 25,736 (2,124) |
+| USD: extraction, alignment | 4.25, 1.6 | 7.31, about 7.5 (0.665 for the 100, 6.8 for the 891) | 7.47 (5.92 + the inventory's 1.55), about 8.8 (0.857, 7.9) |
+
+- **The extraction's anomalies fall at full scale as they did on the 100.** Statements without
+  an entity go from 19% to 4%, entities inside literals from 15% to 2%, and the unanchored
+  from 22% to 12%. Fewer statements are extracted, but more reach the graph: 53,331 against
+  47,199.
+- **The editors' identities hold better:** 91% of the linked pairs on one entity against 85%,
+  over more pairs, since more mentions are loaded. Whole pages and tight links are level.
+- **255 names are held by several entities of one type, where corpus-v3-01 had none.** The
+  final aligner judges every pair of one name, where corpus-v3-01 joined 3,672 entities by an
+  exact name. By canonical name they are 217 names on 487 entities. The most frequent are
+  works and organizations of one name in different texts and times: 8 entities named
+  «Junta de Gobierno», 6 «Obras completas», 5 «Poesías», 4 «El Día» and 4 «El Heraldo», and
+  3 «Partido Nacional». Some may be merges the judge missed: «diputado» (a role) on 4 entities,
+  and «Ricardo García» on 4. To read.
+  - The triples' graph has 245: 209 canonical names on 467 entities, 169 of the names shared
+    with the document graph. The same kinds lead (7 «Doctor Honoris Causa», 6 «Junta de
+    Gobierno», 6 «Obras completas», 5 «Prospecto»), and «Teatro Victoria», a place on 4
+    entities, is one more to read.
+- **The two structures at the corpus behave as on the 100.**
+  - What the triple cannot hold, it splits. `corpus-final`'s 55,571 statements project to
+    82,731 triples, one per participant beside the first, and the triple method wrote 76,318.
+  - The preposition joins the predicate in 57% of the triples, and the vocabulary grows by
+    74% (17,165 distinct predicates against 9,868). The canonical predicates are 56% more
+    (8,986 against 5,749), 5,003 of them used once.
+  - The entities come out alike: 19,729 against 19,531, a quarter of them in more than one
+    minisite. The editors' links hold equally: 91% of the pairs and 78% of the pages whole.
+    The triples leave fewer items without an entity (1% against 4%), so a few more links reach
+    the graph: 65,011 pairs against 64,498.
+  - Time anchoring is level: 13% unanchored against 12%.
+- **The triples cost a little more to extract and more to align.** Step 2 of the extraction
+  costs them 3% more (USD 5.92 against 5.76, where the 100 gave 6%). Their alignment of the 891
+  costs 1.16 times the document graph's (7.9 against 6.8, where the 100 gave 1.29).
+  - The predicates cost 1.8 times as much to align: USD 3.46 against 1.92.
+  - The entities are judged alike in both and are the larger part at this size: USD 4.48 and
+    4.91. Their judge calls grew about 9.4 times for 8.9 times the documents, while the
+    predicates' grew about 6.4 times.
+- `python metrics.py data/output/corpus-v3-01 data/output/corpus-final
+  data/output/corpus-final-triples`, then again on the three snapshots
+  (`data/snapshots/corpus-v3-01-991.json.gz`, `corpus-final-991.json.gz`,
+  `corpus-final-triples-991.json.gz`); `python eval_links.py <run> <its snapshot>` for each.
+  - The extraction by step sums each file's `calls` by `step`; the retries are step 2's.
+  - The projection counts, for each statement, its participants beside the first, at least one.
+  - The costs of the loads are their logged judge tokens at the model's prices, checked against
+    `python billing.py --from 2026-11-26T23:00 --to <the end>`.
+
 ### How the evaluation's numbers are made
 
 From `DEMO/`, offline unless noted:

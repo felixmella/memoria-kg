@@ -329,6 +329,16 @@ scale.
 - **Before it starts:** the 100-document graphs are saved as snapshots with embeddings. They
   stay as they are, for steps 2 and 3 and for the application.
 
+**The outcome** (`EXPERIMENTS.md`, "Step 4"), 2026-11-27: both graphs are built, 991
+minisites each, for USD 26.7 against the 25.2 planned.
+- `corpus-final` has 53,331 statements and 19,531 entities. Against `corpus-v3-01`,
+  statements without an entity fall from 19% to 4% and entities inside literals from 15% to
+  2%. 91% of the editors' linked pairs land on one entity, against 85%.
+- `corpus-final-triples` has 75,266 triples and 19,729 entities. As on the 100, its entities
+  and links are as good, and its predicate vocabulary is 74% larger. Its alignment cost 1.16
+  times the document graph's.
+- 255 and 245 names are held by several entities of one type, to read (8.8).
+
 ### 8.6 Cost
 
 | Step | USD, about |
@@ -336,8 +346,8 @@ scale.
 | 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards, 0.9 Hy4-flash with thinking) | 15.2 |
 | 2, judges, spent (0.7 the screening, 1.1 the two loads) | 1.8 |
 | 3, structures, spent (0.6 the triples, 0.9 their load) | 1.5 |
-| 4, the two corpus graphs, the 891 each: `corpus-final` (6.4 extraction, 5.9 alignment) and `corpus-final-triples` (5.3, 7.6) | 25.2 |
-| In all | 43.7 |
+| 4, the two corpus graphs, the 891 each, spent: `corpus-final` (6.6 extraction, 6.8 alignment) and `corpus-final-triples` (5.3, 7.9); planned 25.2 | 26.7 |
+| In all | 45.2 |
 
 ### 8.7 How to run them
 
@@ -346,14 +356,17 @@ scale.
 - **One order for every graph.** A load takes a folder's files by name. Every graph that is
   compared is loaded that way, whole, into a database of its own, on a port below 7701 (the
   application's databases start there). Ports 7687 to 7698 are taken by earlier containers.
-  7699 is kept for `corpus-final` and 7684 for `corpus-final-triples`. Step 2's loads hold
-  7700 and 7686, and step 3's 7685.
+  `corpus-final` is on 7699 (`memoria-neo4j-corpus-final`) and `corpus-final-triples` on 7684
+  (`memoria-neo4j-corpus-final-triples`). Step 2's loads hold 7700 and 7686, and step 3's
+  7685; the last two were stopped to leave Docker room for the corpus graphs, with their data
+  kept (`docker start` brings them back).
 - **The results, and how to make them again:** `EXPERIMENTS.md`, "How the evaluation's
   numbers are made". The tools are `compare_runs.py`, `judge_bench.py report`, `billing.py`,
   `langfuse_report.py` and `audit_alignment.py`, plus the audit folders' scripts.
-- **A load of the corpus takes about ten hours** with `--judge-workers 8`, and can be left
-  alone: it waits out an outage, a stopped document is finished without asking anything
-  twice, and running the same command again continues it. Send its output to a file.
+- **A load of the corpus takes six to eight hours** with `--judge-workers 8` (the 891 took
+  6.0 hours for `corpus-final` and 7.6 for the triples), and can be left alone: it waits out
+  an outage, a stopped document is finished without asking anything twice, and running the
+  same command again continues it. Send its output to a file.
 
   ```bash
   # DEMO/: step 1, one model (the ids of the sample)
