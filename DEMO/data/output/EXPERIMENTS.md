@@ -195,7 +195,7 @@ the judge's output tokens, and an over-long key that does terminate is read as
 | Self-loops (by merging) | 14 (12) | 7 (1) | 7 (1) |
 | Type-crossing merges | 31 | 21 | 22 |
 | `judge:error` / `judge:invalid-key` | 0 / 1 | 6 / 2 | 8 / 2 |
-| Snapshot size | 2.6 MB | 6.9 MB | 3.4 MB |
+| Snapshot size | 2.5 MB | 6.6 MB | 3.2 MB |
 
 build-02 is not a like-for-like column: its extractions and judge are different.
 
@@ -519,7 +519,7 @@ million uncached input tokens, 0.0029 cached, 0.294 output.
 0.70 --predicate-floor 0.60 --session corpus-v3-01-load data/output/corpus-v3-01`, bge-m3,
 into an empty database of its own (container `memoria-neo4j-corpus-v3-01`, Bolt on 7694),
 sequentially (the judge look-ahead came after it); snapshot
-`data/snapshots/corpus-v3-01.json.gz` (19.8 MB). 61 minutes for the 60 documents, about one
+`data/snapshots/corpus-v3-01.json.gz` (18.9 MB). 61 minutes for the 60 documents, about one
 minute each, almost all of it waiting on the judge. Judge tokens: entities 450,858 input
 (157,824 cached) and 61,942 output; predicates, with the redefinition of 80, 689,301
 (183,168) and 106,102: about USD 0.13 at the fitted prices, so the sample cost USD 0.42 in
@@ -628,9 +628,9 @@ did not print their tokens (load.py now does however a load ends); at the per-do
 of the last process and of the 60-minisite load (USD 0.0015 to 0.0021), aligning the 340
 cost about USD 0.5 to 0.7, and the 400-minisite build about USD 2.5 in all.
 
-Snapshot without vectors: `data/snapshots/corpus-v3-01-400.json.gz` (6.3 MB). The full one,
-`corpus-v3-01-400-full.json.gz` (100.8 MB, over GitHub's limit for one file), stays outside
-git with the database; continuing to align onto this graph needs one of the two.
+Snapshot without vectors: `data/snapshots/corpus-v3-01-400.json.gz` (6.1 MB). The full one,
+`corpus-v3-01-400-full.json.gz` (96.1 MB, near GitHub's limit of 100 MB for one file), stays
+outside git with the database; continuing to align onto this graph needs one of the two.
 
 `python metrics.py data/snapshots/pilot-v3-01.json.gz data/snapshots/corpus-v3-01.json.gz
 data/snapshots/corpus-v3-01-400.json.gz`:
@@ -709,8 +709,8 @@ cost (USD 0.0012 to 0.0021) aligning the 991 cost about USD 1.6, and the whole b
 USD 5.9 with the extraction.
 
 68,811 nodes and 212,649 relationships; the store takes 481 MB with the vectors and their
-indexes. Snapshots: `data/snapshots/corpus-v3-01-991.json.gz` without vectors (14.3 MB,
-committed) and `corpus-v3-01-991-full.json.gz` (214 MB, outside git).
+indexes. Snapshots: `data/snapshots/corpus-v3-01-991.json.gz` without vectors (13.6 MB,
+committed) and `corpus-v3-01-991-full.json.gz` (204 MB, outside git).
 
 | Indicator | 400 | 991 |
 |---|---|---|
@@ -1622,8 +1622,8 @@ are loaded on top in file-name order.
     19.2 M (8.3 M) and 2.8 M for the predicates. That is about USD 6.8 at the model's prices,
     against the 5.9 planned: a document costs more to align as the graph grows (more
     candidates per entry), and the plan scaled the 100 linearly.
-  - Saved as `data/snapshots/corpus-final-991.json.gz` (21 MB; the `-full` one, 326 MB, is
-    local).
+  - Saved as `data/snapshots/corpus-final-991.json.gz` (20 MB; the `-full` one, 311 MB, is
+    attached to the GitHub release `corpus-final`).
 - **`corpus-final-triples` loaded in 7.6 hours** (23:38 to 07:16 UTC, beside the other), with
   no network wait: 891 documents loaded and the 100 skipped.
   - Entity decisions: 35,941 judged, 19,793 matched, 293 vetoed, no judge error.
@@ -1636,8 +1636,8 @@ are loaded on top in file-name order.
     planned.
   - 31 triples repeated within their document were folded into one (2 in the 100), so the
     graph has 33 fewer than the 75,299 with an entity.
-  - Saved as `data/snapshots/corpus-final-triples-991.json.gz` (22 MB; the `-full` one,
-    409 MB, is local).
+  - Saved as `data/snapshots/corpus-final-triples-991.json.gz` (21 MB; the `-full` one,
+    390 MB, is attached to the same release).
 - **What DeepInfra billed:** USD 14.77 for DeepSeek V4.1 Flash from 23:00 UTC to the end of
   both loads, the sum of their judge tokens at the model's prices (6.83 and 7.93). The 0.38 it
   billed from 19:00 to 23:00, before either began, is the end of the loads of steps 2 and 3

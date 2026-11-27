@@ -192,8 +192,9 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         with gzip.open(out, "wt", encoding="utf-8") as f:
             json.dump(snap, f, ensure_ascii=False)
+        # MB of 2**20 bytes, as GitHub and Windows count them, so the sizes match theirs.
         print(f"Exported {args.source}: {snap['counts']} -> {out} "
-              f"({out.stat().st_size / 1e6:.1f} MB)")
+              f"({out.stat().st_size / 2**20:.1f} MB)")
     else:
         with gzip.open(args.file, "rt", encoding="utf-8") as f:
             snap = json.load(f)
