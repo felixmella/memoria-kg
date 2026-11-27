@@ -1,0 +1,4973 @@
+{
+  "source": {
+    "doc_id": "Augusto Orrego Luco (1848-1930)",
+    "article_id": "Augusto Orrego Luco (1848-1930)",
+    "title": "Augusto Orrego Luco (1848-1930)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-546143.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Augusto Orrego Luco (1848-1930)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 15,
+        "n_chars": 3920,
+        "text_sha1": "c0c15111813cc65e96f47042ecd525efb964b8f7"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Augusto Orrego Luco (1848-1930)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 15,
+        "n_units": 29,
+        "n_chars": 3266,
+        "text_sha1": "267842bbcee82ed1de4aec28315020d538df14df"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T20:14:05+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 44,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Augusto Orrego Luco (1848-1930)",
+      "document_digest": "a1845b2a2135",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "85382d917e346577efc1f7c5bea5704a",
+        "started_at": "2026-11-26T19:53:41+00:00",
+        "cost": 0.002518,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 5,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "cf30acd0c43a32691c363de3016951a7",
+    "failures": [
+      {
+        "units": [
+          4
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'en la idea ... de realizar'\n{\"unit\": 4, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"en la idea ... de realizar\", \"predicate\": \"proponer realizar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1888/1890\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"hacia fines de la década de 1880\"}, \"confidence\": 0.75, \"notes\": \"Es una idea, no un hecho realizado: el verbo se conserva en el predicado.\"}, {\"predicate_text\": \"nunca llegó a concluir\", \"predicate\": \"no concluir\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1888/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Hecho negado; el predicado conserva la negación.\"}]}"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'contribuir a la difusión de'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publicó\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e13\", \"literal\": null}, \"time\": {\"value\": \"1870/1875\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"La Revista de Santiago existió entre 1872 y 1875; el rango se acota por la vida de la publicación.\"}, {\"predicate_text\": \"contribuir a la promoción de la obra de\", \"predicate\": \"contribuir a la promoción de la obra de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1870/1875\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Regla 4: el sustantivo 'promoción de la obra de' pasa al predicado; el tiempo se acota por la etapa en la Revista de Santiago.\"}, {\"predicate_text\": \"le dedicó una disertación sobre su \\\"personalidad literaria\\\"\", \"predicate\": \"dedicar una disertación a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1922\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1922\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"contribuir a la difusión de\", \"predicate\": \"contribuir a la difusión de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1870/1875\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Regla 4: 'la difusión de' pasa al predicado.\"}, {\"predicate_text\": \"realizada por\", \"predicate\": \"realizar\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Mención de paso en participio: la traducción de La esclavitud de la mujer fue realizada por Martina Barros Borgoño.\"}, {\"predicate_text\": \"contrajo matrimonio\", "
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'traduce ... bajo el título'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"traduce\", \"predicate\": \"traducir\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e23\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1872\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"traduce ... bajo el título\", \"predicate\": \"traducir bajo el título\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1872\"}, \"confidence\": 0.9, \"notes\": \"La traducción de e23 lleva el título e21.\"}, {\"predicate_text\": \"lo publica por entregas en\", \"predicate\": \"publicar por entregas en\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e13\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1872\"}, \"confidence\": 0.9, \"notes\": \"El objeto elidido 'lo' es la traducción (e21).\"}]}"
+      },
+      {
+        "units": [
+          23
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'obtiene ... con la tesis'\n{\"unit\": 23, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"obtiene\", \"predicate\": \"obtener\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el título de Médico Cirujano\"}, \"time\": {\"value\": \"1874\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1874\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"obtiene ... con la tesis\", \"predicate\": \"obtener el título con la tesis\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e41\", \"literal\": null}, \"time\": {\"value\": \"1874\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1874\"}, \"confidence\": 0.85, \"notes\": \"La tesis e41 acompaña la obtención del título.\"}, {\"predicate_text\": \"Es nombrado profesor de\", \"predicate\": \"ser nombrado profesor de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1874\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1874\"}, \"confidence\": 0.9, \"notes\": \"Regla 4: 'la cátedra de Anatomía' pasa al predicado.\"}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'publica ... en'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"numerosos artículos literarios\"}, \"time\": {\"value\": \"1875\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1875\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"publica ... en\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1875\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1875\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"fundada por\", \"predicate\": \"fundar\", \"sujeto\": {\"entity\": \"e42\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1875-01-01\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"durante el 1 de enero de ese mismo año\"}, \"confidence\": 0.9, \"notes\": \"Hecho de paso en una relativa; la fecha la da la unidad.\"}, {\"predicate_text\": \"fundada por\", \"predicate\": \"fundar\", \"sujeto\": {\"entity\": \"e43\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1875-01-01\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"durante el 1 de enero de ese mismo año\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          27
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'es ... miembro honorario de'\n{\"unit\": 27, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"es designado miembro docente de\", \"predicate\": \"ser designado miembro docente de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e44\", \"literal\": null}, \"time\": {\"value\": \"1879\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1879\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"es ... miembro honorario de\", \"predicate\": \"ser miembro honorario de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e45\", \"literal\": null}, \"time\": {\"value\": \"1879\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1879\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          28
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'publica en ... el artículo'\n{\"unit\": 28, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica en\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1880\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1880\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"publica en ... el artículo\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e27\", \"literal\": null}, \"time\": {\"value\": \"1880\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1880\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"conferencia leída en\", \"predicate\": \"ser leído en\", \"sujeto\": {\"entity\": \"e27\", \"literal\": null}, \"objeto\": {\"entity\": \"e28\", \"literal\": null}, \"time\": {\"value\": \"1880\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1880\"}, \"confidence\": 0.85, \"notes\": \"Hecho de paso en una aposición; la fecha es la de la entrada.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "prompt_tokens": 7752,
+        "cached_tokens": 0,
+        "completion_tokens": 2122,
+        "cost": 0.0013342800000000002,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 7758,
+        "cached_tokens": 7552,
+        "completion_tokens": 3693,
+        "cost": 0.001262376,
+        "entities": 0,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14
+        ],
+        "prompt_tokens": 7746,
+        "cached_tokens": 7552,
+        "completion_tokens": 1643,
+        "cost": 0.000646296,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 7791,
+        "cached_tokens": 7552,
+        "completion_tokens": 3543,
+        "cost": 0.001220346,
+        "entities": 0,
+        "statements": 19,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "prompt_tokens": 7770,
+        "cached_tokens": 7552,
+        "completion_tokens": 4189,
+        "cost": 0.001412256,
+        "entities": 0,
+        "statements": 23,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          4,
+          5
+        ],
+        "prompt_tokens": 7743,
+        "cached_tokens": 7552,
+        "completion_tokens": 1421,
+        "cost": 0.000579426,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          19,
+          23,
+          24,
+          27,
+          28
+        ],
+        "prompt_tokens": 7752,
+        "cached_tokens": 7552,
+        "completion_tokens": 2396,
+        "cost": 0.0008727359999999999,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 151,
+      "text": "Augusto Orrego Luco nació en la ciudad de Valparaíso el día 2 de mayo de 1848, hijo de Francisco Pérez de Orrego y de Mercedes Luco y León de la Barra.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 152,
+      "char_end": 630,
+      "text": "Médico de profesión, estudió en la Escuela de Medicina de la Universidad de Chile, donde -influenciado por los trabajos del Dr. Ramón Elguero, a quien dedicó un texto biográfico llamado Justa glorificación de un profesor eminente: el doctor Ramón Elguero, y por los estudios del francés Jean-Martin Charcot, a quien también dedicó un escrito biográfico titulado J. M. Charcot- realizó estudios que lo llevaron a convertirse en uno de los pioneros de la neurosiquiatría en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 631,
+      "char_end": 752,
+      "text": "Estas experiencias de sus años de estudio se vieron reflejadas en el conjunto de memorias Recuerdos de la escuela (1922).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 754,
+      "char_end": 1116,
+      "text": "A comienzos de la década de 1870, fundó, junto a Fanor Velasco (1848-1907), la Revista de Santiago, publicación que, tomando el nombre de la revista dirigida entre 1848 y 1855 por José Victorino Lastarria (1817-1888), Francisco de Paula Matta (1821-1854) y su hermano Guillermo, quiso recuperar, en términos amplios, el espíritu del Movimiento literario de 1842.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1118,
+      "char_end": 1521,
+      "text": "Este gesto de recuperación de la figura del intelectual de base ilustrada vinculado al proceso de construcción nacional se materializó en el mismo trabajo literario y político de Orrego por intermedio de distintos artículos y, particularmente, en la idea -conocida ya hacia fines de la década de 1880- de realizar un Bosquejo del desarrollo intelectual en Chile que, sin embargo, nunca llegó a concluir.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1523,
+      "char_end": 2073,
+      "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 2075,
+      "char_end": 2207,
+      "text": "Además de su trabajo en la Revista de Santiago, colaboró en otros medios de prensa con artículos ligados a la cultura y la política.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 2208,
+      "char_end": 2443,
+      "text": "Entre estos, en 1878 publicó en la Revista Chilena (1875-1880) un texto que revisó el caso particular de La Gaceta Jocosa (1802-1815), periódico al que tuvo acceso gracias a la copia que conservaba Benjamín Vicuña Mackenna (1831-1886).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2444,
+      "char_end": 2699,
+      "text": "Editado en un contexto tensionado por el ánimo revolucionario que condujo a la independencia nacional y los valores de la colonia española aún vigentes en Chile, Orrego Luco especuló sobre las estrategias discursivas del periódico y su postura ideológica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2701,
+      "char_end": 2917,
+      "text": "Dos años después, en su calidad de doctor y examinador forense, publicó también en la Revista Chilena \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras (1873-1881).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2919,
+      "char_end": 3246,
+      "text": "En su papel de escritor, Augusto Orrego Luco se movió libremente entre diferentes géneros y estilos, dedicando páginas a la historia de Chile, como por ejemplo en su extensa obra La Patria Vieja (1933), o a sus estadías en Europa en sus libros Notas de Viaje (1924), Viajes Literarios (1935) y Por los campos de batalla (1922).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 3248,
+      "char_end": 3436,
+      "text": "En la arena política, Orrego Luco formó parte de la Alianza Liberal, desde donde desarrolló una larga carrera como ministro y diputado, llegando a ser Presidente de la Cámara de diputados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 3437,
+      "char_end": 3613,
+      "text": "Estuvo involucrado en la discusión en torno a la separación del Estado y la Iglesia en la década de 1880 y se involucró desde el lado del parlamento en la Guerra Civil de 1891.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3615,
+      "char_end": 3825,
+      "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3827,
+      "char_end": 3919,
+      "text": "Murió dos décadas después en Valparaíso a los ochenta y cinco años, el 26 de agosto de 1933.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 130,
+      "text": "1848\n2 de mayo. Nace en Valparaíso, Augusto Orrego Luco. Hijo de Don Francisco Pérez de Orrego y Mercedes Luco y León de la Barra.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 132,
+      "char_end": 206,
+      "text": "1868\nMartina Barros y Augusto Orrego Luco inician su relación de noviazgo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 208,
+      "char_end": 321,
+      "text": "1871\nOrrego Luco ejerce como ayudante del curso de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 323,
+      "char_end": 390,
+      "text": "1872\n1 de Mayo. Aparece el primer número de la Revista de Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 392,
+      "char_end": 575,
+      "text": "1872\nMartina Barros Borgoño traduce el libro The Subjection of Women de John Stuart Mill, bajo el título La esclavitud de la mujer y lo publica por entregas en la Revista de Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 577,
+      "char_end": 730,
+      "text": "1873\nAugusto Orrego Luco es nombrado médico en la Casa de Orates de Santiago. Esto contribuyó a que tuviera que dejar su labor en la Revista de Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 732,
+      "char_end": 806,
+      "text": "1873\n15 de Octubre. Se publica el último número de la Revista de Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 808,
+      "char_end": 870,
+      "text": "1874\nMartina Barros y Augusto Orrego Luco contraen matrimonio.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 872,
+      "char_end": 1063,
+      "text": "1874\nOrrego Luco obtiene el título de Médico Cirujano con la tesis Alucinaciones mentales. Es nombrado profesor de la cátedra de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1065,
+      "char_end": 1247,
+      "text": "1875\nAugusto Orrego Luco publica numerosos artículos literarios en la Revista Chilena, fundada por Diego Barros Arana y Miguel Luis Amunátegui durante el 1 de enero de ese mismo año.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1249,
+      "char_end": 1287,
+      "text": "1876\nEs elegido diputado por Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1289,
+      "char_end": 1338,
+      "text": "1876\nOrrego Luco se integra a la Alianza Liberal.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1340,
+      "char_end": 1519,
+      "text": "1879\nRecibe dos altas distinciones: es designado miembro docente de la Facultad de Medicina de la Universidad de Chile y miembro honorario de la Universidad de San Marcos de Lima.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1521,
+      "char_end": 1690,
+      "text": "1880\nAugusto Orrego Luco publica en la Revista Chilena el artículo \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1692,
+      "char_end": 1762,
+      "text": "1881\nSe realizan las últimas sesiones de la Academia de Bellas Letras.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1764,
+      "char_end": 1855,
+      "text": "1884\nEncabeza la causa de la Alianza Liberal con el fin de separar al Estado de la Iglesia.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1857,
+      "char_end": 1946,
+      "text": "1886\nEs elegido Presidente de la Cámara de Diputados, cargo que ejerció durante dos años.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1948,
+      "char_end": 2007,
+      "text": "1888\nSe integra como colaborador a El Mercurio de Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 2009,
+      "char_end": 2121,
+      "text": "1891\nFirma el acta de deposición del presidente José Manuel Balmaceda, que luego desencadenó en la Guerra Civil.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 2123,
+      "char_end": 2214,
+      "text": "1897\nAugusto Orrego Luco es nombrado Ministro del Interior de Federico Errázuriz Echaurren.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 2216,
+      "char_end": 2425,
+      "text": "1904\nEn un estudio médico presentado al Congreso Científico Sud-Americano de Buenos Aires determinó la causa específica de la Tabes Dorsal, desconocida en aquella época. Dedica el estudio al Dr. Ramón Elguero.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 2427,
+      "char_end": 2507,
+      "text": "1912\nRealiza su primer viaje a Europa. Se reúne con Alberto Blest Gana en París.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 2509,
+      "char_end": 2612,
+      "text": "1915\nPor quince días es Ministro de Justicia e Instrucción Pública del Presidente Juan Luis Sanfuentes.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 2614,
+      "char_end": 2682,
+      "text": "1918\nEs invitado a formar parte de la Academia Chilena de la Lengua.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 2684,
+      "char_end": 2876,
+      "text": "1922\nRealiza una disertación sobre la escritora copiapina Rosario Orrego en el Centro Escolar \"Rosario Orrego\" de Valparaíso, en conmemoración del aniversario de la Ley de Instrucción Pública.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 2878,
+      "char_end": 3029,
+      "text": "1924\nOrrego Luco recibe un homenaje público de parte de la Facultad de Medicina de la Universidad de Chile, tras cincuenta años de carrera cómo médico.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 3031,
+      "char_end": 3093,
+      "text": "1929\nEs perseguido por el Gobierno de Carlos Ibáñez del Campo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 3095,
+      "char_end": 3183,
+      "text": "1929\nSe exilia en Europa. En París coincide con el expresidente Arturo Alessandri Palma.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 3185,
+      "char_end": 3265,
+      "text": "1933\n26 de agosto. Augusto Orrego Luco fallece en el Hotel Lebell de Valparaíso.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Augusto Orrego Luco",
+      "type": "PERSON",
+      "forms": [
+        "Augusto Orrego Luco",
+        "Orrego Luco"
+      ],
+      "known_as": null,
+      "description": "Médico, escritor y político chileno (1848-1933), pionero de la neurosiquiatría en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso",
+        "la ciudad de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Ciudad y puerto chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Francisco Pérez de Orrego",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Pérez de Orrego",
+        "Don Francisco Pérez de Orrego"
+      ],
+      "known_as": null,
+      "description": "Padre de Augusto Orrego Luco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Mercedes Luco y León de la Barra",
+      "type": "PERSON",
+      "forms": [
+        "Mercedes Luco y León de la Barra"
+      ],
+      "known_as": null,
+      "description": "Madre de Augusto Orrego Luco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Escuela de Medicina de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Escuela de Medicina de la Universidad de Chile",
+        "la Escuela de Medicina"
+      ],
+      "known_as": null,
+      "description": "Escuela de medicina chilena, donde estudió y luego enseñó Orrego Luco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Ramón Elguero",
+      "type": "PERSON",
+      "forms": [
+        "el Dr. Ramón Elguero",
+        "Ramón Elguero"
+      ],
+      "known_as": null,
+      "description": "Profesor de medicina chileno, maestro de Orrego Luco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Justa glorificación de un profesor eminente: el doctor Ramón Elguero",
+      "type": "WORK",
+      "forms": [
+        "Justa glorificación de un profesor eminente: el doctor Ramón Elguero",
+        "un texto biográfico"
+      ],
+      "known_as": null,
+      "description": "Texto biográfico de Orrego Luco dedicado a Ramón Elguero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Jean-Martin Charcot",
+      "type": "PERSON",
+      "forms": [
+        "Jean-Martin Charcot",
+        "el francés Jean-Martin Charcot"
+      ],
+      "known_as": null,
+      "description": "Neurólogo francés (1825-1893), pionero de la neurología.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "J. M. Charcot",
+      "type": "WORK",
+      "forms": [
+        "J. M. Charcot",
+        "un escrito biográfico"
+      ],
+      "known_as": null,
+      "description": "Escrito biográfico de Orrego Luco dedicado a Charcot.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Principal universidad pública chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "Recuerdos de la escuela",
+      "type": "WORK",
+      "forms": [
+        "Recuerdos de la escuela"
+      ],
+      "known_as": null,
+      "description": "Conjunto de memorias de Orrego Luco sobre sus años de estudio (1922).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Fanor Velasco",
+      "type": "PERSON",
+      "forms": [
+        "Fanor Velasco"
+      ],
+      "known_as": null,
+      "description": "Intelectual chileno (1848-1907), cofundador de la Revista de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Revista de Santiago",
+      "type": "WORK",
+      "forms": [
+        "Revista de Santiago",
+        "la Revista de Santiago"
+      ],
+      "known_as": null,
+      "description": "Publicación fundada en 1872 por Orrego Luco y Fanor Velasco.",
+      "time": {
+        "value": "1872/1873",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1872 ... 1873"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e40"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "José Victorino Lastarria",
+      "type": "PERSON",
+      "forms": [
+        "José Victorino Lastarria"
+      ],
+      "known_as": null,
+      "description": "Escritor y político liberal chileno (1817-1888).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Francisco de Paula Matta",
+      "type": "PERSON",
+      "forms": [
+        "Francisco de Paula Matta"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno (1821-1854), codirector de la Revista de Santiago original.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Guillermo Matta",
+      "type": "PERSON",
+      "forms": [
+        "su hermano Guillermo"
+      ],
+      "known_as": null,
+      "description": "Hermano de Francisco de Paula Matta, codirector de la Revista de Santiago original.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Guillermo Matta'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Movimiento literario de 1842",
+      "type": "EVENT",
+      "forms": [
+        "Movimiento literario de 1842"
+      ],
+      "known_as": null,
+      "description": "Movimiento fundacional de la literatura chilena.",
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1842"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Bosquejo del desarrollo intelectual en Chile",
+      "type": "WORK",
+      "forms": [
+        "Bosquejo del desarrollo intelectual en Chile"
+      ],
+      "known_as": null,
+      "description": "Proyecto inconcluso de Orrego Luco, concebido hacia fines de la década de 1880.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Rosario Orrego",
+      "type": "PERSON",
+      "forms": [
+        "Rosario Orrego",
+        "la escritora copiapina Rosario Orrego"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena (1834-1879), nacida en Copiapó.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "John Stuart Mill",
+      "type": "PERSON",
+      "forms": [
+        "John Stuart Mill"
+      ],
+      "known_as": null,
+      "description": "Filósofo y economista británico (1806-1873).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "La esclavitud de la mujer",
+      "type": "WORK",
+      "forms": [
+        "La esclavitud de la mujer"
+      ],
+      "known_as": null,
+      "description": "Primera traducción castellana de la obra de John Stuart Mill, realizada por Martina Barros Borgoño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Martina Barros Borgoño",
+      "type": "PERSON",
+      "forms": [
+        "Martina Barros Borgoño",
+        "Martina Barros"
+      ],
+      "known_as": null,
+      "description": "Traductora e intelectual chilena (1850-1944), esposa de Orrego Luco.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "The Subjection of Women",
+      "type": "WORK",
+      "forms": [
+        "The Subjection of Women"
+      ],
+      "known_as": null,
+      "description": "Ensayo de John Stuart Mill sobre la condición de la mujer (1869).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Revista Chilena",
+      "type": "WORK",
+      "forms": [
+        "Revista Chilena",
+        "la Revista Chilena"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena (1875-1880) fundada por Diego Barros Arana y Miguel Luis Amunátegui.",
+      "time": {
+        "value": "1875/1880",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1875-1880"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "La Gaceta Jocosa",
+      "type": "WORK",
+      "forms": [
+        "La Gaceta Jocosa",
+        "periódico"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno satírico (1802-1815), de la época de la independencia.",
+      "time": {
+        "value": "1802/1815",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1802-1815"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Benjamín Vicuña Mackenna",
+      "type": "PERSON",
+      "forms": [
+        "Benjamín Vicuña Mackenna"
+      ],
+      "known_as": null,
+      "description": "Historiador y político chileno (1831-1886).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Observaciones sobre el cerebro de los criminales",
+      "type": "WORK",
+      "forms": [
+        "\"Observaciones sobre el cerebro de los criminales\""
+      ],
+      "known_as": null,
+      "description": "Conferencia de Orrego Luco leída en la Academia de Bellas Letras y publicada en la Revista Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Academia de Bellas Letras",
+      "type": "ORG",
+      "forms": [
+        "Academia de Bellas Letras",
+        "la Academia de Bellas Letras"
+      ],
+      "known_as": null,
+      "description": "Institución literaria chilena (1873-1881).",
+      "time": {
+        "value": "1873/1881",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1873-1881"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "La Patria Vieja",
+      "type": "WORK",
+      "forms": [
+        "La Patria Vieja"
+      ],
+      "known_as": null,
+      "description": "Obra histórica extensa de Orrego Luco (1933).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Notas de Viaje",
+      "type": "WORK",
+      "forms": [
+        "Notas de Viaje"
+      ],
+      "known_as": null,
+      "description": "Libro de Orrego Luco sobre sus estadías en Europa (1924).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Viajes Literarios",
+      "type": "WORK",
+      "forms": [
+        "Viajes Literarios"
+      ],
+      "known_as": null,
+      "description": "Libro de viajes de Orrego Luco (1935).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Por los campos de batalla",
+      "type": "WORK",
+      "forms": [
+        "Por los campos de batalla"
+      ],
+      "known_as": null,
+      "description": "Libro de Orrego Luco (1922).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Europa",
+      "type": "PLACE",
+      "forms": [
+        "Europa"
+      ],
+      "known_as": null,
+      "description": "Continente donde Orrego Luco pasó temporadas y se exilió.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Alianza Liberal",
+      "type": "ORG",
+      "forms": [
+        "Alianza Liberal",
+        "la Alianza Liberal"
+      ],
+      "known_as": null,
+      "description": "Coalición política liberal chilena de fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Presidente de la Cámara de Diputados",
+      "type": "ROLE",
+      "forms": [
+        "Presidente de la Cámara de diputados",
+        "Presidente de la Cámara de Diputados"
+      ],
+      "known_as": null,
+      "description": "Cargo parlamentario que ejerció Orrego Luco entre 1886 y 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Guerra Civil de 1891",
+      "type": "EVENT",
+      "forms": [
+        "Guerra Civil de 1891",
+        "la Guerra Civil"
+      ],
+      "known_as": null,
+      "description": "Conflicto armado chileno entre partidarios de Balmaceda y el Congreso.",
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Ministro de Justicia e Instrucción Pública",
+      "type": "ROLE",
+      "forms": [
+        "Ministro de Justicia e Instrucción Pública",
+        "el cargo de Ministro de Justicia e Instrucción Pública"
+      ],
+      "known_as": null,
+      "description": "Cargo ministerial que ejerció Orrego Luco en 1915 bajo Sanfuentes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Juan Luis Sanfuentes",
+      "type": "PERSON",
+      "forms": [
+        "Juan Luis Sanfuentes",
+        "el Presidente Juan Luis Sanfuentes"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile (1858-1930).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Casa de Orates de Santiago",
+      "type": "ORG",
+      "forms": [
+        "Casa de Orates de Santiago"
+      ],
+      "known_as": null,
+      "description": "Institución psiquiátrica chilena donde Orrego Luco fue médico en 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e40"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Alucinaciones mentales",
+      "type": "WORK",
+      "forms": [
+        "Alucinaciones mentales"
+      ],
+      "known_as": null,
+      "description": "Tesis con la que Orrego Luco obtuvo el título de Médico Cirujano en 1874.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Diego Barros Arana",
+      "type": "PERSON",
+      "forms": [
+        "Diego Barros Arana"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno, cofundador de la Revista Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Miguel Luis Amunátegui",
+      "type": "PERSON",
+      "forms": [
+        "Miguel Luis Amunátegui"
+      ],
+      "known_as": null,
+      "description": "Historiador e intelectual chileno, cofundador de la Revista Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Facultad de Medicina de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Facultad de Medicina de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Facultad de la Universidad de Chile de la que Orrego Luco fue miembro docente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Universidad de San Marcos de Lima",
+      "type": "ORG",
+      "forms": [
+        "Universidad de San Marcos de Lima",
+        "la Universidad de San Marcos"
+      ],
+      "known_as": null,
+      "description": "Universidad peruana que nombró a Orrego Luco miembro honorario en 1879.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "Lima",
+      "type": "PLACE",
+      "forms": [
+        "Lima"
+      ],
+      "known_as": null,
+      "description": "Capital de Perú.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e47",
+      "name": "El Mercurio de Santiago",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio de Santiago"
+      ],
+      "known_as": null,
+      "description": "Diario chileno al que Orrego Luco se integró como colaborador en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e40"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "forms": [
+        "José Manuel Balmaceda",
+        "el presidente José Manuel Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile depuesto en la Guerra Civil de 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "Ministro del Interior",
+      "type": "ROLE",
+      "forms": [
+        "Ministro del Interior"
+      ],
+      "known_as": null,
+      "description": "Cargo que ejerció Orrego Luco en 1897 bajo Errázuriz Echaurren.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "Federico Errázuriz Echaurren",
+      "type": "PERSON",
+      "forms": [
+        "Federico Errázuriz Echaurren"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile (1896-1901).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Congreso Científico Sud-Americano de Buenos Aires",
+      "type": "EVENT",
+      "forms": [
+        "Congreso Científico Sud-Americano de Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Congreso ante el que Orrego Luco presentó en 1904 su estudio sobre la Tabes Dorsal.",
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "Alberto Blest Gana",
+      "type": "PERSON",
+      "forms": [
+        "Alberto Blest Gana"
+      ],
+      "known_as": null,
+      "description": "Novelista chileno, a quien Orrego Luco visitó en París en 1912.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e53",
+      "name": "París",
+      "type": "PLACE",
+      "forms": [
+        "París"
+      ],
+      "known_as": null,
+      "description": "Capital de Francia, donde Orrego Luco se reunió con Blest Gana y luego con Alessandri.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "Academia Chilena de la Lengua",
+      "type": "ORG",
+      "forms": [
+        "Academia Chilena de la Lengua"
+      ],
+      "known_as": null,
+      "description": "Institución chilena correspondiente de la Real Academia Española, a la que Orrego Luco ingresó en 1918.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e55",
+      "name": "Centro Escolar \"Rosario Orrego\" de Valparaíso",
+      "type": "ORG",
+      "forms": [
+        "Centro Escolar \"Rosario Orrego\" de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Establecimiento educacional de Valparaíso donde Orrego Luco disertó sobre Rosario Orrego en 1922.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e2",
+        "e19"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e56",
+      "name": "Ley de Instrucción Pública",
+      "type": "OTHER",
+      "forms": [
+        "Ley de Instrucción Pública"
+      ],
+      "known_as": null,
+      "description": "Ley chilena cuyo aniversario se conmemoraba en la disertación de 1922.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e57",
+      "name": "Carlos Ibáñez del Campo",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Ibáñez del Campo",
+        "el Gobierno de Carlos Ibáñez del Campo"
+      ],
+      "known_as": null,
+      "description": "Militar y presidente de Chile, cuyo gobierno persiguió a Orrego Luco en 1929.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e58",
+      "name": "Arturo Alessandri Palma",
+      "type": "PERSON",
+      "forms": [
+        "Arturo Alessandri Palma",
+        "el expresidente Arturo Alessandri Palma"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile, exiliado en París donde coincidió con Orrego Luco en 1929.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e59",
+      "name": "Hotel Lebell",
+      "type": "PLACE",
+      "forms": [
+        "Hotel Lebell"
+      ],
+      "known_as": null,
+      "description": "Hotel de Valparaíso donde falleció Orrego Luco en 1933.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848-05-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el día 2 de mayo de 1848"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 151,
+        "text": "Augusto Orrego Luco nació en la ciudad de Valparaíso el día 2 de mayo de 1848, hijo de Francisco Pérez de Orrego y de Mercedes Luco y León de la Barra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1848"
+      },
+      "confidence": 0.95,
+      "notes": "Parentesco fechado por el nacimiento.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 151,
+        "text": "Augusto Orrego Luco nació en la ciudad de Valparaíso el día 2 de mayo de 1848, hijo de Francisco Pérez de Orrego y de Mercedes Luco y León de la Barra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1848"
+      },
+      "confidence": 0.95,
+      "notes": "Parentesco fechado por el nacimiento.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 151,
+        "text": "Augusto Orrego Luco nació en la ciudad de Valparaíso el día 2 de mayo de 1848, hijo de Francisco Pérez de Orrego y de Mercedes Luco y León de la Barra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estudió en",
+      "predicate": "estudiar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Rango acotado por su vida y por el título de 1874.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 152,
+        "char_end": 630,
+        "text": "Médico de profesión, estudió en la Escuela de Medicina de la Universidad de Chile, donde -influenciado por los trabajos del Dr. Ramón Elguero, a quien dedicó un texto biográfico llamado Justa glorificación de un profesor eminente: el doctor Ramón Elguero, y por los estudios del francés Jean-Martin Charcot, a quien también dedicó un escrito biográfico titulado J. M. Charcot- realizó estudios que lo llevaron a convertirse en uno de los pioneros de la neurosiquiatría en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicó un texto biográfico llamado",
+      "predicate": "dedicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El dedicatario es Ramón Elguero; el texto e7 es el objeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 152,
+        "char_end": 630,
+        "text": "Médico de profesión, estudió en la Escuela de Medicina de la Universidad de Chile, donde -influenciado por los trabajos del Dr. Ramón Elguero, a quien dedicó un texto biográfico llamado Justa glorificación de un profesor eminente: el doctor Ramón Elguero, y por los estudios del francés Jean-Martin Charcot, a quien también dedicó un escrito biográfico titulado J. M. Charcot- realizó estudios que lo llevaron a convertirse en uno de los pioneros de la neurosiquiatría en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicó un escrito biográfico titulado",
+      "predicate": "dedicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El dedicatario es Jean-Martin Charcot; el texto e9 es el objeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 152,
+        "char_end": 630,
+        "text": "Médico de profesión, estudió en la Escuela de Medicina de la Universidad de Chile, donde -influenciado por los trabajos del Dr. Ramón Elguero, a quien dedicó un texto biográfico llamado Justa glorificación de un profesor eminente: el doctor Ramón Elguero, y por los estudios del francés Jean-Martin Charcot, a quien también dedicó un escrito biográfico titulado J. M. Charcot- realizó estudios que lo llevaron a convertirse en uno de los pioneros de la neurosiquiatría en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vieron reflejadas en",
+      "predicate": "reflejar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las experiencias de sus años de estudio"
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1922)"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto gramatical ('Estas experiencias') no es entidad; se invierte con la obra como sujeto.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 631,
+        "char_end": 752,
+        "text": "Estas experiencias de sus años de estudio se vieron reflejadas en el conjunto de memorias Recuerdos de la escuela (1922).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870/1872",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A comienzos de la década de 1870"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 754,
+        "char_end": 1116,
+        "text": "A comienzos de la década de 1870, fundó, junto a Fanor Velasco (1848-1907), la Revista de Santiago, publicación que, tomando el nombre de la revista dirigida entre 1848 y 1855 por José Victorino Lastarria (1817-1888), Francisco de Paula Matta (1821-1854) y su hermano Guillermo, quiso recuperar, en términos amplios, el espíritu del Movimiento literario de 1842.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870/1872",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A comienzos de la década de 1870"
+      },
+      "confidence": 0.95,
+      "notes": "Participante coordinado de la fundación.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 754,
+        "char_end": 1116,
+        "text": "A comienzos de la década de 1870, fundó, junto a Fanor Velasco (1848-1907), la Revista de Santiago, publicación que, tomando el nombre de la revista dirigida entre 1848 y 1855 por José Victorino Lastarria (1817-1888), Francisco de Paula Matta (1821-1854) y su hermano Guillermo, quiso recuperar, en términos amplios, el espíritu del Movimiento literario de 1842.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quiso recuperar",
+      "predicate": "querer recuperar el espíritu de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870/1872",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'el espíritu del Movimiento literario de 1842' contiene la entidad e17. La revista de 1848-1855 no tiene nombre propio y no se extrae.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 754,
+        "char_end": 1116,
+        "text": "A comienzos de la década de 1870, fundó, junto a Fanor Velasco (1848-1907), la Revista de Santiago, publicación que, tomando el nombre de la revista dirigida entre 1848 y 1855 por José Victorino Lastarria (1817-1888), Francisco de Paula Matta (1821-1854) y su hermano Guillermo, quiso recuperar, en términos amplios, el espíritu del Movimiento literario de 1842.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la idea de realizar",
+      "predicate": "proponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "conocida ya hacia fines de la década de 1880"
+      },
+      "confidence": 0.8,
+      "notes": "El texto presenta la idea como proyectada, no como realizada; el predicado conserva 'realizar' vía 'proponer'. Fecha acotada por 'fines de la década de 1880'.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1118,
+        "char_end": 1521,
+        "text": "Este gesto de recuperación de la figura del intelectual de base ilustrada vinculado al proceso de construcción nacional se materializó en el mismo trabajo literario y político de Orrego por intermedio de distintos artículos y, particularmente, en la idea -conocida ya hacia fines de la década de 1880- de realizar un Bosquejo del desarrollo intelectual en Chile que, sin embargo, nunca llegó a concluir.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'la idea de realizar'"
+      ]
+    },
+    {
+      "predicate_text": "nunca llegó a concluir",
+      "predicate": "no concluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Negación: el Bosquejo nunca fue concluido por Orrego Luco. Rango acotado entre la concepción de la idea (1888) y su muerte (1930).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1118,
+        "char_end": 1521,
+        "text": "Este gesto de recuperación de la figura del intelectual de base ilustrada vinculado al proceso de construcción nacional se materializó en el mismo trabajo literario y político de Orrego por intermedio de distintos artículos y, particularmente, en la idea -conocida ya hacia fines de la década de 1880- de realizar un Bosquejo del desarrollo intelectual en Chile que, sin embargo, nunca llegó a concluir.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contribuir a la promoción de la obra de",
+      "predicate": "promover la obra de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo principal 'obra' pasa al predicado.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le dedicó una disertación sobre su \"personalidad literaria\"",
+      "predicate": "dedicar una disertación a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1922"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contribuir a la difusión de",
+      "predicate": "difundir la traducción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la primera traducción castellana de la obra de John Stuart Mill' se separa en el predicado 'difundir la traducción de' y la obra como entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'contribuir a la difusión de'"
+      ]
+    },
+    {
+      "predicate_text": "contrajo matrimonio",
+      "predicate": "casarse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1874"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de John Stuart Mill",
+      "predicate": "ser autor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Aposición: 'la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer'.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1523,
+        "char_end": 2073,
+        "text": "En la Revista de Santiago, Orrego Luco publicó artículos que abordaron diversos temas, desde la educación de la mujer, pasando por la literatura y las ciencias, además de contribuir a la promoción de la obra de la escritora copiapina Rosario Orrego (1834-1879) (a quien en 1922 le dedicó una disertación sobre su \"personalidad literaria\") y a la difusión de la primera traducción castellana de la obra de John Stuart Mill (1806-1873), La esclavitud de la mujer, realizada por Martina Barros Borgoño (1850-1944), con quien contrajo matrimonio en 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1878"
+      },
+      "confidence": 0.9,
+      "notes": "El texto publicado no tiene título propio, así que no es entidad.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2208,
+        "char_end": 2443,
+        "text": "Entre estos, en 1878 publicó en la Revista Chilena (1875-1880) un texto que revisó el caso particular de La Gaceta Jocosa (1802-1815), periódico al que tuvo acceso gracias a la copia que conservaba Benjamín Vicuña Mackenna (1831-1886).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "revisó el caso particular de",
+      "predicate": "revisar el caso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1878"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'el caso particular de' pasa al predicado.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2208,
+        "char_end": 2443,
+        "text": "Entre estos, en 1878 publicó en la Revista Chilena (1875-1880) un texto que revisó el caso particular de La Gaceta Jocosa (1802-1815), periódico al que tuvo acceso gracias a la copia que conservaba Benjamín Vicuña Mackenna (1831-1886).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo acceso",
+      "predicate": "tener acceso a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1878"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2208,
+        "char_end": 2443,
+        "text": "Entre estos, en 1878 publicó en la Revista Chilena (1875-1880) un texto que revisó el caso particular de La Gaceta Jocosa (1802-1815), periódico al que tuvo acceso gracias a la copia que conservaba Benjamín Vicuña Mackenna (1831-1886).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conservaba",
+      "predicate": "conservar una copia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Mención de paso en relativa: la copia que conservaba Benjamín Vicuña Mackenna era de La Gaceta Jocosa.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2208,
+        "char_end": 2443,
+        "text": "Entre estos, en 1878 publicó en la Revista Chilena (1875-1880) un texto que revisó el caso particular de La Gaceta Jocosa (1802-1815), periódico al que tuvo acceso gracias a la copia que conservaba Benjamín Vicuña Mackenna (1831-1886).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "especuló sobre",
+      "predicate": "especular sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'las estrategias discursivas del periódico' se reparte entre predicado y entidad; el tiempo se toma de la unidad anterior (1878).",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2444,
+        "char_end": 2699,
+        "text": "Editado en un contexto tensionado por el ánimo revolucionario que condujo a la independencia nacional y los valores de la colonia española aún vigentes en Chile, Orrego Luco especuló sobre las estrategias discursivas del periódico y su postura ideológica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "especuló sobre",
+      "predicate": "especular sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Segundo objeto coordinado: 'su postura ideológica', referida al periódico (La Gaceta Jocosa).",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2444,
+        "char_end": 2699,
+        "text": "Editado en un contexto tensionado por el ánimo revolucionario que condujo a la independencia nacional y los valores de la colonia española aún vigentes en Chile, Orrego Luco especuló sobre las estrategias discursivas del periódico y su postura ideológica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Dos años después"
+      },
+      "confidence": 0.9,
+      "notes": "'Dos años después' de 1878 da 1880.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2701,
+        "char_end": 2917,
+        "text": "Dos años después, en su calidad de doctor y examinador forense, publicó también en la Revista Chilena \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras (1873-1881).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Dos años después"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2701,
+        "char_end": 2917,
+        "text": "Dos años después, en su calidad de doctor y examinador forense, publicó también en la Revista Chilena \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras (1873-1881).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conferencia leída en",
+      "predicate": "ser leído en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Mención de paso en participio: la conferencia fue leída en la Academia de Bellas Letras.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2701,
+        "char_end": 2917,
+        "text": "Dos años después, en su calidad de doctor y examinador forense, publicó también en la Revista Chilena \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras (1873-1881).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicando páginas a",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1933)"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'dedicando páginas a la historia de Chile' se reduce a escribir La Patria Vieja; el año entre paréntesis es el de la obra.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2919,
+        "char_end": 3246,
+        "text": "En su papel de escritor, Augusto Orrego Luco se movió libremente entre diferentes géneros y estilos, dedicando páginas a la historia de Chile, como por ejemplo en su extensa obra La Patria Vieja (1933), o a sus estadías en Europa en sus libros Notas de Viaje (1924), Viajes Literarios (1935) y Por los campos de batalla (1922).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicando páginas a",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1924)"
+      },
+      "confidence": 0.85,
+      "notes": "Sobre sus estadías en Europa.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2919,
+        "char_end": 3246,
+        "text": "En su papel de escritor, Augusto Orrego Luco se movió libremente entre diferentes géneros y estilos, dedicando páginas a la historia de Chile, como por ejemplo en su extensa obra La Patria Vieja (1933), o a sus estadías en Europa en sus libros Notas de Viaje (1924), Viajes Literarios (1935) y Por los campos de batalla (1922).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicando páginas a",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1935)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2919,
+        "char_end": 3246,
+        "text": "En su papel de escritor, Augusto Orrego Luco se movió libremente entre diferentes géneros y estilos, dedicando páginas a la historia de Chile, como por ejemplo en su extensa obra La Patria Vieja (1933), o a sus estadías en Europa en sus libros Notas de Viaje (1924), Viajes Literarios (1935) y Por los campos de batalla (1922).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicando páginas a",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1922)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2919,
+        "char_end": 3246,
+        "text": "En su papel de escritor, Augusto Orrego Luco se movió libremente entre diferentes géneros y estilos, dedicando páginas a la historia de Chile, como por ejemplo en su extensa obra La Patria Vieja (1933), o a sus estadías en Europa en sus libros Notas de Viaje (1924), Viajes Literarios (1935) y Por los campos de batalla (1922).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "formó parte de",
+      "predicate": "formar parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3248,
+        "char_end": 3436,
+        "text": "En la arena política, Orrego Luco formó parte de la Alianza Liberal, desde donde desarrolló una larga carrera como ministro y diputado, llegando a ser Presidente de la Cámara de diputados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desarrolló una larga carrera como",
+      "predicate": "desarrollar una larga carrera como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ministro"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Ocupación genérica: literal.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3248,
+        "char_end": 3436,
+        "text": "En la arena política, Orrego Luco formó parte de la Alianza Liberal, desde donde desarrolló una larga carrera como ministro y diputado, llegando a ser Presidente de la Cámara de diputados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desarrolló una larga carrera como",
+      "predicate": "desarrollar una larga carrera como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "diputado"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participante coordinado en tripleta separada.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3248,
+        "char_end": 3436,
+        "text": "En la arena política, Orrego Luco formó parte de la Alianza Liberal, desde donde desarrolló una larga carrera como ministro y diputado, llegando a ser Presidente de la Cámara de diputados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegando a ser",
+      "predicate": "llegar a ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1888",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El cargo se acota por la cronología: lo ejerció dos años desde 1886.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3248,
+        "char_end": 3436,
+        "text": "En la arena política, Orrego Luco formó parte de la Alianza Liberal, desde donde desarrolló una larga carrera como ministro y diputado, llegando a ser Presidente de la Cámara de diputados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estuvo involucrado en",
+      "predicate": "estar involucrado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la discusión en torno a la separación del Estado y la Iglesia"
+        }
+      ],
+      "time": {
+        "value": "1880/1889",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "en la década de 1880"
+      },
+      "confidence": 0.9,
+      "notes": "La discusión no es entidad (no tiene nombre propio); queda como literal.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3437,
+        "char_end": 3613,
+        "text": "Estuvo involucrado en la discusión en torno a la separación del Estado y la Iglesia en la década de 1880 y se involucró desde el lado del parlamento en la Guerra Civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se involucró desde el lado del parlamento en",
+      "predicate": "involucrarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "la Guerra Civil de 1891"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3437,
+        "char_end": 3613,
+        "text": "Estuvo involucrado en la discusión en torno a la separación del Estado y la Iglesia en la década de 1880 y se involucró desde el lado del parlamento en la Guerra Civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se retiró de",
+      "predicate": "retirarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la vida política"
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1915"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3615,
+        "char_end": 3825,
+        "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue destituido por",
+      "predicate": "destituir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el parlamento"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1915"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente: el agente ('el parlamento') pasa a ser sujeto; no es entidad del inventario ni cumple la prueba de entidad, va como literal.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3615,
+        "char_end": 3825,
+        "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue destituido por el parlamento del cargo de",
+      "predicate": "ser destituido de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1915"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3615,
+        "char_end": 3825,
+        "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejerció",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho de paso en una relativa; se acota al año de la destitución (1915), que no está escrito en la cláusula.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3615,
+        "char_end": 3825,
+        "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejerció durante",
+      "predicate": "ejercer durante el gobierno de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Une el cargo ejercido con el gobierno de Juan Luis Sanfuentes; el tiempo se acota por la destitución de 1915.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3615,
+        "char_end": 3825,
+        "text": "Se retiró de la vida política en el año 1915, cuando fue destituido por el parlamento del cargo de Ministro de Justicia e Instrucción Pública que ejerció durante el gobierno de Juan Luis Sanfuentes (1858-1930).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Murió",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933-08-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 26 de agosto de 1933"
+      },
+      "confidence": 0.95,
+      "notes": "El documento fecha la muerte en 1933, aunque el TEMA diga 1930; se respeta lo que afirma la unidad.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3827,
+        "char_end": 3919,
+        "text": "Murió dos décadas después en Valparaíso a los ochenta y cinco años, el 26 de agosto de 1933.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848-05-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1848 2 de mayo"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 130,
+        "text": "1848\n2 de mayo. Nace en Valparaíso, Augusto Orrego Luco. Hijo de Don Francisco Pérez de Orrego y Mercedes Luco y León de la Barra.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1848"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 130,
+        "text": "1848\n2 de mayo. Nace en Valparaíso, Augusto Orrego Luco. Hijo de Don Francisco Pérez de Orrego y Mercedes Luco y León de la Barra.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1848",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1848"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 130,
+        "text": "1848\n2 de mayo. Nace en Valparaíso, Augusto Orrego Luco. Hijo de Don Francisco Pérez de Orrego y Mercedes Luco y León de la Barra.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inician su relación de noviazgo",
+      "predicate": "iniciar su relación de noviazgo con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1868",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1868"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 132,
+        "char_end": 206,
+        "text": "1868\nMartina Barros y Augusto Orrego Luco inician su relación de noviazgo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "inician su relación de noviazgo",
+      "predicate": "iniciar su relación de noviazgo con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1868",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1868"
+      },
+      "confidence": 0.95,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 132,
+        "char_end": 206,
+        "text": "1868\nMartina Barros y Augusto Orrego Luco inician su relación de noviazgo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "ejerce como",
+      "predicate": "ejercer como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1871",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1871"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'ayudante del curso de Anatomía' pasa al predicado; la entidad es la Escuela de Medicina.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 208,
+        "char_end": 321,
+        "text": "1871\nOrrego Luco ejerce como ayudante del curso de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer número"
+        }
+      ],
+      "time": {
+        "value": "1872-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1872 1 de Mayo"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 323,
+        "char_end": 390,
+        "text": "1872\n1 de Mayo. Aparece el primer número de la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "traduce",
+      "predicate": "traducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 392,
+        "char_end": 575,
+        "text": "1872\nMartina Barros Borgoño traduce el libro The Subjection of Women de John Stuart Mill, bajo el título La esclavitud de la mujer y lo publica por entregas en la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "traduce",
+      "predicate": "traducir bajo el título de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.85,
+      "notes": "Traduce la obra de Mill bajo el título La esclavitud de la mujer.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 392,
+        "char_end": 575,
+        "text": "1872\nMartina Barros Borgoño traduce el libro The Subjection of Women de John Stuart Mill, bajo el título La esclavitud de la mujer y lo publica por entregas en la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo publica por entregas en",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.9,
+      "notes": "\"lo\" remite a la traducción (La esclavitud de la mujer).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 392,
+        "char_end": 575,
+        "text": "1872\nMartina Barros Borgoño traduce el libro The Subjection of Women de John Stuart Mill, bajo el título La esclavitud de la mujer y lo publica por entregas en la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado médico en",
+      "predicate": "ser nombrado médico en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.95,
+      "notes": "El nombrado, elidido, es Augusto Orrego Luco.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 577,
+        "char_end": 730,
+        "text": "1873\nAugusto Orrego Luco es nombrado médico en la Casa de Orates de Santiago. Esto contribuyó a que tuviera que dejar su labor en la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contribuyó a que tuviera que dejar su labor en",
+      "predicate": "contribuir a dejar la labor en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto de 'Esto' es el nombramiento en la Casa de Orates; la labor que deja es la de Orrego Luco en la Revista de Santiago.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 577,
+        "char_end": 730,
+        "text": "1873\nAugusto Orrego Luco es nombrado médico en la Casa de Orates de Santiago. Esto contribuyó a que tuviera que dejar su labor en la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el último número"
+        }
+      ],
+      "time": {
+        "value": "1873-10-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 15 de Octubre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 732,
+        "char_end": 806,
+        "text": "1873\n15 de Octubre. Se publica el último número de la Revista de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contraen matrimonio",
+      "predicate": "contraer matrimonio con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 808,
+        "char_end": 870,
+        "text": "1874\nMartina Barros y Augusto Orrego Luco contraen matrimonio.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "contraen matrimonio",
+      "predicate": "contraer matrimonio con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 808,
+        "char_end": 870,
+        "text": "1874\nMartina Barros y Augusto Orrego Luco contraen matrimonio.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "obtiene",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el título de Médico Cirujano"
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 1063,
+        "text": "1874\nOrrego Luco obtiene el título de Médico Cirujano con la tesis Alucinaciones mentales. Es nombrado profesor de la cátedra de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtiene",
+      "predicate": "obtener con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.85,
+      "notes": "Obtiene el título con la tesis Alucinaciones mentales.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 1063,
+        "text": "1874\nOrrego Luco obtiene el título de Médico Cirujano con la tesis Alucinaciones mentales. Es nombrado profesor de la cátedra de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es nombrado",
+      "predicate": "ser nombrado profesor de la cátedra de Anatomía en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente; regla 4: el sustantivo \"profesor de la cátedra de Anatomía\" pasa al predicado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 872,
+        "char_end": 1063,
+        "text": "1874\nOrrego Luco obtiene el título de Médico Cirujano con la tesis Alucinaciones mentales. Es nombrado profesor de la cátedra de Anatomía en la Escuela de Medicina de la Universidad de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1875"
+      },
+      "confidence": 0.95,
+      "notes": "Publica \"numerosos artículos literarios\" en la Revista Chilena.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1065,
+        "char_end": 1247,
+        "text": "1875\nAugusto Orrego Luco publica numerosos artículos literarios en la Revista Chilena, fundada por Diego Barros Arana y Miguel Luis Amunátegui durante el 1 de enero de ese mismo año.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundada por",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "durante el 1 de enero de ese mismo año"
+      },
+      "confidence": 0.9,
+      "notes": "Participante coordinado; la fundadora, elidida, es la Revista Chilena.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1065,
+        "char_end": 1247,
+        "text": "1875\nAugusto Orrego Luco publica numerosos artículos literarios en la Revista Chilena, fundada por Diego Barros Arana y Miguel Luis Amunátegui durante el 1 de enero de ese mismo año.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundada por",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "durante el 1 de enero de ese mismo año"
+      },
+      "confidence": 0.9,
+      "notes": "Participante coordinado.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1065,
+        "char_end": 1247,
+        "text": "1875\nAugusto Orrego Luco publica numerosos artículos literarios en la Revista Chilena, fundada por Diego Barros Arana y Miguel Luis Amunátegui durante el 1 de enero de ese mismo año.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es elegido diputado por",
+      "predicate": "ser elegido diputado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1876"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1249,
+        "char_end": 1287,
+        "text": "1876\nEs elegido diputado por Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se integra a",
+      "predicate": "integrarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1876"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1289,
+        "char_end": 1338,
+        "text": "1876\nOrrego Luco se integra a la Alianza Liberal.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se realizan",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las últimas sesiones"
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1881"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva pronominal: la Academia de Bellas Letras realiza sus últimas sesiones.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1340,
+        "char_end": 1519,
+        "text": "1879\nRecibe dos altas distinciones: es designado miembro docente de la Facultad de Medicina de la Universidad de Chile y miembro honorario de la Universidad de San Marcos de Lima.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'las últimas sesiones'",
+        "predicate_text_not_in_unit: 'Se realizan'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "Encabeza",
+      "predicate": "encabezar la causa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: \"la causa de la Alianza Liberal\" pasa al predicado con la entidad.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1521,
+        "char_end": 1690,
+        "text": "1880\nAugusto Orrego Luco publica en la Revista Chilena el artículo \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Encabeza'"
+      ]
+    },
+    {
+      "predicate_text": "con el fin de separar",
+      "predicate": "tener el fin de separar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "al Estado de la Iglesia"
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.7,
+      "notes": "El texto lo presenta como fin de la causa, no como hecho consumado; se conserva la expresión de propósito.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1521,
+        "char_end": 1690,
+        "text": "1880\nAugusto Orrego Luco publica en la Revista Chilena el artículo \"Observaciones sobre el cerebro de los criminales\", conferencia leída en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'al Estado de la Iglesia'",
+        "predicate_text_not_in_unit: 'con el fin de separar'"
+      ]
+    },
+    {
+      "predicate_text": "Se realizan",
+      "predicate": "realizarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las últimas sesiones"
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1881"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1692,
+        "char_end": 1762,
+        "text": "1881\nSe realizan las últimas sesiones de la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Encabeza la causa de",
+      "predicate": "encabezar la causa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1764,
+        "char_end": 1855,
+        "text": "1884\nEncabeza la causa de la Alianza Liberal con el fin de separar al Estado de la Iglesia.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con el fin de separar",
+      "predicate": "separar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.8,
+      "notes": "El fin de la causa: separar al Estado de la Iglesia; no hay entidades para los participantes, se anota como hecho sin entidad extraíble solo si calza; se deja sin objeto por falta de entidad.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1764,
+        "char_end": 1855,
+        "text": "1884\nEncabeza la causa de la Alianza Liberal con el fin de separar al Estado de la Iglesia.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es elegido",
+      "predicate": "ser elegido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1857,
+        "char_end": 1946,
+        "text": "1886\nEs elegido Presidente de la Cámara de Diputados, cargo que ejerció durante dos años.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se integra como colaborador a",
+      "predicate": "integrarse como colaborador a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1948,
+        "char_end": 2007,
+        "text": "1888\nSe integra como colaborador a El Mercurio de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Firma el acta de deposición del presidente José Manuel Balmaceda",
+      "predicate": "firmar el acta de deposición de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: el sustantivo principal 'acta de deposición' pasa al predicado y queda la entidad Balmaceda.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 2009,
+        "char_end": 2121,
+        "text": "1891\nFirma el acta de deposición del presidente José Manuel Balmaceda, que luego desencadenó en la Guerra Civil.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desencadenó en",
+      "predicate": "desencadenar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el acta de deposición"
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es el acta de deposición, mencionada en la unidad; el texto dice 'luego desencadenó', lo que sugiere posterioridad, pero la entrada la fecha en 1891.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 2009,
+        "char_end": 2121,
+        "text": "1891\nFirma el acta de deposición del presidente José Manuel Balmaceda, que luego desencadenó en la Guerra Civil.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1897",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1897"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2123,
+        "char_end": 2214,
+        "text": "1897\nAugusto Orrego Luco es nombrado Ministro del Interior de Federico Errázuriz Echaurren.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado",
+      "predicate": "ser nombrado Ministro del Interior de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1897",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1897"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'Ministro del Interior' es entidad (e49), pero la expresión completa une a Orrego Luco con Errázuriz Echaurren.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2123,
+        "char_end": 2214,
+        "text": "1897\nAugusto Orrego Luco es nombrado Ministro del Interior de Federico Errázuriz Echaurren.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presentado al",
+      "predicate": "presentar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e51",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso: el estudio médico fue presentado al Congreso por Orrego Luco, elidido como sujeto.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 2216,
+        "char_end": 2425,
+        "text": "1904\nEn un estudio médico presentado al Congreso Científico Sud-Americano de Buenos Aires determinó la causa específica de la Tabes Dorsal, desconocida en aquella época. Dedica el estudio al Dr. Ramón Elguero.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "determinó",
+      "predicate": "determinar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la causa específica de la Tabes Dorsal"
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "confidence": 0.9,
+      "notes": "'La Tabes Dorsal' no es entidad del inventario ni cumple la prueba; queda como literal.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 2216,
+        "char_end": 2425,
+        "text": "1904\nEn un estudio médico presentado al Congreso Científico Sud-Americano de Buenos Aires determinó la causa específica de la Tabes Dorsal, desconocida en aquella época. Dedica el estudio al Dr. Ramón Elguero.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Dedica el estudio al",
+      "predicate": "dedicar el estudio a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1904",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1904"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'el estudio' pasa al predicado; el destinatario es Ramón Elguero.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 2216,
+        "char_end": 2425,
+        "text": "1904\nEn un estudio médico presentado al Congreso Científico Sud-Americano de Buenos Aires determinó la causa específica de la Tabes Dorsal, desconocida en aquella época. Dedica el estudio al Dr. Ramón Elguero.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realiza su primer viaje a",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2427,
+        "char_end": 2507,
+        "text": "1912\nRealiza su primer viaje a Europa. Se reúne con Alberto Blest Gana en París.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se reúne con",
+      "predicate": "reunirse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e52",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2427,
+        "char_end": 2507,
+        "text": "1912\nRealiza su primer viaje a Europa. Se reúne con Alberto Blest Gana en París.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se reúne",
+      "predicate": "reunirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e53",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.85,
+      "notes": "El lugar del encuentro es París.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2427,
+        "char_end": 2507,
+        "text": "1912\nRealiza su primer viaje a Europa. Se reúne con Alberto Blest Gana en París.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1915"
+      },
+      "confidence": 0.95,
+      "notes": "Ejerce el cargo por quince días en 1915.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2509,
+        "char_end": 2612,
+        "text": "1915\nPor quince días es Ministro de Justicia e Instrucción Pública del Presidente Juan Luis Sanfuentes.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es",
+      "predicate": "ser Ministro de Justicia e Instrucción Pública de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1915"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: la expresión completa une a Orrego Luco con el presidente Sanfuentes.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2509,
+        "char_end": 2612,
+        "text": "1915\nPor quince días es Ministro de Justicia e Instrucción Pública del Presidente Juan Luis Sanfuentes.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es invitado a formar parte de",
+      "predicate": "ser invitado a formar parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e54",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1918"
+      },
+      "confidence": 0.95,
+      "notes": "La invitación, no la incorporación efectiva, es lo que afirma el texto.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2614,
+        "char_end": 2682,
+        "text": "1918\nEs invitado a formar parte de la Academia Chilena de la Lengua.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realiza una disertación sobre",
+      "predicate": "realizar una disertación sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2684,
+        "char_end": 2876,
+        "text": "1922\nRealiza una disertación sobre la escritora copiapina Rosario Orrego en el Centro Escolar \"Rosario Orrego\" de Valparaíso, en conmemoración del aniversario de la Ley de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realiza una disertación",
+      "predicate": "realizar una disertación en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e55",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2684,
+        "char_end": 2876,
+        "text": "1922\nRealiza una disertación sobre la escritora copiapina Rosario Orrego en el Centro Escolar \"Rosario Orrego\" de Valparaíso, en conmemoración del aniversario de la Ley de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realiza una disertación",
+      "predicate": "realizar una disertación en conmemoración del aniversario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e56",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1922",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1922"
+      },
+      "confidence": 0.7,
+      "notes": "La conmemoración es el motivo declarado de la disertación.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2684,
+        "char_end": 2876,
+        "text": "1922\nRealiza una disertación sobre la escritora copiapina Rosario Orrego en el Centro Escolar \"Rosario Orrego\" de Valparaíso, en conmemoración del aniversario de la Ley de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe un homenaje público de parte de",
+      "predicate": "recibir un homenaje público de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 2878,
+        "char_end": 3029,
+        "text": "1924\nOrrego Luco recibe un homenaje público de parte de la Facultad de Medicina de la Universidad de Chile, tras cincuenta años de carrera cómo médico.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es perseguido por",
+      "predicate": "perseguir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e57",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente escrita en activa: el Gobierno de Carlos Ibáñez del Campo es e57.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 3031,
+        "char_end": 3093,
+        "text": "1929\nEs perseguido por el Gobierno de Carlos Ibáñez del Campo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se exilia en",
+      "predicate": "exiliarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.95,
+      "notes": "Verbo pronominal.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3095,
+        "char_end": 3183,
+        "text": "1929\nSe exilia en Europa. En París coincide con el expresidente Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "coincide con",
+      "predicate": "coincidir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e58",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3095,
+        "char_end": 3183,
+        "text": "1929\nSe exilia en Europa. En París coincide con el expresidente Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "coincide",
+      "predicate": "coincidir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e53",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1929",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1929"
+      },
+      "confidence": 0.85,
+      "notes": "El lugar del encuentro es París.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3095,
+        "char_end": 3183,
+        "text": "1929\nSe exilia en Europa. En París coincide con el expresidente Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e59",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933-08-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1933 26 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": "Convención de cronología sin verbo ('fallece en el Hotel Lebell de Valparaíso').",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3185,
+        "char_end": 3265,
+        "text": "1933\n26 de agosto. Augusto Orrego Luco fallece en el Hotel Lebell de Valparaíso.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933-08-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1933 26 de agosto"
+      },
+      "confidence": 0.85,
+      "notes": "El Hotel Lebell está en Valparaíso, según la propia unidad.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3185,
+        "char_end": 3265,
+        "text": "1933\n26 de agosto. Augusto Orrego Luco fallece en el Hotel Lebell de Valparaíso.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 44,
+    "answered": 44,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

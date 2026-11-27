@@ -1,0 +1,1054 @@
+{
+  "source": {
+    "doc_id": "Refranero",
+    "article_id": "Refranero",
+    "title": "Refranero",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-789.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Refranero",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 10,
+        "n_chars": 1879,
+        "text_sha1": "9b080fa797620a2bf63a51320a250b580166172b"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Refranero_Chronology",
+        "unit_kind": "block",
+        "first_unit": 10,
+        "n_units": 2,
+        "n_chars": 254,
+        "text_sha1": "7a6a15ddbdb3b8401d96f5c2c05e9d9d1ed90168"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T23:15:24+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 12,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Refranero",
+      "document_digest": "3c0dd0ad6027",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "e678b29dbb156195c3b0fffaaf8ef75c",
+        "started_at": "2026-11-26T22:31:08+00:00",
+        "cost": 0.000577,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 2,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "cfbbd462d0db7acaabf30e9796b8b040",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'han sido una de las maneras en que la cultura popular chilena ha condensado'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"han sido una de las maneras en que la cultura popular chilena ha condensado\", \"predicate\": \"condensar valores y actitudes ante el mundo\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"un conjunto bastante heterogéneo de valores y actitudes ante el mundo\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4: el sustantivo 'maneras' pasa al predicado; el agente es la cultura popular chilena vía el refranero.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "prompt_tokens": 4959,
+        "cached_tokens": 0,
+        "completion_tokens": 1825,
+        "cost": 0.00099381,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11
+        ],
+        "prompt_tokens": 4935,
+        "cached_tokens": 4736,
+        "completion_tokens": 447,
+        "cost": 0.000237258,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2
+        ],
+        "prompt_tokens": 4932,
+        "cached_tokens": 4736,
+        "completion_tokens": 506,
+        "cost": 0.000254688,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 107,
+      "text": "Durante los siglos coloniales se difundieron por América muchas expresiones de la cultura popular española.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 108,
+      "char_end": 202,
+      "text": "Una de ellas fue el refranero, el que llegó a tener una amplia difusión en todo el continente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 203,
+      "char_end": 399,
+      "text": "Los proverbios, máximas y refranes han sido desde entonces una de las maneras en que la cultura popular chilena ha condensado un conjunto bastante heterogéneo de valores y actitudes ante el mundo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 401,
+      "char_end": 541,
+      "text": "El refrán constituye un testimonio de sabiduría empírica, generalmente relacionada con la vida cotidiana y confirmada por la tradición oral.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 542,
+      "char_end": 698,
+      "text": "En este sentido, más allá de dictar normas de conducta en un mundo, los refranes condensan un saber del mundo empírico al que deben enfrentarse los hombres.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 699,
+      "char_end": 928,
+      "text": "Valores como la prudencia, la paciencia y el predominio de los actos sobre las palabras están presentes en ellos, así como también la astucia en las relaciones sociales, la desconfianza y el aprovechamiento de las circunstancias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 929,
+      "char_end": 1191,
+      "text": "Es un saber que proporciona un sentido de ubicación en el espacio social antes que un conjunto coherente de valores morales, lo que hace que puedan ser utilizados en distintos contextos y lo que, en definitiva, les otorga una permanencia indefinida en el tiempo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1193,
+      "char_end": 1379,
+      "text": "El refranero chileno, así como el de gran parte de Hispanoamérica, hunde sus raíces en la tradición española, la que a su vez se remonta a máximas y sentencias latinas de antiguo origen.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1380,
+      "char_end": 1670,
+      "text": "En Chile los primeros estudios sobre el refranero popular fueron los de Agustín Cannobio (1901) y Ramón Laval (1928), autores que recopilaron cientos de máximas, proverbios y sentencias populares e hicieron un análisis comparativo con otros textos recogidos en el resto de América y España.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1672,
+      "char_end": 1878,
+      "text": "Junto con el romancero, las adivinanzas, el canto a lo poeta, y los cuentos y leyendas, el refranero es parte de una tradición que sigue viva en los medios rurales del país y que se renueva permanentemente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 129,
+      "text": "1541\nLlegada de los refranes a América con los conquistadores españoles, al igual que las demás expresiones literarias del pueblo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "block",
+      "char_start": 131,
+      "char_end": 253,
+      "text": "1900\nSe hacen en Chile las primeras recopilaciones de refranes, surgiendo el interés por su estudio en el ámbito académico",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "refranero",
+      "type": "OTHER",
+      "forms": [
+        "el refranero",
+        "el refranero popular",
+        "refranes",
+        "el refrán",
+        "los refranes",
+        "proverbios, máximas y refranes"
+      ],
+      "known_as": null,
+      "description": "Conjunto de refranes y proverbios de la cultura popular española difundido en América durante el período colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "refranero chileno",
+      "type": "OTHER",
+      "forms": [
+        "El refranero chileno"
+      ],
+      "known_as": null,
+      "description": "Refranero propio de la cultura popular chilena, de raíz en la tradición española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "América",
+      "type": "PLACE",
+      "forms": [
+        "América",
+        "el continente",
+        "América",
+        "el resto de América"
+      ],
+      "known_as": null,
+      "description": "Continente donde se difundieron las expresiones de la cultura popular española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país"
+      ],
+      "known_as": null,
+      "description": "País sudamericano donde el refranero forma parte de la tradición popular viva.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "País de origen de la cultura popular cuyo refranero se difundió por América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "Hispanoamérica",
+      "type": "PLACE",
+      "forms": [
+        "Hispanoamérica"
+      ],
+      "known_as": null,
+      "description": "Conjunto de países americanos de habla hispana cuyo refranero comparte raíces españolas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "tradición española",
+      "type": "OTHER",
+      "forms": [
+        "la tradición española"
+      ],
+      "known_as": null,
+      "description": "Tradición popular española en la que hunde sus raíces el refranero hispanoamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Agustín Cannobio",
+      "type": "PERSON",
+      "forms": [
+        "Agustín Cannobio"
+      ],
+      "known_as": null,
+      "description": "Autor chileno de uno de los primeros estudios sobre el refranero popular, publicado en 1901.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Ramón Laval",
+      "type": "PERSON",
+      "forms": [
+        "Ramón Laval"
+      ],
+      "known_as": null,
+      "description": "Autor chileno de un estudio sobre el refranero popular publicado en 1928.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "romancero",
+      "type": "OTHER",
+      "forms": [
+        "el romancero"
+      ],
+      "known_as": null,
+      "description": "Género de la tradición popular chilena, junto al cual el refranero forma parte de una tradición viva.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "adivinanzas",
+      "type": "OTHER",
+      "forms": [
+        "las adivinanzas"
+      ],
+      "known_as": null,
+      "description": "Género de la tradición popular chilena emparentado con el refranero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "canto a lo poeta",
+      "type": "OTHER",
+      "forms": [
+        "el canto a lo poeta"
+      ],
+      "known_as": null,
+      "description": "Género poético-musical de la tradición popular chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "cuentos y leyendas",
+      "type": "OTHER",
+      "forms": [
+        "los cuentos y leyendas"
+      ],
+      "known_as": null,
+      "description": "Géneros narrativos de la tradición popular chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se difundieron por América",
+      "predicate": "difundirse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI/XIX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante los siglos coloniales"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto 'muchas expresiones de la cultura popular española' incluye al refranero; se acota a los siglos coloniales.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 107,
+        "text": "Durante los siglos coloniales se difundieron por América muchas expresiones de la cultura popular española.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegó a tener una amplia difusión en",
+      "predicate": "tener difusión en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El relativo 'el que' se resuelve al refranero.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 108,
+        "char_end": 202,
+        "text": "Una de ellas fue el refranero, el que llegó a tener una amplia difusión en todo el continente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una de ellas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"Una de ellas\" remite a las expresiones de la cultura popular española difundidas en América (unidad 1), que no son una entidad del inventario; queda como literal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 203,
+        "char_end": 399,
+        "text": "Los proverbios, máximas y refranes han sido desde entonces una de las maneras en que la cultura popular chilena ha condensado un conjunto bastante heterogéneo de valores y actitudes ante el mundo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'una de ellas'",
+        "predicate_text_not_in_unit: 'fue'"
+      ]
+    },
+    {
+      "predicate_text": "llegó a tener una amplia difusión en",
+      "predicate": "llegar a tener una amplia difusión en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "\"el que\" se resuelve como el refranero; \"todo el continente\" es América (e3).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 203,
+        "char_end": 399,
+        "text": "Los proverbios, máximas y refranes han sido desde entonces una de las maneras en que la cultura popular chilena ha condensado un conjunto bastante heterogéneo de valores y actitudes ante el mundo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'llegó a tener una amplia difusión en'"
+      ]
+    },
+    {
+      "predicate_text": "constituye",
+      "predicate": "constituir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un testimonio de sabiduría empírica"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 401,
+        "char_end": 541,
+        "text": "El refrán constituye un testimonio de sabiduría empírica, generalmente relacionada con la vida cotidiana y confirmada por la tradición oral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "condensan",
+      "predicate": "condensar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un saber del mundo empírico"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 542,
+        "char_end": 698,
+        "text": "En este sentido, más allá de dictar normas de conducta en un mundo, los refranes condensan un saber del mundo empírico al que deben enfrentarse los hombres.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "están presentes en ellos",
+      "predicate": "estar presente en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la prudencia"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Valores coordinados; se extrae uno representativo. 'Ellos' se resuelve a los refranes.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 699,
+        "char_end": 928,
+        "text": "Valores como la prudencia, la paciencia y el predominio de los actos sobre las palabras están presentes en ellos, así como también la astucia en las relaciones sociales, la desconfianza y el aprovechamiento de las circunstancias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "proporciona",
+      "predicate": "proporcionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un sentido de ubicación en el espacio social"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El 'saber' del que se habla es el del refranero, resuelto por el contexto.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 929,
+        "char_end": 1191,
+        "text": "Es un saber que proporciona un sentido de ubicación en el espacio social antes que un conjunto coherente de valores morales, lo que hace que puedan ser utilizados en distintos contextos y lo que, en definitiva, les otorga una permanencia indefinida en el tiempo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hunde sus raíces en",
+      "predicate": "hundir sus raíces en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1193,
+        "char_end": 1379,
+        "text": "El refranero chileno, así como el de gran parte de Hispanoamérica, hunde sus raíces en la tradición española, la que a su vez se remonta a máximas y sentencias latinas de antiguo origen.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se remonta a",
+      "predicate": "remontarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "máximas y sentencias latinas de antiguo origen"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El relativo 'la que' se resuelve a la tradición española.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1193,
+        "char_end": 1379,
+        "text": "El refranero chileno, así como el de gran parte de Hispanoamérica, hunde sus raíces en la tradición española, la que a su vez se remonta a máximas y sentencias latinas de antiguo origen.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recopilaron",
+      "predicate": "recopilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1901",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1901)"
+      },
+      "confidence": 0.85,
+      "notes": "Recopiló 'cientos de máximas, proverbios y sentencias populares', formas del refranero.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1380,
+        "char_end": 1670,
+        "text": "En Chile los primeros estudios sobre el refranero popular fueron los de Agustín Cannobio (1901) y Ramón Laval (1928), autores que recopilaron cientos de máximas, proverbios y sentencias populares e hicieron un análisis comparativo con otros textos recogidos en el resto de América y España.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recopilaron",
+      "predicate": "recopilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1928",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1928)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1380,
+        "char_end": 1670,
+        "text": "En Chile los primeros estudios sobre el refranero popular fueron los de Agustín Cannobio (1901) y Ramón Laval (1928), autores que recopilaron cientos de máximas, proverbios y sentencias populares e hicieron un análisis comparativo con otros textos recogidos en el resto de América y España.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hicieron",
+      "predicate": "hacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un análisis comparativo con otros textos recogidos en el resto de América y España"
+        }
+      ],
+      "time": {
+        "value": "1901",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1901)"
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1380,
+        "char_end": 1670,
+        "text": "En Chile los primeros estudios sobre el refranero popular fueron los de Agustín Cannobio (1901) y Ramón Laval (1928), autores que recopilaron cientos de máximas, proverbios y sentencias populares e hicieron un análisis comparativo con otros textos recogidos en el resto de América y España.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3",
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hicieron",
+      "predicate": "hacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un análisis comparativo con otros textos recogidos en el resto de América y España"
+        }
+      ],
+      "time": {
+        "value": "1928",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1928)"
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1380,
+        "char_end": 1670,
+        "text": "En Chile los primeros estudios sobre el refranero popular fueron los de Agustín Cannobio (1901) y Ramón Laval (1928), autores que recopilaron cientos de máximas, proverbios y sentencias populares e hicieron un análisis comparativo con otros textos recogidos en el resto de América y España.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3",
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es parte de",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una tradición que sigue viva en los medios rurales del país"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La tradición no es entidad (no tiene nombre propio); 'el país' es Chile pero la expresión completa no es una entidad del inventario.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1672,
+        "char_end": 1878,
+        "text": "Junto con el romancero, las adivinanzas, el canto a lo poeta, y los cuentos y leyendas, el refranero es parte de una tradición que sigue viva en los medios rurales del país y que se renueva permanentemente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e4"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo: la llegada de los refranes a América. Los conquistadores españoles son un grupo genérico, no entidad.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 129,
+        "text": "1541\nLlegada de los refranes a América con los conquistadores españoles, al igual que las demás expresiones literarias del pueblo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se hacen",
+      "predicate": "ser recopilado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.85,
+      "notes": "Las primeras recopilaciones de refranes se hacen en Chile. El surgimiento del interés académico no tiene participante que sea entidad.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 131,
+        "char_end": 253,
+        "text": "1900\nSe hacen en Chile las primeras recopilaciones de refranes, surgiendo el interés por su estudio en el ámbito académico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 12,
+    "answered": 12,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

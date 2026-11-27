@@ -1,0 +1,2864 @@
+{
+  "source": {
+    "doc_id": "Masacre de la Escuela Santa María de Iquique",
+    "article_id": "Masacre de la Escuela Santa María de Iquique",
+    "title": "Masacre de la Escuela Santa María de Iquique",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3604.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Masacre de la Escuela Santa María de Iquique",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 17,
+        "n_chars": 3654,
+        "text_sha1": "1928bfc42314ced2696a0b08c168a812b65524b3"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Masacre de la Escuela Santa María de Iquique_Chronology",
+        "unit_kind": "block",
+        "first_unit": 17,
+        "n_units": 10,
+        "n_chars": 2098,
+        "text_sha1": "846155b1a97db979648fbc73d1981a7b86181b64"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:39:10+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 27,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Masacre de la Escuela Santa María de Iquique",
+      "document_digest": "e859767f962e",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "52beb77098d984c3f05da8f0a945d5fb",
+        "started_at": "2026-11-26T22:00:05+00:00",
+        "cost": 0.000834,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "463736ccf0a325e86900d5fe3e476124",
+    "failures": [
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que ... quedaran paralizadas por completo'; predicate_text_not_in_unit: 'las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que ... quedaran paralizadas por completo'\n{\"unit\": 8, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que ... quedaran paralizadas por completo\", \"predicate\": \"implicar la paralización de\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"las actividades del puerto\"}, \"time\": {\"value\": \"1907/1907\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"El sujeto 'las cifras de huelguistas' se resuelve como la huelga salitrera (e7); regla 4.\"}, {\"predicate_text\": \"las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que ... quedaran paralizadas por completo\", \"predicate\": \"implicar la paralización de\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la producción minera de toda la región\"}, \"time\": {\"value\": \"1907/1907\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"El sujeto 'las cifras de huelguistas' se resuelve como la huelga salitrera (e7); regla 4.\"}]}"
+      },
+      {
+        "units": [
+          10
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'ordenó ... impedir por cualquier medio'\n{\"unit\": 10, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"ordenó restringir\", \"predicate\": \"ordenar restringir\", \"sujeto\": {\"entity\": \"e10\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"las libertades de reunión\"}, \"time\": {\"value\": \"1907-12-21\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 21 de diciembre\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"ordenó ... impedir por cualquier medio\", \"predicate\": \"ordenar impedir el arribo de huelguistas a\", \"sujeto\": {\"entity\": \"e10\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1907-12-21\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 21 de diciembre\"}, \"confidence\": 0.85, \"notes\": \"Regla 4: el sustantivo principal 'arribo de nuevos huelguistas' pasa al predicado y queda Iquique como participante.\"}, {\"predicate_text\": \"decretó\", \"predicate\": \"decretar restricciones a\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"restricciones a la libertad de tránsito\"}, \"time\": {\"value\": \"1907-12-21\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 21 de diciembre\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"ordenó a los huelguistas a abandonar\", \"predicate\": \"ordenar a los huelguistas abandonar\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1907-12-21\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 21 de diciembre\"}, \"confidence\": 0.8, \"notes\": \"'la ciudad' se resuelve como Iquique (e2) por el contexto.\"}, {\"predicate_text\": \"amenanzando con aplicar\", \"predicate\": \"amenazar con aplicar\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la fuerza\"}, \"time\": {\"value\": \"1907-12-21\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 21 de diciembre\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 6274,
+        "cached_tokens": 0,
+        "completion_tokens": 2580,
+        "cost": 0.0013386599999999998,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "prompt_tokens": 6277,
+        "cached_tokens": 0,
+        "completion_tokens": 3406,
+        "cost": 0.0015867299999999997,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 6277,
+        "cached_tokens": 4608,
+        "completion_tokens": 5800,
+        "cost": 0.0019731540000000004,
+        "entities": 1,
+        "statements": 26,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          26
+        ],
+        "prompt_tokens": 6309,
+        "cached_tokens": 4608,
+        "completion_tokens": 656,
+        "cost": 0.00043283400000000005,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          8,
+          10
+        ],
+        "prompt_tokens": 6312,
+        "cached_tokens": 6144,
+        "completion_tokens": 2256,
+        "cost": 0.0008025120000000001,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 194,
+      "text": "Los sucesos que culminaron en la trágica masacre de la Escuela Santa María de Iquique, el 21 de diciembre de 1907, constituyeron unos de los hitos más emblemáticos del movimiento obrero chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 195,
+      "char_end": 500,
+      "text": "La mediación del gobierno durante la huelga, su masividad y su fatal desenlace, le dieron una especial connotación al conflicto, además de afectar profundamente la actividad salitrera y de provocar un fuerte impacto en la época, reflejado en la extraordinaria difusión de los acontecimientos en la prensa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 502,
+      "char_end": 801,
+      "text": "Aunque el movimiento obrero ya se había visto afectado por otros conflictos que culminaron en sangrientos incidentes como la huelga portuaria de Valparaíso en 1903 y la huelga de la carne en 1905, la singularidad que revistieron los hechos de 1907 le otorgó una relevancia que no tiene equivalencia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 802,
+      "char_end": 1135,
+      "text": "Este suceso se convirtió en un símbolo de la lucha social y del \"martirio\" que caracterizó a la historia popular del siglo XX, además ser un referente para muchos intelectuales y artistas que lo transformaron en tema de estudio y de expresión estética que contribuyeron a preservar la cultura obrera en la memoria colectiva del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1137,
+      "char_end": 1462,
+      "text": "Pese a que desde principios de 1907, Iquique se encontraba convulsionado por una serie de conflictos debido a la fuerte devaluación del peso y la consiguiente alza de precios, la huelga salitrera propiamente tal, estalló el 10 de diciembre en la oficina San Lorenzo, extendiéndose rápidamente a todo el cantón de San Antonio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1463,
+      "char_end": 1695,
+      "text": "Cinco días después, una columna de más de dos mil obreros caminó a Iquique en demanda de mejoras salariales y laborales, bajo la firme decisión de permanecer allí hasta que las compañías salitreras dieran respuesta a sus peticiones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1696,
+      "char_end": 1745,
+      "text": "Con el correr de los días la situación se agravó.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1746,
+      "char_end": 1948,
+      "text": "Mientras que numerosos gremios de Iquique se sumaron al movimiento huelguístico, todos los cantones salitreros se plegaron al paro y, periódicamente, nuevos contingentes de mineros llegaban a la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1949,
+      "char_end": 2181,
+      "text": "Según estimaciones de la época, las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que tanto las actividades del puerto, como la producción minera de toda la región, quedaran paralizadas por completo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2183,
+      "char_end": 2313,
+      "text": "El rechazo de las compañías a negociar mientras no se reanudaran las labores, hizo que intervención estatal fuera confrontacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2314,
+      "char_end": 2671,
+      "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2672,
+      "char_end": 2779,
+      "text": "Para entonces, el puerto ya se hallaba resguardado por una numerosa tropa de línea y tres buques de guerra.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2781,
+      "char_end": 3006,
+      "text": "Ante la negativa de los huelguistas a desalojar la Escuela Santa María, en donde permanecían desde hacía una semana, el 21 de diciembre el general Roberto Silva Renard ordenó a sus tropas hacer fuego en contra de la multitud.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3007,
+      "char_end": 3193,
+      "text": "Según testigos, más de 200 cadáveres quedaron tendidos en la Plaza Montt y entre 200 y 400 heridos fueron trasladados a hospitales, de los cuales más de noventa murieron esa misma noche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3194,
+      "char_end": 3281,
+      "text": "Los sobrevivientes fueron enviados de regreso a las oficinas o embarcados a Valparaíso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3283,
+      "char_end": 3338,
+      "text": "Las consecuencias de la masacre no se hicieron esperar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3339,
+      "char_end": 3653,
+      "text": "La notoriedad pública que alcanzaron los hechos logró conmover a varios intelectuales y políticos, convenciéndolos de la necesidad de abrir el debate sobre la cuestión social, mientras los sectores populares organizados reformularon sus propias estrategias a la luz de las enseñanzas que extrajeron de la tragedia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 158,
+      "text": "1907\n4 de diciembre. Trabajadores del ferrocarril salitrero se declaran en huelga en Iquique. Cumplidas las demandas, las labores se reanudan al día siguiente",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 160,
+      "char_end": 260,
+      "text": "1907\n5 de diciembre. Trabajadores del ferrocarril urbano y cocheros de Iquique se declaran en huelga",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 262,
+      "char_end": 339,
+      "text": "1907\n9 de diciembre. Se declara la huelga en la oficina salitrera San Lorenzo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 341,
+      "char_end": 407,
+      "text": "1907\n9 de diciembre. Trabajadores de Iquique se declaran en huelga",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 409,
+      "char_end": 712,
+      "text": "1907\n9 de diciembre. El Intendente Eastman desembarca en Iquique junto a su comitiva. Con la promesa de alcanzar una pronta solución al conflicto, es aclamado por los huelguistas. Sin embargo, en reunión privada con el comité de huelga, declara que las labores deben ser reanudadas como requisito previo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 714,
+      "char_end": 915,
+      "text": "1907\n15 de diciembre. Paralizado casi totalmente el cantón de San Antonio, una columna de dos mil huelguistas llega a Iquique. Las autoridades acuerdan darles albergue en la Escuela Domingo Santa María",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 917,
+      "char_end": 1108,
+      "text": "1907\n16 de diciembre. Se ordena zarpar desde Valparaíso rumbo a Iquique al crucero Zenteno. A bordo va el Intendente de Tarapacá Carlos Eastman y el jefe de zona, general Roberto Silva Renard",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1110,
+      "char_end": 1550,
+      "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1552,
+      "char_end": 1793,
+      "text": "1907\n21 de diciembre. Miles de huelguistas concentrados en la Escuela Santa María se niegan a desalojar el lugar con rumbo a la estación de ferrocarriles. El general Roberto Silva Renard ordena a sus tropas que hagan fuego contra la multitud",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1795,
+      "char_end": 2097,
+      "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Masacre de la Escuela Santa María de Iquique",
+      "type": "EVENT",
+      "forms": [
+        "masacre de la Escuela Santa María de Iquique",
+        "los hechos de 1907",
+        "la masacre",
+        "la tragedia",
+        "Masacre de la Escuela Santa María"
+      ],
+      "known_as": null,
+      "description": "Masacre de huelguistas salitreros ocurrida en Iquique el 21 de diciembre de 1907, hito del movimiento obrero chileno.",
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre de 1907"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e2",
+        "e13"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Iquique",
+      "type": "PLACE",
+      "forms": [
+        "Iquique"
+      ],
+      "known_as": null,
+      "description": "Ciudad portuaria del norte de Chile, capital de la provincia de Tarapacá.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "movimiento obrero chileno",
+      "type": "OTHER",
+      "forms": [
+        "movimiento obrero chileno",
+        "movimiento obrero"
+      ],
+      "known_as": null,
+      "description": "Conjunto de organizaciones y luchas de los trabajadores chilenos a fines del siglo XIX y comienzos del XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "huelga portuaria de Valparaíso",
+      "type": "EVENT",
+      "forms": [
+        "huelga portuaria de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Conflicto laboral en Valparaíso que culminó en sangrientos incidentes.",
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1903"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Ciudad y puerto chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "huelga de la carne",
+      "type": "EVENT",
+      "forms": [
+        "huelga de la carne"
+      ],
+      "known_as": null,
+      "description": "Conflicto social ocurrido en Santiago en 1905.",
+      "time": {
+        "value": "1905",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1905"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "huelga salitrera",
+      "type": "EVENT",
+      "forms": [
+        "la huelga salitrera",
+        "el movimiento huelguístico",
+        "el paro",
+        "el conflicto",
+        "la huelga"
+      ],
+      "known_as": null,
+      "description": "Gran huelga de trabajadores salitreros iniciada en diciembre de 1907 que desembocó en la masacre.",
+      "time": {
+        "value": "1907-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "estalló el 10 de diciembre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "oficina San Lorenzo",
+      "type": "PLACE",
+      "forms": [
+        "oficina San Lorenzo",
+        "la oficina salitrera San Lorenzo"
+      ],
+      "known_as": null,
+      "description": "Oficina salitrera donde estalló la huelga en diciembre de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "cantón de San Antonio",
+      "type": "PLACE",
+      "forms": [
+        "cantón de San Antonio",
+        "el cantón de San Antonio"
+      ],
+      "known_as": null,
+      "description": "Cantón salitrero de la provincia de Tarapacá.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Rafael Sotomayor",
+      "type": "PERSON",
+      "forms": [
+        "El ministro del Interior Rafael Sotomayor"
+      ],
+      "known_as": null,
+      "description": "Ministro del Interior de Chile durante la huelga de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Carlos Eastman",
+      "type": "PERSON",
+      "forms": [
+        "el intendente Carlos Eastman",
+        "el Intendente Eastman",
+        "el Intendente",
+        "el Intendente de Tarapacá Carlos Eastman"
+      ],
+      "known_as": null,
+      "description": "Intendente de Tarapacá durante los sucesos de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Roberto Silva Renard",
+      "type": "PERSON",
+      "forms": [
+        "el general Roberto Silva Renard",
+        "Silva Renard",
+        "el jefe de zona, general Roberto Silva Renard"
+      ],
+      "known_as": null,
+      "description": "General chileno que ordenó hacer fuego contra los huelguistas en 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Escuela Santa María",
+      "type": "PLACE",
+      "forms": [
+        "Escuela Santa María",
+        "la Escuela Santa María",
+        "la Escuela Domingo Santa María"
+      ],
+      "known_as": null,
+      "description": "Escuela de Iquique donde se refugiaron los huelguistas y ocurrió la masacre.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Plaza Montt",
+      "type": "PLACE",
+      "forms": [
+        "Plaza Montt",
+        "la Plaza Montt"
+      ],
+      "known_as": null,
+      "description": "Plaza de Iquique donde quedaron tendidos los cadáveres tras la masacre.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Antonio Ramón Ramón",
+      "type": "PERSON",
+      "forms": [
+        "El español Antonio Ramón Ramón"
+      ],
+      "known_as": null,
+      "description": "Anarquista español que apuñaló a Silva Renard en 1914 en venganza por la masacre.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Parque Cousiño",
+      "type": "PLACE",
+      "forms": [
+        "Parque Cousiño"
+      ],
+      "known_as": null,
+      "description": "Parque de Santiago, en cuyas cercanías Antonio Ramón Ramón atacó a Silva Renard.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Manuel Vaca",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Vaca"
+      ],
+      "known_as": null,
+      "description": "Hermanastro de Antonio Ramón Ramón, muerto en la masacre de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "crucero Zenteno",
+      "type": "OTHER",
+      "forms": [
+        "crucero Zenteno"
+      ],
+      "known_as": null,
+      "description": "Buque de guerra chileno enviado desde Valparaíso a Iquique en diciembre de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Buenaventura",
+      "type": "PLACE",
+      "forms": [
+        "Buenaventura"
+      ],
+      "known_as": null,
+      "description": "Lugar cercano a Iquique donde tropas dispararon contra huelguistas el 20 de diciembre de 1907.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "provincia de Tarapacá",
+      "type": "PLACE",
+      "forms": [
+        "provincia de Tarapacá",
+        "Tarapacá"
+      ],
+      "known_as": null,
+      "description": "Provincia salitrera del norte de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "comité de huelga",
+      "type": "ORG",
+      "forms": [
+        "comité de huelga",
+        "el comité de huelga"
+      ],
+      "known_as": "Comité de huelga de los trabajadores salitreros de 1907",
+      "description": "Agrupación representativa de los huelguistas con la que se reunió en privado el intendente Eastman.",
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "culminaron en la trágica masacre de la Escuela Santa María de Iquique",
+      "predicate": "ocurrir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre de 1907"
+      },
+      "confidence": 0.8,
+      "notes": "La masacre se ubica en Iquique por su denominación misma.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 194,
+        "text": "Los sucesos que culminaron en la trágica masacre de la Escuela Santa María de Iquique, el 21 de diciembre de 1907, constituyeron unos de los hitos más emblemáticos del movimiento obrero chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "constituyeron",
+      "predicate": "constituir hito de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1907"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto 'los sucesos' resuelto como la masacre; regla 4 para 'hitos más emblemáticos del movimiento obrero chileno'.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 194,
+        "text": "Los sucesos que culminaron en la trágica masacre de la Escuela Santa María de Iquique, el 21 de diciembre de 1907, constituyeron unos de los hitos más emblemáticos del movimiento obrero chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "afectar profundamente",
+      "predicate": "afectar profundamente",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la actividad salitrera"
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto 'la mediación del gobierno durante la huelga, su masividad y su fatal desenlace' resuelto como la huelga salitrera; el tiempo se acota por el contexto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 195,
+        "char_end": 500,
+        "text": "La mediación del gobierno durante la huelga, su masividad y su fatal desenlace, le dieron una especial connotación al conflicto, además de afectar profundamente la actividad salitrera y de provocar un fuerte impacto en la época, reflejado en la extraordinaria difusión de los acontecimientos en la prensa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "provocar",
+      "predicate": "provocar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un fuerte impacto en la época"
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Mismo sujeto resuelto como la huelga salitrera.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 195,
+        "char_end": 500,
+        "text": "La mediación del gobierno durante la huelga, su masividad y su fatal desenlace, le dieron una especial connotación al conflicto, además de afectar profundamente la actividad salitrera y de provocar un fuerte impacto en la época, reflejado en la extraordinaria difusión de los acontecimientos en la prensa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se había visto afectado por",
+      "predicate": "ser afectado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1903"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 502,
+        "char_end": 801,
+        "text": "Aunque el movimiento obrero ya se había visto afectado por otros conflictos que culminaron en sangrientos incidentes como la huelga portuaria de Valparaíso en 1903 y la huelga de la carne en 1905, la singularidad que revistieron los hechos de 1907 le otorgó una relevancia que no tiene equivalencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se había visto afectado por",
+      "predicate": "ser afectado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1905",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1905"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 502,
+        "char_end": 801,
+        "text": "Aunque el movimiento obrero ya se había visto afectado por otros conflictos que culminaron en sangrientos incidentes como la huelga portuaria de Valparaíso en 1903 y la huelga de la carne en 1905, la singularidad que revistieron los hechos de 1907 le otorgó una relevancia que no tiene equivalencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convirtió en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un símbolo de la lucha social"
+        }
+      ],
+      "time": {
+        "value": "1907/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto 'Este suceso' resuelto como la masacre; el rango se abre desde 1907.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 1135,
+        "text": "Este suceso se convirtió en un símbolo de la lucha social y del \"martirio\" que caracterizó a la historia popular del siglo XX, además ser un referente para muchos intelectuales y artistas que lo transformaron en tema de estudio y de expresión estética que contribuyeron a preservar la cultura obrera en la memoria colectiva del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ser",
+      "predicate": "ser referente para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "muchos intelectuales y artistas"
+        }
+      ],
+      "time": {
+        "value": "1907/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido resuelto como la masacre.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 1135,
+        "text": "Este suceso se convirtió en un símbolo de la lucha social y del \"martirio\" que caracterizó a la historia popular del siglo XX, además ser un referente para muchos intelectuales y artistas que lo transformaron en tema de estudio y de expresión estética que contribuyeron a preservar la cultura obrera en la memoria colectiva del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estalló",
+      "predicate": "estallar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 10 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1137,
+        "char_end": 1462,
+        "text": "Pese a que desde principios de 1907, Iquique se encontraba convulsionado por una serie de conflictos debido a la fuerte devaluación del peso y la consiguiente alza de precios, la huelga salitrera propiamente tal, estalló el 10 de diciembre en la oficina San Lorenzo, extendiéndose rápidamente a todo el cantón de San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "extendiéndose",
+      "predicate": "extenderse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 10 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Gerundio referido a la huelga salitrera.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1137,
+        "char_end": 1462,
+        "text": "Pese a que desde principios de 1907, Iquique se encontraba convulsionado por una serie de conflictos debido a la fuerte devaluación del peso y la consiguiente alza de precios, la huelga salitrera propiamente tal, estalló el 10 de diciembre en la oficina San Lorenzo, extendiéndose rápidamente a todo el cantón de San Antonio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "caminó a",
+      "predicate": "caminar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una columna de más de dos mil obreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-15",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "Cinco días después"
+      },
+      "confidence": 0.85,
+      "notes": "Fecha calculada desde el estallido de la huelga el 10 de diciembre.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1463,
+        "char_end": 1695,
+        "text": "Cinco días después, una columna de más de dos mil obreros caminó a Iquique en demanda de mejoras salariales y laborales, bajo la firme decisión de permanecer allí hasta que las compañías salitreras dieran respuesta a sus peticiones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se sumaron",
+      "predicate": "sumarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "numerosos gremios de Iquique"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El tiempo se acota por el desarrollo de la huelga en diciembre de 1907.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1746,
+        "char_end": 1948,
+        "text": "Mientras que numerosos gremios de Iquique se sumaron al movimiento huelguístico, todos los cantones salitreros se plegaron al paro y, periódicamente, nuevos contingentes de mineros llegaban a la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se plegaron",
+      "predicate": "plegarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "todos los cantones salitreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1746,
+        "char_end": 1948,
+        "text": "Mientras que numerosos gremios de Iquique se sumaron al movimiento huelguístico, todos los cantones salitreros se plegaron al paro y, periódicamente, nuevos contingentes de mineros llegaban a la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegaban",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nuevos contingentes de mineros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'la ciudad' resuelta como Iquique.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1746,
+        "char_end": 1948,
+        "text": "Mientras que numerosos gremios de Iquique se sumaron al movimiento huelguístico, todos los cantones salitreros se plegaron al paro y, periódicamente, nuevos contingentes de mineros llegaban a la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "implicó que ... quedaran paralizadas por completo",
+      "predicate": "paralizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las actividades del puerto"
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto de la paralización es la huelga (el movimiento huelguístico); la cifra de huelguistas no se extrae porque no participa ninguna entidad.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1949,
+        "char_end": 2181,
+        "text": "Según estimaciones de la época, las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que tanto las actividades del puerto, como la producción minera de toda la región, quedaran paralizadas por completo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'implicó que ... quedaran paralizadas por completo'"
+      ]
+    },
+    {
+      "predicate_text": "implicó que ... quedaran paralizadas por completo",
+      "predicate": "paralizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la producción minera de toda la región"
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Participantes coordinados en tripletas separadas; el año se toma del contexto del documento.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1949,
+        "char_end": 2181,
+        "text": "Según estimaciones de la época, las cifras de huelguistas oscilaban entre 15 mil a 23 mil personas, lo que implicó que tanto las actividades del puerto, como la producción minera de toda la región, quedaran paralizadas por completo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'implicó que ... quedaran paralizadas por completo'"
+      ]
+    },
+    {
+      "predicate_text": "ordenó restringir",
+      "predicate": "ordenar restringir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las libertades de reunión"
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no fecha esta orden; se acota al año de los hechos.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2314,
+        "char_end": 2671,
+        "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impedir por cualquier medio el arribo de nuevos huelguistas a Iquique",
+      "predicate": "ordenar impedir el arribo de nuevos huelguistas a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el grupo nominal contiene la entidad Iquique, que pasa a objeto; el resto va al predicado.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2314,
+        "char_end": 2671,
+        "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decretó",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "restricciones a la libertad de tránsito"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2314,
+        "char_end": 2671,
+        "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordenó a los huelguistas a abandonar la ciudad",
+      "predicate": "ordenar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los huelguistas a abandonar la ciudad"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Los huelguistas no son entidad del inventario; 'la ciudad' se resuelve como Iquique pero queda dentro del literal por continuidad del fragmento.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2314,
+        "char_end": 2671,
+        "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "amenazando con aplicar la fuerza",
+      "predicate": "amenazar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "aplicar la fuerza si era necesario"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "La amenaza se conserva como tal (no se afirma la aplicación de la fuerza).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2314,
+        "char_end": 2671,
+        "text": "El ministro del Interior Rafael Sotomayor ordenó restringir las libertades de reunión e impedir por cualquier medio el arribo de nuevos huelguistas a Iquique y el intendente Carlos Eastman decretó restricciones a la libertad de tránsito y ordenó a los huelguistas a abandonar la ciudad el 21 de diciembre, amenanzando con aplicar la fuerza si era necesario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'amenazando con aplicar la fuerza'"
+      ]
+    },
+    {
+      "predicate_text": "ordenó a sus tropas hacer fuego en contra de",
+      "predicate": "ordenar hacer fuego en contra de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la multitud"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2781,
+        "char_end": 3006,
+        "text": "Ante la negativa de los huelguistas a desalojar la Escuela Santa María, en donde permanecían desde hacía una semana, el 21 de diciembre el general Roberto Silva Renard ordenó a sus tropas hacer fuego en contra de la multitud.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permanecían",
+      "predicate": "permanecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los huelguistas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-14",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "desde hacía una semana"
+      },
+      "confidence": 0.8,
+      "notes": "Una semana antes del 21 de diciembre.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2781,
+        "char_end": 3006,
+        "text": "Ante la negativa de los huelguistas a desalojar la Escuela Santa María, en donde permanecían desde hacía una semana, el 21 de diciembre el general Roberto Silva Renard ordenó a sus tropas hacer fuego en contra de la multitud.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la negativa de los huelguistas a desalojar",
+      "predicate": "no desalojar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los huelguistas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 21 de diciembre"
+      },
+      "confidence": 0.8,
+      "notes": "La negativa se conserva como negación en el predicado.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2781,
+        "char_end": 3006,
+        "text": "Ante la negativa de los huelguistas a desalojar la Escuela Santa María, en donde permanecían desde hacía una semana, el 21 de diciembre el general Roberto Silva Renard ordenó a sus tropas hacer fuego en contra de la multitud.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quedaron tendidos en",
+      "predicate": "quedar tendido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "más de 200 cadáveres"
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La fecha se toma del contexto (el 21 de diciembre, unidad 12). Los heridos trasladados a hospitales y los más de noventa muertos no participan de ninguna entidad.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3007,
+        "char_end": 3193,
+        "text": "Según testigos, más de 200 cadáveres quedaron tendidos en la Plaza Montt y entre 200 y 400 heridos fueron trasladados a hospitales, de los cuales más de noventa murieron esa misma noche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron enviados de regreso a",
+      "predicate": "ser enviado de regreso a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los sobrevivientes"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las oficinas"
+        }
+      ],
+      "time": {
+        "value": "1907/1907",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Inmediatamente después de la masacre del 21 de diciembre de 1907.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3194,
+        "char_end": 3281,
+        "text": "Los sobrevivientes fueron enviados de regreso a las oficinas o embarcados a Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: degenerate range '1907/1907': both ends equal, not a period"
+      ]
+    },
+    {
+      "predicate_text": "embarcados a",
+      "predicate": "ser embarcado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los sobrevivientes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907/1907",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3194,
+        "char_end": 3281,
+        "text": "Los sobrevivientes fueron enviados de regreso a las oficinas o embarcados a Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: degenerate range '1907/1907': both ends equal, not a period"
+      ]
+    },
+    {
+      "predicate_text": "logró conmover a",
+      "predicate": "conmover a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios intelectuales y políticos"
+        }
+      ],
+      "time": {
+        "value": "1907/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'los hechos' se resuelve como la masacre (e1); 'logró' se omite.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3339,
+        "char_end": 3653,
+        "text": "La notoriedad pública que alcanzaron los hechos logró conmover a varios intelectuales y políticos, convenciéndolos de la necesidad de abrir el debate sobre la cuestión social, mientras los sectores populares organizados reformularon sus propias estrategias a la luz de las enseñanzas que extrajeron de la tragedia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convenciéndolos de la necesidad de abrir el debate sobre",
+      "predicate": "convencer de la necesidad de abrir el debate sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la cuestión social"
+        }
+      ],
+      "time": {
+        "value": "1907/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'los hechos' se resuelve como la masacre (e1); los convencidos son los intelectuales y políticos de la oración anterior.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3339,
+        "char_end": 3653,
+        "text": "La notoriedad pública que alcanzaron los hechos logró conmover a varios intelectuales y políticos, convenciéndolos de la necesidad de abrir el debate sobre la cuestión social, mientras los sectores populares organizados reformularon sus propias estrategias a la luz de las enseñanzas que extrajeron de la tragedia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declaran en huelga en Iquique",
+      "predicate": "declararse en huelga en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Trabajadores del ferrocarril salitrero"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 4 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto es un grupo nominal sin entidad; la fecha de la entrada fecha el hecho.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 158,
+        "text": "1907\n4 de diciembre. Trabajadores del ferrocarril salitrero se declaran en huelga en Iquique. Cumplidas las demandas, las labores se reanudan al día siguiente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las labores se reanudan",
+      "predicate": "reanudarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las labores"
+        }
+      ],
+      "time": {
+        "value": "1907-12-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "al día siguiente"
+      },
+      "confidence": 0.9,
+      "notes": "\"Al día siguiente\" de la fecha de la entrada da el 5 de diciembre.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 158,
+        "text": "1907\n4 de diciembre. Trabajadores del ferrocarril salitrero se declaran en huelga en Iquique. Cumplidas las demandas, las labores se reanudan al día siguiente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se declaran en huelga",
+      "predicate": "declararse en huelga",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Trabajadores del ferrocarril urbano"
+        }
+      ],
+      "time": {
+        "value": "1907-12-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 5 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "Participante coordinado separado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 160,
+        "char_end": 260,
+        "text": "1907\n5 de diciembre. Trabajadores del ferrocarril urbano y cocheros de Iquique se declaran en huelga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se declaran en huelga",
+      "predicate": "declararse en huelga en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "cocheros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 5 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"cocheros de Iquique\": el sustantivo principal va al sujeto y la entidad Iquique queda como objeto (regla 4).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 160,
+        "char_end": 260,
+        "text": "1907\n5 de diciembre. Trabajadores del ferrocarril urbano y cocheros de Iquique se declaran en huelga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se declara la huelga en",
+      "predicate": "declararse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 262,
+        "char_end": 339,
+        "text": "1907\n9 de diciembre. Se declara la huelga en la oficina salitrera San Lorenzo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declaran en huelga",
+      "predicate": "declararse en huelga en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Trabajadores"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"Trabajadores de Iquique\": regla 4.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 341,
+        "char_end": 407,
+        "text": "1907\n9 de diciembre. Trabajadores de Iquique se declaran en huelga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desembarca en Iquique",
+      "predicate": "desembarcar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 712,
+        "text": "1907\n9 de diciembre. El Intendente Eastman desembarca en Iquique junto a su comitiva. Con la promesa de alcanzar una pronta solución al conflicto, es aclamado por los huelguistas. Sin embargo, en reunión privada con el comité de huelga, declara que las labores deben ser reanudadas como requisito previo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es aclamado por los huelguistas",
+      "predicate": "aclamar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "huelguistas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente escrita en activa con el agente como sujeto.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 712,
+        "text": "1907\n9 de diciembre. El Intendente Eastman desembarca en Iquique junto a su comitiva. Con la promesa de alcanzar una pronta solución al conflicto, es aclamado por los huelguistas. Sin embargo, en reunión privada con el comité de huelga, declara que las labores deben ser reanudadas como requisito previo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "declara",
+      "predicate": "declarar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las labores deben ser reanudadas como requisito previo"
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Subordinada de contenido como literal, sin la conjunción (regla 3).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 712,
+        "text": "1907\n9 de diciembre. El Intendente Eastman desembarca en Iquique junto a su comitiva. Con la promesa de alcanzar una pronta solución al conflicto, es aclamado por los huelguistas. Sin embargo, en reunión privada con el comité de huelga, declara que las labores deben ser reanudadas como requisito previo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en reunión privada con el comité de huelga",
+      "predicate": "tener reunión privada con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 9 de diciembre"
+      },
+      "confidence": 0.7,
+      "notes": "El comité de huelga es una agrupación con denominación propia; declarada como entidad nueva.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 712,
+        "text": "1907\n9 de diciembre. El Intendente Eastman desembarca en Iquique junto a su comitiva. Con la promesa de alcanzar una pronta solución al conflicto, es aclamado por los huelguistas. Sin embargo, en reunión privada con el comité de huelga, declara que las labores deben ser reanudadas como requisito previo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega a Iquique",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una columna de dos mil huelguistas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 15 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 714,
+        "char_end": 915,
+        "text": "1907\n15 de diciembre. Paralizado casi totalmente el cantón de San Antonio, una columna de dos mil huelguistas llega a Iquique. Las autoridades acuerdan darles albergue en la Escuela Domingo Santa María",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acuerdan darles albergue en la Escuela Domingo Santa María",
+      "predicate": "acordar dar albergue en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Las autoridades"
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 15 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"La Escuela Domingo Santa María\" es forma de e13.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 714,
+        "char_end": 915,
+        "text": "1907\n15 de diciembre. Paralizado casi totalmente el cantón de San Antonio, una columna de dos mil huelguistas llega a Iquique. Las autoridades acuerdan darles albergue en la Escuela Domingo Santa María",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Paralizado casi totalmente",
+      "predicate": "ser paralizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 15 de diciembre"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho de paso en un participio; la entrada lo sitúa al 15 de diciembre.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 714,
+        "char_end": 915,
+        "text": "1907\n15 de diciembre. Paralizado casi totalmente el cantón de San Antonio, una columna de dos mil huelguistas llega a Iquique. Las autoridades acuerdan darles albergue en la Escuela Domingo Santa María",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se ordena zarpar desde Valparaíso",
+      "predicate": "zarpar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 16 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto real del zarpar es el crucero Zenteno; la orden no se atribuye a un agente nombrado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 917,
+        "char_end": 1108,
+        "text": "1907\n16 de diciembre. Se ordena zarpar desde Valparaíso rumbo a Iquique al crucero Zenteno. A bordo va el Intendente de Tarapacá Carlos Eastman y el jefe de zona, general Roberto Silva Renard",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "zarpar desde Valparaíso rumbo a Iquique",
+      "predicate": "zarpar rumbo a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 16 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 917,
+        "char_end": 1108,
+        "text": "1907\n16 de diciembre. Se ordena zarpar desde Valparaíso rumbo a Iquique al crucero Zenteno. A bordo va el Intendente de Tarapacá Carlos Eastman y el jefe de zona, general Roberto Silva Renard",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "A bordo va el Intendente",
+      "predicate": "ir a bordo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 16 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 917,
+        "char_end": 1108,
+        "text": "1907\n16 de diciembre. Se ordena zarpar desde Valparaíso rumbo a Iquique al crucero Zenteno. A bordo va el Intendente de Tarapacá Carlos Eastman y el jefe de zona, general Roberto Silva Renard",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "A bordo va",
+      "predicate": "ir a bordo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 16 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 917,
+        "char_end": 1108,
+        "text": "1907\n16 de diciembre. Se ordena zarpar desde Valparaíso rumbo a Iquique al crucero Zenteno. A bordo va el Intendente de Tarapacá Carlos Eastman y el jefe de zona, general Roberto Silva Renard",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continúan bajando al puerto de",
+      "predicate": "bajar al puerto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "obreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"el puerto de Iquique\": regla 4.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "provenientes de diferentes puntos de",
+      "predicate": "provenir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "obreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "\"diferentes puntos de la provincia de Tarapacá\": la entidad es la provincia.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tropas de línea disparan contra",
+      "predicate": "disparar contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "tropas de línea"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "huelguistas"
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "En Buenaventura, tropas de línea disparan",
+      "predicate": "disparar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "tropas de línea"
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "La ubicación del hecho.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decreta restricciones a la libertad de tránsito y de reunión",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "restricciones a la libertad de tránsito y de reunión"
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "\"el Intendente\" es e11.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena que",
+      "predicate": "ordenar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los huelguistas se concentren en la Escuela Santa María y Plaza Montt"
+        }
+      ],
+      "time": {
+        "value": "1907-12-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 20 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Subordinada de contenido como literal (regla 3); es una orden, no un hecho afirmado como ocurrido.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1550,
+        "text": "1907\n20 de diciembre. Miles de obreros continúan bajando al puerto de Iquique, provenientes de diferentes puntos de la casi totalmente paralizada, provincia de Tarapacá. En Buenaventura, tropas de línea disparan contra huelguistas provocando varios muertos y heridos. A las 22 hrs., el Intendente decreta restricciones a la libertad de tránsito y de reunión y ordena que los huelguistas se concentren en la Escuela Santa María y Plaza Montt",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e13",
+        "e14"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se niegan a desalojar",
+      "predicate": "negarse a desalojar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "huelguistas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 21 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"el lugar\" es la Escuela Santa María, donde estaban concentrados.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1552,
+        "char_end": 1793,
+        "text": "1907\n21 de diciembre. Miles de huelguistas concentrados en la Escuela Santa María se niegan a desalojar el lugar con rumbo a la estación de ferrocarriles. El general Roberto Silva Renard ordena a sus tropas que hagan fuego contra la multitud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena a",
+      "predicate": "ordenar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus tropas"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 21 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1552,
+        "char_end": 1793,
+        "text": "1907\n21 de diciembre. Miles de huelguistas concentrados en la Escuela Santa María se niegan a desalojar el lugar con rumbo a la estación de ferrocarriles. El general Roberto Silva Renard ordena a sus tropas que hagan fuego contra la multitud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena a sus tropas que hagan fuego contra la multitud",
+      "predicate": "ordenar hacer fuego contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la multitud"
+        }
+      ],
+      "time": {
+        "value": "1907-12-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1907 21 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "El fuego es ordenado, no afirmado como ocurrido en esta unidad; el verbo ordenar se conserva.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1552,
+        "char_end": 1793,
+        "text": "1907\n21 de diciembre. Miles de huelguistas concentrados en la Escuela Santa María se niegan a desalojar el lugar con rumbo a la estación de ferrocarriles. El general Roberto Silva Renard ordena a sus tropas que hagan fuego contra la multitud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apuñala",
+      "predicate": "apuñalar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914-12-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1914 14 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1795,
+        "char_end": 2097,
+        "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apuñala",
+      "predicate": "apuñalar en las cercanías de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914-12-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1914 14 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "El lugar del ataque como tercera participante del hecho.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1795,
+        "char_end": 2097,
+        "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apuñala",
+      "predicate": "apuñalar en venganza por la muerte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1914-12-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1914 14 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "La venganza es por la muerte de su hermanastro Manuel Vaca.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1795,
+        "char_end": 2097,
+        "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "muerto en la Masacre de la Escuela Santa María",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1907",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "muerto en la Masacre de la Escuela Santa María"
+      },
+      "confidence": 0.9,
+      "notes": "Hecho de paso en un participio; la masacre ocurrió en 1907 según el documento.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1795,
+        "char_end": 2097,
+        "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "logra sobrevivir al ataque",
+      "predicate": "sobrevivir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el ataque"
+        }
+      ],
+      "time": {
+        "value": "1914-12-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1914 14 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Pese a quedar herido de gravedad, sobrevive al apuñalamiento.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1795,
+        "char_end": 2097,
+        "text": "1914\n14 de diciembre. El español Antonio Ramón Ramón apuñala en las cercanías del Parque Cousiño al general Roberto Silva Renard, en venganza por la muerte de su hermanastro, Manuel Vaca, muerto en la Masacre de la Escuela Santa María. Aunque herido de gravedad, Silva Renard logra sobrevivir al ataque",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 27,
+    "answered": 27,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

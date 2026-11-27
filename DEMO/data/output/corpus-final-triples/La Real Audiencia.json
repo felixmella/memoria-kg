@@ -1,0 +1,2893 @@
+{
+  "source": {
+    "doc_id": "La Real Audiencia",
+    "article_id": "La Real Audiencia",
+    "title": "La Real Audiencia",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-704.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Real Audiencia",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 15,
+        "n_chars": 3318,
+        "text_sha1": "f9e829d61a9457eaf58c400b145b8b8c26277912"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Real Audiencia_Chronology",
+        "unit_kind": "block",
+        "first_unit": 15,
+        "n_units": 7,
+        "n_chars": 684,
+        "text_sha1": "7c2cd9da138c139fb0a32172a0af9f3f0f9d4576"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:08:16+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 22,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Real Audiencia",
+      "document_digest": "c27f7a972009",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "57581ffbd4ca7faabe40efffa2c2e20f",
+        "started_at": "2026-11-26T21:33:43+00:00",
+        "cost": 0.001547,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "37cebc7391ddf1976df1ab001b7d13de",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue ... el principal mecanismo para ... vigilar el comportamiento de los gobernadores y autoridades locales'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue la institución de las Reales Audiencias el principal mecanismo para reafirmar el poder real sobre la élite conquistadora\", \"predicate\": \"ser el principal mecanismo para reafirmar el poder real sobre la élite conquistadora\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el principal mecanismo\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4: el sustantivo principal del grupo nominal pasa al predicado.\"}, {\"predicate_text\": \"fue ... el principal mecanismo para ... vigilar el comportamiento de los gobernadores y autoridades locales\", \"predicate\": \"vigilar el comportamiento de\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el comportamiento de los gobernadores y autoridades locales\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Los gobernadores y autoridades locales son ocupaciones genéricas, no entidades.\"}]}"
+      },
+      {
+        "units": [
+          4
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'estuvieron ... funcionar como órgano consultivo de gobierno'; predicate_text_not_in_unit: 'estuvieron ... vigilar la conducta de los corregidores a través de las visitas de tierra'; predicate_text_not_in_unit: 'los oidores debían hacer informes periódicos ... sobre el cumplimiento de las órdenes reales y los abusos de las autoridades'\n{\"unit\": 4, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"estuvieron el tomar el mando del país a falta de gobernador\", \"predicate\": \"tomar\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el mando del país a falta de gobernador\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: el sustantivo \\\"mando\\\" pasa al predicado con su complemento.\"}, {\"predicate_text\": \"estuvieron ... funcionar como órgano consultivo de gobierno\", \"predicate\": \"funcionar como\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"órgano consultivo de gobierno\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"estuvieron ... vigilar la conducta de los corregidores a través de las visitas de tierra\", \"predicate\": \"vigilar\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la conducta de los corregidores a través de las visitas de tierra\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Los corregidores son un cargo genérico, literal.\"}, {\"predicate_text\": \"los oidores debían hacer informes periódicos al rey\", \"predicate\": \"hacer informes periódicos a\", \"sujeto\": {\"entity\": null, \"literal\": \"los oidores\"}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"\\\"debían\\\" es auxiliar de obligación y se omite; \\\"el rey\\\" se resuelve como la monarquía hispana (e1).\"}, {\"predicate_text\": \"los oidores debían hacer informes periódicos ... sobre el cumplimiento de las órdenes reales y los abusos de las autoridades\", \"predicate\": \"hacer informes periódicos sobre\", \"sujeto\": {\"entity\": null, \"literal\": \"los oidores\"}, \"objeto\": {\"entity\": null, \"literal\": \"el c"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'la aplicación de las órdenes reales'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"su función fue velar por el buen trato a los indígenas\", \"predicate\": \"velar por\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el buen trato a los indígenas\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"recibir y ejecutar las órdenes reales\", \"predicate\": \"recibir\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"las órdenes reales\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"recibir y ejecutar las órdenes reales\", \"predicate\": \"ejecutar\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"las órdenes reales\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"pudiendo suspender su aplicación\", \"predicate\": \"suspender\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la aplicación de las órdenes reales\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"El pronombre \\\"su\\\" se resuelve como las órdenes reales.\"}, {\"predicate_text\": \"apelarlas mediante el recurso de suplicación\", \"predicate\": \"apelar mediante\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el recurso de suplicación\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"El pronombre \\\"las\\\" se resuelve como las órdenes reales; el objeto de la tripleta es el medio.\"}]}"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'acoger las apelaciones ... frente a un dictamen negativo de un tribunal eclesiástico'\n{\"unit\": 6, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"estuvo encargada de velar por el derecho de Patronato\", \"predicate\": \"velar por\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"que ejercía el monarca sobre la Iglesia\", \"predicate\": \"ejercer\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Relativa sobre el derecho de Patronato; el monarca es e1.\"}, {\"predicate_text\": \"que ejercía el monarca sobre la Iglesia\", \"predicate\": \"ejercer sobre\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"El ejercicio del Patronato recae sobre la Iglesia.\"}, {\"predicate_text\": \"acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo\", \"predicate\": \"acoger\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"las apelaciones que sacerdotes podían hacer frente a un dictamen negativo\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"\\\"un tribunal eclesiástico\\\" es forma de e5 y se separa del literal en la tripleta siguiente.\"}, {\"predicate_text\": \"acoger las apelaciones ... frente a un dictamen negativo de un tribunal eclesiástico\", \"predicate\": \"acoger apelaciones frente a dictámenes de\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"El tribunal eclesiástico del que provienen los dictámenes es e5 según el "
+      },
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se topaban con'; predicate_text_not_in_unit: 'se topaban con'; predicate_text_not_in_unit: 'se topaban con'\n{\"unit\": 7, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se topaban con\", \"predicate\": \"competir con\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"gobernadores\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Período colonial, no acotado.\"}, {\"predicate_text\": \"se topaban con\", \"predicate\": \"competir con\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"corregidores\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"se topaban con\", \"predicate\": \"competir con\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"cabildos\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"ostentaba la primacía sobre todos ellos\", \"predicate\": \"ostentar la primacía sobre\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"gobernadores, corregidores o cabildos\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Real Audiencia.\"}]}"
+      },
+      {
+        "units": [
+          8
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'el interés de la corona en hacer cumplir'\n{\"unit\": 8, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"estuvo ligada al interés de la corona\", \"predicate\": \"estar ligada al interés de\", \"sujeto\": {\"entity\": \"e8\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"La primera Audiencia en Chile es la Real Audiencia de Concepción.\"}, {\"predicate_text\": \"el interés de la corona en regular\", \"predicate\": \"tener interés en regular\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Regla 4: el sustantivo 'interés' pasa al predicado.\"}, {\"predicate_text\": \"el interés de la corona en hacer cumplir\", \"predicate\": \"tener interés en hacer cumplir\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e7\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Regla 4.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prompt_tokens": 5573,
+        "cached_tokens": 0,
+        "completion_tokens": 5446,
+        "cost": 0.0021353699999999997,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "prompt_tokens": 5576,
+        "cached_tokens": 5376,
+        "completion_tokens": 3044,
+        "cost": 0.001027968,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "prompt_tokens": 5573,
+        "cached_tokens": 5376,
+        "completion_tokens": 2031,
+        "cost": 0.0007237979999999999,
+        "entities": 1,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1,
+          4,
+          5
+        ],
+        "prompt_tokens": 5602,
+        "cached_tokens": 5376,
+        "completion_tokens": 2619,
+        "cost": 0.0009028080000000001,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 5602,
+        "cached_tokens": 5376,
+        "completion_tokens": 2651,
+        "cost": 0.000912408,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 235,
+      "text": "Tras la conquista del continente americano, llevada a cabo por iniciativa privada de soldados castellanos, la monarquía hispana tuvo que consolidar su poder sobre las nuevas colonias desarrollando para ello una nueva institucionalidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 236,
+      "char_end": 548,
+      "text": "El mando superior sobre los distintos territorios quedó radicado desde un principio en virreyes y gobernadores, pero fue la institución de las Reales Audiencias el principal mecanismo para reafirmar el poder real sobre la élite conquistadora y vigilar el comportamiento de los gobernadores y autoridades locales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 550,
+      "char_end": 792,
+      "text": "Representantes directos de la monarquía hispana en las Indias, las Audiencias americanas fueron los máximos tribunales reales de justicia, al mismo tiempo que ejercían funciones políticas y administrativas en el territorio de su jurisdicción.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 793,
+      "char_end": 1037,
+      "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1038,
+      "char_end": 1409,
+      "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1410,
+      "char_end": 1623,
+      "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1624,
+      "char_end": 1880,
+      "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1882,
+      "char_end": 2172,
+      "text": "En un sistema judicial en el que existían múltiples jurisdicciones, las atribuciones de las Reales Audiencias se topaban en muchos casos con las de gobernadores, corregidores o cabildos, aunque ostentaba la primacía sobre todos ellos, en cuanto representante de la justicia real en América.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2174,
+      "char_end": 2323,
+      "text": "La creación de la primera Audiencia en Chile estuvo ligada al interés de la corona en regular la guerra de Arauco y hacer cumplir el Derecho indiano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2324,
+      "char_end": 2494,
+      "text": "Fundada en 1567, la Real Audiencia de Concepción ejerció por un breve período funciones de gobierno, hasta que las necesidades militares del reino obligaron a suprimirla.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2495,
+      "char_end": 2612,
+      "text": "Restablecida en 1609 con sede en Santiago, pasó a convertirse en una de las más importantes instituciones coloniales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2613,
+      "char_end": 2773,
+      "text": "Con ella, los letrados se constituyeron en un grupo social de gran importancia, que oficiaron de mediadores entre la élite criolla y la administración española.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2775,
+      "char_end": 2943,
+      "text": "Con las reformas borbónica de la segunda mitad del siglo XVIII, se limitaron las atribuciones de las Audiencias, reorientándolas a funciones preferentemente judiciales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2944,
+      "char_end": 3163,
+      "text": "Por otro lado, las reformas propiciaron una administración de justicia mucho más expedita, agilizando los procesos gracias a la creación de los regentes, encargados de dirigir el funcionamiento de los tribunales reales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3165,
+      "char_end": 3317,
+      "text": "En cuanto representante por antonomasia del poder real, la Real Audiencia fue suprimida en 1811, siendo reemplazada por un sistema judicial republicano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 109,
+      "text": "1567\n5 de agosto. Entra en funcionamiento la Real Audiencia de Concepción, que es eliminada seis años después",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 111,
+      "char_end": 185,
+      "text": "1609\nSe restablece la Real Audiencia, con asiento en la ciudad de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 187,
+      "char_end": 283,
+      "text": "1680\nSe publica la Recopilación de leyes de los reinos de Indias, obra magna del derecho indiano",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 285,
+      "char_end": 405,
+      "text": "1776\nSe dicta la Instrucción de regentes, que introduce reformas al sistema procesal, agilizando los trámites judiciales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 407,
+      "char_end": 528,
+      "text": "1786\nSe aplica en Chile la Ordenanza de Intendentes, dividiéndose el país en las intendencias de Santiago y de Concepción",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 530,
+      "char_end": 627,
+      "text": "1806\nSe priva a las Reales Audiencias de la facultad de suceder al gobernador en caso de vacancia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 629,
+      "char_end": 683,
+      "text": "1811\nSe suprime la Real Audiencia de Santiago de Chile",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "monarquía hispana",
+      "type": "ORG",
+      "forms": [
+        "la monarquía hispana",
+        "la corona",
+        "el monarca"
+      ],
+      "known_as": null,
+      "description": "El Estado de la monarquía española durante el Antiguo Régimen, soberano de sus territorios americanos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Reales Audiencias",
+      "type": "ORG",
+      "forms": [
+        "las Reales Audiencias",
+        "la institución de las Reales Audiencias",
+        "las Audiencias americanas",
+        "la Real Audiencia"
+      ],
+      "known_as": null,
+      "description": "Máximos tribunales reales de justicia en las Indias, con funciones políticas y administrativas, representantes directos de la monarquía hispana.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Teniente de Gran Chanciller",
+      "type": "ROLE",
+      "forms": [
+        "un Teniente de Gran Chanciller"
+      ],
+      "known_as": null,
+      "description": "Cargo integrante de las Reales Audiencias americanas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "derecho de Patronato",
+      "type": "OTHER",
+      "forms": [
+        "el derecho de Patronato"
+      ],
+      "known_as": "Patronato regio",
+      "description": "Facultad del monarca español sobre la Iglesia en sus dominios, en materia de nombramientos y administración eclesiástica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Iglesia",
+      "type": "ORG",
+      "forms": [
+        "la Iglesia",
+        "un tribunal eclesiástico"
+      ],
+      "known_as": null,
+      "description": "La Iglesia católica en las colonias americanas, sobre la cual el monarca ejercía el Patronato.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "guerra de Arauco",
+      "type": "EVENT",
+      "forms": [
+        "la guerra de Arauco"
+      ],
+      "known_as": null,
+      "description": "Conflicto armado prolongado entre españoles y mapuches en Chile colonial.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Derecho indiano",
+      "type": "OTHER",
+      "forms": [
+        "el Derecho indiano",
+        "el derecho indiano"
+      ],
+      "known_as": null,
+      "description": "Cuerpo jurídico que regulaba los territorios americanos de la monarquía hispana.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Real Audiencia de Concepción",
+      "type": "ORG",
+      "forms": [
+        "la Real Audiencia de Concepción",
+        "la primera Audiencia en Chile"
+      ],
+      "known_as": null,
+      "description": "Primera Audiencia fundada en Chile en 1567, con sede en Concepción, suprimida pocos años después por las necesidades militares del reino.",
+      "time": {
+        "value": "1567/1573",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e17"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Real Audiencia de Santiago de Chile",
+      "type": "ORG",
+      "forms": [
+        "la Real Audiencia de Santiago de Chile",
+        "la Real Audiencia"
+      ],
+      "known_as": null,
+      "description": "Audiencia restablecida en 1609 con sede en Santiago, una de las más importantes instituciones coloniales, suprimida en 1811.",
+      "time": {
+        "value": "1609/1811",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e10",
+        "e18"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "la ciudad de Santiago"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena, sede de la Real Audiencia restablecida en 1609.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "reformas borbónicas",
+      "type": "EVENT",
+      "forms": [
+        "las reformas borbónicas",
+        "las reformas"
+      ],
+      "known_as": null,
+      "description": "Conjunto de reformas administrativas y judiciales impulsadas por la monarquía borbónica en la segunda mitad del siglo XVIII.",
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "la segunda mitad del siglo XVIII"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'las reformas borbónicas'",
+        "name_not_in_document: 'reformas borbónicas'"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "Recopilación de leyes de los reinos de Indias",
+      "type": "WORK",
+      "forms": [
+        "la Recopilación de leyes de los reinos de Indias"
+      ],
+      "known_as": null,
+      "description": "Obra magna del derecho indiano, publicada en 1680.",
+      "time": {
+        "value": "1680",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1680"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Instrucción de regentes",
+      "type": "WORK",
+      "forms": [
+        "la Instrucción de regentes"
+      ],
+      "known_as": null,
+      "description": "Norma de 1776 que introdujo reformas al sistema procesal y creó los regentes.",
+      "time": {
+        "value": "1776",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1776"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Ordenanza de Intendentes",
+      "type": "WORK",
+      "forms": [
+        "la Ordenanza de Intendentes"
+      ],
+      "known_as": null,
+      "description": "Norma aplicada en Chile en 1786 que dividió el país en intendencias.",
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Intendencia de Santiago",
+      "type": "ORG",
+      "forms": [
+        "las intendencias de Santiago"
+      ],
+      "known_as": null,
+      "description": "División administrativa de Chile creada por la Ordenanza de Intendentes de 1786.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e10"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Intendencia de Santiago'"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Intendencia de Concepción",
+      "type": "ORG",
+      "forms": [
+        "las intendencias de Concepción"
+      ],
+      "known_as": null,
+      "description": "División administrativa de Chile creada por la Ordenanza de Intendentes de 1786.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e17"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'las intendencias de Concepción'",
+        "name_not_in_document: 'Intendencia de Concepción'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena, primera sede de la Real Audiencia fundada en 1567.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "tuvo que consolidar",
+      "predicate": "consolidar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su poder sobre las nuevas colonias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"tuvo que\" es un auxiliar de obligación que se omite; la conquista del continente no es entidad del inventario.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 235,
+        "text": "Tras la conquista del continente americano, llevada a cabo por iniciativa privada de soldados castellanos, la monarquía hispana tuvo que consolidar su poder sobre las nuevas colonias desarrollando para ello una nueva institucionalidad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue la institución de las Reales Audiencias el principal mecanismo para reafirmar",
+      "predicate": "reafirmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el poder real sobre la élite conquistadora"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'mecanismo para reafirmar' pasa al predicado; el hecho es general, sin fecha.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 236,
+        "char_end": 548,
+        "text": "El mando superior sobre los distintos territorios quedó radicado desde un principio en virreyes y gobernadores, pero fue la institución de las Reales Audiencias el principal mecanismo para reafirmar el poder real sobre la élite conquistadora y vigilar el comportamiento de los gobernadores y autoridades locales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue la institución de las Reales Audiencias el principal mecanismo para... vigilar",
+      "predicate": "vigilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el comportamiento de los gobernadores y autoridades locales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Segunda función coordinada del mismo mecanismo; hecho general, sin fecha.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 236,
+        "char_end": 548,
+        "text": "El mando superior sobre los distintos territorios quedó radicado desde un principio en virreyes y gobernadores, pero fue la institución de las Reales Audiencias el principal mecanismo para reafirmar el poder real sobre la élite conquistadora y vigilar el comportamiento de los gobernadores y autoridades locales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue la institución de las Reales Audiencias el principal mecanismo para... vigilar'"
+      ]
+    },
+    {
+      "predicate_text": "fueron los máximos tribunales reales de justicia",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los máximos tribunales reales de justicia"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 550,
+        "char_end": 792,
+        "text": "Representantes directos de la monarquía hispana en las Indias, las Audiencias americanas fueron los máximos tribunales reales de justicia, al mismo tiempo que ejercían funciones políticas y administrativas en el territorio de su jurisdicción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejercían funciones políticas y administrativas en el territorio de su jurisdicción",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "funciones políticas y administrativas en el territorio de su jurisdicción"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 550,
+        "char_end": 792,
+        "text": "Representantes directos de la monarquía hispana en las Indias, las Audiencias americanas fueron los máximos tribunales reales de justicia, al mismo tiempo que ejercían funciones políticas y administrativas en el territorio de su jurisdicción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Representantes directos de la monarquía hispana en las Indias",
+      "predicate": "ser representantes directos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Aposición sin verbo; regla 4, la entidad de la expresión queda como objeto.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 550,
+        "char_end": 792,
+        "text": "Representantes directos de la monarquía hispana en las Indias, las Audiencias americanas fueron los máximos tribunales reales de justicia, al mismo tiempo que ejercían funciones políticas y administrativas en el territorio de su jurisdicción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el gobernador"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El gobernador es un cargo genérico, literal.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cuatro oidores"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un fiscal"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un alguacil mayor"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El Teniente de Gran Chanciller es un cargo con denominación propia, entidad del inventario.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "escribanos de cámara"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "relatores"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "intérpretes"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ejecutores"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estaban integradas por",
+      "predicate": "estar integrado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "porteros"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "que fue su presidente",
+      "predicate": "ser presidente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el gobernador"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Relativa sobre el gobernador; el pronombre \"su\" se resuelve como la Audiencia.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 793,
+        "char_end": 1037,
+        "text": "Estaban integradas por el gobernador, que fue su presidente; cuatro oidores; un fiscal; un alguacil mayor y un Teniente de Gran Chanciller; y en los escalafones inferiores por escribanos de cámara, relatores, intérpretes, ejecutores y porteros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvieron el tomar el mando del país a falta de gobernador",
+      "predicate": "tomar el mando de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'el país' se resuelve como Chile (e18); atribución gubernativa de las Audiencias.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1409,
+        "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funcionar como órgano consultivo de gobierno",
+      "predicate": "funcionar como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "órgano consultivo de gobierno"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1409,
+        "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vigilar la conducta de los corregidores a través de las visitas de tierra",
+      "predicate": "vigilar la conducta de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los corregidores"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Los corregidores no son entidad del inventario; van como literal.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1409,
+        "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "los oidores debían hacer informes periódicos al rey",
+      "predicate": "hacer informes periódicos a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los oidores"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'el rey' se resuelve como la monarquía/corona (e1); 'debían' es auxiliar y se omite.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1409,
+        "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hacer informes periódicos al rey sobre",
+      "predicate": "informar sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los oidores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el cumplimiento de las órdenes reales y los abusos de las autoridades"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Contenido de los informes, tercera participante del hecho.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1038,
+        "char_end": 1409,
+        "text": "Entre sus atribuciones gubernativas estuvieron el tomar el mando del país a falta de gobernador, funcionar como órgano consultivo de gobierno y vigilar la conducta de los corregidores a través de las visitas de tierra, por medio de las cuales los oidores debían hacer informes periódicos al rey sobre el cumplimiento de las órdenes reales y los abusos de las autoridades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "su función fue velar por",
+      "predicate": "velar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el buen trato a los indígenas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'su función fue velar por' deja la entidad como sujeto y el resto en el predicado.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1410,
+        "char_end": 1623,
+        "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibir",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las órdenes reales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1410,
+        "char_end": 1623,
+        "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejecutar",
+      "predicate": "ejecutar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las órdenes reales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1410,
+        "char_end": 1623,
+        "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pudiendo suspender",
+      "predicate": "suspender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la aplicación de las órdenes reales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'su aplicación' se resuelve como 'la aplicación de las órdenes reales' para evitar el pronombre.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1410,
+        "char_end": 1623,
+        "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la aplicación de las órdenes reales'"
+      ]
+    },
+    {
+      "predicate_text": "apelarlas mediante el recurso de suplicación",
+      "predicate": "apelar mediante el recurso de suplicación",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las órdenes reales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'apelarlas' se resuelve como 'las órdenes reales'; el medio se conserva en el predicado.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1410,
+        "char_end": 1623,
+        "text": "En el ámbito administrativo, su función fue velar por el buen trato a los indígenas, así como recibir y ejecutar las órdenes reales, pudiendo suspender su aplicación y apelarlas mediante el recurso de suplicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvo encargada de velar por",
+      "predicate": "velar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es la Real Audiencia.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1624,
+        "char_end": 1880,
+        "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejercía",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El monarca, mencionado en una relativa, es la monarquía hispana (e1).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1624,
+        "char_end": 1880,
+        "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejercía ... sobre",
+      "predicate": "ejercer sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El monarca ejercía el derecho de Patronato sobre la Iglesia; hecho con tres participantes, se escribe en dos tripletas.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1624,
+        "char_end": 1880,
+        "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'ejercía ... sobre'"
+      ]
+    },
+    {
+      "predicate_text": "acoger las apelaciones que sacerdotes podían hacer",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las apelaciones que sacerdotes podían hacer"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo 'apelaciones' pasa al predicado; 'sacerdotes' es ocupación genérica, literal.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1624,
+        "char_end": 1880,
+        "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acoger las apelaciones",
+      "predicate": "acoger las apelaciones frente a un dictamen negativo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El tribunal eclesiástico, forma de e5, se separa del literal por la regla 4.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1624,
+        "char_end": 1880,
+        "text": "En materia eclesiástica, la Real Audiencia estuvo encargada de velar por el derecho de Patronato que ejercía el monarca sobre la Iglesia, así como acoger las apelaciones que sacerdotes podían hacer frente a un dictamen negativo de un tribunal eclesiástico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se topaban con",
+      "predicate": "toparse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las de gobernadores, corregidores o cabildos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Gobernadores, corregidores y cabildos son cargos genéricos sin denominación propia, no entidades.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1882,
+        "char_end": 2172,
+        "text": "En un sistema judicial en el que existían múltiples jurisdicciones, las atribuciones de las Reales Audiencias se topaban en muchos casos con las de gobernadores, corregidores o cabildos, aunque ostentaba la primacía sobre todos ellos, en cuanto representante de la justicia real en América.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'se topaban con'"
+      ]
+    },
+    {
+      "predicate_text": "ostentaba la primacía sobre",
+      "predicate": "ostentar la primacía sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "gobernadores, corregidores o cabildos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido ('ostentaba') es la Real Audiencia; 'todos ellos' remite a gobernadores, corregidores y cabildos.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1882,
+        "char_end": 2172,
+        "text": "En un sistema judicial en el que existían múltiples jurisdicciones, las atribuciones de las Reales Audiencias se topaban en muchos casos con las de gobernadores, corregidores o cabildos, aunque ostentaba la primacía sobre todos ellos, en cuanto representante de la justicia real en América.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvo ligada al interés de la corona",
+      "predicate": "estar ligada al interés de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La primera Audiencia en Chile es la Real Audiencia de Concepción (e8); 'la corona' es forma de e1.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2174,
+        "char_end": 2323,
+        "text": "La creación de la primera Audiencia en Chile estuvo ligada al interés de la corona en regular la guerra de Arauco y hacer cumplir el Derecho indiano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en regular",
+      "predicate": "tener interés en regular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'el interés de la corona en regular' une a la corona con la guerra de Arauco.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2174,
+        "char_end": 2323,
+        "text": "La creación de la primera Audiencia en Chile estuvo ligada al interés de la corona en regular la guerra de Arauco y hacer cumplir el Derecho indiano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en hacer cumplir",
+      "predicate": "tener interés en hacer cumplir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el interés de la corona en hacer cumplir el Derecho indiano.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2174,
+        "char_end": 2323,
+        "text": "La creación de la primera Audiencia en Chile estuvo ligada al interés de la corona en regular la guerra de Arauco y hacer cumplir el Derecho indiano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'en hacer cumplir'"
+      ]
+    },
+    {
+      "predicate_text": "la creación de la primera Audiencia en Chile",
+      "predicate": "ser creada en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "La creación de la primera Audiencia en Chile se lee como su fundación en el territorio chileno; la unidad no la fecha.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2174,
+        "char_end": 2323,
+        "text": "La creación de la primera Audiencia en Chile estuvo ligada al interés de la corona en regular la guerra de Arauco y hacer cumplir el Derecho indiano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fundada",
+      "predicate": "ser fundado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1567",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Fundada en 1567"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2324,
+        "char_end": 2494,
+        "text": "Fundada en 1567, la Real Audiencia de Concepción ejerció por un breve período funciones de gobierno, hasta que las necesidades militares del reino obligaron a suprimirla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ejerció",
+      "predicate": "ejercer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "funciones de gobierno"
+        }
+      ],
+      "time": {
+        "value": "1567/1573",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "por un breve período"
+      },
+      "confidence": 0.85,
+      "notes": "Rango acotado por la fundación en 1567 y la supresión seis años después (cronología).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2324,
+        "char_end": 2494,
+        "text": "Fundada en 1567, la Real Audiencia de Concepción ejerció por un breve período funciones de gobierno, hasta que las necesidades militares del reino obligaron a suprimirla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obligaron a suprimirla",
+      "predicate": "ser suprimido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1567/1573",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Agente: 'las necesidades militares del reino', sin entidad. Fecha resuelta con la cronología ('seis años después').",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2324,
+        "char_end": 2494,
+        "text": "Fundada en 1567, la Real Audiencia de Concepción ejerció por un breve período funciones de gobierno, hasta que las necesidades militares del reino obligaron a suprimirla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Restablecida",
+      "predicate": "ser restablecido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Restablecida en 1609"
+      },
+      "confidence": 0.95,
+      "notes": "La restablecida es la Real Audiencia, con sede en Santiago.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2495,
+        "char_end": 2612,
+        "text": "Restablecida en 1609 con sede en Santiago, pasó a convertirse en una de las más importantes instituciones coloniales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con sede en Santiago",
+      "predicate": "tener su sede en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Restablecida en 1609"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2495,
+        "char_end": 2612,
+        "text": "Restablecida en 1609 con sede en Santiago, pasó a convertirse en una de las más importantes instituciones coloniales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se limitaron las atribuciones de las Audiencias",
+      "predicate": "limitar las atribuciones de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "la segunda mitad del siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2775,
+        "char_end": 2943,
+        "text": "Con las reformas borbónica de la segunda mitad del siglo XVIII, se limitaron las atribuciones de las Audiencias, reorientándolas a funciones preferentemente judiciales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reorientándolas a",
+      "predicate": "reorientar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "funciones preferentemente judiciales"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "la segunda mitad del siglo XVIII"
+      },
+      "confidence": 0.85,
+      "notes": "Objeto elidido: las Audiencias.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2775,
+        "char_end": 2943,
+        "text": "Con las reformas borbónica de la segunda mitad del siglo XVIII, se limitaron las atribuciones de las Audiencias, reorientándolas a funciones preferentemente judiciales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "propiciaron",
+      "predicate": "propiciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una administración de justicia mucho más expedita"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Tiempo tomado de la unidad anterior (las reformas borbónicas).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2944,
+        "char_end": 3163,
+        "text": "Por otro lado, las reformas propiciaron una administración de justicia mucho más expedita, agilizando los procesos gracias a la creación de los regentes, encargados de dirigir el funcionamiento de los tribunales reales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "agilizando",
+      "predicate": "agilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los procesos"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2944,
+        "char_end": 3163,
+        "text": "Por otro lado, las reformas propiciaron una administración de justicia mucho más expedita, agilizando los procesos gracias a la creación de los regentes, encargados de dirigir el funcionamiento de los tribunales reales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la creación de los regentes",
+      "predicate": "propiciar la creación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los regentes"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'creación' pasa al predicado; 'los regentes' no es entidad.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2944,
+        "char_end": 3163,
+        "text": "Por otro lado, las reformas propiciaron una administración de justicia mucho más expedita, agilizando los procesos gracias a la creación de los regentes, encargados de dirigir el funcionamiento de los tribunales reales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue suprimida",
+      "predicate": "ser suprimido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1811"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3165,
+        "char_end": 3317,
+        "text": "En cuanto representante por antonomasia del poder real, la Real Audiencia fue suprimida en 1811, siendo reemplazada por un sistema judicial republicano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo reemplazada por",
+      "predicate": "ser reemplazado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un sistema judicial republicano"
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1811"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3165,
+        "char_end": 3317,
+        "text": "En cuanto representante por antonomasia del poder real, la Real Audiencia fue suprimida en 1811, siendo reemplazada por un sistema judicial republicano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Entra en funcionamiento",
+      "predicate": "entrar en funcionamiento",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1567-08-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1567 5 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 109,
+        "text": "1567\n5 de agosto. Entra en funcionamiento la Real Audiencia de Concepción, que es eliminada seis años después",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es eliminada seis años después",
+      "predicate": "ser eliminado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1573",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "seis años después"
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se calcula sumando seis años a 1567.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 109,
+        "text": "1567\n5 de agosto. Entra en funcionamiento la Real Audiencia de Concepción, que es eliminada seis años después",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se restablece",
+      "predicate": "restablecerse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1609"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 111,
+        "char_end": 185,
+        "text": "1609\nSe restablece la Real Audiencia, con asiento en la ciudad de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se restablece la Real Audiencia, con asiento en la ciudad de Santiago",
+      "predicate": "tener asiento en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1609",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1609"
+      },
+      "confidence": 0.9,
+      "notes": "El asiento va en la misma entrada sin verbo propio; se lee con la preposición 'en'.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 111,
+        "char_end": 185,
+        "text": "1609\nSe restablece la Real Audiencia, con asiento en la ciudad de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1680"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 187,
+        "char_end": 283,
+        "text": "1680\nSe publica la Recopilación de leyes de los reinos de Indias, obra magna del derecho indiano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obra magna del derecho indiano",
+      "predicate": "ser obra magna de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1680"
+      },
+      "confidence": 0.85,
+      "notes": "Aposición de la unidad; regla 4.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 187,
+        "char_end": 283,
+        "text": "1680\nSe publica la Recopilación de leyes de los reinos de Indias, obra magna del derecho indiano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se dicta",
+      "predicate": "ser dictado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1776",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1776"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 285,
+        "char_end": 405,
+        "text": "1776\nSe dicta la Instrucción de regentes, que introduce reformas al sistema procesal, agilizando los trámites judiciales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "introduce reformas al sistema procesal",
+      "predicate": "introducir reformas a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el sistema procesal"
+        }
+      ],
+      "time": {
+        "value": "1776",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1776"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 285,
+        "char_end": 405,
+        "text": "1776\nSe dicta la Instrucción de regentes, que introduce reformas al sistema procesal, agilizando los trámites judiciales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se aplica en Chile",
+      "predicate": "ser aplicado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "confidence": 0.95,
+      "notes": "Chile falta en el inventario; se declara como n1.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 407,
+        "char_end": 528,
+        "text": "1786\nSe aplica en Chile la Ordenanza de Intendentes, dividiéndose el país en las intendencias de Santiago y de Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dividiéndose el país en las intendencias de Santiago y de Concepción",
+      "predicate": "dividirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "confidence": 0.85,
+      "notes": "'el país' se resuelve como Chile (n1); participante coordinado separado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 407,
+        "char_end": 528,
+        "text": "1786\nSe aplica en Chile la Ordenanza de Intendentes, dividiéndose el país en las intendencias de Santiago y de Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dividiéndose el país en las intendencias de Santiago y de Concepción",
+      "predicate": "dividirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "confidence": 0.85,
+      "notes": "'el país' se resuelve como Chile (n1); participante coordinado separado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 407,
+        "char_end": 528,
+        "text": "1786\nSe aplica en Chile la Ordenanza de Intendentes, dividiéndose el país en las intendencias de Santiago y de Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se priva a las Reales Audiencias de la facultad de suceder al gobernador en caso de vacancia",
+      "predicate": "ser privado de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la facultad de suceder al gobernador en caso de vacancia"
+        }
+      ],
+      "time": {
+        "value": "1806",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1806"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente expreso.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 530,
+        "char_end": 627,
+        "text": "1806\nSe priva a las Reales Audiencias de la facultad de suceder al gobernador en caso de vacancia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se suprime",
+      "predicate": "ser suprimido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 629,
+        "char_end": 683,
+        "text": "1811\nSe suprime la Real Audiencia de Santiago de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 22,
+    "answered": 22,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

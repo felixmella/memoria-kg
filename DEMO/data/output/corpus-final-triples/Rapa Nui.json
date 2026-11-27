@@ -1,0 +1,4805 @@
+{
+  "source": {
+    "doc_id": "Rapa Nui",
+    "article_id": "Rapa Nui",
+    "title": "Rapa Nui",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3524.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Rapa Nui",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 23,
+        "n_chars": 4510,
+        "text_sha1": "afcdc1e0c4fde524dab5921269f128cab9c6e3fa"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Rapa Nui_Chronology",
+        "unit_kind": "block",
+        "first_unit": 23,
+        "n_units": 26,
+        "n_chars": 4083,
+        "text_sha1": "802c0130fd73f3480df9fdd0de7c4d1a9e6440ad"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T23:13:07+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 49,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Rapa Nui",
+      "document_digest": "808121d3c3f1",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "3669d3a648f517f11d6ce3259d7ef233",
+        "started_at": "2026-11-26T22:29:43+00:00",
+        "cost": 0.001977,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 6,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "7a99c83f0f3cea4df702016dfda93d92",
+    "failures": [
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'navegantes'; literal_not_in_unit: 'navegantes'; literal_not_in_unit: 'navegantes'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"ocuparon\", \"predicate\": \"ocupar\", \"sujeto\": {\"entity\": null, \"literal\": \"navegantes\"}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": \"-1000/0\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"Sujeto elidido, son los mismos navegantes de la unidad anterior; la zona se reparte en tripletas por cada lugar mencionado.\"}, {\"predicate_text\": \"ocuparon\", \"predicate\": \"ocupar\", \"sujeto\": {\"entity\": null, \"literal\": \"navegantes\"}, \"objeto\": {\"entity\": \"e7\", \"literal\": null}, \"time\": {\"value\": \"-1000/0\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": null}, {\"predicate_text\": \"ocuparon\", \"predicate\": \"ocupar\", \"sujeto\": {\"entity\": null, \"literal\": \"navegantes\"}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"-1000/0\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          38
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Por encargo del Presidente de la República José Manuel Balmaceda, se autoriza la tramitación legal para anexar'\n{\"unit\": 38, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Por encargo del Presidente de la República José Manuel Balmaceda, se autoriza la tramitación legal para anexar\", \"predicate\": \"encargar la tramitación legal para anexar\", \"sujeto\": {\"entity\": \"e36\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.7, \"notes\": \"La anexión es solo autorizada/tramitada, no afirmada como realizada; se conserva en el predicado.\"}]}"
+      },
+      {
+        "units": [
+          46
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Se cambia el nombre de'; literal_not_in_unit: 'una superficie de 7.130 hectáreas'; predicate_text_not_in_unit: 'ocupa actualmente'\n{\"unit\": 46, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Se cambia el nombre de\", \"predicate\": \"cambiar el nombre de\", \"sujeto\": {\"entity\": \"e43\", \"literal\": null}, \"objeto\": {\"entity\": \"e43\", \"literal\": null}, \"time\": {\"value\": \"1976\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1976\"}, \"confidence\": 0.7, \"notes\": \"Impersonal; 'Parque Isla de Pascua' y 'Parque Nacional Rapa Nui' son formas del mismo parque según el inventario.\"}, {\"predicate_text\": \"ocupa actualmente\", \"predicate\": \"ocupar\", \"sujeto\": {\"entity\": \"e43\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"una superficie de 7.130 hectáreas\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"actualmente\"}, \"confidence\": 0.8, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          48
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'declara'\n{\"unit\": 48, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"declara\", \"predicate\": \"declarar\", \"sujeto\": {\"entity\": \"e44\", \"literal\": null}, \"objeto\": {\"entity\": \"e43\", \"literal\": null}, \"time\": {\"value\": \"1995\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1995\"}, \"confidence\": 0.95, \"notes\": \"Pasiva con agente ('es declarado Patrimonio Mundial por UNESCO') escrita en activa con el agente como sujeto.\"}, {\"predicate_text\": \"es declarado\", \"predicate\": \"ser declarado\", \"sujeto\": {\"entity\": \"e43\", \"literal\": null}, \"objeto\": {\"entity\": \"e45\", \"literal\": null}, \"time\": {\"value\": \"1995\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1995\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"es declarado\", \"predicate\": \"ser declarado en la categoría de\", \"sujeto\": {\"entity\": \"e43\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"Paisaje Cultural\"}, \"time\": {\"value\": \"1995\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1995\"}, \"confidence\": 0.85, \"notes\": \"'Paisaje Cultural' es una forma de e45, pero como la categoría se declara junto con la distinción, se consigna como literal para no duplicar la tripleta.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 7746,
+        "cached_tokens": 0,
+        "completion_tokens": 4444,
+        "cost": 0.0020303400000000003,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "prompt_tokens": 7749,
+        "cached_tokens": 7552,
+        "completion_tokens": 2662,
+        "cost": 0.0009522660000000001,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "prompt_tokens": 7731,
+        "cached_tokens": 7552,
+        "completion_tokens": 2407,
+        "cost": 0.0008741460000000001,
+        "entities": 1,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "prompt_tokens": 7802,
+        "cached_tokens": 7552,
+        "completion_tokens": 5582,
+        "cost": 0.001833036,
+        "entities": 0,
+        "statements": 28,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "prompt_tokens": 7796,
+        "cached_tokens": 7552,
+        "completion_tokens": 4661,
+        "cost": 0.001556196,
+        "entities": 0,
+        "statements": 19,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          47,
+          48
+        ],
+        "prompt_tokens": 7769,
+        "cached_tokens": 7552,
+        "completion_tokens": 1237,
+        "cost": 0.0005265659999999999,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3
+        ],
+        "prompt_tokens": 7766,
+        "cached_tokens": 7552,
+        "completion_tokens": 696,
+        "cost": 0.00036399599999999995,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          38,
+          46,
+          48
+        ],
+        "prompt_tokens": 7772,
+        "cached_tokens": 7552,
+        "completion_tokens": 1055,
+        "cost": 0.00047223599999999996,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 170,
+      "text": "Ubicada en el vértice oriental del gigantesco archipiélago de la Polinesia, la Isla de Rapa Nui -también conocida como Isla de Pascua - tiene una historia muy particular.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 171,
+      "char_end": 411,
+      "text": "Desde su colonización inicial por inmigrantes polinesios, su extremo aislamiento favoreció el desarrollo de una cultura de rasgos únicos en el mundo, la que sólo ha podido ser reconstruida gracias al aporte de la arqueología y la etnología.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 413,
+      "char_end": 617,
+      "text": "Hace unos tres mil años, navegantes procedentes del sudeste asiático se instalaron en las islas Tonga y Samoa, y a lo largo de los siguientes mil años iniciaron un proceso de colonización de la Polinesia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 618,
+      "char_end": 760,
+      "text": "Desplazándose en oleadas sucesivas ocuparon la extensa zona situada entre Hawai, al norte, Nueva Zelanda, al suroeste, y Rapa Nui, al sureste.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 761,
+      "char_end": 1067,
+      "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1068,
+      "char_end": 1263,
+      "text": "Según la tradición oral, el grupo habría estado encabezado por el Ariki Hotu Matu'a, quien fundó el linaje dominante que en el futuro controlaría el acceso a los puestos sacerdotales y políticos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1264,
+      "char_end": 1380,
+      "text": "Los hijos de Hotu Matu'a se convirtieron en los ancestros de las distintas tribus con un jefe supremo, el Ariki Mau.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1382,
+      "char_end": 1644,
+      "text": "Hacia el año 1.000, la sociedad de Rapa Nui alcanzó su máximo apogeo y experimentó un fuerte aumento demográfico, iniciándose la construcción de centros ceremoniales de culto a los antepasados, representados a través de gigantescas estatuas de piedra: los moais.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1645,
+      "char_end": 1943,
+      "text": "En el contexto de una sociedad fuertemente estratificada, ordenada a través de linajes extensos que controlaban un determinado territorio, la construcción de altares a los antepasados y el levantamiento de los enormes moais, cumplían la función de reflejar el poder y cohesión interna de cada clan.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1944,
+      "char_end": 2145,
+      "text": "El poder político estaba concentrado en el Ariki Mau, autoridad suprema de carácter hereditario, y en la casta sacerdotal, encargada de mantener las tradiciones religiosas y el culto a los antepasados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2147,
+      "char_end": 2332,
+      "text": "El crecimiento de la población, que se estima alcanzó a las 10.000 personas, hizo que la presión sobre los recursos y la competencia entre los distintos linajes, se hiciera más intensa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2333,
+      "char_end": 2520,
+      "text": "La situación llegó al límite cuando la deforestación casi total de la isla impidió construir embarcaciones que podrían haber aliviado la presión demográfica sobre alimentos insuficientes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2521,
+      "char_end": 2740,
+      "text": "Los requerimientos de la clase sacerdotal se hicieron cada vez más difíciles de cumplir, y el poder de los ancestros ya no fue suficiente para sostener la cohesión interna de los linajes y el delicado equilibrio social.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2742,
+      "char_end": 2925,
+      "text": "A mediados del siglo XVII, o quizás antes, la situación hizo crisis, estallando un feroz conflicto interno en el que la gran mayoría de los moais fueron destruidos por clanes rivales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2926,
+      "char_end": 3172,
+      "text": "El reacomodo a la nueva situación ambiental fue lento y difícil, y cristalizó en el culto a Make Make -el Dios creador- y en la ceremonia del tangata manu -hombre-pájaro, en la que los distintos linajes competían anualmente por el poder político.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3173,
+      "char_end": 3410,
+      "text": "El ganador asumía un carácter sagrado, debiendo vivir solo y aislado; mientras, su grupo adquiría un poder despótico sobre el resto de la población, que incluía sacrificios humanos a los dioses para así asegurar el bienestar para el año.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3411,
+      "char_end": 3548,
+      "text": "Estas prácticas renovaron constantemente las hostilidades entre los grupos, produciendo un clima de permanente violencia y crisis social.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3550,
+      "char_end": 3684,
+      "text": "Durante el siglo XVIII visitaron la isla los primeros navegantes europeos, que fueron quienes dieron a conocer Rapa Nui ante el mundo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3685,
+      "char_end": 3871,
+      "text": "El siglo XIX, una serie de expediciones esclavistas y la llegada de europeos inescrupulosos, hicieron que la población se redujera al mínimo, víctima de la caza de esclavos y la viruela.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3872,
+      "char_end": 3998,
+      "text": "Las jerarquías tradicionales se desmoronaron y la llegada de misioneros católicos a la isla reforzó la creciente aculturación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3999,
+      "char_end": 4112,
+      "text": "En 1888 el marino chileno Policarpo Toro, tomó posesión oficial de la isla, incorporándola al territorio chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 4113,
+      "char_end": 4264,
+      "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 4265,
+      "char_end": 4509,
+      "text": "En 1966, Rapa Nui volvió al Estado chileno tras el término del arrendamiento, y, desde entonces, el desarrollo del turismo y la revaloración de su patrimonio arqueológico, han marcado una nueva relación entre sus habitantes y el Estado chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 77,
+      "text": "0600\nLlegada de los primeros habitantes de Rapa Nui desde las islas Marquesas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 79,
+      "char_end": 137,
+      "text": "0713\nConstrucción del Ahu Tahai, el más antiguo de la isla",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 139,
+      "char_end": 213,
+      "text": "1000\nComienza el período de auge de la arquitectura megalítica de Rapa Nui",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 215,
+      "char_end": 335,
+      "text": "1680\nComienza un período de conflictos entre los linajes rapanui, que conduce a la destrucción de gran parte de los moai",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 337,
+      "char_end": 457,
+      "text": "1687\nEl pirata inglés Edward Davis divisa una isla montañosa a los 27º 20´ latitud sur; a 500 leguas al oeste de Copiapó",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 459,
+      "char_end": 671,
+      "text": "1722\nEl viajero holandés Jacob Roggeveen, descubre una isla a 2.700 millas de las costas de Chile. La empresa se lleva a cabo el día de Pascua de Resurrección; conmemoración que le dio el nombre al nuevo hallazgo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 673,
+      "char_end": 829,
+      "text": "1770\nLa corona española toma posesión de la Isla, con la intención de unirla a Juan Fernández y Chiloé, como otro punto estratégico de España en el Pacífico",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 831,
+      "char_end": 948,
+      "text": "1774\nEl Capitán inglés James Cook visitó la Isla. Se impresiona por sus monumentos y por la pobreza de sus habitantes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 950,
+      "char_end": 1108,
+      "text": "1782\nEl Abate Molina incluye en su Compendio de la Historia Geográfica Natural y Civil del Reyno de Chile, a Isla de Pascua como parte del territorio nacional",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1110,
+      "char_end": 1191,
+      "text": "1786\nBreve expedición del conde francés Jean-Francois Galup, conde de La Perousse",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1193,
+      "char_end": 1664,
+      "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1666,
+      "char_end": 1826,
+      "text": "1864\nLlega a Rapa Nui la misión franciscana de los Sagrados Corazones de Picpus, congregación a la cual pertenecía el apóstol evangelizador Joseph-Eugéne Eyraud",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1828,
+      "char_end": 1907,
+      "text": "1868\nLlegada del buque Abtao, primer buque chileno que atracó en Isla de Pascua",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1909,
+      "char_end": 2054,
+      "text": "1870\nLlegada de la Corbeta O'Higgins. Levantamiento del primer plano nacional de Rapa Nui. Estudio de flora, fauna y costumbres de sus habitantes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 2056,
+      "char_end": 2310,
+      "text": "1870\nLlega a la isla el aventurero francés Dutroux-Bornier quien busca apoderarse de las tierras para su explotación. Su socio tahitiano, John Brander recluta trabajadores para sus plantaciones en otras islas, quedando sólo 175 rapa nui como mano de obra",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 2312,
+      "char_end": 2476,
+      "text": "1886\nPor encargo del Presidente de la República José Manuel Balmaceda (1840-1891), se autoriza la tramitación legal para anexar Isla de Pascua al territorio chileno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 2478,
+      "char_end": 2701,
+      "text": "1888\nSe da comienzo a la fase de colonización de Rapa Nui. La Isla se transforma en una enorme hacienda ovejera, los isleños, acostumbrados a la pesca, pasan a ser inquilinos de las empresas extranjeras que explotan la Isla",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 2703,
+      "char_end": 2857,
+      "text": "1888\nEl Capitán de Corbeta y Comandante del buque Angamos, Policarpo Toro Hurtado, es el encargado de tomar posesión de Rapa Nui para el Gobierno de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 2859,
+      "char_end": 3065,
+      "text": "1915\nDebido al maltrato del cual han sido objeto los isleños, el Gobierno chileno crea una comisión para estudiar los problemas de la población nativa. Se introduce el cultivo del maíz con buenos resultados",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 3067,
+      "char_end": 3205,
+      "text": "1917\nLa Isla es puesta bajo la dependencia de la Dirección del Territorio Marítimo de Valparaíso y sometida a la autoridad y leyes navales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 3207,
+      "char_end": 3513,
+      "text": "1936\nSe llega a un acuerdo con la Compañía Explotadora, la que renunció a todos sus derechos sobre Rapa Nui; a cambio el gobierno se la entregó en arrendamiento por 20 años, con una serie de obligaciones como: establecer comunicaciones radiotelefónicas, transporte marítimo, reparar la escuela y la iglesia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 44,
+      "unit_kind": "block",
+      "char_start": 3515,
+      "char_end": 3629,
+      "text": "1955\nSe da comienzo a una investigación arqueológica sistemática de Rapa Nui, a cargo del arqueólogo Thor Heyerdal",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 45,
+      "unit_kind": "block",
+      "char_start": 3631,
+      "char_end": 3695,
+      "text": "1965\nLa Isla de Pascua pasa a ser un departamento de la V región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 46,
+      "unit_kind": "block",
+      "char_start": 3697,
+      "char_end": 3764,
+      "text": "1975\nLa Isla de Pascua es incorporada como provincia de la V Región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 47,
+      "unit_kind": "block",
+      "char_start": 3766,
+      "char_end": 3966,
+      "text": "1976\nSe cambia el nombre de \"Parque Isla de Pascua\" por \"Parque Nacional Rapa Nui\" el cual ocupa actualmente una superficie de 7.130 hectáreas, aproximadamente el 43% de la superficie total de la Isla",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 48,
+      "unit_kind": "block",
+      "char_start": 3968,
+      "char_end": 4082,
+      "text": "1995\nEl Parque Nacional Rapa Nui es declarado Patrimonio Mundial por UNESCO, en la categoría de \"Paisaje Cultural\"",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Isla de Rapa Nui",
+      "type": "PLACE",
+      "forms": [
+        "Isla de Rapa Nui",
+        "Isla de Pascua",
+        "Rapa Nui",
+        "la isla",
+        "la Isla"
+      ],
+      "known_as": null,
+      "description": "Isla polinésica chilena del Pacífico, conocida por sus moais.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Polinesia",
+      "type": "PLACE",
+      "forms": [
+        "Polinesia",
+        "archipiélago de la Polinesia"
+      ],
+      "known_as": null,
+      "description": "Vasto archipiélago del Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "sudeste asiático",
+      "type": "PLACE",
+      "forms": [
+        "sudeste asiático"
+      ],
+      "known_as": null,
+      "description": "Región de origen de los navegantes que colonizaron la Polinesia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "islas Tonga",
+      "type": "PLACE",
+      "forms": [
+        "islas Tonga",
+        "Tonga"
+      ],
+      "known_as": null,
+      "description": "Archipiélago polinésico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Samoa",
+      "type": "PLACE",
+      "forms": [
+        "Samoa"
+      ],
+      "known_as": null,
+      "description": "Archipiélago polinésico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Hawai",
+      "type": "PLACE",
+      "forms": [
+        "Hawai"
+      ],
+      "known_as": null,
+      "description": "Archipiélago del Pacífico Norte, límite norte de la expansión polinésica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Nueva Zelanda",
+      "type": "PLACE",
+      "forms": [
+        "Nueva Zelanda"
+      ],
+      "known_as": null,
+      "description": "Límite suroeste de la expansión polinésica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "islas Marquesas",
+      "type": "PLACE",
+      "forms": [
+        "islas Marquesas"
+      ],
+      "known_as": null,
+      "description": "Archipiélago polinésico del que provendrían los primeros colonizadores de Rapa Nui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Hotu Matu'a",
+      "type": "PERSON",
+      "forms": [
+        "Ariki Hotu Matu'a",
+        "Hotu Matu'a"
+      ],
+      "known_as": null,
+      "description": "Primer rey o ariki legendario de Rapa Nui, fundador del linaje dominante.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Ariki Mau",
+      "type": "ROLE",
+      "forms": [
+        "Ariki Mau",
+        "jefe supremo"
+      ],
+      "known_as": null,
+      "description": "Jefe supremo hereditario de la sociedad rapanui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Make Make",
+      "type": "OTHER",
+      "forms": [
+        "Make Make",
+        "el Dios creador"
+      ],
+      "known_as": null,
+      "description": "Dios creador del panteón rapanui, central en el culto del hombre-pájaro.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "tangata manu",
+      "type": "EVENT",
+      "forms": [
+        "tangata manu",
+        "hombre-pájaro",
+        "la ceremonia del tangata manu"
+      ],
+      "known_as": null,
+      "description": "Ceremonia rapanui en que los linajes competían anualmente por el poder político.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Policarpo Toro",
+      "type": "PERSON",
+      "forms": [
+        "Policarpo Toro",
+        "el marino chileno Policarpo Toro",
+        "Policarpo Toro Hurtado",
+        "el Capitán de Corbeta y Comandante del buque Angamos"
+      ],
+      "known_as": null,
+      "description": "Marino chileno que tomó posesión de Rapa Nui para Chile en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Gobierno de Chile",
+      "type": "ORG",
+      "forms": [
+        "el gobierno chileno",
+        "el Estado chileno",
+        "Gobierno de Chile",
+        "el gobierno"
+      ],
+      "known_as": null,
+      "description": "Estado chileno, al que pertenece Rapa Nui desde 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Ahu Tahai",
+      "type": "PLACE",
+      "forms": [
+        "Ahu Tahai"
+      ],
+      "known_as": null,
+      "description": "Centro ceremonial más antiguo de Rapa Nui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Edward Davis",
+      "type": "PERSON",
+      "forms": [
+        "Edward Davis",
+        "El pirata inglés Edward Davis"
+      ],
+      "known_as": null,
+      "description": "Pirata inglés que en 1687 divisó una isla montañosa, posiblemente Rapa Nui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Jacob Roggeveen",
+      "type": "PERSON",
+      "forms": [
+        "Jacob Roggeveen",
+        "El viajero holandés Jacob Roggeveen"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés que llegó a Rapa Nui el día de Pascua de Resurrección de 1722.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Pascua de Resurrección",
+      "type": "EVENT",
+      "forms": [
+        "Pascua de Resurrección"
+      ],
+      "known_as": null,
+      "description": "Festividad cristiana que dio nombre a la Isla de Pascua.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "corona española",
+      "type": "ORG",
+      "forms": [
+        "La corona española",
+        "España"
+      ],
+      "known_as": null,
+      "description": "Monarquía española que tomó posesión de la isla en 1770.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Juan Fernández",
+      "type": "PLACE",
+      "forms": [
+        "Juan Fernández"
+      ],
+      "known_as": null,
+      "description": "Archipiélago chileno del Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "Chiloé"
+      ],
+      "known_as": null,
+      "description": "Archipiélago del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Pacífico",
+      "type": "PLACE",
+      "forms": [
+        "Pacífico"
+      ],
+      "known_as": null,
+      "description": "Océano Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "James Cook",
+      "type": "PERSON",
+      "forms": [
+        "James Cook",
+        "El Capitán inglés James Cook"
+      ],
+      "known_as": null,
+      "description": "Navegante inglés que visitó la isla en 1774.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Abate Molina",
+      "type": "PERSON",
+      "forms": [
+        "El Abate Molina"
+      ],
+      "known_as": null,
+      "description": "Naturalista que incluyó Isla de Pascua en su compendio sobre Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Compendio de la Historia Geográfica Natural y Civil del Reyno de Chile",
+      "type": "WORK",
+      "forms": [
+        "Compendio de la Historia Geográfica Natural y Civil del Reyno de Chile"
+      ],
+      "known_as": null,
+      "description": "Obra del Abate Molina publicada a fines del siglo XVIII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Jean-Francois Galup",
+      "type": "PERSON",
+      "forms": [
+        "conde francés Jean-Francois Galup",
+        "conde de La Perousse"
+      ],
+      "known_as": null,
+      "description": "Navegante francés (La Pérouse) que visitó la isla en 1786.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú",
+        "costa de Perú",
+        "el peruano"
+      ],
+      "known_as": null,
+      "description": "País cuyas guaneras recibieron esclavos rapanui en 1862.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "gobierno francés",
+      "type": "ORG",
+      "forms": [
+        "gobierno francés"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "gobierno inglés",
+      "type": "ORG",
+      "forms": [
+        "del inglés"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'gobierno inglés'"
+      ]
+    },
+    {
+      "id": "e30",
+      "name": "misión franciscana de los Sagrados Corazones de Picpus",
+      "type": "ORG",
+      "forms": [
+        "misión franciscana de los Sagrados Corazones de Picpus",
+        "congregación"
+      ],
+      "known_as": null,
+      "description": "Congregación católica que estableció la misión en Rapa Nui en 1864.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Joseph-Eugéne Eyraud",
+      "type": "PERSON",
+      "forms": [
+        "Joseph-Eugéne Eyraud",
+        "el apóstol evangelizador"
+      ],
+      "known_as": null,
+      "description": "Misionero evangelizador de Rapa Nui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "buque Abtao",
+      "type": "OTHER",
+      "forms": [
+        "buque Abtao"
+      ],
+      "known_as": null,
+      "description": "Primer buque chileno que atracó en Isla de Pascua (1868).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Corbeta O'Higgins",
+      "type": "OTHER",
+      "forms": [
+        "Corbeta O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Buque chileno que llegó a la isla en 1870.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Dutroux-Bornier",
+      "type": "PERSON",
+      "forms": [
+        "Dutroux-Bornier",
+        "el aventurero francés Dutroux-Bornier"
+      ],
+      "known_as": null,
+      "description": "Aventurero francés que buscó apoderarse de las tierras de la isla desde 1870.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "John Brander",
+      "type": "PERSON",
+      "forms": [
+        "John Brander",
+        "Su socio tahitiano"
+      ],
+      "known_as": null,
+      "description": "Empresario tahitiano, socio de Dutroux-Bornier.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "forms": [
+        "José Manuel Balmaceda",
+        "Presidente de la República José Manuel Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile (1840-1891) que impulsó la anexión de Isla de Pascua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "buque Angamos",
+      "type": "OTHER",
+      "forms": [
+        "buque Angamos"
+      ],
+      "known_as": null,
+      "description": "Buque chileno al mando de Policarpo Toro en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e38",
+      "name": "Dirección del Territorio Marítimo de Valparaíso",
+      "type": "ORG",
+      "forms": [
+        "Dirección del Territorio Marítimo de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Autoridad naval de la que dependió la isla desde 1917.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e39"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e40",
+      "name": "Compañía Explotadora",
+      "type": "ORG",
+      "forms": [
+        "Compañía Explotadora",
+        "una compañía",
+        "las empresas extranjeras"
+      ],
+      "known_as": null,
+      "description": "Compañía que explotó Rapa Nui como estancia ovejera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Thor Heyerdal",
+      "type": "PERSON",
+      "forms": [
+        "Thor Heyerdal",
+        "el arqueólogo Thor Heyerdal"
+      ],
+      "known_as": null,
+      "description": "Arqueólogo y explorador noruego que dirigió investigaciones arqueológicas en Rapa Nui a partir de 1955.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "V Región",
+      "type": "PLACE",
+      "forms": [
+        "V región",
+        "V Región"
+      ],
+      "known_as": null,
+      "description": "Región de Chile (Valparaíso) a la que se incorporó administrativamente la Isla de Pascua en 1965.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Parque Nacional Rapa Nui",
+      "type": "PLACE",
+      "forms": [
+        "Parque Nacional Rapa Nui",
+        "Parque Isla de Pascua"
+      ],
+      "known_as": null,
+      "description": "Parque nacional que ocupa aproximadamente el 43% de la superficie de la Isla de Pascua, declarado Patrimonio Mundial en 1995.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "UNESCO",
+      "type": "ORG",
+      "forms": [
+        "UNESCO"
+      ],
+      "known_as": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura",
+      "description": "Organización de las Naciones Unidas que declaró el Parque Nacional Rapa Nui Patrimonio Mundial en 1995.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Patrimonio Mundial",
+      "type": "OTHER",
+      "forms": [
+        "Patrimonio Mundial",
+        "Paisaje Cultural"
+      ],
+      "known_as": null,
+      "description": "Categoría de distinción otorgada por la UNESCO a sitios de valor universal; el Parque Nacional Rapa Nui la recibió en 1995.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "territorio chileno",
+        "Chile"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "Ubicada en",
+      "predicate": "estar ubicada en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Ubicación geográfica estable; 'el vértice oriental del gigantesco archipiélago de la Polinesia' se reduce a la entidad Polinesia.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 170,
+        "text": "Ubicada en el vértice oriental del gigantesco archipiélago de la Polinesia, la Isla de Rapa Nui -también conocida como Isla de Pascua - tiene una historia muy particular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su colonización inicial por",
+      "predicate": "ser colonizado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "inmigrantes polinesios"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La colonización se menciona como hecho previo; el resto de la oración es una valoración sobre el aislamiento y no se extrae.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 171,
+        "char_end": 411,
+        "text": "Desde su colonización inicial por inmigrantes polinesios, su extremo aislamiento favoreció el desarrollo de una cultura de rasgos únicos en el mundo, la que sólo ha podido ser reconstruida gracias al aporte de la arqueología y la etnología.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se instalaron en",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes procedentes del sudeste asiático"
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-1000",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Hace unos tres mil años"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto no es entidad pero el objeto sí; fecha calculada desde 'hace unos tres mil años'.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 413,
+        "char_end": 617,
+        "text": "Hace unos tres mil años, navegantes procedentes del sudeste asiático se instalaron en las islas Tonga y Samoa, y a lo largo de los siguientes mil años iniciaron un proceso de colonización de la Polinesia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3"
+      ],
+      "anomalies": [
+        "time: value '-1000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "se instalaron en",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes procedentes del sudeste asiático"
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-1000",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Hace unos tres mil años"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 413,
+        "char_end": 617,
+        "text": "Hace unos tres mil años, navegantes procedentes del sudeste asiático se instalaron en las islas Tonga y Samoa, y a lo largo de los siguientes mil años iniciaron un proceso de colonización de la Polinesia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3"
+      ],
+      "anomalies": [
+        "time: value '-1000' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "iniciaron un proceso de colonización de",
+      "predicate": "iniciar un proceso de colonización de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes procedentes del sudeste asiático"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "-1000/0",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a lo largo de los siguientes mil años"
+      },
+      "confidence": 0.8,
+      "notes": "Rango acotado por 'los siguientes mil años' desde la instalación.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 413,
+        "char_end": 617,
+        "text": "Hace unos tres mil años, navegantes procedentes del sudeste asiático se instalaron en las islas Tonga y Samoa, y a lo largo de los siguientes mil años iniciaron un proceso de colonización de la Polinesia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3"
+      ],
+      "anomalies": [
+        "time: value '-1000/0' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "600/1000",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto, elidido, son los navegantes polinesios de la unidad 2. La ocupación de la zona se acota entre la llegada a Rapa Nui (~600) y el apogeo (~1000) según el resto del documento.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 618,
+        "char_end": 760,
+        "text": "Desplazándose en oleadas sucesivas ocuparon la extensa zona situada entre Hawai, al norte, Nueva Zelanda, al suroeste, y Rapa Nui, al sureste.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'navegantes'",
+        "time: value '600/1000' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "600/1000",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto, elidido, son los navegantes polinesios de la unidad 2.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 618,
+        "char_end": 760,
+        "text": "Desplazándose en oleadas sucesivas ocuparon la extensa zona situada entre Hawai, al norte, Nueva Zelanda, al suroeste, y Rapa Nui, al sureste.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'navegantes'",
+        "time: value '600/1000' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "navegantes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "600/1000",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto, elidido, son los navegantes polinesios de la unidad 2; Rapa Nui es uno de los límites de la zona ocupada.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 618,
+        "char_end": 760,
+        "text": "Desplazándose en oleadas sucesivas ocuparon la extensa zona situada entre Hawai, al norte, Nueva Zelanda, al suroeste, y Rapa Nui, al sureste.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'navegantes'",
+        "time: value '600/1000' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "arribó a la isla",
+      "predicate": "arribar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "arribó a la isla",
+      "predicate": "proceder de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": "'desde las islas Marquesas' indica el origen del grupo.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el camote"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": "Cada cultivo y animal introducido va en una tripleta separada.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el taro"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el ñame"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el plátano"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la caña de azúcar"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la rata polinésica"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "introdujeron",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de colonizadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la gallina"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 600"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 761,
+        "char_end": 1067,
+        "text": "Hacia el año 600, arribó a la isla un grupo de colonizadores desde las islas Marquesas, que introdujeron una gran variedad de cultivos vegetales como el camote, el taro, el ñame, el plátano y la caña de azúcar, así como también la rata polinésica y la gallina que tuvo gran importancia para el intercambio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "habría estado encabezado por",
+      "predicate": "encabezar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el grupo"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Presentado según la tradición oral ('habría estado'); la fecha se toma del hecho cercano de la unidad 4.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1068,
+        "char_end": 1263,
+        "text": "Según la tradición oral, el grupo habría estado encabezado por el Ariki Hotu Matu'a, quien fundó el linaje dominante que en el futuro controlaría el acceso a los puestos sacerdotales y políticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el linaje dominante"
+        }
+      ],
+      "time": {
+        "value": "600",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El linaje dominante no es entidad; fecha acotada por el contexto de la llegada del grupo.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1068,
+        "char_end": 1263,
+        "text": "Según la tradición oral, el grupo habría estado encabezado por el Ariki Hotu Matu'a, quien fundó el linaje dominante que en el futuro controlaría el acceso a los puestos sacerdotales y políticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '600' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "Los hijos de Hotu Matu'a se convirtieron en",
+      "predicate": "ser padre de los ancestros de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las distintas tribus"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Regla 4: 'los hijos de Hotu Matu'a' contiene la entidad e9; su sustantivo principal pasa al predicado. Las tribus no son entidades del inventario.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1264,
+        "char_end": 1380,
+        "text": "Los hijos de Hotu Matu'a se convirtieron en los ancestros de las distintas tribus con un jefe supremo, el Ariki Mau.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con un jefe supremo",
+      "predicate": "tener como jefe supremo a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las distintas tribus"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El Ariki Mau aparece en aposición como jefe supremo de las tribus.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1264,
+        "char_end": 1380,
+        "text": "Los hijos de Hotu Matu'a se convirtieron en los ancestros de las distintas tribus con un jefe supremo, el Ariki Mau.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "alcanzó su máximo apogeo",
+      "predicate": "alcanzar su máximo apogeo la sociedad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 1.000"
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'la sociedad de Rapa Nui' contiene la entidad e1; el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1382,
+        "char_end": 1644,
+        "text": "Hacia el año 1.000, la sociedad de Rapa Nui alcanzó su máximo apogeo y experimentó un fuerte aumento demográfico, iniciándose la construcción de centros ceremoniales de culto a los antepasados, representados a través de gigantescas estatuas de piedra: los moais.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "iniciándose la construcción de",
+      "predicate": "iniciar la construcción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "centros ceremoniales de culto a los antepasados"
+        }
+      ],
+      "time": {
+        "value": "1000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Hacia el año 1.000"
+      },
+      "confidence": 0.75,
+      "notes": "Los moais, mencionados como representación de los antepasados, no son entidades del inventario y no se declaran.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1382,
+        "char_end": 1644,
+        "text": "Hacia el año 1.000, la sociedad de Rapa Nui alcanzó su máximo apogeo y experimentó un fuerte aumento demográfico, iniciándose la construcción de centros ceremoniales de culto a los antepasados, representados a través de gigantescas estatuas de piedra: los moais.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaba concentrado en",
+      "predicate": "concentrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El poder político"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1000/1680",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El texto afirma que el poder político estaba concentrado en el Ariki Mau; el sujeto real no es entidad, así que va como literal. El período se acota entre el apogeo (año 1000) y la crisis del siglo XVII descritas en unidades vecinas.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1944,
+        "char_end": 2145,
+        "text": "El poder político estaba concentrado en el Ariki Mau, autoridad suprema de carácter hereditario, y en la casta sacerdotal, encargada de mantener las tradiciones religiosas y el culto a los antepasados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "autoridad suprema de carácter hereditario",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "autoridad suprema de carácter hereditario"
+        }
+      ],
+      "time": {
+        "value": "1000/1680",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Aposición que caracteriza al Ariki Mau.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1944,
+        "char_end": 2145,
+        "text": "El poder político estaba concentrado en el Ariki Mau, autoridad suprema de carácter hereditario, y en la casta sacerdotal, encargada de mantener las tradiciones religiosas y el culto a los antepasados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "encargada de mantener",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la casta sacerdotal"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las tradiciones religiosas"
+        }
+      ],
+      "time": {
+        "value": "1000/1680",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La casta sacerdotal no es entidad; se conserva como literal sujeto. El objeto 'el culto a los antepasados' se omite por no aportar un participante con entidad.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1944,
+        "char_end": 2145,
+        "text": "El poder político estaba concentrado en el Ariki Mau, autoridad suprema de carácter hereditario, y en la casta sacerdotal, encargada de mantener las tradiciones religiosas y el culto a los antepasados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "el Dios creador",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el Dios creador"
+        }
+      ],
+      "time": {
+        "value": "1650/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A mediados del siglo XVII"
+      },
+      "confidence": 0.8,
+      "notes": "Aposición que identifica a Make Make; el culto surge tras la crisis del siglo XVII.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2926,
+        "char_end": 3172,
+        "text": "El reacomodo a la nueva situación ambiental fue lento y difícil, y cristalizó en el culto a Make Make -el Dios creador- y en la ceremonia del tangata manu -hombre-pájaro, en la que los distintos linajes competían anualmente por el poder político.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hombre-pájaro",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "hombre-pájaro"
+        }
+      ],
+      "time": {
+        "value": "1650/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A mediados del siglo XVII"
+      },
+      "confidence": 0.8,
+      "notes": "Aposición que caracteriza la ceremonia del tangata manu.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2926,
+        "char_end": 3172,
+        "text": "El reacomodo a la nueva situación ambiental fue lento y difícil, y cristalizó en el culto a Make Make -el Dios creador- y en la ceremonia del tangata manu -hombre-pájaro, en la que los distintos linajes competían anualmente por el poder político.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "visitaron la isla",
+      "predicate": "visitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros navegantes europeos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": "Los navegantes europeos no son una entidad nombrada; van como literal sujeto.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3550,
+        "char_end": 3684,
+        "text": "Durante el siglo XVIII visitaron la isla los primeros navegantes europeos, que fueron quienes dieron a conocer Rapa Nui ante el mundo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron quienes dieron a conocer",
+      "predicate": "dar a conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros navegantes europeos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XVIII"
+      },
+      "confidence": 0.85,
+      "notes": "Los navegantes dieron a conocer Rapa Nui ante el mundo.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3550,
+        "char_end": 3684,
+        "text": "Durante el siglo XVIII visitaron la isla los primeros navegantes europeos, que fueron quienes dieron a conocer Rapa Nui ante el mundo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hicieron que la población se redujera al mínimo",
+      "predicate": "reducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una serie de expediciones esclavistas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la población"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "El siglo XIX"
+      },
+      "confidence": 0.7,
+      "notes": "Las expediciones esclavistas no son una entidad nombrada; van como literal sujeto.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3685,
+        "char_end": 3871,
+        "text": "El siglo XIX, una serie de expediciones esclavistas y la llegada de europeos inescrupulosos, hicieron que la población se redujera al mínimo, víctima de la caza de esclavos y la viruela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "hicieron que la población se redujera al mínimo",
+      "predicate": "reducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la llegada de europeos inescrupulosos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la población"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "El siglo XIX"
+      },
+      "confidence": 0.7,
+      "notes": "Sujetos coordinados en tripletas separadas; 'la viruela' y 'la caza de esclavos' no son entidades y quedan fuera.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3685,
+        "char_end": 3871,
+        "text": "El siglo XIX, una serie de expediciones esclavistas y la llegada de europeos inescrupulosos, hicieron que la población se redujera al mínimo, víctima de la caza de esclavos y la viruela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "llegada de misioneros católicos a la isla",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "misioneros católicos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Los misioneros católicos no son entidad (ocupación genérica), pero la isla (e1) sí; la llegada se acota a partir de la cronología (1864, misión franciscana).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3872,
+        "char_end": 3998,
+        "text": "Las jerarquías tradicionales se desmoronaron y la llegada de misioneros católicos a la isla reforzó la creciente aculturación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tomó posesión oficial de la isla",
+      "predicate": "tomar posesión de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1888"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3999,
+        "char_end": 4112,
+        "text": "En 1888 el marino chileno Policarpo Toro, tomó posesión oficial de la isla, incorporándola al territorio chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incorporándola al territorio chileno",
+      "predicate": "incorporar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1888"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3999,
+        "char_end": 4112,
+        "text": "En 1888 el marino chileno Policarpo Toro, tomó posesión oficial de la isla, incorporándola al territorio chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incorporándola al territorio chileno",
+      "predicate": "ser incorporado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1888"
+      },
+      "confidence": 0.9,
+      "notes": "Chile falta en el inventario y se declara como n1.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3999,
+        "char_end": 4112,
+        "text": "En 1888 el marino chileno Policarpo Toro, tomó posesión oficial de la isla, incorporándola al territorio chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "arrendó la isla a una compañía",
+      "predicate": "arrendar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El arrendamiento se fecha por el contexto (unidad 20 y cronología 1888).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4113,
+        "char_end": 4264,
+        "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "arrendó la isla a una compañía",
+      "predicate": "arrendar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"una compañía\" corresponde a la Compañía Explotadora según el inventario.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4113,
+        "char_end": 4264,
+        "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la convirtió en una gran estancia ovejera",
+      "predicate": "convertir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una gran estancia ovejera"
+        }
+      ],
+      "time": {
+        "value": "1888/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El pronombre \"la\" remite a la isla (e1); el literal no contiene entidades.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4113,
+        "char_end": 4264,
+        "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la convirtió en una gran estancia ovejera",
+      "predicate": "ser convertido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una gran estancia ovejera"
+        }
+      ],
+      "time": {
+        "value": "1888/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El pronombre \"la\" remite a la isla (e1).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4113,
+        "char_end": 4264,
+        "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reduciendo a los indígenas a meros empleados de ésta",
+      "predicate": "reducir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los indígenas"
+        }
+      ],
+      "time": {
+        "value": "1888/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "\"ésta\" remite a la compañía (e40); los indígenas y su condición son literales.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4113,
+        "char_end": 4264,
+        "text": "El gobierno chileno arrendó la isla a una compañía que la convirtió en una gran estancia ovejera, reduciendo a los indígenas a meros empleados de ésta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "volvió al Estado chileno",
+      "predicate": "volver a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1966"
+      },
+      "confidence": 0.95,
+      "notes": "\"el Estado chileno\" corresponde al Gobierno de Chile (e14) según el inventario.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4265,
+        "char_end": 4509,
+        "text": "En 1966, Rapa Nui volvió al Estado chileno tras el término del arrendamiento, y, desde entonces, el desarrollo del turismo y la revaloración de su patrimonio arqueológico, han marcado una nueva relación entre sus habitantes y el Estado chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros habitantes de Rapa Nui"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0600"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; los primeros habitantes no son una entidad del inventario, quedan como literal.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 77,
+        "text": "0600\nLlegada de los primeros habitantes de Rapa Nui desde las islas Marquesas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser construido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0713",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0713"
+      },
+      "confidence": 0.9,
+      "notes": "Construcción del Ahu Tahai, en pasiva sin agente.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 79,
+        "char_end": 137,
+        "text": "0713\nConstrucción del Ahu Tahai, el más antiguo de la isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza",
+      "predicate": "comenzar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el período de auge de la arquitectura megalítica"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1000"
+      },
+      "confidence": 0.85,
+      "notes": "El período de auge no es entidad; se separa de 'Rapa Nui' por la regla 4.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 139,
+        "char_end": 213,
+        "text": "1000\nComienza el período de auge de la arquitectura megalítica de Rapa Nui",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Comienza",
+      "predicate": "comenzar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un período de conflictos entre los linajes rapanui"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1680"
+      },
+      "confidence": 0.85,
+      "notes": "La destrucción de los moai no tiene participantes que sean entidades; no se extrae.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 215,
+        "char_end": 335,
+        "text": "1680\nComienza un período de conflictos entre los linajes rapanui, que conduce a la destrucción de gran parte de los moai",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "divisa",
+      "predicate": "divisar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1687",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1687"
+      },
+      "confidence": 0.7,
+      "notes": "La 'isla montañosa' no se nombra; por el contexto del documento es Rapa Nui.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 337,
+        "char_end": 457,
+        "text": "1687\nEl pirata inglés Edward Davis divisa una isla montañosa a los 27º 20´ latitud sur; a 500 leguas al oeste de Copiapó",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "descubre",
+      "predicate": "descubrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1722"
+      },
+      "confidence": 0.95,
+      "notes": "La isla descubierta, elidida, es Rapa Nui.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 671,
+        "text": "1722\nEl viajero holandés Jacob Roggeveen, descubre una isla a 2.700 millas de las costas de Chile. La empresa se lleva a cabo el día de Pascua de Resurrección; conmemoración que le dio el nombre al nuevo hallazgo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "descubre",
+      "predicate": "estar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "2.700 millas de las costas de Chile"
+        }
+      ],
+      "time": {
+        "value": "1722",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1722"
+      },
+      "confidence": 0.8,
+      "notes": "Distancia mencionada en la misma unidad.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 671,
+        "text": "1722\nEl viajero holandés Jacob Roggeveen, descubre una isla a 2.700 millas de las costas de Chile. La empresa se lleva a cabo el día de Pascua de Resurrección; conmemoración que le dio el nombre al nuevo hallazgo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e46"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le dio el nombre",
+      "predicate": "dar el nombre a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1722"
+      },
+      "confidence": 0.8,
+      "notes": "La conmemoración de Pascua de Resurrección dio el nombre al hallazgo.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 671,
+        "text": "1722\nEl viajero holandés Jacob Roggeveen, descubre una isla a 2.700 millas de las costas de Chile. La empresa se lleva a cabo el día de Pascua de Resurrección; conmemoración que le dio el nombre al nuevo hallazgo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "toma posesión de",
+      "predicate": "tomar posesión de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1770",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1770"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 673,
+        "char_end": 829,
+        "text": "1770\nLa corona española toma posesión de la Isla, con la intención de unirla a Juan Fernández y Chiloé, como otro punto estratégico de España en el Pacífico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la intención de unirla",
+      "predicate": "tener la intención de unir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1770",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1770"
+      },
+      "confidence": 0.7,
+      "notes": "Es una intención, no un hecho; la unidad es Rapa Nui, que se uniría a Juan Fernández.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 673,
+        "char_end": 829,
+        "text": "1770\nLa corona española toma posesión de la Isla, con la intención de unirla a Juan Fernández y Chiloé, como otro punto estratégico de España en el Pacífico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la intención de unirla",
+      "predicate": "tener la intención de unir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1770",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1770"
+      },
+      "confidence": 0.7,
+      "notes": "Es una intención, no un hecho; la unidad es Rapa Nui, que se uniría a Chiloé.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 673,
+        "char_end": 829,
+        "text": "1770\nLa corona española toma posesión de la Isla, con la intención de unirla a Juan Fernández y Chiloé, como otro punto estratégico de España en el Pacífico",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "visitó",
+      "predicate": "visitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 831,
+        "char_end": 948,
+        "text": "1774\nEl Capitán inglés James Cook visitó la Isla. Se impresiona por sus monumentos y por la pobreza de sus habitantes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se impresiona por",
+      "predicate": "impresionarse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus monumentos"
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es James Cook.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 831,
+        "char_end": 948,
+        "text": "1774\nEl Capitán inglés James Cook visitó la Isla. Se impresiona por sus monumentos y por la pobreza de sus habitantes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se impresiona por",
+      "predicate": "impresionarse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la pobreza de sus habitantes"
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es James Cook.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 831,
+        "char_end": 948,
+        "text": "1774\nEl Capitán inglés James Cook visitó la Isla. Se impresiona por sus monumentos y por la pobreza de sus habitantes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluye en",
+      "predicate": "incluir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1782",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1782"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 950,
+        "char_end": 1108,
+        "text": "1782\nEl Abate Molina incluye en su Compendio de la Historia Geográfica Natural y Civil del Reyno de Chile, a Isla de Pascua como parte del territorio nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluye",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1782",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1782"
+      },
+      "confidence": 0.9,
+      "notes": "Incluye a Isla de Pascua como parte del territorio nacional en su obra.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 950,
+        "char_end": 1108,
+        "text": "1782\nEl Abate Molina incluye en su Compendio de la Historia Geográfica Natural y Civil del Reyno de Chile, a Isla de Pascua como parte del territorio nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "breve expedición"
+        }
+      ],
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; expedición del conde de La Perousse.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1110,
+        "char_end": 1191,
+        "text": "1786\nBreve expedición del conde francés Jean-Francois Galup, conde de La Perousse",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega a",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Una flotilla de barcos negreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la intención de capturar",
+      "predicate": "tener la intención de capturar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Una flotilla de barcos negreros"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "nativos"
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.85,
+      "notes": "Es una intención, no un hecho consumado.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "para llevarlos como esclavos a trabajar",
+      "predicate": "tener la intención de llevar como esclavos a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Una flotilla de barcos negreros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.7,
+      "notes": "Destino: las guaneras de la costa de Perú; es una intención, no un hecho.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Gracias a la intervención",
+      "predicate": "intervenir ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.85,
+      "notes": "Intervención del gobierno francés ante el gobierno peruano.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Gracias a la intervención",
+      "predicate": "intervenir ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.85,
+      "notes": "Intervención del gobierno inglés ante el gobierno peruano.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "volvieron",
+      "predicate": "volver a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Unos quince"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.8,
+      "notes": "Repatriados que volvieron a la Isla.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trajeron consigo",
+      "predicate": "traer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Unos quince"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la viruela"
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido son los quince repatriados.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1193,
+        "char_end": 1664,
+        "text": "1862\nUna flotilla de barcos negreros llega a la Isla con la intención de capturar nativos para llevarlos como esclavos a trabajar a las guaneras de la costa de Perú. Gracias a la intervención del gobierno francés y del inglés ante el peruano, se dan órdenes para repatriar a los pascuenses que no habían sucumbido a la viruela y la tuberculosis. Unos quince volvieron, pero lamentablemente trajeron consigo la viruela, cuyo contagio fue letal para la población de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "Llega a",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1864"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1666,
+        "char_end": 1826,
+        "text": "1864\nLlega a Rapa Nui la misión franciscana de los Sagrados Corazones de Picpus, congregación a la cual pertenecía el apóstol evangelizador Joseph-Eugéne Eyraud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pertenecía",
+      "predicate": "pertenecer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Mención de paso en una relativa; la unidad no la fecha.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1666,
+        "char_end": 1826,
+        "text": "1864\nLlega a Rapa Nui la misión franciscana de los Sagrados Corazones de Picpus, congregación a la cual pertenecía el apóstol evangelizador Joseph-Eugéne Eyraud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1828,
+        "char_end": 1907,
+        "text": "1868\nLlegada del buque Abtao, primer buque chileno que atracó en Isla de Pascua",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "atracó en",
+      "predicate": "atracar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.85,
+      "notes": "Primer buque chileno que atracó en Isla de Pascua.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1828,
+        "char_end": 1907,
+        "text": "1868\nLlegada del buque Abtao, primer buque chileno que atracó en Isla de Pascua",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llegada de",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; convención de llegada.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1909,
+        "char_end": 2054,
+        "text": "1870\nLlegada de la Corbeta O'Higgins. Levantamiento del primer plano nacional de Rapa Nui. Estudio de flora, fauna y costumbres de sus habitantes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "Levantamiento del",
+      "predicate": "levantar el primer plano nacional de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.5,
+      "notes": "Sujeto elidido; se atribuye a la expedición de la Corbeta O'Higgins por contexto.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1909,
+        "char_end": 2054,
+        "text": "1870\nLlegada de la Corbeta O'Higgins. Levantamiento del primer plano nacional de Rapa Nui. Estudio de flora, fauna y costumbres de sus habitantes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llega a la isla",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2056,
+        "char_end": 2310,
+        "text": "1870\nLlega a la isla el aventurero francés Dutroux-Bornier quien busca apoderarse de las tierras para su explotación. Su socio tahitiano, John Brander recluta trabajadores para sus plantaciones en otras islas, quedando sólo 175 rapa nui como mano de obra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "busca apoderarse de",
+      "predicate": "buscar apoderarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las tierras"
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.85,
+      "notes": "El verbo 'buscar' se conserva: es un intento, no un hecho consumado.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2056,
+        "char_end": 2310,
+        "text": "1870\nLlega a la isla el aventurero francés Dutroux-Bornier quien busca apoderarse de las tierras para su explotación. Su socio tahitiano, John Brander recluta trabajadores para sus plantaciones en otras islas, quedando sólo 175 rapa nui como mano de obra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recluta",
+      "predicate": "reclutar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "trabajadores"
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1870"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2056,
+        "char_end": 2310,
+        "text": "1870\nLlega a la isla el aventurero francés Dutroux-Bornier quien busca apoderarse de las tierras para su explotación. Su socio tahitiano, John Brander recluta trabajadores para sus plantaciones en otras islas, quedando sólo 175 rapa nui como mano de obra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Por encargo del Presidente de la República José Manuel Balmaceda (1840-1891), se autoriza la tramitación legal para anexar",
+      "predicate": "encargar la tramitación legal para anexar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'tramitación legal para anexar' pasa al predicado y la entidad anexada (Isla de Pascua) queda como objeto. El encargado es Balmaceda; el texto lo presenta como encargo/autorización, no como hecho consumado.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2312,
+        "char_end": 2476,
+        "text": "1886\nPor encargo del Presidente de la República José Manuel Balmaceda (1840-1891), se autoriza la tramitación legal para anexar Isla de Pascua al territorio chileno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La Isla se transforma en",
+      "predicate": "transformarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una enorme hacienda ovejera"
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2478,
+        "char_end": 2701,
+        "text": "1888\nSe da comienzo a la fase de colonización de Rapa Nui. La Isla se transforma en una enorme hacienda ovejera, los isleños, acostumbrados a la pesca, pasan a ser inquilinos de las empresas extranjeras que explotan la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasan a ser inquilinos de",
+      "predicate": "pasar a ser inquilinos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los isleños"
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.85,
+      "notes": "'las empresas extranjeras' corresponde a la Compañía Explotadora según el inventario.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 2478,
+        "char_end": 2701,
+        "text": "1888\nSe da comienzo a la fase de colonización de Rapa Nui. La Isla se transforma en una enorme hacienda ovejera, los isleños, acostumbrados a la pesca, pasan a ser inquilinos de las empresas extranjeras que explotan la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tomar posesión de",
+      "predicate": "tomar posesión de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 2703,
+        "char_end": 2857,
+        "text": "1888\nEl Capitán de Corbeta y Comandante del buque Angamos, Policarpo Toro Hurtado, es el encargado de tomar posesión de Rapa Nui para el Gobierno de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tomar posesión de Rapa Nui para",
+      "predicate": "tomar posesión de e1 para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.85,
+      "notes": "Toma posesión en nombre del Gobierno de Chile.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 2703,
+        "char_end": 2857,
+        "text": "1888\nEl Capitán de Corbeta y Comandante del buque Angamos, Policarpo Toro Hurtado, es el encargado de tomar posesión de Rapa Nui para el Gobierno de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el Gobierno chileno crea",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una comisión para estudiar los problemas de la población nativa"
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1915"
+      },
+      "confidence": 0.9,
+      "notes": "La comisión no es entidad del inventario ni con denominación propia; va como literal.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 2859,
+        "char_end": 3065,
+        "text": "1915\nDebido al maltrato del cual han sido objeto los isleños, el Gobierno chileno crea una comisión para estudiar los problemas de la población nativa. Se introduce el cultivo del maíz con buenos resultados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se introduce",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el cultivo del maíz"
+        }
+      ],
+      "time": {
+        "value": "1915",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1915"
+      },
+      "confidence": 0.3,
+      "notes": "Hecho sin participante que sea entidad; se omite por la regla de participación. No se extrae.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 2859,
+        "char_end": 3065,
+        "text": "1915\nDebido al maltrato del cual han sido objeto los isleños, el Gobierno chileno crea una comisión para estudiar los problemas de la población nativa. Se introduce el cultivo del maíz con buenos resultados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "es puesta bajo la dependencia de",
+      "predicate": "ser puesto bajo la dependencia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1917"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3067,
+        "char_end": 3205,
+        "text": "1917\nLa Isla es puesta bajo la dependencia de la Dirección del Territorio Marítimo de Valparaíso y sometida a la autoridad y leyes navales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sometida a",
+      "predicate": "ser sometido a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la autoridad y leyes navales"
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1917"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3067,
+        "char_end": 3205,
+        "text": "1917\nLa Isla es puesta bajo la dependencia de la Dirección del Territorio Marítimo de Valparaíso y sometida a la autoridad y leyes navales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se llega a un acuerdo con",
+      "predicate": "llegar a un acuerdo con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido; el acuerdo es con el gobierno, que luego entrega en arrendamiento.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3207,
+        "char_end": 3513,
+        "text": "1936\nSe llega a un acuerdo con la Compañía Explotadora, la que renunció a todos sus derechos sobre Rapa Nui; a cambio el gobierno se la entregó en arrendamiento por 20 años, con una serie de obligaciones como: establecer comunicaciones radiotelefónicas, transporte marítimo, reparar la escuela y la iglesia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "renunció a todos sus derechos sobre",
+      "predicate": "renunciar a todos sus derechos sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3207,
+        "char_end": 3513,
+        "text": "1936\nSe llega a un acuerdo con la Compañía Explotadora, la que renunció a todos sus derechos sobre Rapa Nui; a cambio el gobierno se la entregó en arrendamiento por 20 años, con una serie de obligaciones como: establecer comunicaciones radiotelefónicas, transporte marítimo, reparar la escuela y la iglesia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el gobierno se la entregó en arrendamiento",
+      "predicate": "entregar en arrendamiento",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.9,
+      "notes": "'la' es la isla; arrendamiento por 20 años.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3207,
+        "char_end": 3513,
+        "text": "1936\nSe llega a un acuerdo con la Compañía Explotadora, la que renunció a todos sus derechos sobre Rapa Nui; a cambio el gobierno se la entregó en arrendamiento por 20 años, con una serie de obligaciones como: establecer comunicaciones radiotelefónicas, transporte marítimo, reparar la escuela y la iglesia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el gobierno se la entregó en arrendamiento",
+      "predicate": "entregar en arrendamiento a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.8,
+      "notes": "El destinatario del arrendamiento es la Compañía Explotadora, por contexto.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3207,
+        "char_end": 3513,
+        "text": "1936\nSe llega a un acuerdo con la Compañía Explotadora, la que renunció a todos sus derechos sobre Rapa Nui; a cambio el gobierno se la entregó en arrendamiento por 20 años, con una serie de obligaciones como: establecer comunicaciones radiotelefónicas, transporte marítimo, reparar la escuela y la iglesia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a cargo del arqueólogo Thor Heyerdal",
+      "predicate": "estar a cargo de una investigación arqueológica sistemática de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1955"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'investigación arqueológica sistemática de' pasa al predicado.",
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 3515,
+        "char_end": 3629,
+        "text": "1955\nSe da comienzo a una investigación arqueológica sistemática de Rapa Nui, a cargo del arqueólogo Thor Heyerdal",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a ser un departamento de",
+      "predicate": "pasar a ser departamento de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1965"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 3631,
+        "char_end": 3695,
+        "text": "1965\nLa Isla de Pascua pasa a ser un departamento de la V región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es incorporada como provincia de",
+      "predicate": "ser incorporado como provincia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1975",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1975"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; 'provincia' se conserva en el predicado (regla 4).",
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 3697,
+        "char_end": 3764,
+        "text": "1975\nLa Isla de Pascua es incorporada como provincia de la V Región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se cambia el nombre de",
+      "predicate": "cambiar el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Parque Isla de Pascua"
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1976"
+      },
+      "confidence": 0.7,
+      "notes": "Ambos nombres ('Parque Isla de Pascua' y 'Parque Nacional Rapa Nui') son formas del mismo inventario e43; como el hecho es el cambio de denominación, el nombre antiguo se consigna como literal.",
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 3766,
+        "char_end": 3966,
+        "text": "1976\nSe cambia el nombre de \"Parque Isla de Pascua\" por \"Parque Nacional Rapa Nui\" el cual ocupa actualmente una superficie de 7.130 hectáreas, aproximadamente el 43% de la superficie total de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e43"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupa",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una superficie de 7.130 hectáreas"
+        }
+      ],
+      "time": {
+        "value": "1976/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "actualmente"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 3766,
+        "char_end": 3966,
+        "text": "1976\nSe cambia el nombre de \"Parque Isla de Pascua\" por \"Parque Nacional Rapa Nui\" el cual ocupa actualmente una superficie de 7.130 hectáreas, aproximadamente el 43% de la superficie total de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupa",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "aproximadamente el 43% de la superficie total de la Isla"
+        }
+      ],
+      "time": {
+        "value": "1976/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "actualmente"
+      },
+      "confidence": 0.85,
+      "notes": "La Isla es e1, pero la expresión es una proporción, no el lugar; se deja como literal.",
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 3766,
+        "char_end": 3966,
+        "text": "1976\nSe cambia el nombre de \"Parque Isla de Pascua\" por \"Parque Nacional Rapa Nui\" el cual ocupa actualmente una superficie de 7.130 hectáreas, aproximadamente el 43% de la superficie total de la Isla",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es declarado Patrimonio Mundial por UNESCO",
+      "predicate": "declarar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente escrita en activa con UNESCO como sujeto.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 3968,
+        "char_end": 4082,
+        "text": "1995\nEl Parque Nacional Rapa Nui es declarado Patrimonio Mundial por UNESCO, en la categoría de \"Paisaje Cultural\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es declarado Patrimonio Mundial por UNESCO",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.95,
+      "notes": "La distinción (Patrimonio Mundial) es OTHER; la que la recibe es el sujeto de la pasiva.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 3968,
+        "char_end": 4082,
+        "text": "1995\nEl Parque Nacional Rapa Nui es declarado Patrimonio Mundial por UNESCO, en la categoría de \"Paisaje Cultural\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 49,
+    "answered": 49,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

@@ -1,0 +1,4963 @@
+{
+  "source": {
+    "doc_id": "El Partido Radical (1858-1938)",
+    "article_id": "El Partido Radical (1858-1938)",
+    "title": "El Partido Radical (1858-1938)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3395.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "El Partido Radical (1858-1938)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 20,
+        "n_chars": 6144,
+        "text_sha1": "e671c6101465c06d3337f61431f9647445e69b29"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "El Partido Radical (1858-1938)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 20,
+        "n_units": 19,
+        "n_chars": 2581,
+        "text_sha1": "491698611d7601856b12f6f0ffae80c5709dd43b"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T20:54:47+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 39,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "El Partido Radical (1858-1938)",
+      "document_digest": "fb7b1fa117e4",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "3d26080b49571d14fc4c98e3a4430c24",
+        "started_at": "2026-11-26T20:30:40+00:00",
+        "cost": 0.001817,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 6,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "55bb3e8005c3e015f2e5cf09833fd41b",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ser exiliado {sujeto: \"los liberales radicales\"}, 1829/1861"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se vio potenciada ... por la conformación de la Fusión Liberal-Conservadora'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se vio potenciada por los efectos de la crisis económica de 1857\", \"predicate\": \"potenciar\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la escisión partidista\"}, \"time\": {\"value\": \"1857/1863\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"La escisión partidista no es entidad; el agente es la crisis económica de 1857 (e6). El tiempo se acota entre la crisis y la fundación del partido.\"}, {\"predicate_text\": \"se vio potenciada ... por la conformación de la Fusión Liberal-Conservadora\", \"predicate\": \"potenciar la conformación de\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la escisión partidista\"}, \"time\": {\"value\": \"1857/1863\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Regla 4: 'la conformación de la Fusión Liberal-Conservadora' pasa al predicado con la entidad e5 como participante.\"}]}"
+      },
+      {
+        "units": [
+          12
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'sus doctrinas'\n{\"unit\": 12, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"sufrieron profundos cambios\", \"predicate\": \"sufrir cambios profundos\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"sus doctrinas\"}, \"time\": {\"value\": \"1900/1938\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"las primeras décadas del siglo XX\"}, \"confidence\": 0.85, \"notes\": \"Regla 4: el sustantivo principal 'doctrinas del Partido Radical' pasa al predicado y la entidad queda como participante. El rango se acota por el contexto del documento.\"}, {\"predicate_text\": \"azotó\", \"predicate\": \"azotar a\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"los sectores más desposeídos\"}, \"time\": {\"value\": \"1900/1938\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"La Cuestión Social como sujeto; el tiempo se acota por el contexto (primeras décadas del siglo XX).\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prompt_tokens": 7153,
+        "cached_tokens": 0,
+        "completion_tokens": 3033,
+        "cost": 0.0015536699999999998,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 7147,
+        "cached_tokens": 6912,
+        "completion_tokens": 3800,
+        "cost": 0.001285566,
+        "entities": 0,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 7144,
+        "cached_tokens": 6912,
+        "completion_tokens": 4519,
+        "cost": 0.001500996,
+        "entities": 1,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "prompt_tokens": 7243,
+        "cached_tokens": 6912,
+        "completion_tokens": 1024,
+        "cost": 0.000461406,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "prompt_tokens": 7273,
+        "cached_tokens": 7040,
+        "completion_tokens": 9245,
+        "cost": 0.0029211900000000006,
+        "entities": 8,
+        "statements": 41,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "prompt_tokens": 7442,
+        "cached_tokens": 7040,
+        "completion_tokens": 2142,
+        "cost": 0.0008054999999999998,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          5,
+          12
+        ],
+        "prompt_tokens": 7664,
+        "cached_tokens": 7040,
+        "completion_tokens": 2471,
+        "cost": 0.00092418,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 241,
+      "text": "Las ideas radicales aparecieron en Chile desde los inicios de la República y sus militantes y defensores fueron parte de las filas del primer liberalismo nacional que propició el proceso independentista y la conformación del Estado nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 242,
+      "char_end": 524,
+      "text": "En la década de 1820 el radicalismo fue parte del liberalismo antimonárquico, antiautoritario y contrario al centralismo exacerbado de las facciones políticas capitalinas, como una forma estratégica de posicionarse dentro de los grupos que disputaron el poder de la nueva República.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 526,
+      "char_end": 755,
+      "text": "Durante los decenios conservadores o la República Conservadora (1829-1861), muchos de los liberales radicales fueron exiliados y luego, tras su retorno al país, mantuvieron su presencia como facción militante del Partido Liberal.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 756,
+      "char_end": 902,
+      "text": "También formaron grupos políticos independientes, críticos del sistema imperante, aunque participaron igualmente en las elecciones parlamentarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 904,
+      "char_end": 1276,
+      "text": "Debido al permanente obstruccionismo e intervencionismo presidencial y de los líderes conservadores en las elecciones y el parlamento, junto a las divisiones internas del Partido Liberal, se generó un movimiento revolucionario que terminó por fundar en 1863 el Partido Radical, que unificó a quienes se mostraron a favor de las reformas institucionales y de cambio social.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1277,
+      "char_end": 1549,
+      "text": "Esa escisión partidista se vio potenciada por los efectos de la crisis económica de 1857 -primera crisis capitalista a nivel mundial-, las discusiones en torno al Estado laico y la separación con la Iglesia Católica y por la conformación de la Fusión Liberal-Conservadora.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1551,
+      "char_end": 1720,
+      "text": "Los planteamientos doctrinarios del radicalismo apuntaron a reformar la Constitución de 1833, con el fin de promover un régimen parlamentario, más democrático y liberal.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1721,
+      "char_end": 2119,
+      "text": "Además, debido a su postura frente a la influencia de la Iglesia Católica tanto en decisiones de gobierno como en ámbitos educativos, fueron percibidos por el resto de los partidos políticos como antirreligiosos y anticlericales, lo que se sumó a las contrariedades del catolicismo con las ideas emanadas de las logias masónicas a las que pertenecieron algunos de los líderes y políticos radicales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2121,
+      "char_end": 2578,
+      "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2579,
+      "char_end": 2822,
+      "text": "Este partido fue de gran importancia para la existencia de la República Liberal (1861-1891), esto, gracias a la formación de las alianzas liberales, sobre todo desde 1875, con un breve periodo durante la crisis política y Guerra Civil de 1891.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2824,
+      "char_end": 3311,
+      "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 3312,
+      "char_end": 3551,
+      "text": "Además, sus estrategias de sociabilidad como clubes políticos, escuelas de formación, asambleas, mutuales y mancomunales, permitieron que artesanos y obreros industriales también se identificaran con los postulados ideológicos del partido.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 3553,
+      "char_end": 3883,
+      "text": "Durante las primeras décadas del siglo XX las doctrinas del Partido Radical sufrieron profundos cambios, propiciados tanto por discusiones internas entre sus diferentes facciones y por la situación nacional, marcada por la Cuestión Social que azotó a los sectores más desposeídos y que fueron marginados por la oligarquía chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3885,
+      "char_end": 4388,
+      "text": "Estos radicales del siglo XX tuvieron un importante acercamiento a las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes, lo que les permitió ser parte de movimientos reformistas, de la discusión de las leyes sociales en el Congreso y de participar en la conformación de gobiernos como el de Arturo Alessandri Palma (1868-1950), quien en su primera presidencia intentó implementar los cambios sociales que la clase media, los trabajadores y otros sectores populares exigían.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 4390,
+      "char_end": 5088,
+      "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 5090,
+      "char_end": 5404,
+      "text": "Durante estos gobiernos se implementó el modelo económico de \"industrialización por sustitución de importaciones\" que bajo la conducción de la Corporación de Fomento de la Producción logró el surgimiento de empresas estatales básicas para la industrialización y se intentó en diversas ocasiones la reforma agraria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 5405,
+      "char_end": 5619,
+      "text": "En el ámbito de la democracia, esta creció e integró a amplios sectores de la clase trabajadora industrial, del campesinado y, además, se otorgó el voto femenino para las elecciones parlamentarias y presidenciales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 5621,
+      "char_end": 5766,
+      "text": "Sin embargo, algunas de las políticas económicas que aumentaron el gasto público provocaron inestabilidad, debido a las altas tasas de inflación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 5767,
+      "char_end": 5961,
+      "text": "Estos hechos, sumados a los actos de corrupción y la persecución de los comunistas durante el gobierno de González Videla, llevaron al radicalismo al desprestigio y la pérdida del poder en 1958.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 5962,
+      "char_end": 6143,
+      "text": "A partir de entonces la importancia del partido comenzó a decaer, siendo desplazado por la Democracia Cristiana como eje del centro político y representantes de los sectores medios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 173,
+      "text": "1858\nComienza la crisis económica en el país, lo que desata un quiebre en la elite gobernante, sobre todo entre los liberales radicalizados y la Fusión Liberal-Conservadora.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 175,
+      "char_end": 328,
+      "text": "1859\nEstalla en Copiapó la revolución en contra del gobierno de Manuel Montt, movimiento insurreccional dirigido por los futuros líderes del radicalismo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 330,
+      "char_end": 482,
+      "text": "1862\nSurge la Gran Logia de Chile, institución que reúne a los masones del país, de fuerte influencia en el origen y desarrollo del pensamiento radical.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 484,
+      "char_end": 662,
+      "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 664,
+      "char_end": 726,
+      "text": "1864\nAparece en Santiago la segunda Asamblea Radical del país.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 728,
+      "char_end": 887,
+      "text": "1873\nSe disuelve la Fusión Liberal-Conservadora y comienzan las negociaciones entre el Partido Liberal y el Partido Radical para hacer una alianza de gobierno.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 889,
+      "char_end": 1056,
+      "text": "1875\nSe conforma la primera Alianza Liberal. Ingresa al Gabinete del presidente Federico Errázuriz, el primer ministro radical de la historia, don José Alfonso Cavada.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1058,
+      "char_end": 1198,
+      "text": "1888\nSe realiza en Santiago la primera Convención Nacional del Partido Radical. Se define sus postulados ideológicos y su programa político.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1200,
+      "char_end": 1377,
+      "text": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1379,
+      "char_end": 1460,
+      "text": "1892\nSe conforma la segunda Alianza Liberal, que se mantendrá vigente hasta 1925.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1462,
+      "char_end": 1618,
+      "text": "1906\nEl Partido Radical realiza su tercera Convención partidaria donde se reforman sus estatutos, ratifica y profundiza los postulados del programa de 1888.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1620,
+      "char_end": 1746,
+      "text": "1920\nArturo Alessandri Palma gana la elección presidencial, apoyado por la Unión Liberal, a la que se unió el Partido Radical.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1748,
+      "char_end": 1878,
+      "text": "1924\nTras un golpe de Estado, termina el gobierno de Alessandri, comenzando un proceso de discusión interna en el Partido Radical.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1880,
+      "char_end": 2005,
+      "text": "1925\nEl Partido Radical llama a votar a favor de la nueva Constitución patrocinada por el presidente Arturo Alessandri Palma.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 2007,
+      "char_end": 2139,
+      "text": "1931\nEl Partido Radical se declara anticapitalista, apoya las reformas sociales y se muestra partidario de la evolución democrática.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 2141,
+      "char_end": 2231,
+      "text": "1932\nAlgunos militantes radicales ingresan al segundo gobierno de Arturo Alessandri Palma.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 2233,
+      "char_end": 2390,
+      "text": "1936\nTras la Convención de ese año, el Partido Radical decide ingresar al Frente Popular para hacer alianza con el Partido Socialista y el Partido Comunista.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 2392,
+      "char_end": 2480,
+      "text": "1937\nIngresan al Frente Popular, conformado junto a socialistas, demócratas y comunistas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 2482,
+      "char_end": 2580,
+      "text": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País de América del Sur, cuya historia política republicana es el contexto del documento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Partido Radical",
+      "type": "ORG",
+      "forms": [
+        "Partido Radical",
+        "el radicalismo",
+        "radicalismo",
+        "Este partido",
+        "el partido"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno fundado en 1863, vigente hasta mediados del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Partido Liberal",
+      "type": "ORG",
+      "forms": [
+        "Partido Liberal",
+        "liberales radicales"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno del siglo XIX, del cual los radicales fueron primero una facción.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "República Conservadora",
+      "type": "EVENT",
+      "forms": [
+        "República Conservadora",
+        "decenios conservadores"
+      ],
+      "known_as": null,
+      "description": "Período de la historia de Chile dominado por los conservadores.",
+      "time": {
+        "value": "1829/1861",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1829-1861)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Fusión Liberal-Conservadora",
+      "type": "ORG",
+      "forms": [
+        "Fusión Liberal-Conservadora"
+      ],
+      "known_as": null,
+      "description": "Agrupación política chilena formada por liberales y conservadores, disuelta en 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "crisis económica de 1857",
+      "type": "EVENT",
+      "forms": [
+        "la crisis económica de 1857",
+        "la crisis económica"
+      ],
+      "known_as": null,
+      "description": "Primera crisis capitalista a nivel mundial, que impactó a Chile.",
+      "time": {
+        "value": "1857",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1857"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Constitución de 1833",
+      "type": "WORK",
+      "forms": [
+        "Constitución de 1833"
+      ],
+      "known_as": null,
+      "description": "Carta fundamental chilena de 1833, de carácter autoritario y centralista, que los radicales buscaban reformar.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Iglesia Católica",
+      "type": "ORG",
+      "forms": [
+        "Iglesia Católica",
+        "el catolicismo"
+      ],
+      "known_as": null,
+      "description": "Institución religiosa cuya influencia en el Estado fue cuestionada por los radicales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "República Liberal",
+      "type": "EVENT",
+      "forms": [
+        "República Liberal"
+      ],
+      "known_as": null,
+      "description": "Período de la historia de Chile en que predominaron los gobiernos liberales.",
+      "time": {
+        "value": "1861/1891",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1861-1891)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Principal universidad chilena, formadora de profesionales de la clase media.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Cuestión Social",
+      "type": "EVENT",
+      "forms": [
+        "Cuestión Social"
+      ],
+      "known_as": null,
+      "description": "Período de conflictos sociales en Chile por las condiciones de los trabajadores a fines del siglo XIX e inicios del XX.",
+      "time": {
+        "value": "XIX/XX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Arturo Alessandri Palma",
+      "type": "PERSON",
+      "forms": [
+        "Arturo Alessandri Palma",
+        "Alessandri",
+        "el presidente Arturo Alessandri Palma"
+      ],
+      "known_as": null,
+      "description": "Político chileno (1868-1950), presidente de Chile en dos períodos (1920-1925 y 1932-1938).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Carlos Ibáñez del Campo",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Ibáñez del Campo"
+      ],
+      "known_as": null,
+      "description": "Militar y político chileno (1877-1960), dictador y luego presidente de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "Partido Comunista",
+      "type": "ORG",
+      "forms": [
+        "Partido Comunista",
+        "los comunistas",
+        "comunistas"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno de ideología marxista, aliado del radicalismo en el Frente Popular.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Partido Socialista",
+      "type": "ORG",
+      "forms": [
+        "Partido Socialista",
+        "socialistas"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno fundado en 1933, aliado del radicalismo en el Frente Popular.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Frente Popular",
+      "type": "ORG",
+      "forms": [
+        "Frente Popular"
+      ],
+      "known_as": null,
+      "description": "Coalición de partidos de izquierda chilena formada en 1936, que llevó a tres presidentes radicales al poder.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Pedro Aguirre Cerda",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Aguirre Cerda"
+      ],
+      "known_as": null,
+      "description": "Político radical chileno, presidente de Chile (1938-1941).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Juan Antonio Ríos",
+      "type": "PERSON",
+      "forms": [
+        "Juan Antonio Ríos"
+      ],
+      "known_as": null,
+      "description": "Político radical chileno, presidente de Chile (1942-1946).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Gabriel González Videla",
+      "type": "PERSON",
+      "forms": [
+        "Gabriel González Videla",
+        "González Videla"
+      ],
+      "known_as": null,
+      "description": "Político radical chileno, presidente de Chile (1946-1952).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Corporación de Fomento de la Producción",
+      "type": "ORG",
+      "forms": [
+        "Corporación de Fomento de la Producción"
+      ],
+      "known_as": null,
+      "description": "Agencia estatal chilena (CORFO) creada para promover la industrialización del país.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Democracia Cristiana",
+      "type": "ORG",
+      "forms": [
+        "Democracia Cristiana"
+      ],
+      "known_as": null,
+      "description": "Partido político chileno de centro, que desplazó al radicalismo como eje del centro político.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "gobierno de Manuel Montt",
+      "type": "EVENT",
+      "forms": [
+        "gobierno de Manuel Montt"
+      ],
+      "known_as": null,
+      "description": "Presidencia de Manuel Montt en Chile (1851-1861), contra la cual estalló la revolución de 1859.",
+      "time": {
+        "value": "1851/1861",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e23"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Manuel Montt",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Montt"
+      ],
+      "known_as": null,
+      "description": "Político conservador chileno, presidente de Chile (1851-1861).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Copiapó",
+      "type": "PLACE",
+      "forms": [
+        "Copiapó"
+      ],
+      "known_as": null,
+      "description": "Ciudad del norte de Chile, cuna del radicalismo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Gran Logia de Chile",
+      "type": "ORG",
+      "forms": [
+        "Gran Logia de Chile"
+      ],
+      "known_as": null,
+      "description": "Institución masónica chilena fundada en 1862, influyente en el pensamiento radical.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "La Serena",
+      "type": "PLACE",
+      "forms": [
+        "La Serena"
+      ],
+      "known_as": null,
+      "description": "Ciudad del norte de Chile donde se fundó una de las primeras asambleas radicales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile donde se fundó una de las primeras asambleas radicales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Manuel Antonio Matta",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Antonio Matta",
+        "don Manuel Antonio Matta"
+      ],
+      "known_as": null,
+      "description": "Político chileno, fundador y primer presidente de la Asamblea Radical de Copiapó.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Federico Errázuriz",
+      "type": "PERSON",
+      "forms": [
+        "Federico Errázuriz",
+        "el presidente Federico Errázuriz"
+      ],
+      "known_as": null,
+      "description": "Político liberal chileno, presidente de Chile (1871-1876).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "José Alfonso Cavada",
+      "type": "PERSON",
+      "forms": [
+        "José Alfonso Cavada",
+        "don José Alfonso Cavada"
+      ],
+      "known_as": null,
+      "description": "Político radical chileno, primer ministro radical de la historia de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Convención Nacional del Partido Radical",
+      "type": "EVENT",
+      "forms": [
+        "la primera Convención Nacional del Partido Radical"
+      ],
+      "known_as": null,
+      "description": "Primera convención nacional del radicalismo chileno, realizada en Santiago en 1888, donde se definieron sus postulados y programa.",
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "primera Alianza Liberal",
+      "type": "ORG",
+      "forms": [
+        "primera Alianza Liberal",
+        "alianzas liberales"
+      ],
+      "known_as": null,
+      "description": "Alianza de gobierno entre liberales y radicales chilenos, conformada en 1875 y disuelta en 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "forms": [
+        "José Manuel Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Político liberal chileno, presidente de Chile (1886-1891), derrocado en la guerra civil de 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "Guerra Civil de 1891",
+      "type": "EVENT",
+      "forms": [
+        "Guerra Civil de 1891",
+        "la guerra civil"
+      ],
+      "known_as": null,
+      "description": "Guerra civil chilena que terminó con el gobierno de Balmaceda.",
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "segunda Alianza Liberal",
+      "type": "ORG",
+      "forms": [
+        "segunda Alianza Liberal"
+      ],
+      "known_as": null,
+      "description": "Alianza política chilena conformada en 1892 y vigente hasta 1925.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Unión Liberal",
+      "type": "ORG",
+      "forms": [
+        "Unión Liberal"
+      ],
+      "known_as": null,
+      "description": "Coalición política chilena que apoyó a Arturo Alessandri Palma en la elección presidencial de 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "tercera Convención partidaria del Partido Radical",
+      "type": "EVENT",
+      "forms": [
+        "su tercera Convención partidaria",
+        "la tercera Convención"
+      ],
+      "known_as": null,
+      "description": "Convención del Partido Radical de 1906 en que se reformaron sus estatutos y se ratificó el programa de 1888.",
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'tercera Convención partidaria del Partido Radical'"
+      ]
+    },
+    {
+      "id": "e39",
+      "name": "gobierno de Arturo Alessandri Palma",
+      "type": "EVENT",
+      "forms": [
+        "el de Arturo Alessandri Palma",
+        "gobiernos como el de Arturo Alessandri Palma",
+        "su primera presidencia",
+        "el segundo gobierno de Alessandri",
+        "el gobierno de Alessandri",
+        "gobierno de Alessandri"
+      ],
+      "known_as": null,
+      "description": "Períodos presidenciales de Arturo Alessandri Palma mencionados en el documento.",
+      "time": null,
+      "origin": "statements",
+      "contains": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "revolución de 1859",
+      "type": "EVENT",
+      "forms": [
+        "la revolución",
+        "movimiento insurreccional"
+      ],
+      "known_as": null,
+      "description": "Revolución estallada en Copiapó en 1859 en contra del gobierno de Manuel Montt.",
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'revolución de 1859'"
+      ]
+    },
+    {
+      "id": "e41",
+      "name": "primera Asamblea Radical",
+      "type": "ORG",
+      "forms": [
+        "la primera Asamblea Radical"
+      ],
+      "known_as": null,
+      "description": "Primera asamblea radical, fundada en Copiapó en 1863 bajo la presidencia de Manuel Antonio Matta.",
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "asamblea de La Serena",
+      "type": "ORG",
+      "forms": [
+        "las asambleas de La Serena"
+      ],
+      "known_as": null,
+      "description": "Asamblea radical fundada en La Serena en 1863.",
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "origin": "statements",
+      "contains": [
+        "e27"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'las asambleas de La Serena'",
+        "name_not_in_document: 'asamblea de La Serena'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e43",
+      "name": "asamblea de Santiago",
+      "type": "ORG",
+      "forms": [
+        "las asambleas de Santiago"
+      ],
+      "known_as": null,
+      "description": "Asamblea radical fundada en Santiago en 1863.",
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "origin": "statements",
+      "contains": [
+        "e25"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'las asambleas de Santiago'",
+        "name_not_in_document: 'asamblea de Santiago'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e44",
+      "name": "asamblea de Concepción",
+      "type": "ORG",
+      "forms": [
+        "las asambleas de Concepción"
+      ],
+      "known_as": null,
+      "description": "Asamblea radical fundada en Concepción en 1863.",
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "origin": "statements",
+      "contains": [
+        "e28"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'las asambleas de Concepción'",
+        "name_not_in_document: 'asamblea de Concepción'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e45",
+      "name": "asamblea de Copiapó",
+      "type": "ORG",
+      "forms": [
+        "las asambleas de Copiapó"
+      ],
+      "known_as": null,
+      "description": "Asamblea radical fundada en Copiapó en 1863, mencionada además de la primera Asamblea Radical.",
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "origin": "statements",
+      "contains": [
+        "e24"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'asamblea de Copiapó'"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "segunda Asamblea Radical",
+      "type": "ORG",
+      "forms": [
+        "la segunda Asamblea Radical del país"
+      ],
+      "known_as": null,
+      "description": "Segunda asamblea radical del país, aparecida en Santiago en 1864.",
+      "time": {
+        "value": "1864",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1864"
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "gobierno de José Manuel Balmaceda",
+      "type": "EVENT",
+      "forms": [
+        "el gobierno de José Manuel Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Período de gobierno de José Manuel Balmaceda, durante el cual estalló la guerra civil de 1891.",
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "origin": "statements",
+      "contains": [
+        "e34"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "aparecieron en Chile",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "desde los inicios de la República"
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto 'las ideas radicales' se resuelve como el radicalismo (e2); el tiempo solo se acota como desconocido.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 241,
+        "text": "Las ideas radicales aparecieron en Chile desde los inicios de la República y sus militantes y defensores fueron parte de las filas del primer liberalismo nacional que propició el proceso independentista y la conformación del Estado nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue parte del liberalismo antimonárquico",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el liberalismo antimonárquico"
+        }
+      ],
+      "time": {
+        "value": "1820/1829",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1820"
+      },
+      "confidence": 0.7,
+      "notes": "El radicalismo de la década de 1820; el objeto es un literal porque 'el liberalismo antimonárquico' no es entidad del inventario.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 242,
+        "char_end": 524,
+        "text": "En la década de 1820 el radicalismo fue parte del liberalismo antimonárquico, antiautoritario y contrario al centralismo exacerbado de las facciones políticas capitalinas, como una forma estratégica de posicionarse dentro de los grupos que disputaron el poder de la nueva República.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron exiliados",
+      "predicate": "ser exiliado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1829/1861",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante los decenios conservadores o la República Conservadora (1829-1861)"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'muchos de los liberales radicales' se resuelve como e3 (Partido Liberal, forma 'liberales radicales'); la entidad ya no queda dentro del literal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 526,
+        "char_end": 755,
+        "text": "Durante los decenios conservadores o la República Conservadora (1829-1861), muchos de los liberales radicales fueron exiliados y luego, tras su retorno al país, mantuvieron su presencia como facción militante del Partido Liberal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvieron su presencia como facción militante del Partido Liberal",
+      "predicate": "mantener su presencia como facción militante de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1829/1861",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "tras su retorno al país"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: los liberales radicales (e3). Regla 4: el sustantivo 'facción militante' pasa al predicado y 'Partido Liberal' queda como entidad (e3); sujeto y objeto coinciden porque el texto dice que esa misma facción militó dentro del Partido Liberal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 526,
+        "char_end": 755,
+        "text": "Durante los decenios conservadores o la República Conservadora (1829-1861), muchos de los liberales radicales fueron exiliados y luego, tras su retorno al país, mantuvieron su presencia como facción militante del Partido Liberal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e3 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "formaron grupos políticos independientes",
+      "predicate": "formar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "grupos políticos independientes"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto elidido ('También formaron...') continúa a los liberales radicales del período; se resuelve como el radicalismo (e2).",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 756,
+        "char_end": 902,
+        "text": "También formaron grupos políticos independientes, críticos del sistema imperante, aunque participaron igualmente en las elecciones parlamentarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "participaron igualmente en las elecciones parlamentarias",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las elecciones parlamentarias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Mismo sujeto elidido que el hecho anterior.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 756,
+        "char_end": 902,
+        "text": "También formaron grupos políticos independientes, críticos del sistema imperante, aunque participaron igualmente en las elecciones parlamentarias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "terminó por fundar en 1863 el Partido Radical",
+      "predicate": "ser fundado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1863"
+      },
+      "confidence": 0.85,
+      "notes": "El fundador es 'un movimiento revolucionario', que no es entidad; el hecho se extrae desde el partido fundado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 904,
+        "char_end": 1276,
+        "text": "Debido al permanente obstruccionismo e intervencionismo presidencial y de los líderes conservadores en las elecciones y el parlamento, junto a las divisiones internas del Partido Liberal, se generó un movimiento revolucionario que terminó por fundar en 1863 el Partido Radical, que unificó a quienes se mostraron a favor de las reformas institucionales y de cambio social.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "unificó a quienes se mostraron a favor de las reformas institucionales y de cambio social",
+      "predicate": "unificar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "quienes se mostraron a favor de las reformas institucionales y de cambio social"
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1863"
+      },
+      "confidence": 0.7,
+      "notes": "El objeto es una relativa cuyo referente no es entidad; se copia como literal.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 904,
+        "char_end": 1276,
+        "text": "Debido al permanente obstruccionismo e intervencionismo presidencial y de los líderes conservadores en las elecciones y el parlamento, junto a las divisiones internas del Partido Liberal, se generó un movimiento revolucionario que terminó por fundar en 1863 el Partido Radical, que unificó a quienes se mostraron a favor de las reformas institucionales y de cambio social.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vio potenciada por los efectos de",
+      "predicate": "ser potenciado por los efectos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Esa escisión partidista"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1857/1863",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "la crisis económica de 1857"
+      },
+      "confidence": 0.8,
+      "notes": "'Esa escisión partidista' no es entidad (nominalización sin nombre propio), queda como literal; el objeto es la crisis económica de 1857 (e6). El rango se acota entre la crisis y la fundación del partido (1863).",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1277,
+        "char_end": 1549,
+        "text": "Esa escisión partidista se vio potenciada por los efectos de la crisis económica de 1857 -primera crisis capitalista a nivel mundial-, las discusiones en torno al Estado laico y la separación con la Iglesia Católica y por la conformación de la Fusión Liberal-Conservadora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vio potenciada por",
+      "predicate": "ser potenciado por las discusiones en torno a la separación con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Esa escisión partidista"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1857/1863",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: 'las discusiones en torno al Estado laico y la separación con la Iglesia Católica' — el sustantivo rector pasa al predicado y la Iglesia Católica (e8) queda como entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1277,
+        "char_end": 1549,
+        "text": "Esa escisión partidista se vio potenciada por los efectos de la crisis económica de 1857 -primera crisis capitalista a nivel mundial-, las discusiones en torno al Estado laico y la separación con la Iglesia Católica y por la conformación de la Fusión Liberal-Conservadora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vio potenciada por",
+      "predicate": "ser potenciado por la conformación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Esa escisión partidista"
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1857/1863",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la conformación de la Fusión Liberal-Conservadora' — el sustantivo 'conformación' pasa al predicado y la entidad (e5) queda como objeto.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1277,
+        "char_end": 1549,
+        "text": "Esa escisión partidista se vio potenciada por los efectos de la crisis económica de 1857 -primera crisis capitalista a nivel mundial-, las discusiones en torno al Estado laico y la separación con la Iglesia Católica y por la conformación de la Fusión Liberal-Conservadora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apuntaron a reformar la Constitución de 1833",
+      "predicate": "apuntar a reformar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto 'los planteamientos doctrinarios del radicalismo' se resuelve como el radicalismo (e2).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1551,
+        "char_end": 1720,
+        "text": "Los planteamientos doctrinarios del radicalismo apuntaron a reformar la Constitución de 1833, con el fin de promover un régimen parlamentario, más democrático y liberal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "promover un régimen parlamentario, más democrático y liberal",
+      "predicate": "promover",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un régimen parlamentario"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Fin declarado de la reforma constitucional; el objeto es un literal.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1551,
+        "char_end": 1720,
+        "text": "Los planteamientos doctrinarios del radicalismo apuntaron a reformar la Constitución de 1833, con el fin de promover un régimen parlamentario, más democrático y liberal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron percibidos por el resto de los partidos políticos como",
+      "predicate": "ser percibido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "antirreligiosos y anticlericales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto elidido son los radicales (e2). Es una percepción afirmada por el texto; el agente ('el resto de los partidos políticos') no es una entidad del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1721,
+        "char_end": 2119,
+        "text": "Además, debido a su postura frente a la influencia de la Iglesia Católica tanto en decisiones de gobierno como en ámbitos educativos, fueron percibidos por el resto de los partidos políticos como antirreligiosos y anticlericales, lo que se sumó a las contrariedades del catolicismo con las ideas emanadas de las logias masónicas a las que pertenecieron algunos de los líderes y políticos radicales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pertenecieron",
+      "predicate": "pertenecer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "algunos de los líderes y políticos radicales"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "logias masónicas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Ninguno de los dos participantes es una entidad del inventario ni una entidad clara; se conserva con baja confianza por el vínculo con el radicalismo.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1721,
+        "char_end": 2119,
+        "text": "Además, debido a su postura frente a la influencia de la Iglesia Católica tanto en decisiones de gobierno como en ámbitos educativos, fueron percibidos por el resto de los partidos políticos como antirreligiosos y anticlericales, lo que se sumó a las contrariedades del catolicismo con las ideas emanadas de las logias masónicas a las que pertenecieron algunos de los líderes y políticos radicales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ha sido entendido por la historiografía como",
+      "predicate": "ser entendido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer partido político de carácter moderno"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Afirmación de la historiografía recogida por el texto; 'en Chile' se resuelve con e1 en la tripleta siguiente.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2121,
+        "char_end": 2578,
+        "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha sido entendido por la historiografía como",
+      "predicate": "ser entendido como el primer partido político de carácter moderno en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: la expresión 'el primer partido político de carácter moderno en Chile' se reparte entre predicado y la entidad Chile.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2121,
+        "char_end": 2578,
+        "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "que incluyeron",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la realización de asambleas territoriales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2121,
+        "char_end": 2578,
+        "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "que incluyeron",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la creación de clubes para la formación política y educacional de los sectores medios y populares"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2121,
+        "char_end": 2578,
+        "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "que incluyeron",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Los militantes y los cuerpos de bomberos no son entidades del inventario; se conserva el hecho como inclusión en las formas de sociabilidad del partido.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2121,
+        "char_end": 2578,
+        "text": "El Partido Radical ha sido entendido por la historiografía como el primer partido político de carácter moderno en Chile, debido a sus diversas formas de sociabilidad que incluyeron la realización de asambleas territoriales, la creación de clubes para la formación política y educacional de los sectores medios y populares, y la participación de muchos de sus militantes como fundadores o miembros de cuerpos de bomberos en las principales ciudades del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue de gran importancia para",
+      "predicate": "ser de gran importancia para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1861/1891",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "República Liberal (1861-1891)"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2579,
+        "char_end": 2822,
+        "text": "Este partido fue de gran importancia para la existencia de la República Liberal (1861-1891), esto, gracias a la formación de las alianzas liberales, sobre todo desde 1875, con un breve periodo durante la crisis política y Guerra Civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gracias a la formación de",
+      "predicate": "formar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "sobre todo desde 1875"
+      },
+      "confidence": 0.7,
+      "notes": "'las alianzas liberales' se resuelve con la primera Alianza Liberal (e33), la que el texto fecha desde 1875.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2579,
+        "char_end": 2822,
+        "text": "Este partido fue de gran importancia para la existencia de la República Liberal (1861-1891), esto, gracias a la formación de las alianzas liberales, sobre todo desde 1875, con un breve periodo durante la crisis política y Guerra Civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "representó",
+      "predicate": "representar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "diversos sectores de la sociedad chilena"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La participación en el sistema parlamentarista no está fechada en la unidad.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "representó",
+      "predicate": "representar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la clase media"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creció al alero de",
+      "predicate": "crecer al alero de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la clase media"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la ampliación y reforma del sistema de instrucción"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Hecho de paso en una relativa; la clase media no es entidad del inventario.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "creció al alero de",
+      "predicate": "crecer al alero de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la clase media"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las nuevas oportunidades laborales y de empresa generadas por el auge económico del país"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "creció al alero de",
+      "predicate": "crecer al alero de la formación de profesionales en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la clase media"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'la formación de profesionales en la Universidad de Chile' se reparte entre predicado y la entidad e10.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creció al alero de",
+      "predicate": "crecer al alero de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la clase media"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2824,
+        "char_end": 3311,
+        "text": "Su participación al interior del sistema parlamentarista fue fundamental, ya que representó a diversos sectores de la sociedad chilena, sobre todo a la clase media que creció al alero de la ampliación y reforma del sistema de instrucción, las nuevas oportunidades laborales y de empresa generadas por el auge económico del país, la formación de profesionales en la Universidad de Chile y el creciente número de los funcionarios públicos que se insertaron en las instituciones del Estado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "sus estrategias de sociabilidad como",
+      "predicate": "tener como estrategias de sociabilidad",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "clubes políticos, escuelas de formación, asambleas, mutuales y mancomunales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Ninguno de los tipos de agrupación es una entidad del inventario.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3312,
+        "char_end": 3551,
+        "text": "Además, sus estrategias de sociabilidad como clubes políticos, escuelas de formación, asambleas, mutuales y mancomunales, permitieron que artesanos y obreros industriales también se identificaran con los postulados ideológicos del partido.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permitieron que",
+      "predicate": "permitir que se identificaran con sus postulados ideológicos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "artesanos y obreros industriales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el partido es el sujeto y los artesanos y obreros el grupo que se identifica con sus postulados.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 3312,
+        "char_end": 3551,
+        "text": "Además, sus estrategias de sociabilidad como clubes políticos, escuelas de formación, asambleas, mutuales y mancomunales, permitieron que artesanos y obreros industriales también se identificaran con los postulados ideológicos del partido.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las doctrinas sufrieron profundos cambios",
+      "predicate": "sufrir cambios en sus doctrinas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "las primeras décadas del siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'las doctrinas del Partido Radical' — el sustantivo 'doctrinas' pasa al predicado y el partido (e2) queda como sujeto.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3553,
+        "char_end": 3883,
+        "text": "Durante las primeras décadas del siglo XX las doctrinas del Partido Radical sufrieron profundos cambios, propiciados tanto por discusiones internas entre sus diferentes facciones y por la situación nacional, marcada por la Cuestión Social que azotó a los sectores más desposeídos y que fueron marginados por la oligarquía chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'las doctrinas sufrieron profundos cambios'"
+      ]
+    },
+    {
+      "predicate_text": "propiciados",
+      "predicate": "ver sus cambios propiciados por discusiones internas entre sus facciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Las 'discusiones internas entre sus diferentes facciones' no son entidad; el único participante entidad es el Partido Radical (e2), al que se atribuye el cambio propiciado.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3553,
+        "char_end": 3883,
+        "text": "Durante las primeras décadas del siglo XX las doctrinas del Partido Radical sufrieron profundos cambios, propiciados tanto por discusiones internas entre sus diferentes facciones y por la situación nacional, marcada por la Cuestión Social que azotó a los sectores más desposeídos y que fueron marginados por la oligarquía chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "azotó",
+      "predicate": "azotar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los sectores más desposeídos"
+        }
+      ],
+      "time": {
+        "value": "1900/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La Cuestión Social (e11) es el sujeto; 'los sectores más desposeídos' no es entidad y queda como literal. Se omite la relativa 'marginados por la oligarquía chilena' porque ninguno de sus participantes es entidad.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3553,
+        "char_end": 3883,
+        "text": "Durante las primeras décadas del siglo XX las doctrinas del Partido Radical sufrieron profundos cambios, propiciados tanto por discusiones internas entre sus diferentes facciones y por la situación nacional, marcada por la Cuestión Social que azotó a los sectores más desposeídos y que fueron marginados por la oligarquía chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron un importante acercamiento a",
+      "predicate": "tener un acercamiento a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "del siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "Los radicales del siglo XX son los militantes del Partido Radical.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3885,
+        "char_end": 4388,
+        "text": "Estos radicales del siglo XX tuvieron un importante acercamiento a las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes, lo que les permitió ser parte de movimientos reformistas, de la discusión de las leyes sociales en el Congreso y de participar en la conformación de gobiernos como el de Arturo Alessandri Palma (1868-1950), quien en su primera presidencia intentó implementar los cambios sociales que la clase media, los trabajadores y otros sectores populares exigían.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de la discusión de las leyes sociales en el Congreso",
+      "predicate": "discutir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las leyes sociales"
+        }
+      ],
+      "time": {
+        "value": "1900/1938",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'ser parte de la discusión de las leyes sociales en el Congreso' se reduce a discutir las leyes sociales; el tiempo se acota por el contexto.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3885,
+        "char_end": 4388,
+        "text": "Estos radicales del siglo XX tuvieron un importante acercamiento a las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes, lo que les permitió ser parte de movimientos reformistas, de la discusión de las leyes sociales en el Congreso y de participar en la conformación de gobiernos como el de Arturo Alessandri Palma (1868-1950), quien en su primera presidencia intentó implementar los cambios sociales que la clase media, los trabajadores y otros sectores populares exigían.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de participar en la conformación de gobiernos como el de",
+      "predicate": "participar en la conformación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920/1925",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El gobierno de Arturo Alessandri Palma se agrega como entidad provisional n1 (EVENT); la primera presidencia fue 1920-1925.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3885,
+        "char_end": 4388,
+        "text": "Estos radicales del siglo XX tuvieron un importante acercamiento a las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes, lo que les permitió ser parte de movimientos reformistas, de la discusión de las leyes sociales en el Congreso y de participar en la conformación de gobiernos como el de Arturo Alessandri Palma (1868-1950), quien en su primera presidencia intentó implementar los cambios sociales que la clase media, los trabajadores y otros sectores populares exigían.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "intentó implementar",
+      "predicate": "intentar implementar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los cambios sociales"
+        }
+      ],
+      "time": {
+        "value": "1920/1925",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "su primera presidencia"
+      },
+      "confidence": 0.85,
+      "notes": "El verbo 'intentó' se conserva. La primera presidencia de Alessandri fue 1920-1925.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3885,
+        "char_end": 4388,
+        "text": "Estos radicales del siglo XX tuvieron un importante acercamiento a las ideas de la socialdemocracia europea y el socialismo en sus diversas variantes, lo que les permitió ser parte de movimientos reformistas, de la discusión de las leyes sociales en el Congreso y de participar en la conformación de gobiernos como el de Arturo Alessandri Palma (1868-1950), quien en su primera presidencia intentó implementar los cambios sociales que la clase media, los trabajadores y otros sectores populares exigían.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufrió un proceso de introspección y de redefinición de sus ideas y programas",
+      "predicate": "sufrir un proceso de introspección y de redefinición de sus ideas y programas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931/1932",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El proceso ocurre tras el período entre la dictadura de Ibáñez del Campo y el segundo gobierno de Alessandri; se acota 1931/1932.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su asociación con",
+      "predicate": "asociarse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participantes coordinados en tripletas separadas; la asociación culmina en el Frente Popular de 1936.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su asociación con",
+      "predicate": "asociarse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dio como resultado la formación del Frente Popular en 1936",
+      "predicate": "ser formado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1936"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente: la confluencia del Partido Radical con el Partido Comunista y el Partido Socialista dio como resultado el Frente Popular.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevó a la presidencia a",
+      "predicate": "llevar a la presidencia a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938/1941",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Pedro Aguirre Cerda (1938-1941)"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en tripletas separadas; el Frente Popular es el sujeto de 'llevó'.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevó a la presidencia a",
+      "predicate": "llevar a la presidencia a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1942/1946",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Juan Antonio Ríos (1942-1946)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevó a la presidencia a",
+      "predicate": "llevar a la presidencia a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Gabriel González Videla (1946-1952)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 4390,
+        "char_end": 5088,
+        "text": "Tras un período político convulsionado entre la dictadura de Carlos Ibáñez del Campo (1877-1960) y el segundo gobierno de Alessandri -gobierno en el que el ala derecha del radicalismo tuvo ministros en el gabinete-, el Partido Radical sufrió un proceso de introspección y de redefinición de sus ideas y programas, proceso que tuvo como resultado la supremacía del ala izquierda del mismo y su asociación con el Partido Comunista y el Partido Socialista, confluencia política que dio como resultado la formación del Frente Popular en 1936, que llevó a la presidencia a tres militantes del partido: Pedro Aguirre Cerda (1938-1941), Juan Antonio Ríos (1942-1946) y Gabriel González Videla (1946-1952).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bajo la conducción de la Corporación de Fomento de la Producción logró",
+      "predicate": "conducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el modelo económico de \"industrialización por sustitución de importaciones\""
+        }
+      ],
+      "time": {
+        "value": "1938/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante estos gobiernos"
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: 'bajo la conducción de' se convierte en la tripleta activa con la Corporación como sujeto; 'estos gobiernos' son los de Aguirre Cerda, Ríos y González Videla (1938-1952).",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 5090,
+        "char_end": 5404,
+        "text": "Durante estos gobiernos se implementó el modelo económico de \"industrialización por sustitución de importaciones\" que bajo la conducción de la Corporación de Fomento de la Producción logró el surgimiento de empresas estatales básicas para la industrialización y se intentó en diversas ocasiones la reforma agraria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "logró el surgimiento de",
+      "predicate": "lograr el surgimiento de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "empresas estatales básicas para la industrialización"
+        }
+      ],
+      "time": {
+        "value": "1938/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Durante estos gobiernos"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto de 'logró' es el modelo económico, conducido por la Corporación de Fomento de la Producción.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 5090,
+        "char_end": 5404,
+        "text": "Durante estos gobiernos se implementó el modelo económico de \"industrialización por sustitución de importaciones\" que bajo la conducción de la Corporación de Fomento de la Producción logró el surgimiento de empresas estatales básicas para la industrialización y se intentó en diversas ocasiones la reforma agraria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la persecución de los comunistas durante el gobierno de González Videla",
+      "predicate": "perseguir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1946/1952",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante el gobierno de González Videla"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la persecución de los comunistas' pasa al predicado; el gobierno de González Videla se acota por sus años de mandato (1946-1952, según la unidad 14).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 5767,
+        "char_end": 5961,
+        "text": "Estos hechos, sumados a los actos de corrupción y la persecución de los comunistas durante el gobierno de González Videla, llevaron al radicalismo al desprestigio y la pérdida del poder en 1958.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevaron al radicalismo al desprestigio y la pérdida del poder",
+      "predicate": "perder",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el poder"
+        }
+      ],
+      "time": {
+        "value": "1958",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1958"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto causal ('estos hechos, sumados a...') no es entidad, por lo que solo se extrae el hecho que recae en el Partido Radical.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 5767,
+        "char_end": 5961,
+        "text": "Estos hechos, sumados a los actos de corrupción y la persecución de los comunistas durante el gobierno de González Videla, llevaron al radicalismo al desprestigio y la pérdida del poder en 1958.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo desplazado por la Democracia Cristiana",
+      "predicate": "ser desplazado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1958/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "A partir de entonces"
+      },
+      "confidence": 0.85,
+      "notes": "'A partir de entonces' remite a 1958 (unidad anterior); el rango queda abierto.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 5962,
+        "char_end": 6143,
+        "text": "A partir de entonces la importancia del partido comenzó a decaer, siendo desplazado por la Democracia Cristiana como eje del centro político y representantes de los sectores medios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza",
+      "predicate": "comenzar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1858"
+      },
+      "confidence": 0.7,
+      "notes": "La unidad fecha en 1858 el comienzo de la crisis económica en el país (Chile); la ligo a la crisis económica de 1857 del inventario por la forma 'la crisis económica'.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 173,
+        "text": "1858\nComienza la crisis económica en el país, lo que desata un quiebre en la elite gobernante, sobre todo entre los liberales radicalizados y la Fusión Liberal-Conservadora.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desata",
+      "predicate": "desatar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un quiebre en la elite gobernante"
+        }
+      ],
+      "time": {
+        "value": "1858",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1858"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 173,
+        "text": "1858\nComienza la crisis económica en el país, lo que desata un quiebre en la elite gobernante, sobre todo entre los liberales radicalizados y la Fusión Liberal-Conservadora.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "entrar en quiebre con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1858"
+      },
+      "confidence": 0.6,
+      "notes": "El quiebre es 'entre los liberales radicalizados y la Fusión Liberal-Conservadora'; 'liberales radicalizados' es forma de e3. El hecho no tiene verbo propio.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 173,
+        "text": "1858\nComienza la crisis económica en el país, lo que desata un quiebre en la elite gobernante, sobre todo entre los liberales radicalizados y la Fusión Liberal-Conservadora.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "Estalla",
+      "predicate": "estallar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "confidence": 0.9,
+      "notes": "La revolución no está en el inventario; la declaro como n1.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 175,
+        "char_end": 328,
+        "text": "1859\nEstalla en Copiapó la revolución en contra del gobierno de Manuel Montt, movimiento insurreccional dirigido por los futuros líderes del radicalismo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "estallar en contra de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "confidence": 0.85,
+      "notes": "'en contra del gobierno de Manuel Montt' va sin verbo, en una aposición.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 175,
+        "char_end": 328,
+        "text": "1859\nEstalla en Copiapó la revolución en contra del gobierno de Manuel Montt, movimiento insurreccional dirigido por los futuros líderes del radicalismo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dirigido",
+      "predicate": "ser dirigido por líderes de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "confidence": 0.7,
+      "notes": "'los futuros líderes del radicalismo': el sustantivo 'líderes' pasa al predicado y el radicalismo queda como participante.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 175,
+        "char_end": 328,
+        "text": "1859\nEstalla en Copiapó la revolución en contra del gobierno de Manuel Montt, movimiento insurreccional dirigido por los futuros líderes del radicalismo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Surge",
+      "predicate": "surgir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.85,
+      "notes": "'en el país' se resuelve como Chile por el contexto.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 330,
+        "char_end": 482,
+        "text": "1862\nSurge la Gran Logia de Chile, institución que reúne a los masones del país, de fuerte influencia en el origen y desarrollo del pensamiento radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reúne",
+      "predicate": "reunir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los masones"
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.8,
+      "notes": "'los masones del país': los masones no son entidad del inventario.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 330,
+        "char_end": 482,
+        "text": "1862\nSurge la Gran Logia de Chile, institución que reúne a los masones del país, de fuerte influencia en el origen y desarrollo del pensamiento radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "influir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el origen y desarrollo del pensamiento radical"
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.7,
+      "notes": "De fuerte influencia, en una aposición sin verbo.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 330,
+        "char_end": 482,
+        "text": "1862\nSurge la Gran Logia de Chile, institución que reúne a los masones del país, de fuerte influencia en el origen y desarrollo del pensamiento radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se funda",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.9,
+      "notes": "'la primera Asamblea Radical' no está en el inventario; la declaro como n2.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser fundado bajo la presidencia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.85,
+      "notes": "'bajo la presidencia de don Manuel Antonio Matta', sin verbo propio.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se fundan además",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.6,
+      "notes": "Las asambleas fundadas no están en el inventario; declaro n6 (asamblea de Copiapó), n3 (asamblea de La Serena), n4 (asamblea de Santiago) y n5 (asamblea de Concepción).",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se fundan además",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se fundan además",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se fundan además",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1863",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1863"
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 484,
+        "char_end": 662,
+        "text": "1863\nSe funda en Copiapó la primera Asamblea Radical bajo la presidencia de don Manuel Antonio Matta. Se fundan además las asambleas de Copiapó, La Serena, Santiago y Concepción.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1864"
+      },
+      "confidence": 0.9,
+      "notes": "'la segunda Asamblea Radical del país' no está en el inventario; la declaro como n7.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 664,
+        "char_end": 726,
+        "text": "1864\nAparece en Santiago la segunda Asamblea Radical del país.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se disuelve",
+      "predicate": "ser disuelto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 728,
+        "char_end": 887,
+        "text": "1873\nSe disuelve la Fusión Liberal-Conservadora y comienzan las negociaciones entre el Partido Liberal y el Partido Radical para hacer una alianza de gobierno.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comienzan las negociaciones",
+      "predicate": "comenzar negociaciones con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.8,
+      "notes": "'las negociaciones entre el Partido Liberal y el Partido Radical': el sustantivo 'negociaciones' pasa al predicado; el fin declarado es 'hacer una alianza de gobierno'.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 728,
+        "char_end": 887,
+        "text": "1873\nSe disuelve la Fusión Liberal-Conservadora y comienzan las negociaciones entre el Partido Liberal y el Partido Radical para hacer una alianza de gobierno.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "Se conforma",
+      "predicate": "ser conformado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1875"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 889,
+        "char_end": 1056,
+        "text": "1875\nSe conforma la primera Alianza Liberal. Ingresa al Gabinete del presidente Federico Errázuriz, el primer ministro radical de la historia, don José Alfonso Cavada.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Ingresa al",
+      "predicate": "ingresar al gabinete de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1875"
+      },
+      "confidence": 0.85,
+      "notes": "'al Gabinete del presidente Federico Errázuriz': el sustantivo 'Gabinete' pasa al predicado y Errázuriz queda como participante.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 889,
+        "char_end": 1056,
+        "text": "1875\nSe conforma la primera Alianza Liberal. Ingresa al Gabinete del presidente Federico Errázuriz, el primer ministro radical de la historia, don José Alfonso Cavada.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer ministro radical de la historia"
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1875"
+      },
+      "confidence": 0.7,
+      "notes": "Aposición sin verbo que presenta a Cavada.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 889,
+        "char_end": 1056,
+        "text": "1875\nSe conforma la primera Alianza Liberal. Ingresa al Gabinete del presidente Federico Errázuriz, el primer ministro radical de la historia, don José Alfonso Cavada.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se realiza",
+      "predicate": "realizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1058,
+        "char_end": 1198,
+        "text": "1888\nSe realiza en Santiago la primera Convención Nacional del Partido Radical. Se define sus postulados ideológicos y su programa político.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se define",
+      "predicate": "definir los postulados de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.7,
+      "notes": "'sus postulados ideológicos': el posesivo se resuelve como el Partido Radical; 'postulados' pasa al predicado.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1058,
+        "char_end": 1198,
+        "text": "1888\nSe realiza en Santiago la primera Convención Nacional del Partido Radical. Se define sus postulados ideológicos y su programa político.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se define",
+      "predicate": "definir el programa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.7,
+      "notes": "'su programa político': el posesivo se resuelve como el Partido Radical; 'programa' pasa al predicado.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1058,
+        "char_end": 1198,
+        "text": "1888\nSe realiza en Santiago la primera Convención Nacional del Partido Radical. Se define sus postulados ideológicos y su programa político.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Estalla",
+      "predicate": "estallar durante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.9,
+      "notes": "'el gobierno de José Manuel Balmaceda' no está en el inventario; lo declaro como n8.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1200,
+        "char_end": 1377,
+        "text": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dividen",
+      "predicate": "dividirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.8,
+      "notes": "'las facciones del liberalismo y el radicalismo': una tripleta por participante coordinado.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1200,
+        "char_end": 1377,
+        "text": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dividen",
+      "predicate": "dividirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1200,
+        "char_end": 1377,
+        "text": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pone fin a",
+      "predicate": "terminar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.8,
+      "notes": "Construcción impersonal ('se pone fin a la primera Alianza Liberal'): la alianza es lo que termina.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1200,
+        "char_end": 1377,
+        "text": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se conforma",
+      "predicate": "ser conformado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1892",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1892"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1460,
+        "text": "1892\nSe conforma la segunda Alianza Liberal, que se mantendrá vigente hasta 1925.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se mantendrá vigente",
+      "predicate": "mantenerse vigente",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1892/1925",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "hasta 1925"
+      },
+      "confidence": 0.85,
+      "notes": "El lapso de vigencia va en el tiempo, no como participante.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1379,
+        "char_end": 1460,
+        "text": "1892\nSe conforma la segunda Alianza Liberal, que se mantendrá vigente hasta 1925.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realiza",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1462,
+        "char_end": 1618,
+        "text": "1906\nEl Partido Radical realiza su tercera Convención partidaria donde se reforman sus estatutos, ratifica y profundiza los postulados del programa de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se reforman",
+      "predicate": "reformar los estatutos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.7,
+      "notes": "'sus estatutos': el posesivo se resuelve como el Partido Radical; 'estatutos' pasa al predicado.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1462,
+        "char_end": 1618,
+        "text": "1906\nEl Partido Radical realiza su tercera Convención partidaria donde se reforman sus estatutos, ratifica y profundiza los postulados del programa de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ratifica",
+      "predicate": "ratificar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los postulados del programa de 1888"
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto de 'ratifica y profundiza', elidido, es el Partido Radical.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1462,
+        "char_end": 1618,
+        "text": "1906\nEl Partido Radical realiza su tercera Convención partidaria donde se reforman sus estatutos, ratifica y profundiza los postulados del programa de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "profundiza",
+      "predicate": "profundizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los postulados del programa de 1888"
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1462,
+        "char_end": 1618,
+        "text": "1906\nEl Partido Radical realiza su tercera Convención partidaria donde se reforman sus estatutos, ratifica y profundiza los postulados del programa de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gana",
+      "predicate": "ganar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la elección presidencial"
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1620,
+        "char_end": 1746,
+        "text": "1920\nArturo Alessandri Palma gana la elección presidencial, apoyado por la Unión Liberal, a la que se unió el Partido Radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoyado",
+      "predicate": "ser apoyado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1620,
+        "char_end": 1746,
+        "text": "1920\nArturo Alessandri Palma gana la elección presidencial, apoyado por la Unión Liberal, a la que se unió el Partido Radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se unió",
+      "predicate": "unirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.85,
+      "notes": "La unión a la Unión Liberal ocurrió antes de la elección de 1920; la fecha de la entrada la acota.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1620,
+        "char_end": 1746,
+        "text": "1920\nArturo Alessandri Palma gana la elección presidencial, apoyado por la Unión Liberal, a la que se unió el Partido Radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina",
+      "predicate": "terminar tras",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un golpe de Estado"
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.85,
+      "notes": "'el gobierno de Alessandri' se resuelve como e39 por las formas del inventario.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1748,
+        "char_end": 1878,
+        "text": "1924\nTras un golpe de Estado, termina el gobierno de Alessandri, comenzando un proceso de discusión interna en el Partido Radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzando",
+      "predicate": "comenzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un proceso de discusión interna"
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.8,
+      "notes": "'en el Partido Radical' resuelve el sujeto elidido del gerundio.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1748,
+        "char_end": 1878,
+        "text": "1924\nTras un golpe de Estado, termina el gobierno de Alessandri, comenzando un proceso de discusión interna en el Partido Radical.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llama a votar a favor de",
+      "predicate": "llamar a votar a favor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la nueva Constitución"
+        }
+      ],
+      "time": {
+        "value": "1925",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1925"
+      },
+      "confidence": 0.9,
+      "notes": "Es la Constitución de 1925, no la de 1833 (e7), por eso queda como literal.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1880,
+        "char_end": 2005,
+        "text": "1925\nEl Partido Radical llama a votar a favor de la nueva Constitución patrocinada por el presidente Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "patrocinada",
+      "predicate": "patrocinar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la nueva Constitución"
+        }
+      ],
+      "time": {
+        "value": "1925",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1925"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente ('patrocinada por el presidente Arturo Alessandri Palma') escrita en activa con el agente como sujeto.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1880,
+        "char_end": 2005,
+        "text": "1925\nEl Partido Radical llama a votar a favor de la nueva Constitución patrocinada por el presidente Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declara",
+      "predicate": "declararse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "anticapitalista"
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2007,
+        "char_end": 2139,
+        "text": "1931\nEl Partido Radical se declara anticapitalista, apoya las reformas sociales y se muestra partidario de la evolución democrática.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoya",
+      "predicate": "apoyar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las reformas sociales"
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2007,
+        "char_end": 2139,
+        "text": "1931\nEl Partido Radical se declara anticapitalista, apoya las reformas sociales y se muestra partidario de la evolución democrática.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se muestra partidario de",
+      "predicate": "mostrarse partidario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la evolución democrática"
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2007,
+        "char_end": 2139,
+        "text": "1931\nEl Partido Radical se declara anticapitalista, apoya las reformas sociales y se muestra partidario de la evolución democrática.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresan",
+      "predicate": "ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Algunos militantes radicales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1932",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1932"
+      },
+      "confidence": 0.9,
+      "notes": "Los militantes radicales no son una entidad; el objeto es el segundo gobierno de Alessandri, del inventario.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 2141,
+        "char_end": 2231,
+        "text": "1932\nAlgunos militantes radicales ingresan al segundo gobierno de Arturo Alessandri Palma.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decide ingresar",
+      "predicate": "decidir ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.95,
+      "notes": "El verbo 'decide' se conserva porque cambia lo afirmado.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2233,
+        "char_end": 2390,
+        "text": "1936\nTras la Convención de ese año, el Partido Radical decide ingresar al Frente Popular para hacer alianza con el Partido Socialista y el Partido Comunista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hacer alianza con",
+      "predicate": "hacer alianza con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2233,
+        "char_end": 2390,
+        "text": "1936\nTras la Convención de ese año, el Partido Radical decide ingresar al Frente Popular para hacer alianza con el Partido Socialista y el Partido Comunista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hacer alianza con",
+      "predicate": "hacer alianza con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2233,
+        "char_end": 2390,
+        "text": "1936\nTras la Convención de ese año, el Partido Radical decide ingresar al Frente Popular para hacer alianza con el Partido Socialista y el Partido Comunista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Ingresan",
+      "predicate": "ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es el Partido Radical, por el contexto del tema y la unidad anterior.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2392,
+        "char_end": 2480,
+        "text": "1937\nIngresan al Frente Popular, conformado junto a socialistas, demócratas y comunistas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conformado",
+      "predicate": "ser conformado junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso; 'socialistas' se resuelve como el Partido Socialista.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2392,
+        "char_end": 2480,
+        "text": "1937\nIngresan al Frente Popular, conformado junto a socialistas, demócratas y comunistas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conformado",
+      "predicate": "ser conformado junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "confidence": 0.85,
+      "notes": "'comunistas' se resuelve como el Partido Comunista.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2392,
+        "char_end": 2480,
+        "text": "1937\nIngresan al Frente Popular, conformado junto a socialistas, demócratas y comunistas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conformado",
+      "predicate": "ser conformado junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "demócratas"
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1937"
+      },
+      "confidence": 0.7,
+      "notes": "'demócratas' no tiene entidad en el inventario; queda como literal.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2392,
+        "char_end": 2480,
+        "text": "1937\nIngresan al Frente Popular, conformado junto a socialistas, demócratas y comunistas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es electo presidente",
+      "predicate": "ser electo presidente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.9,
+      "notes": "La presidencia es de Chile, implícito en el documento.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2482,
+        "char_end": 2580,
+        "text": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "candidato",
+      "predicate": "ser candidato de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.95,
+      "notes": "Aposición sin verbo.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2482,
+        "char_end": 2580,
+        "text": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "candidato",
+      "predicate": "ser candidato de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2482,
+        "char_end": 2580,
+        "text": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 39,
+    "answered": 39,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      2
+    ]
+  }
+}

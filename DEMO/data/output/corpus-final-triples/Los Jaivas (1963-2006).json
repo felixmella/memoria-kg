@@ -1,0 +1,4204 @@
+{
+  "source": {
+    "doc_id": "Los Jaivas (1963-2006)",
+    "article_id": "Los Jaivas (1963-2006)",
+    "title": "Los Jaivas (1963-2006)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3567.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Los Jaivas (1963-2006)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 3750,
+        "text_sha1": "b8326c9a4fb11e5cd9ea1277180f9af8d1496648"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Los Jaivas (1963-2006)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 21,
+        "n_units": 18,
+        "n_chars": 1485,
+        "text_sha1": "ff2c370ade703d70172765acdddf4be875d0e133"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:17:09+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 39,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Los Jaivas (1963-2006)",
+      "document_digest": "c38dc8dd6401",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "bd647ac89ba4bcf3c0f2f1d51dd68343",
+        "started_at": "2026-11-26T21:45:04+00:00",
+        "cost": 0.001724,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "f9de004a88ca2db720288b272a1b5ad3",
+    "failures": [
+      {
+        "units": [
+          13
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'las ediciones de los discos ... Obras de Violeta Parra (1984)'\n{\"unit\": 13, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"De vuelta en Chile\", \"predicate\": \"volver a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e29\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Participio de paso; la unidad no fecha el regreso.\"}, {\"predicate_text\": \"las ediciones de los discos Aconcagua (1982)\", \"predicate\": \"ser editado\", \"sujeto\": {\"entity\": \"e30\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1982\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"(1982)\"}, \"confidence\": 0.8, \"notes\": \"Mención de paso en una construcción con 'ediciones de los discos'.\"}, {\"predicate_text\": \"las ediciones de los discos ... Obras de Violeta Parra (1984)\", \"predicate\": \"ser editado\", \"sujeto\": {\"entity\": \"e31\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1984\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"(1984)\"}, \"confidence\": 0.8, \"notes\": \"Mención de paso en una construcción con 'ediciones de los discos'.\"}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'La producción de Los Jaivas continuó con obras como ... Mamalluca (sinfónica)'; predicate_text_not_in_unit: 'La producción de Los Jaivas continuó con obras como ... Arrebol'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"La producción de Los Jaivas continuó con obras como Hijos de la Tierra\", \"predicate\": \"continuar con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e36\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'La producción de Los Jaivas' remite al grupo; 'obras como' pasa al predicado.\"}, {\"predicate_text\": \"La producción de Los Jaivas continuó con obras como ... Mamalluca (sinfónica)\", \"predicate\": \"continuar con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e37\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"La producción de Los Jaivas continuó con obras como ... Arrebol\", \"predicate\": \"continuar con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e38\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"la tragedia se repetía con la muerte de Eduardo Alquinta\", \"predicate\": \"morir\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"2003\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"cinco años después\"}, \"confidence\": 0.7, \"notes\": \"'Cinco años después' se resuelve con la cronología: Eduardo Alquinta muere en 2003.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 6711,
+        "cached_tokens": 0,
+        "completion_tokens": 5485,
+        "cost": 0.00224949,
+        "entities": 0,
+        "statements": 31,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 6720,
+        "cached_tokens": 6528,
+        "completion_tokens": 5301,
+        "cost": 0.0017250839999999998,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "prompt_tokens": 6738,
+        "cached_tokens": 6528,
+        "completion_tokens": 5521,
+        "cost": 0.001792704,
+        "entities": 0,
+        "statements": 36,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          13,
+          17
+        ],
+        "prompt_tokens": 6690,
+        "cached_tokens": 6528,
+        "completion_tokens": 1260,
+        "cost": 0.0005100840000000001,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 139,
+      "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 140,
+      "char_end": 386,
+      "text": "Bajo el nombre High Bass y con un repertorio inicialmente popular, que pronto evolucionó hacia el rock progresivo junto con la incorporación de instrumentos y ritmos latinoamericanos, se presentaron en distintos locales y fiestas de Viña del Mar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 387,
+      "char_end": 556,
+      "text": "Esa evolución musical y personal, que llevó todo un sentido de búsqueda de la identidad continental, no se condecía con el nombre inglés que tenían desde hace un lustro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 557,
+      "char_end": 752,
+      "text": "Fue así como castellanizaron su nombre a Los Jaivas, nombre con el que se presentaron por primera vez en mayo de 1970, en la sala de La Reforma de la Facultad de Artes de la Universidad de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 753,
+      "char_end": 885,
+      "text": "Como grupo progresivo fueron uno de los conjuntos de rock chileno con propuestas más originales, junto con Los Blops y Congregación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 887,
+      "char_end": 1161,
+      "text": "En 1971 grabaron su primer disco de larga duración, El Volantín, marcado por un sonido sicodélico y de abundantes improvisaciones, sin embargo la consagración masiva se produjo al año siguiente con la grabación del single que incluía los temas \"Ayer caché\" y \"Todos juntos\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1162,
+      "char_end": 1445,
+      "text": "Esta última se transformaría en la primera canción de rock con identidad nacional en ocupar el primer lugar en los ranking de popularidad en las radios, y fue editada el año siguiente en un LP conocido vulgarmente como \"La ventana\", aunque su nombre real era simplemente, Los Jaivas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1447,
+      "char_end": 1612,
+      "text": "Debido al golpe de Estado y la instauración de la dictadura del General Augusto Pinochet, Los Jaivas partieron al extranjero, instalándose inicialmente en Argentina.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1613,
+      "char_end": 1943,
+      "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1944,
+      "char_end": 2152,
+      "text": "Toda esta producción se tradujo en una verdadera revitalización para la escena rockera nacional, que vivía un momento de nula producción musical y donde solamente sonaban conjuntos como Los Trapos o Congreso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2153,
+      "char_end": 2246,
+      "text": "Paralelamente constituyeron un real aporte para el desarrollo y evolución del rock argentino.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2248,
+      "char_end": 2481,
+      "text": "En 1977 luego de sufrir los rigores del régimen militar del país trasandino, el conjunto partió a Europa, recorriendo todo el continente y llevando una vida en comunidad, hecho que los distinguió como exponentes del hippismo chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2482,
+      "char_end": 2629,
+      "text": "Instalados en Francia, concibieron, compusieron y grabaron Alturas de Macchu Picchu, una de las obras mayores del rock y la música popular chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2631,
+      "char_end": 2790,
+      "text": "De vuelta en Chile, luego de las ediciones de los discos Aconcagua (1982) y Obras de Violeta Parra (1984), entre otros, el conjunto sufrió una notable pérdida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2791,
+      "char_end": 2864,
+      "text": "El año 1988 murió en un accidente automovilístico en Perú, Gabriel Parra.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2865,
+      "char_end": 3035,
+      "text": "El hecho determinó una profunda reestructuración del grupo en todos los aspectos, hasta que finalmente se recompuso con la presencia de su hija, Juanita, en los tambores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3036,
+      "char_end": 3152,
+      "text": "Grabaron así el disco homenaje Si tú no estás, cuyo sonido marcó una diferencia con respecto a las obras anteriores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3154,
+      "char_end": 3340,
+      "text": "La producción de Los Jaivas continuó con obras como Hijos de la Tierra, Mamalluca (sinfónica) y Arrebol; pero cinco años después la tragedia se repetía con la muerte de Eduardo Alquinta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3341,
+      "char_end": 3455,
+      "text": "Pocas veces en la historia de Chile el funeral de algún músico congregaba a tanta gente, como lo fue ese año 2003.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3456,
+      "char_end": 3603,
+      "text": "Ello habla de la ascendencia que tiene este grupo en el alma popular chilena, y la importancia que ha tenido en la historia de la música este país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3605,
+      "char_end": 3749,
+      "text": "La producción musical de Los Jaivas los trasformó en parte de la identidad nacional y el cariño del público ha permanecido intacto en el tiempo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 85,
+      "text": "1963\nNace en Viña del Mar el conjunto Los Jaivas, con el nombre original de High Bass",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 87,
+      "char_end": 169,
+      "text": "1969\nSe encauzan definitivamente en el rock progresivo con raíces latinoamericanas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 171,
+      "char_end": 240,
+      "text": "1970\nOctubre. Se presentan en el Festival de Piedra Roja, en Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 242,
+      "char_end": 296,
+      "text": "1971\nGraban su primer disco, conocido como El Volantín",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 298,
+      "char_end": 356,
+      "text": "1972\nGraban en un disco sencillo la canción \"Todos Juntos\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 358,
+      "char_end": 396,
+      "text": "1973\nSe van de Chile rumbo a Argentina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 398,
+      "char_end": 512,
+      "text": "1973\nAparece en el mercado el primer disco larga duración de distribución masiva, Los Jaivas, editado el sello IRT",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 514,
+      "char_end": 566,
+      "text": "1977\nFijan su residencia en Francia. Recorren Europa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 568,
+      "char_end": 648,
+      "text": "1981\nRealizan dos apoteósicas presentaciones en el teatro Caupolicán de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 650,
+      "char_end": 751,
+      "text": "1981\nLos Jaivas graban el disco Alturas de Macchu Picchu, con letras de Pablo Neruda. Vuelven a Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 753,
+      "char_end": 831,
+      "text": "1984\nGraban para el sello Sony, el disco larga duración Obras de Violeta Parra",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 833,
+      "char_end": 940,
+      "text": "1988\nMuere el baterista Gabriel Parra en un accidente automovilístico en Perú. Lo reemplaza su hija Juanita",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 942,
+      "char_end": 1028,
+      "text": "1989\nEditan el disco larga duración Si tú no estás, en homenaje al baterista fallecido",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1030,
+      "char_end": 1132,
+      "text": "1992\nSe edita, después de 19 años, el disco con la música de la película de Raúl Ruiz, Palomita Blanca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1134,
+      "char_end": 1221,
+      "text": "2000\nGraban su primera obra junto a una orquesta sinfónica. El disco se llama Mamalluca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1223,
+      "char_end": 1367,
+      "text": "2003\nEl grupo sufre, por las circunstancias, una importante reestructuración. Participan en las actuaciones los hijos de Alquinta, Aurora y Eloy",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 1369,
+      "char_end": 1458,
+      "text": "2003\n16 de enero. Muere el guitarrista y vocalista de Los Jaivas, Eduardo \"Gato\" Alquinta",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 1460,
+      "char_end": 1484,
+      "text": "2003\nMuere Eloy Alquinta",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Los Jaivas",
+      "type": "ORG",
+      "forms": [
+        "Los Jaivas",
+        "el conjunto Los Jaivas",
+        "el conjunto",
+        "el grupo",
+        "este grupo"
+      ],
+      "known_as": null,
+      "description": "Conjunto chileno de rock progresivo con raíces latinoamericanas, fundado en Viña del Mar en 1963.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "High Bass",
+      "type": "ORG",
+      "forms": [
+        "High Bass",
+        "el nombre High Bass",
+        "el nombre original de High Bass"
+      ],
+      "known_as": null,
+      "description": "Nombre original con que se inició el conjunto Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Gabriel Parra",
+      "type": "PERSON",
+      "forms": [
+        "Gabriel Parra",
+        "el baterista Gabriel Parra",
+        "el baterista fallecido"
+      ],
+      "known_as": null,
+      "description": "Baterista y miembro fundador de Los Jaivas, muerto en un accidente automovilístico en Perú en 1988.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Eduardo Parra",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Parra"
+      ],
+      "known_as": null,
+      "description": "Músico chileno, miembro fundador de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Eduardo Parra'",
+        "name_not_in_document: 'Eduardo Parra'",
+        "entity_not_in_document: no form of the entry is written in it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "Claudio Parra",
+      "type": "PERSON",
+      "forms": [
+        "Claudio Parra"
+      ],
+      "known_as": null,
+      "description": "Músico chileno, miembro fundador de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Eduardo Alquinta",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Alquinta",
+        "Eduardo \"Gato\" Alquinta",
+        "Alquinta",
+        "el guitarrista y vocalista de Los Jaivas"
+      ],
+      "known_as": null,
+      "description": "Guitarrista y vocalista de Los Jaivas, muerto en 2003.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Mario Mutis",
+      "type": "PERSON",
+      "forms": [
+        "Mario Mutis"
+      ],
+      "known_as": null,
+      "description": "Músico chileno, miembro fundador de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Viña del Mar",
+      "type": "PLACE",
+      "forms": [
+        "Viña del Mar"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena donde nació el conjunto Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Facultad de Artes de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "la sala de La Reforma de la Facultad de Artes de la Universidad de Chile",
+        "Facultad de Artes de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Unidad de la Universidad de Chile en cuya sala La Reforma se presentó por primera vez el nombre Los Jaivas en 1970.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Los Blops",
+      "type": "ORG",
+      "forms": [
+        "Los Blops"
+      ],
+      "known_as": null,
+      "description": "Conjunto chileno de rock de propuestas originales, contemporáneo de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "Congregación",
+      "type": "ORG",
+      "forms": [
+        "Congregación"
+      ],
+      "known_as": null,
+      "description": "Conjunto chileno de rock de propuestas originales, contemporáneo de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e12",
+      "name": "El Volantín",
+      "type": "WORK",
+      "forms": [
+        "El Volantín",
+        "su primer disco, conocido como El Volantín"
+      ],
+      "known_as": null,
+      "description": "Primer disco de larga duración de Los Jaivas, grabado en 1971, de sonido sicodélico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Ayer caché",
+      "type": "WORK",
+      "forms": [
+        "\"Ayer caché\""
+      ],
+      "known_as": null,
+      "description": "Tema incluido en el single que consagró masivamente a Los Jaivas en 1972.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Todos juntos",
+      "type": "WORK",
+      "forms": [
+        "\"Todos juntos\"",
+        "Esta última",
+        "\"Todos Juntos\""
+      ],
+      "known_as": null,
+      "description": "Canción de Los Jaivas, primera de rock con identidad nacional en alcanzar el primer lugar en las radios.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Los Jaivas (álbum)",
+      "type": "WORK",
+      "forms": [
+        "un LP conocido vulgarmente como \"La ventana\"",
+        "Los Jaivas",
+        "el primer disco larga duración de distribución masiva, Los Jaivas"
+      ],
+      "known_as": null,
+      "description": "LP de Los Jaivas de 1973, editado por el sello IRT, conocido vulgarmente como \"La ventana\".",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Los Jaivas (álbum)'"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Augusto Pinochet",
+      "type": "PERSON",
+      "forms": [
+        "el General Augusto Pinochet"
+      ],
+      "known_as": null,
+      "description": "Militar chileno que encabezó el golpe de Estado de 1973 e instauró la dictadura en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina",
+        "dicho país",
+        "el país trasandino"
+      ],
+      "known_as": null,
+      "description": "País donde Los Jaivas se instalaron inicialmente tras el golpe de Estado de 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Julio Anderson",
+      "type": "PERSON",
+      "forms": [
+        "Julio Anderson"
+      ],
+      "known_as": null,
+      "description": "Músico que participó con Los Jaivas en Argentina en reemplazo de Mario Mutis.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Pájaro Canzani",
+      "type": "PERSON",
+      "forms": [
+        "Pájaro Canzani"
+      ],
+      "known_as": null,
+      "description": "Músico que participó con Los Jaivas en Argentina después de Julio Anderson.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "El Indio",
+      "type": "WORK",
+      "forms": [
+        "El Indio"
+      ],
+      "known_as": null,
+      "description": "Disco de Los Jaivas producido en Argentina, de 1976.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Manduka",
+      "type": "PERSON",
+      "forms": [
+        "el músico brasileño Manduka",
+        "Manduka"
+      ],
+      "known_as": null,
+      "description": "Músico brasileño que colaboró con Los Jaivas en el disco Los sueños de América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Los sueños de América",
+      "type": "WORK",
+      "forms": [
+        "Los sueños de América"
+      ],
+      "known_as": null,
+      "description": "Disco de Los Jaivas con la cooperación de Manduka, editado en 1979.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "La canción de Sur",
+      "type": "WORK",
+      "forms": [
+        "La canción de Sur"
+      ],
+      "known_as": null,
+      "description": "Tercer disco de Los Jaivas producido en Argentina, de 1977.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Los Trapos",
+      "type": "ORG",
+      "forms": [
+        "Los Trapos"
+      ],
+      "known_as": null,
+      "description": "Conjunto que sonaba en la escena rockera nacional durante la dictadura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "Congreso",
+      "type": "ORG",
+      "forms": [
+        "Congreso"
+      ],
+      "known_as": null,
+      "description": "Conjunto que sonaba en la escena rockera nacional durante la dictadura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e26",
+      "name": "Europa",
+      "type": "PLACE",
+      "forms": [
+        "Europa"
+      ],
+      "known_as": null,
+      "description": "Continente donde Los Jaivas se radicaron y recorrieron desde 1977.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Francia",
+      "type": "PLACE",
+      "forms": [
+        "Francia"
+      ],
+      "known_as": null,
+      "description": "País europeo donde Los Jaivas se instalaron y grabaron Alturas de Macchu Picchu.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Alturas de Macchu Picchu",
+      "type": "WORK",
+      "forms": [
+        "Alturas de Macchu Picchu",
+        "el disco Alturas de Macchu Picchu"
+      ],
+      "known_as": null,
+      "description": "Obra mayor del rock chileno, concebida y grabada por Los Jaivas en Francia, con letras de Pablo Neruda.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País de origen de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Aconcagua",
+      "type": "WORK",
+      "forms": [
+        "Aconcagua"
+      ],
+      "known_as": null,
+      "description": "Disco de Los Jaivas editado en 1982.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Obras de Violeta Parra",
+      "type": "WORK",
+      "forms": [
+        "Obras de Violeta Parra",
+        "el disco larga duración Obras de Violeta Parra"
+      ],
+      "known_as": null,
+      "description": "Disco de Los Jaivas grabado en 1984 para el sello Sony.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e32"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Violeta Parra",
+      "type": "PERSON",
+      "forms": [
+        "Violeta Parra"
+      ],
+      "known_as": null,
+      "description": "Folklorista chilena cuya obra versionó Los Jaivas en el disco Obras de Violeta Parra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e33",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": "País donde murió Gabriel Parra en un accidente automovilístico en 1988.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Juanita Parra",
+      "type": "PERSON",
+      "forms": [
+        "Juanita",
+        "su hija, Juanita",
+        "su hija Juanita"
+      ],
+      "known_as": null,
+      "description": "Hija de Gabriel Parra, lo reemplazó en los tambores de Los Jaivas tras su muerte.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Juanita Parra'"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "Si tú no estás",
+      "type": "WORK",
+      "forms": [
+        "Si tú no estás",
+        "el disco homenaje Si tú no estás",
+        "el disco larga duración Si tú no estás"
+      ],
+      "known_as": null,
+      "description": "Disco de Los Jaivas de 1989, homenaje al baterista fallecido Gabriel Parra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Hijos de la Tierra",
+      "type": "WORK",
+      "forms": [
+        "Hijos de la Tierra"
+      ],
+      "known_as": null,
+      "description": "Obra de Los Jaivas de su etapa posterior a Si tú no estás.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Mamalluca",
+      "type": "WORK",
+      "forms": [
+        "Mamalluca (sinfónica)",
+        "Mamalluca"
+      ],
+      "known_as": null,
+      "description": "Primera obra de Los Jaivas junto a una orquesta sinfónica, editada en 2000.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Arrebol",
+      "type": "WORK",
+      "forms": [
+        "Arrebol"
+      ],
+      "known_as": null,
+      "description": "Obra de Los Jaivas de su etapa posterior a Si tú no estás.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Raúl Ruiz",
+      "type": "PERSON",
+      "forms": [
+        "Raúl Ruiz"
+      ],
+      "known_as": null,
+      "description": "Director de cine chileno de la película Palomita Blanca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e40",
+      "name": "Palomita Blanca",
+      "type": "WORK",
+      "forms": [
+        "la película de Raúl Ruiz, Palomita Blanca",
+        "Palomita Blanca"
+      ],
+      "known_as": null,
+      "description": "Película de Raúl Ruiz cuya música, compuesta por Los Jaivas, se editó en 1992.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Sony",
+      "type": "ORG",
+      "forms": [
+        "el sello Sony"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico para el cual Los Jaivas grabaron Obras de Violeta Parra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "IRT",
+      "type": "ORG",
+      "forms": [
+        "el sello IRT"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico que editó el primer disco de distribución masiva de Los Jaivas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "teatro Caupolicán",
+      "type": "PLACE",
+      "forms": [
+        "el teatro Caupolicán"
+      ],
+      "known_as": null,
+      "description": "Teatro de Santiago donde Los Jaivas realizaron dos presentaciones en 1981.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Festival de Piedra Roja",
+      "type": "EVENT",
+      "forms": [
+        "el Festival de Piedra Roja"
+      ],
+      "known_as": null,
+      "description": "Festival de rock realizado en Santiago, donde Los Jaivas se presentaron en octubre de 1970.",
+      "time": {
+        "value": "1970-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Octubre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena donde se realizó el Festival de Piedra Roja y las presentaciones en el teatro Caupolicán.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Neruda"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno cuyas letras fueron usadas en Alturas de Macchu Picchu.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "Aurora Alquinta",
+      "type": "PERSON",
+      "forms": [
+        "Aurora"
+      ],
+      "known_as": null,
+      "description": "Hija de Eduardo Alquinta, participó en las actuaciones de Los Jaivas desde 2003.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Aurora Alquinta'"
+      ]
+    },
+    {
+      "id": "e48",
+      "name": "Eloy Alquinta",
+      "type": "PERSON",
+      "forms": [
+        "Eloy",
+        "Eloy Alquinta"
+      ],
+      "known_as": null,
+      "description": "Hijo de Eduardo Alquinta, participó en las actuaciones de Los Jaivas y murió en 2003.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "hicieron su aparición en",
+      "predicate": "hacer su aparición en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la escena musical nacional"
+        }
+      ],
+      "time": {
+        "value": "1960",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 139,
+        "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1960' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "hicieron su aparición en",
+      "predicate": "hacer su aparición en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la escena musical nacional"
+        }
+      ],
+      "time": {
+        "value": "1960",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 139,
+        "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1960' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "hicieron su aparición en",
+      "predicate": "hacer su aparición en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la escena musical nacional"
+        }
+      ],
+      "time": {
+        "value": "1960",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 139,
+        "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1960' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "hicieron su aparición en",
+      "predicate": "hacer su aparición en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la escena musical nacional"
+        }
+      ],
+      "time": {
+        "value": "1960",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 139,
+        "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1960' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "hicieron su aparición en",
+      "predicate": "hacer su aparición en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la escena musical nacional"
+        }
+      ],
+      "time": {
+        "value": "1960",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 139,
+        "text": "En la década de 1960, Gabriel, Eduardo y Claudio Parra, Eduardo Alquinta y Mario Mutis hicieron su aparición en la escena musical nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1960' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "se presentaron en",
+      "predicate": "presentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1963/1970",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es el conjunto (entonces High Bass); el lapso se acota entre su fundación y el cambio de nombre.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 140,
+        "char_end": 386,
+        "text": "Bajo el nombre High Bass y con un repertorio inicialmente popular, que pronto evolucionó hacia el rock progresivo junto con la incorporación de instrumentos y ritmos latinoamericanos, se presentaron en distintos locales y fiestas de Viña del Mar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Bajo el nombre High Bass",
+      "predicate": "presentarse bajo el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1963/1970",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es el conjunto; el lapso se acota entre su fundación y el cambio de nombre.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 140,
+        "char_end": 386,
+        "text": "Bajo el nombre High Bass y con un repertorio inicialmente popular, que pronto evolucionó hacia el rock progresivo junto con la incorporación de instrumentos y ritmos latinoamericanos, se presentaron en distintos locales y fiestas de Viña del Mar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tenían",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965/1970",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "desde hace un lustro"
+      },
+      "confidence": 0.6,
+      "notes": "El nombre inglés que tenían es High Bass; el sujeto elidido es el conjunto. El lapso se calcula hacia atrás desde el cambio de nombre de 1970.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 387,
+        "char_end": 556,
+        "text": "Esa evolución musical y personal, que llevó todo un sentido de búsqueda de la identidad continental, no se condecía con el nombre inglés que tenían desde hace un lustro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "castellanizaron su nombre a",
+      "predicate": "castellanizar su nombre a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto elidido es el conjunto, que castellanizó su nombre (High Bass) a Los Jaivas; el año se deduce de la primera presentación con el nuevo nombre.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 557,
+        "char_end": 752,
+        "text": "Fue así como castellanizaron su nombre a Los Jaivas, nombre con el que se presentaron por primera vez en mayo de 1970, en la sala de La Reforma de la Facultad de Artes de la Universidad de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e1 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "se presentaron por primera vez en",
+      "predicate": "presentarse por primera vez en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en mayo de 1970"
+      },
+      "confidence": 0.9,
+      "notes": "Se presentaron con el nombre Los Jaivas.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 557,
+        "char_end": 752,
+        "text": "Fue así como castellanizaron su nombre a Los Jaivas, nombre con el que se presentaron por primera vez en mayo de 1970, en la sala de La Reforma de la Facultad de Artes de la Universidad de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "grabaron",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1971"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 887,
+        "char_end": 1161,
+        "text": "En 1971 grabaron su primer disco de larga duración, El Volantín, marcado por un sonido sicodélico y de abundantes improvisaciones, sin embargo la consagración masiva se produjo al año siguiente con la grabación del single que incluía los temas \"Ayer caché\" y \"Todos juntos\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la grabación del single que incluía",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "al año siguiente"
+      },
+      "confidence": 0.7,
+      "notes": "El single grabado al año siguiente incluía el tema \"Ayer caché\".",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 887,
+        "char_end": 1161,
+        "text": "En 1971 grabaron su primer disco de larga duración, El Volantín, marcado por un sonido sicodélico y de abundantes improvisaciones, sin embargo la consagración masiva se produjo al año siguiente con la grabación del single que incluía los temas \"Ayer caché\" y \"Todos juntos\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la grabación del single que incluía",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "al año siguiente"
+      },
+      "confidence": 0.7,
+      "notes": "El single grabado al año siguiente incluía el tema \"Todos juntos\".",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 887,
+        "char_end": 1161,
+        "text": "En 1971 grabaron su primer disco de larga duración, El Volantín, marcado por un sonido sicodélico y de abundantes improvisaciones, sin embargo la consagración masiva se produjo al año siguiente con la grabación del single que incluía los temas \"Ayer caché\" y \"Todos juntos\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se transformaría en la primera canción de rock con identidad nacional en ocupar",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer lugar en los ranking de popularidad en las radios"
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "\"Esta última\" es la canción \"Todos juntos\"; el año se deduce de que la consagración fue al año siguiente de 1971.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1162,
+        "char_end": 1445,
+        "text": "Esta última se transformaría en la primera canción de rock con identidad nacional en ocupar el primer lugar en los ranking de popularidad en las radios, y fue editada el año siguiente en un LP conocido vulgarmente como \"La ventana\", aunque su nombre real era simplemente, Los Jaivas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue editada el año siguiente en",
+      "predicate": "ser editado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "el año siguiente"
+      },
+      "confidence": 0.6,
+      "notes": "\"Esta última\" es \"Todos juntos\"; el LP es conocido vulgarmente como \"La ventana\", aunque su nombre real era Los Jaivas.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1162,
+        "char_end": 1445,
+        "text": "Esta última se transformaría en la primera canción de rock con identidad nacional en ocupar el primer lugar en los ranking de popularidad en las radios, y fue editada el año siguiente en un LP conocido vulgarmente como \"La ventana\", aunque su nombre real era simplemente, Los Jaivas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "partieron al extranjero",
+      "predicate": "partir al extranjero",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se toma de la cronología (1973 Se van de Chile).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1447,
+        "char_end": 1612,
+        "text": "Debido al golpe de Estado y la instauración de la dictadura del General Augusto Pinochet, Los Jaivas partieron al extranjero, instalándose inicialmente en Argentina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instalándose inicialmente en",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se toma de la cronología (1973 Se van de Chile rumbo a Argentina).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1447,
+        "char_end": 1612,
+        "text": "Debido al golpe de Estado y la instauración de la dictadura del General Augusto Pinochet, Los Jaivas partieron al extranjero, instalándose inicialmente en Argentina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la instauración de la dictadura del",
+      "predicate": "instaurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la dictadura"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El golpe de Estado y la instauración de la dictadura se fechan por el exilio del grupo, en 1973.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1447,
+        "char_end": 1612,
+        "text": "Debido al golpe de Estado y la instauración de la dictadura del General Augusto Pinochet, Los Jaivas partieron al extranjero, instalándose inicialmente en Argentina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "produjeron tres discos",
+      "predicate": "producir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "El Indio (1976)"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "produjeron tres discos",
+      "predicate": "producir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "editado recién en 1979"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "produjeron tres discos",
+      "predicate": "producir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "La canción de Sur (1977)"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En dicho país",
+      "predicate": "producir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"Dicho país\" es Argentina; el lapso cubre los años de los tres discos.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la participación de",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Julio Anderson participó primero, en vez de Mario Mutis, en la producción de los tres discos.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la participación de",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la participación de",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pájaro Canzani, después",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Pájaro Canzani participó después de Julio Anderson en la producción de los tres discos.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pájaro Canzani, después",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pájaro Canzani, después",
+      "predicate": "participar en la producción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en vez de",
+      "predicate": "reemplazar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976/1977",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Julio Anderson participó en vez de Mario Mutis.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "en vez de",
+      "predicate": "reemplazar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pájaro Canzani participó después de Julio Anderson, en vez de Mario Mutis.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "con la cooperación del",
+      "predicate": "cooperar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Manduka cooperó en Los sueños de América.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1613,
+        "char_end": 1943,
+        "text": "En dicho país, con la participación de Julio Anderson, primero, y Pájaro Canzani, después, en vez de Mario Mutis, produjeron tres discos: uno conocido como El Indio (1976), otro con la cooperación del músico brasileño Manduka, llamado Los sueños de América (editado recién en 1979), y un tercero titulado La canción de Sur (1977).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el conjunto partió a Europa",
+      "predicate": "partir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1977"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido es Los Jaivas.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2248,
+        "char_end": 2481,
+        "text": "En 1977 luego de sufrir los rigores del régimen militar del país trasandino, el conjunto partió a Europa, recorriendo todo el continente y llevando una vida en comunidad, hecho que los distinguió como exponentes del hippismo chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevando una vida en comunidad",
+      "predicate": "llevar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una vida en comunidad"
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1977"
+      },
+      "confidence": 0.85,
+      "notes": "Gerundio de paso referido al conjunto; la valoración ('hecho que los distinguió como exponentes del hippismo chileno') no se extrae.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2248,
+        "char_end": 2481,
+        "text": "En 1977 luego de sufrir los rigores del régimen militar del país trasandino, el conjunto partió a Europa, recorriendo todo el continente y llevando una vida en comunidad, hecho que los distinguió como exponentes del hippismo chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Instalados en Francia",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977/1981",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Instalados en Francia"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso; acotado entre la partida a Europa (1977) y la grabación de Alturas de Macchu Picchu (1981).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2482,
+        "char_end": 2629,
+        "text": "Instalados en Francia, concibieron, compusieron y grabaron Alturas de Macchu Picchu, una de las obras mayores del rock y la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concibieron, compusieron y grabaron",
+      "predicate": "concebir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas. La fecha viene de la cronología (unidad 30).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2482,
+        "char_end": 2629,
+        "text": "Instalados en Francia, concibieron, compusieron y grabaron Alturas de Macchu Picchu, una de las obras mayores del rock y la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concibieron, compusieron y grabaron",
+      "predicate": "componer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas. La fecha viene de la cronología (unidad 30).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2482,
+        "char_end": 2629,
+        "text": "Instalados en Francia, concibieron, compusieron y grabaron Alturas de Macchu Picchu, una de las obras mayores del rock y la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concibieron, compusieron y grabaron",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas. La fecha viene de la cronología (unidad 30).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2482,
+        "char_end": 2629,
+        "text": "Instalados en Francia, concibieron, compusieron y grabaron Alturas de Macchu Picchu, una de las obras mayores del rock y la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "De vuelta en Chile",
+      "predicate": "volver a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984/1985",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "De vuelta en Chile"
+      },
+      "confidence": 0.8,
+      "notes": "El regreso se sitúa después de las ediciones de 1982 y 1984; rango acotado por esos hechos.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2631,
+        "char_end": 2790,
+        "text": "De vuelta en Chile, luego de las ediciones de los discos Aconcagua (1982) y Obras de Violeta Parra (1984), entre otros, el conjunto sufrió una notable pérdida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "las ediciones de los discos Aconcagua (1982)",
+      "predicate": "ser editado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1982",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1982)"
+      },
+      "confidence": 0.9,
+      "notes": "Hecho de paso en una construcción nominal; la fecha va en paréntesis junto al título.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2631,
+        "char_end": 2790,
+        "text": "De vuelta en Chile, luego de las ediciones de los discos Aconcagua (1982) y Obras de Violeta Parra (1984), entre otros, el conjunto sufrió una notable pérdida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las ediciones de los discos ... Obras de Violeta Parra (1984)",
+      "predicate": "ser editado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1984)"
+      },
+      "confidence": 0.9,
+      "notes": "Hecho de paso en una construcción nominal.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2631,
+        "char_end": 2790,
+        "text": "De vuelta en Chile, luego de las ediciones de los discos Aconcagua (1982) y Obras de Violeta Parra (1984), entre otros, el conjunto sufrió una notable pérdida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'las ediciones de los discos ... Obras de Violeta Parra (1984)'"
+      ]
+    },
+    {
+      "predicate_text": "murió en un accidente automovilístico en Perú",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1988",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "El año 1988"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2791,
+        "char_end": 2864,
+        "text": "El año 1988 murió en un accidente automovilístico en Perú, Gabriel Parra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "murió en un accidente automovilístico en Perú",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un accidente automovilístico"
+        }
+      ],
+      "time": {
+        "value": "1988",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "El año 1988"
+      },
+      "confidence": 0.9,
+      "notes": "El accidente no es entidad; queda como literal.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2791,
+        "char_end": 2864,
+        "text": "El año 1988 murió en un accidente automovilístico en Perú, Gabriel Parra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se recompuso con la presencia de su hija, Juanita, en los tambores",
+      "predicate": "recomponerse con la presencia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1988/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'Su hija' se resuelve por contexto como Juanita Parra, hija de Gabriel Parra; el proceso comienza tras la muerte de este en 1988.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2865,
+        "char_end": 3035,
+        "text": "El hecho determinó una profunda reestructuración del grupo en todos los aspectos, hasta que finalmente se recompuso con la presencia de su hija, Juanita, en los tambores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se recompuso con la presencia de su hija, Juanita, en los tambores",
+      "predicate": "tocar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los tambores"
+        }
+      ],
+      "time": {
+        "value": "1988/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'En los tambores' indica el instrumento de Juanita Parra en el grupo.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2865,
+        "char_end": 3035,
+        "text": "El hecho determinó una profunda reestructuración del grupo en todos los aspectos, hasta que finalmente se recompuso con la presencia de su hija, Juanita, en los tambores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Grabaron así el disco homenaje Si tú no estás",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1989",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas. La fecha viene de la cronología (unidad 33).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3036,
+        "char_end": 3152,
+        "text": "Grabaron así el disco homenaje Si tú no estás, cuyo sonido marcó una diferencia con respecto a las obras anteriores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La producción de Los Jaivas continuó con obras como",
+      "predicate": "continuar la producción con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'la producción de' pasa al predicado; una tripleta por cada obra coordinada.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3154,
+        "char_end": 3340,
+        "text": "La producción de Los Jaivas continuó con obras como Hijos de la Tierra, Mamalluca (sinfónica) y Arrebol; pero cinco años después la tragedia se repetía con la muerte de Eduardo Alquinta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La producción de Los Jaivas continuó con obras como",
+      "predicate": "continuar la producción con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; obra coordinada.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3154,
+        "char_end": 3340,
+        "text": "La producción de Los Jaivas continuó con obras como Hijos de la Tierra, Mamalluca (sinfónica) y Arrebol; pero cinco años después la tragedia se repetía con la muerte de Eduardo Alquinta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La producción de Los Jaivas continuó con obras como",
+      "predicate": "continuar la producción con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; obra coordinada.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3154,
+        "char_end": 3340,
+        "text": "La producción de Los Jaivas continuó con obras como Hijos de la Tierra, Mamalluca (sinfónica) y Arrebol; pero cinco años después la tragedia se repetía con la muerte de Eduardo Alquinta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la tragedia se repetía con la muerte de Eduardo Alquinta",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "cinco años después"
+      },
+      "confidence": 0.9,
+      "notes": "La muerte de Alquinta, elidida como participante; el año se resuelve con la cronología ([37] 2003).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3154,
+        "char_end": 3340,
+        "text": "La producción de Los Jaivas continuó con obras como Hijos de la Tierra, Mamalluca (sinfónica) y Arrebol; pero cinco años después la tragedia se repetía con la muerte de Eduardo Alquinta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nace",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1963",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1963"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 85,
+        "text": "1963\nNace en Viña del Mar el conjunto Los Jaivas, con el nombre original de High Bass",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con el nombre original de",
+      "predicate": "tener el nombre original de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1963",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1963"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 85,
+        "text": "1963\nNace en Viña del Mar el conjunto Los Jaivas, con el nombre original de High Bass",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se encauzan definitivamente en",
+      "predicate": "encauzarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el rock progresivo con raíces latinoamericanas"
+        }
+      ],
+      "time": {
+        "value": "1969",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1969"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas, por el contexto de la cronología.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 87,
+        "char_end": 169,
+        "text": "1969\nSe encauzan definitivamente en el rock progresivo con raíces latinoamericanas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se presentan en",
+      "predicate": "presentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Octubre"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 171,
+        "char_end": 240,
+        "text": "1970\nOctubre. Se presentan en el Festival de Piedra Roja, en Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se presentan",
+      "predicate": "realizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Octubre"
+      },
+      "confidence": 0.85,
+      "notes": "El Festival de Piedra Roja se realiza en Santiago.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 171,
+        "char_end": 240,
+        "text": "1970\nOctubre. Se presentan en el Festival de Piedra Roja, en Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1971"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 242,
+        "char_end": 296,
+        "text": "1971\nGraban su primer disco, conocido como El Volantín",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 298,
+        "char_end": 356,
+        "text": "1972\nGraban en un disco sencillo la canción \"Todos Juntos\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban en",
+      "predicate": "grabar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un disco sencillo"
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 298,
+        "char_end": 356,
+        "text": "1972\nGraban en un disco sencillo la canción \"Todos Juntos\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se van de",
+      "predicate": "irse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 358,
+        "char_end": 396,
+        "text": "1973\nSe van de Chile rumbo a Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se van",
+      "predicate": "irse rumbo a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 358,
+        "char_end": 396,
+        "text": "1973\nSe van de Chile rumbo a Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece en",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el mercado"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 398,
+        "char_end": 512,
+        "text": "1973\nAparece en el mercado el primer disco larga duración de distribución masiva, Los Jaivas, editado el sello IRT",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editado",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso; el editor es el sello IRT.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 398,
+        "char_end": 512,
+        "text": "1973\nAparece en el mercado el primer disco larga duración de distribución masiva, Los Jaivas, editado el sello IRT",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fijan su residencia en",
+      "predicate": "fijar su residencia en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1977"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 514,
+        "char_end": 566,
+        "text": "1977\nFijan su residencia en Francia. Recorren Europa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Recorren",
+      "predicate": "recorrer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1977",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1977"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 514,
+        "char_end": 566,
+        "text": "1977\nFijan su residencia en Francia. Recorren Europa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realizan",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos apoteósicas presentaciones"
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 568,
+        "char_end": 648,
+        "text": "1981\nRealizan dos apoteósicas presentaciones en el teatro Caupolicán de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realizan",
+      "predicate": "realizar presentaciones en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: el sustantivo principal 'presentaciones' pasa al predicado.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 568,
+        "char_end": 648,
+        "text": "1981\nRealizan dos apoteósicas presentaciones en el teatro Caupolicán de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "graban",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 650,
+        "char_end": 751,
+        "text": "1981\nLos Jaivas graban el disco Alturas de Macchu Picchu, con letras de Pablo Neruda. Vuelven a Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con letras de",
+      "predicate": "tener letras de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 650,
+        "char_end": 751,
+        "text": "1981\nLos Jaivas graban el disco Alturas de Macchu Picchu, con letras de Pablo Neruda. Vuelven a Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Vuelven a",
+      "predicate": "volver a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1981",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1981"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 650,
+        "char_end": 751,
+        "text": "1981\nLos Jaivas graban el disco Alturas de Macchu Picchu, con letras de Pablo Neruda. Vuelven a Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 753,
+        "char_end": 831,
+        "text": "1984\nGraban para el sello Sony, el disco larga duración Obras de Violeta Parra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban para",
+      "predicate": "grabar para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 753,
+        "char_end": 831,
+        "text": "1984\nGraban para el sello Sony, el disco larga duración Obras de Violeta Parra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1988",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1988"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 833,
+        "char_end": 940,
+        "text": "1988\nMuere el baterista Gabriel Parra en un accidente automovilístico en Perú. Lo reemplaza su hija Juanita",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un accidente automovilístico"
+        }
+      ],
+      "time": {
+        "value": "1988",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1988"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 833,
+        "char_end": 940,
+        "text": "1988\nMuere el baterista Gabriel Parra en un accidente automovilístico en Perú. Lo reemplaza su hija Juanita",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Lo reemplaza",
+      "predicate": "reemplazar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1988",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1988"
+      },
+      "confidence": 0.9,
+      "notes": "'su hija Juanita' es Juanita Parra, hija de Gabriel Parra.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 833,
+        "char_end": 940,
+        "text": "1988\nMuere el baterista Gabriel Parra en un accidente automovilístico en Perú. Lo reemplaza su hija Juanita",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "Editan",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1989",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1989"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 942,
+        "char_end": 1028,
+        "text": "1989\nEditan el disco larga duración Si tú no estás, en homenaje al baterista fallecido",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en homenaje al",
+      "predicate": "ser homenaje a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1989",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1989"
+      },
+      "confidence": 0.9,
+      "notes": "'el baterista fallecido' es Gabriel Parra.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 942,
+        "char_end": 1028,
+        "text": "1989\nEditan el disco larga duración Si tú no estás, en homenaje al baterista fallecido",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se edita",
+      "predicate": "ser editado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1992",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1992"
+      },
+      "confidence": 0.9,
+      "notes": "El disco editado es Palomita Blanca, con la música de la película homónima.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1030,
+        "char_end": 1132,
+        "text": "1992\nSe edita, después de 19 años, el disco con la música de la película de Raúl Ruiz, Palomita Blanca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la música de",
+      "predicate": "tener la música de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1992",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1992"
+      },
+      "confidence": 0.7,
+      "notes": "El disco y la película comparten denominación en el inventario (e40).",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1030,
+        "char_end": 1132,
+        "text": "1992\nSe edita, después de 19 años, el disco con la música de la película de Raúl Ruiz, Palomita Blanca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e40 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "Graban",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su primera obra"
+        }
+      ],
+      "time": {
+        "value": "2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2000"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Los Jaivas.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1134,
+        "char_end": 1221,
+        "text": "2000\nGraban su primera obra junto a una orquesta sinfónica. El disco se llama Mamalluca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Graban",
+      "predicate": "grabar junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una orquesta sinfónica"
+        }
+      ],
+      "time": {
+        "value": "2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2000"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1134,
+        "char_end": 1221,
+        "text": "2000\nGraban su primera obra junto a una orquesta sinfónica. El disco se llama Mamalluca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se llama",
+      "predicate": "llamarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2000"
+      },
+      "confidence": 0.85,
+      "notes": "El disco grabado junto a la orquesta es Mamalluca.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1134,
+        "char_end": 1221,
+        "text": "2000\nGraban su primera obra junto a una orquesta sinfónica. El disco se llama Mamalluca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sufre",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una importante reestructuración"
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2003"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1223,
+        "char_end": 1367,
+        "text": "2003\nEl grupo sufre, por las circunstancias, una importante reestructuración. Participan en las actuaciones los hijos de Alquinta, Aurora y Eloy",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participan en",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las actuaciones"
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2003"
+      },
+      "confidence": 0.9,
+      "notes": "'los hijos de Alquinta, Aurora y Eloy': una tripleta por participante.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1223,
+        "char_end": 1367,
+        "text": "2003\nEl grupo sufre, por las circunstancias, una importante reestructuración. Participan en las actuaciones los hijos de Alquinta, Aurora y Eloy",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participan en",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las actuaciones"
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2003"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1223,
+        "char_end": 1367,
+        "text": "2003\nEl grupo sufre, por las circunstancias, una importante reestructuración. Participan en las actuaciones los hijos de Alquinta, Aurora y Eloy",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2003-01-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "2003 16 de enero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1369,
+        "char_end": 1458,
+        "text": "2003\n16 de enero. Muere el guitarrista y vocalista de Los Jaivas, Eduardo \"Gato\" Alquinta",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2003"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 1460,
+        "char_end": 1484,
+        "text": "2003\nMuere Eloy Alquinta",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    }
+  ],
+  "coverage": {
+    "n_units": 39,
+    "answered": 39,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

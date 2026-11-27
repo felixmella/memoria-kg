@@ -1,0 +1,2886 @@
+{
+  "source": {
+    "doc_id": "La reconquista española (1814-1817)",
+    "article_id": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3671.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La reconquista española (1814-1817)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 13,
+        "n_chars": 2527,
+        "text_sha1": "2e48e0e58c9bcb491c41227eb50b9064cfe930b0"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La reconquista española (1814-1817)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 13,
+        "n_units": 11,
+        "n_chars": 1405,
+        "text_sha1": "68dc06c8cf35daac7e03f8265f818231743fc074"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:08:19+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 24,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La reconquista española (1814-1817)",
+      "document_digest": "50a3d46f98f5",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "a338bda593e2592a9ec7c439fd176733",
+        "started_at": "2026-11-26T21:33:52+00:00",
+        "cost": 0.000999,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "c9ef9df1eb2ca543e487e05b8a2d17f5",
+    "failures": [
+      {
+        "units": [
+          0
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua y su posterior victoria en la batalla de Chacabuco'\n{\"unit\": 0, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"ha sido denominada\", \"predicate\": \"ser denominado\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua y su posterior victoria en la batalla de Chacabuco\"}, \"time\": {\"value\": \"1814/1817\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"El denominador es 'la historiografía nacional', que no es entidad; el período se acota por las fechas del propio documento.\"}, {\"predicate_text\": \"comprendido entre\", \"predicate\": \"comprender\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1814-10\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 1 y 2 de octubre de 1814\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"comprendido entre\", \"predicate\": \"comprender\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e3\", \"literal\": null}, \"time\": {\"value\": \"1817-02-12\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 12 de febrero de 1817\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"en Rancagua\", \"predicate\": \"ocurrir en\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": \"1814-10-01/1814-10-02\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 1 y 2 de octubre de 1814\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'decreta el sometimiento... de ceñirse a \"un régimen claustral\"'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"emitidas por Mariano Osorio\", \"predicate\": \"emitir\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1815\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1815\"}, \"confidence\": 0.85, \"notes\": \"Las disposiciones emanadas del Reglamento de Policía fueron emitidas por Osorio.\"}, {\"predicate_text\": \"decreta el sometimiento para la población de Santiago\", \"predicate\": \"decretar el sometimiento de\", \"sujeto\": {\"entity\": \"e30\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1815\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1815\"}, \"confidence\": 0.75, \"notes\": \"Regla 4: 'población de Santiago' es forma de e19; el sustantivo 'sometimiento' pasa al predicado.\"}, {\"predicate_text\": \"decreta el sometimiento... de ceñirse a \\\"un régimen claustral\\\"\", \"predicate\": \"decretar\", \"sujeto\": {\"entity\": \"e30\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"ceñirse a \\\"un régimen claustral\\\"\"}, \"time\": {\"value\": \"1815\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1815\"}, \"confidence\": 0.7, \"notes\": \"El contenido de la disposición como literal.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "prompt_tokens": 5933,
+        "cached_tokens": 0,
+        "completion_tokens": 6083,
+        "cost": 0.0023588700000000003,
+        "entities": 1,
+        "statements": 29,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 5949,
+        "cached_tokens": 5760,
+        "completion_tokens": 1989,
+        "cost": 0.0007173900000000001,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "prompt_tokens": 5973,
+        "cached_tokens": 5760,
+        "completion_tokens": 4092,
+        "cost": 0.00135045,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          0
+        ],
+        "prompt_tokens": 5943,
+        "cached_tokens": 5760,
+        "completion_tokens": 671,
+        "cost": 0.00032145,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          18
+        ],
+        "prompt_tokens": 5943,
+        "cached_tokens": 5760,
+        "completion_tokens": 494,
+        "cost": 0.00026835,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 263,
+      "text": "La Reconquista española ha sido denominada por la historiografía nacional como el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua, el 1 y 2 de octubre de 1814, y su posterior victoria en la batalla de Chacabuco, el 12 de febrero de 1817.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 265,
+      "char_end": 474,
+      "text": "Tras la derrota en Rancagua, que significó el exilio de los restos del ejército patriota al otro lado de los Andes, el jefe militar realista Mariano Osorio asumió el mando del país con el título de gobernador.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 475,
+      "char_end": 703,
+      "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 704,
+      "char_end": 912,
+      "text": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 914,
+      "char_end": 961,
+      "text": "La represión sobre los patriotas fue inmediata.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 962,
+      "char_end": 1199,
+      "text": "Se impuso el toque de queda y se ordenó el arresto de las personas que habían participado en la causa patriota, siendo unos cuarenta de ellos remitidos al archipiélago de Juan Fernández, mientras que otros fueron desterrados de Santiago.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1200,
+      "char_end": 1333,
+      "text": "Asimismo, en el aspecto económico, a muchos patriotas se les confiscaron sus bienes o se vieron obligados a pagar préstamos forzosos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1335,
+      "char_end": 1428,
+      "text": "En diciembre de 1815 llegó a Chile para asumir como nuevo Gobernador Casimiro Marcó del Pont.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1429,
+      "char_end": 1634,
+      "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1635,
+      "char_end": 1804,
+      "text": "Entre los guerrilleros destacaron las acciones de Manuel Rodríguez y José Miguel Neira, quienes movilizando montoneras mantuvieron la causa de la independencia de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1805,
+      "char_end": 2150,
+      "text": "La resistencia a la restauración española y la certeza del avance de los preparativos de un ejército invasor al otro lado de los Andes, llevaron a Marcó del Pont a extremar sus medidas de vigilancia y de represión, situación que devino en un desprestigio de su gobierno y en una abierta simpatía por la causa patriota entre la población chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2152,
+      "char_end": 2359,
+      "text": "A principios de 1817 el Ejército Libertador cruzó los Andes por los gélidos pasos montañosos, produciéndose el enfrentamiento entre las fuerzas realistas y patriotas al norte de Santiago, en febrero de 1817.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2360,
+      "char_end": 2526,
+      "text": "Dos días después, las tropas al mando de San Martín y O'Higgins entraron a la ciudad aclamados por la población, llegando a su fin la denominada reconquista española.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 132,
+      "text": "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 134,
+      "char_end": 308,
+      "text": "1814\n8 de noviembre. Se establece, por decreto real, la obligatoriedad de portar pasaporte para poder salir a una distancia mayor de 6 leguas del lugar de residencia habitual",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 310,
+      "char_end": 410,
+      "text": "1814\n8 de octubre. Se prohíbe la reunión pública de más de tres españoles y se impone toque de queda",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 412,
+      "char_end": 522,
+      "text": "1814\n5 de octubre. Mariano Osorio y sus tropas entran a Santiago restaurando el poder de la Monarquía Española",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 524,
+      "char_end": 654,
+      "text": "1814\n11 de noviembre. Se publica el primer número del periódico Gaceta del Rey de acuerdo a la ordenanza emanada de Mariano Osorio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 656,
+      "char_end": 827,
+      "text": "1815\nDisposiciones emanadas del Reglamento de Policía emitidas por Mariano Osorio decreta el sometimiento para la población de Santiago de ceñirse a \"un régimen claustral\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 829,
+      "char_end": 928,
+      "text": "1815\nDiciembre. Asume como nuevo Gobernador Casimiro Marco del Pont, en reemplazo de Mariano Osorio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 930,
+      "char_end": 1082,
+      "text": "1815\n12 de junio. Por real orden se aprueba el confinamiento en la isla de Juan Fernández de los reos más comprometidos en la revolución independentista",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 1084,
+      "char_end": 1173,
+      "text": "1817\n14 de febrero. El Ejército Libertador ingresa a Santiago en medio del fervor popular",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 1175,
+      "char_end": 1279,
+      "text": "1817\n16 de febrero. Un Cabildo Abierto en Santiago nombra a Bernardo O'Higgins Director Supremo de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 1281,
+      "char_end": 1404,
+      "text": "1817\n12 de febrero. Batalla de Chacabuco, el Ejército Libertador derrota a las fuerzas españolas de Casimiro Marco del Pont",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Reconquista española",
+      "type": "EVENT",
+      "forms": [
+        "La Reconquista española",
+        "reconquista española",
+        "denominada reconquista española"
+      ],
+      "known_as": null,
+      "description": "Período de restauración del dominio español en Chile entre 1814 y 1817.",
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1814 ... 1817"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "batalla de Rancagua",
+      "type": "EVENT",
+      "forms": [
+        "derrota de las fuerzas patriotas en Rancagua",
+        "derrota en Rancagua",
+        "Batalla de Rancagua"
+      ],
+      "known_as": null,
+      "description": "Batalla librada el 1 y 2 de octubre de 1814, donde las tropas realistas derrotaron a las patriotas.",
+      "time": {
+        "value": "1814-10-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 1 y 2 de octubre de 1814"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e4"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "batalla de Chacabuco",
+      "type": "EVENT",
+      "forms": [
+        "batalla de Chacabuco",
+        "Batalla de Chacabuco"
+      ],
+      "known_as": null,
+      "description": "Batalla del 12 de febrero de 1817 en que el Ejército Libertador derrotó a las fuerzas españolas.",
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 12 de febrero de 1817"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Rancagua",
+      "type": "PLACE",
+      "forms": [
+        "Rancagua"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Chile, escenario de la batalla de 1814.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "ejército patriota",
+      "type": "ORG",
+      "forms": [
+        "restos del ejército patriota",
+        "tropas patriotas"
+      ],
+      "known_as": null,
+      "description": "Fuerzas patriotas chilenas derrotadas en Rancagua y exiliadas a Mendoza.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "los Andes",
+      "type": "PLACE",
+      "forms": [
+        "los Andes",
+        "pasos montañosos"
+      ],
+      "known_as": null,
+      "description": "Cordillera de los Andes, cruzada por el Ejército Libertador en 1817.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Mariano Osorio",
+      "type": "PERSON",
+      "forms": [
+        "Mariano Osorio",
+        "jefe militar realista Mariano Osorio"
+      ],
+      "known_as": null,
+      "description": "Jefe militar realista, gobernador de Chile durante el inicio de la Reconquista.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "gobernador",
+      "type": "ROLE",
+      "forms": [
+        "gobernador",
+        "Gobernador"
+      ],
+      "known_as": null,
+      "description": "Cargo de gobernador de Chile durante la Reconquista española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Virrey del Perú",
+      "type": "ROLE",
+      "forms": [
+        "Virrey del Perú"
+      ],
+      "known_as": null,
+      "description": "Cargo de virrey del Virreinato del Perú.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "Fernando de Abascal",
+      "type": "PERSON",
+      "forms": [
+        "Fernando de Abascal"
+      ],
+      "known_as": null,
+      "description": "Virrey del Perú que emprendió la campaña de contrarrevolución en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Fernando VII",
+      "type": "PERSON",
+      "forms": [
+        "rey Fernando VII"
+      ],
+      "known_as": null,
+      "description": "Rey de España, repuesto en el trono tras la caída de Napoleón.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "Reino al que pertenecía Chile durante la Colonia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Napoleón",
+      "type": "PERSON",
+      "forms": [
+        "Napoleón"
+      ],
+      "known_as": null,
+      "description": "Napoleón Bonaparte, cuya caída permitió la restauración de Fernando VII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "José Miguel Carrera",
+      "type": "PERSON",
+      "forms": [
+        "José Miguel Carrera"
+      ],
+      "known_as": null,
+      "description": "Dirigente patriota chileno de la independencia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Bernardo O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Bernardo O'Higgins",
+        "Bernando O'Higgins",
+        "O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Dirigente patriota chileno, luego Director Supremo de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Colonia",
+      "type": "EVENT",
+      "forms": [
+        "la Colonia"
+      ],
+      "known_as": null,
+      "description": "Período del dominio español en Chile anterior a la independencia.",
+      "time": {
+        "value": "XVI/XVIII",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "la Colonia"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "patriotas",
+      "type": "ORG",
+      "forms": [
+        "patriotas",
+        "causa patriota"
+      ],
+      "known_as": null,
+      "description": "Grupo de partidarios de la independencia de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "archipiélago de Juan Fernández",
+      "type": "PLACE",
+      "forms": [
+        "archipiélago de Juan Fernández",
+        "isla de Juan Fernández"
+      ],
+      "known_as": null,
+      "description": "Archipiélago usado como lugar de confinamiento de patriotas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "población de Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Casimiro Marcó del Pont",
+      "type": "PERSON",
+      "forms": [
+        "Casimiro Marcó del Pont",
+        "Casimiro Marco del Pont",
+        "Marcó del Pont"
+      ],
+      "known_as": null,
+      "description": "Gobernador realista de Chile desde diciembre de 1815.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Mendoza",
+      "type": "PLACE",
+      "forms": [
+        "Mendoza"
+      ],
+      "known_as": null,
+      "description": "Ciudad argentina desde donde se alentó la revolución chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "José de San Martín",
+      "type": "PERSON",
+      "forms": [
+        "José de San Martín",
+        "San Martín"
+      ],
+      "known_as": null,
+      "description": "General argentino, líder del Ejército Libertador.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Manuel Rodríguez",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Rodríguez"
+      ],
+      "known_as": null,
+      "description": "Guerrillero patriota chileno durante la Reconquista.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "José Miguel Neira",
+      "type": "PERSON",
+      "forms": [
+        "José Miguel Neira"
+      ],
+      "known_as": null,
+      "description": "Guerrillero patriota chileno que movilizó montoneras.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "montoneras",
+      "type": "ORG",
+      "forms": [
+        "montoneras"
+      ],
+      "known_as": null,
+      "description": "Guerrillas irregulares que mantuvieron la causa de la independencia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "independencia de Chile",
+      "type": "EVENT",
+      "forms": [
+        "la independencia de Chile",
+        "revolución independentista"
+      ],
+      "known_as": null,
+      "description": "Proceso de emancipación de Chile del dominio español.",
+      "time": {
+        "value": "1810/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e33"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Ejército Libertador",
+      "type": "ORG",
+      "forms": [
+        "Ejército Libertador"
+      ],
+      "known_as": null,
+      "description": "Ejército formado en Mendoza que cruzó los Andes y liberó Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Monarquía Española",
+      "type": "ORG",
+      "forms": [
+        "Monarquía Española"
+      ],
+      "known_as": null,
+      "description": "Poder monárquico español restaurado en Chile en 1814.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Gaceta del Rey",
+      "type": "WORK",
+      "forms": [
+        "periódico Gaceta del Rey"
+      ],
+      "known_as": null,
+      "description": "Periódico publicado durante la Reconquista por orden de Mariano Osorio.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Reglamento de Policía",
+      "type": "WORK",
+      "forms": [
+        "Reglamento de Policía"
+      ],
+      "known_as": null,
+      "description": "Reglamento emitido por Mariano Osorio en 1815.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "Director Supremo de Chile",
+      "type": "ROLE",
+      "forms": [
+        "Director Supremo de Chile"
+      ],
+      "known_as": null,
+      "description": "Cargo de máximo dirigente del Estado de Chile, creado en 1817.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e33"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Cabildo Abierto",
+      "type": "EVENT",
+      "forms": [
+        "Cabildo Abierto"
+      ],
+      "known_as": null,
+      "description": "Asamblea de Santiago del 16 de febrero de 1817 que nombró a O'Higgins Director Supremo.",
+      "time": {
+        "value": "1817-02-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 16 de febrero"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País al que llegó Casimiro Marcó del Pont en diciembre de 1815.",
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre de 1815"
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "ha sido denominada",
+      "predicate": "ser denominado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la historiografía nacional"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La historiografía nacional no es una entidad del inventario; va como literal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 263,
+        "text": "La Reconquista española ha sido denominada por la historiografía nacional como el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua, el 1 y 2 de octubre de 1814, y su posterior victoria en la batalla de Chacabuco, el 12 de febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprendido entre",
+      "predicate": "ser comprendido entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 1 y 2 de octubre de 1814"
+      },
+      "confidence": 0.85,
+      "notes": "El período (e1) se define por su inicio en la derrota de Rancagua.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 263,
+        "text": "La Reconquista española ha sido denominada por la historiografía nacional como el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua, el 1 y 2 de octubre de 1814, y su posterior victoria en la batalla de Chacabuco, el 12 de febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comprendido entre",
+      "predicate": "ser comprendido entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 12 de febrero de 1817"
+      },
+      "confidence": 0.85,
+      "notes": "El período (e1) se define por su término en la victoria de Chacabuco.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 263,
+        "text": "La Reconquista española ha sido denominada por la historiografía nacional como el periodo comprendido entre la derrota de las fuerzas patriotas en Rancagua, el 1 y 2 de octubre de 1814, y su posterior victoria en la batalla de Chacabuco, el 12 de febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "significó el exilio",
+      "predicate": "ser exiliado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El exilio va de paso en una relativa; se fecha por la derrota en Rancagua que lo causa.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 265,
+        "char_end": 474,
+        "text": "Tras la derrota en Rancagua, que significó el exilio de los restos del ejército patriota al otro lado de los Andes, el jefe militar realista Mariano Osorio asumió el mando del país con el título de gobernador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumió el mando",
+      "predicate": "asumir el mando de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el país"
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto es elidido tras 'Tras la derrota en Rancagua'; se fecha por esa derrota.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 265,
+        "char_end": 474,
+        "text": "Tras la derrota en Rancagua, que significó el exilio de los restos del ejército patriota al otro lado de los Andes, el jefe militar realista Mariano Osorio asumió el mando del país con el título de gobernador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumió el mando del país con el título de",
+      "predicate": "asumir con el título de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'título' pasa al predicado.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 265,
+        "char_end": 474,
+        "text": "Tras la derrota en Rancagua, que significó el exilio de los restos del ejército patriota al otro lado de los Andes, el jefe militar realista Mariano Osorio asumió el mando del país con el título de gobernador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "emprendida por",
+      "predicate": "emprender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la campaña de contrarrevolución"
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'El Virrey del Perú, Fernando de Abascal' es una aposición de la misma persona; el período se acota por el tema.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 703,
+        "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo éxito",
+      "predicate": "tener éxito en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la campaña de contrarrevolución"
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 703,
+        "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "restituir la autoridad del",
+      "predicate": "restituir la autoridad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto de 'restituir' es el agente de la campaña, Fernando de Abascal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 703,
+        "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "repuesto en el trono de",
+      "predicate": "ser repuesto en el trono de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "De paso en un participio; la caída de Napoleón es anterior a 1814.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 703,
+        "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tras la caída de",
+      "predicate": "caer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Mención de paso; la caída de Napoleón precede a la restauración de Fernando VII.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 703,
+        "text": "La campaña de contrarrevolución, emprendida por el Virrey del Perú, Fernando de Abascal, tuvo éxito, siendo el paso siguiente restituir la autoridad del rey Fernando VII, repuesto en el trono de España tras la caída de Napoleón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decretadas por",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "iniciativas republicanas"
+        }
+      ],
+      "time": {
+        "value": "1810/1814",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con agente convertida en activa; las iniciativas se decretaron durante la Patria Vieja.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 912,
+        "text": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decretadas por",
+      "predicate": "decretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "iniciativas republicanas"
+        }
+      ],
+      "time": {
+        "value": "1810/1814",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 912,
+        "text": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se abolieron",
+      "predicate": "ser abolido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "todas las iniciativas republicanas"
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto no es entidad; se fecha por el inicio de la Reconquista.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 912,
+        "text": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se restauraron",
+      "predicate": "restaurar las instituciones de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las instituciones de gobierno, administrativas y judiciales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo 'instituciones' pasa al predicado; se fecha por el inicio de la Reconquista.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 912,
+        "text": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se ordenó el arresto de las personas que habían participado en la causa patriota",
+      "predicate": "ser arrestado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Los arrestados son quienes participaron en la causa patriota; se fecha por el inicio de la Reconquista. 'Se impuso el toque de queda' no se extrae por falta de entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 962,
+        "char_end": 1199,
+        "text": "Se impuso el toque de queda y se ordenó el arresto de las personas que habían participado en la causa patriota, siendo unos cuarenta de ellos remitidos al archipiélago de Juan Fernández, mientras que otros fueron desterrados de Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "remitidos al",
+      "predicate": "ser remitido a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Los remitidos son patriotas participantes en la causa patriota.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 962,
+        "char_end": 1199,
+        "text": "Se impuso el toque de queda y se ordenó el arresto de las personas que habían participado en la causa patriota, siendo unos cuarenta de ellos remitidos al archipiélago de Juan Fernández, mientras que otros fueron desterrados de Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron desterrados de",
+      "predicate": "ser desterrado de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 962,
+        "char_end": 1199,
+        "text": "Se impuso el toque de queda y se ordenó el arresto de las personas que habían participado en la causa patriota, siendo unos cuarenta de ellos remitidos al archipiélago de Juan Fernández, mientras que otros fueron desterrados de Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se les confiscaron sus bienes",
+      "predicate": "sufrir la confiscación de sus bienes",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El período se acota por la Reconquista.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1200,
+        "char_end": 1333,
+        "text": "Asimismo, en el aspecto económico, a muchos patriotas se les confiscaron sus bienes o se vieron obligados a pagar préstamos forzosos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vieron obligados a pagar",
+      "predicate": "verse obligado a pagar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "préstamos forzosos"
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1200,
+        "char_end": 1333,
+        "text": "Asimismo, en el aspecto económico, a muchos patriotas se les confiscaron sus bienes o se vieron obligados a pagar préstamos forzosos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegó a",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre de 1815"
+      },
+      "confidence": 0.95,
+      "notes": "'Chile' faltaba en el inventario; se declara como n1.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1335,
+        "char_end": 1428,
+        "text": "En diciembre de 1815 llegó a Chile para asumir como nuevo Gobernador Casimiro Marcó del Pont.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegó a Chile para asumir como nuevo",
+      "predicate": "asumir como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre de 1815"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1335,
+        "char_end": 1428,
+        "text": "En diciembre de 1815 llegó a Chile para asumir como nuevo Gobernador Casimiro Marcó del Pont.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debió enfrentar",
+      "predicate": "enfrentar el resurgimiento de las actividades revolucionarias de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; 'Su gobierno' es el de Marcó del Pont; el período va de su asunción a Chacabuco. 'debió' se omite.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "alentadas desde",
+      "predicate": "alentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Alentadas desde Mendoza; el lugar va en notes y en la tripleta siguiente.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "alentadas desde",
+      "predicate": "alentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "alentadas desde",
+      "predicate": "alentar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Une a los alentadores con el lugar desde donde actuaban.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mientras preparaban",
+      "predicate": "preparar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un nuevo ejército"
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mientras preparaban",
+      "predicate": "preparar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un nuevo ejército"
+        }
+      ],
+      "time": {
+        "value": "1815-12/1817-02",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1429,
+        "char_end": 1634,
+        "text": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "movilizando",
+      "predicate": "movilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El período se acota por la Reconquista.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1635,
+        "char_end": 1804,
+        "text": "Entre los guerrilleros destacaron las acciones de Manuel Rodríguez y José Miguel Neira, quienes movilizando montoneras mantuvieron la causa de la independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "movilizando",
+      "predicate": "movilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1635,
+        "char_end": 1804,
+        "text": "Entre los guerrilleros destacaron las acciones de Manuel Rodríguez y José Miguel Neira, quienes movilizando montoneras mantuvieron la causa de la independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvieron",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1635,
+        "char_end": 1804,
+        "text": "Entre los guerrilleros destacaron las acciones de Manuel Rodríguez y José Miguel Neira, quienes movilizando montoneras mantuvieron la causa de la independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvieron",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1635,
+        "char_end": 1804,
+        "text": "Entre los guerrilleros destacaron las acciones de Manuel Rodríguez y José Miguel Neira, quienes movilizando montoneras mantuvieron la causa de la independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevaron a Marcó del Pont a extremar sus medidas de vigilancia y de represión",
+      "predicate": "llevar a extremar sus medidas de vigilancia y de represión a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La resistencia a la restauración española"
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto es una nominalización sin entidad; el hecho se acota al período de la Reconquista.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1805,
+        "char_end": 2150,
+        "text": "La resistencia a la restauración española y la certeza del avance de los preparativos de un ejército invasor al otro lado de los Andes, llevaron a Marcó del Pont a extremar sus medidas de vigilancia y de represión, situación que devino en un desprestigio de su gobierno y en una abierta simpatía por la causa patriota entre la población chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cruzó los Andes",
+      "predicate": "cruzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "A principios de 1817"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2152,
+        "char_end": 2359,
+        "text": "A principios de 1817 el Ejército Libertador cruzó los Andes por los gélidos pasos montañosos, produciéndose el enfrentamiento entre las fuerzas realistas y patriotas al norte de Santiago, en febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "produciéndose el enfrentamiento entre las fuerzas realistas y patriotas",
+      "predicate": "enfrentarse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fuerzas realistas"
+        }
+      ],
+      "time": {
+        "value": "1817-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en febrero de 1817"
+      },
+      "confidence": 0.8,
+      "notes": "Las fuerzas patriotas del enfrentamiento son el Ejército Libertador, sujeto de la oración.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2152,
+        "char_end": 2359,
+        "text": "A principios de 1817 el Ejército Libertador cruzó los Andes por los gélidos pasos montañosos, produciéndose el enfrentamiento entre las fuerzas realistas y patriotas al norte de Santiago, en febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'con'"
+      ]
+    },
+    {
+      "predicate_text": "produciéndose el enfrentamiento",
+      "predicate": "enfrentarse al norte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en febrero de 1817"
+      },
+      "confidence": 0.8,
+      "notes": "El lugar del enfrentamiento, 'al norte de Santiago', se reparte entre predicado y entidad.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2152,
+        "char_end": 2359,
+        "text": "A principios de 1817 el Ejército Libertador cruzó los Andes por los gélidos pasos montañosos, produciéndose el enfrentamiento entre las fuerzas realistas y patriotas al norte de Santiago, en febrero de 1817.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entraron a la ciudad",
+      "predicate": "entrar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-14",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "Dos días después"
+      },
+      "confidence": 0.85,
+      "notes": "'Las tropas al mando de San Martín y O'Higgins' se resuelven como el Ejército Libertador; 'la ciudad' es Santiago; la fecha se calcula desde la batalla de Chacabuco (12 de febrero de 1817).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2360,
+        "char_end": 2526,
+        "text": "Dos días después, las tropas al mando de San Martín y O'Higgins entraron a la ciudad aclamados por la población, llegando a su fin la denominada reconquista española.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las tropas al mando de",
+      "predicate": "comandar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-14",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "Dos días después"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'tropas al mando de San Martín' une al comandante con las tropas.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2360,
+        "char_end": 2526,
+        "text": "Dos días después, las tropas al mando de San Martín y O'Higgins entraron a la ciudad aclamados por la población, llegando a su fin la denominada reconquista española.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las tropas al mando de",
+      "predicate": "comandar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-14",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "Dos días después"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2360,
+        "char_end": 2526,
+        "text": "Dos días después, las tropas al mando de San Martín y O'Higgins entraron a la ciudad aclamados por la población, llegando a su fin la denominada reconquista española.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegando a su fin",
+      "predicate": "llegar a su fin",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-14",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "Dos días después"
+      },
+      "confidence": 0.85,
+      "notes": "El fin de la reconquista española se fecha por el ingreso de las tropas, dos días después de Chacabuco.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2360,
+        "char_end": 2526,
+        "text": "Dos días después, las tropas al mando de San Martín y O'Higgins entraron a la ciudad aclamados por la población, llegando a su fin la denominada reconquista española.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "derrotan a la tropas patriotas",
+      "predicate": "derrotar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 1 y 2 octubre"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto 'las tropas realistas de Mariano Osorio': el texto une las tropas a Osorio, que queda como sujeto.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 132,
+        "text": "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tropas realistas de Mariano Osorio",
+      "predicate": "comandar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 1 y 2 octubre"
+      },
+      "confidence": 0.7,
+      "notes": "'Las tropas realistas de Mariano Osorio': Osorio al mando de las tropas realistas (e5).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 132,
+        "text": "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tropas patriotas de Bernardo O'Higgins",
+      "predicate": "comandar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 1 y 2 octubre"
+      },
+      "confidence": 0.7,
+      "notes": "'Las tropas patriotas de Bernardo O'Higgins': O'Higgins al mando de las tropas patriotas.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 132,
+        "text": "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entran a Santiago",
+      "predicate": "entrar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 5 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 412,
+        "char_end": 522,
+        "text": "1814\n5 de octubre. Mariano Osorio y sus tropas entran a Santiago restaurando el poder de la Monarquía Española",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "restaurando el poder de la Monarquía Española",
+      "predicate": "restaurar el poder de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 5 de octubre"
+      },
+      "confidence": 0.85,
+      "notes": "Gerundio que la entrada atribuye a la entrada de Osorio y sus tropas.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 412,
+        "char_end": 522,
+        "text": "1814\n5 de octubre. Mariano Osorio y sus tropas entran a Santiago restaurando el poder de la Monarquía Española",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica el primer número del periódico Gaceta del Rey",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 11 de noviembre"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 524,
+        "char_end": 654,
+        "text": "1814\n11 de noviembre. Se publica el primer número del periódico Gaceta del Rey de acuerdo a la ordenanza emanada de Mariano Osorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de acuerdo a la ordenanza emanada de Mariano Osorio",
+      "predicate": "ordenar la publicación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 11 de noviembre"
+      },
+      "confidence": 0.7,
+      "notes": "La ordenanza emanada de Osorio es el origen de la publicación.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 524,
+        "char_end": 654,
+        "text": "1814\n11 de noviembre. Se publica el primer número del periódico Gaceta del Rey de acuerdo a la ordenanza emanada de Mariano Osorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "derrota a las fuerzas españolas de",
+      "predicate": "derrotar a las fuerzas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 12 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'las fuerzas españolas de Casimiro Marco del Pont' contiene la entidad e20, que queda como participante y el sustantivo 'fuerzas' pasa al predicado. La batalla de Chacabuco (e3) es el marco del hecho, mencionado en la entrada.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 656,
+        "char_end": 827,
+        "text": "1815\nDisposiciones emanadas del Reglamento de Policía emitidas por Mariano Osorio decreta el sometimiento para la población de Santiago de ceñirse a \"un régimen claustral\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'derrota a las fuerzas españolas de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "Asume como nuevo Gobernador",
+      "predicate": "asumir como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 Diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 829,
+        "char_end": 928,
+        "text": "1815\nDiciembre. Asume como nuevo Gobernador Casimiro Marco del Pont, en reemplazo de Mariano Osorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en reemplazo de Mariano Osorio",
+      "predicate": "reemplazar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 Diciembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 829,
+        "char_end": 928,
+        "text": "1815\nDiciembre. Asume como nuevo Gobernador Casimiro Marco del Pont, en reemplazo de Mariano Osorio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "se aprueba el confinamiento en la isla de Juan Fernández",
+      "predicate": "ser confinado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 12 de junio"
+      },
+      "confidence": 0.75,
+      "notes": "'Los reos más comprometidos en la revolución independentista' son los patriotas (e17); el confinamiento es aprobado por real orden.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 930,
+        "char_end": 1082,
+        "text": "1815\n12 de junio. Por real orden se aprueba el confinamiento en la isla de Juan Fernández de los reos más comprometidos en la revolución independentista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "los reos más comprometidos en la revolución independentista",
+      "predicate": "estar comprometido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Mención de paso en una relativa; 'revolución independentista' es forma de e26.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 930,
+        "char_end": 1082,
+        "text": "1815\n12 de junio. Por real orden se aprueba el confinamiento en la isla de Juan Fernández de los reos más comprometidos en la revolución independentista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresa a Santiago",
+      "predicate": "ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 14 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1084,
+        "char_end": 1173,
+        "text": "1817\n14 de febrero. El Ejército Libertador ingresa a Santiago en medio del fervor popular",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombra a Bernardo O'Higgins",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 16 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1175,
+        "char_end": 1279,
+        "text": "1817\n16 de febrero. Un Cabildo Abierto en Santiago nombra a Bernardo O'Higgins Director Supremo de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombra a Bernardo O'Higgins Director Supremo de Chile",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 16 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: el nombrado con el cargo.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1175,
+        "char_end": 1279,
+        "text": "1817\n16 de febrero. Un Cabildo Abierto en Santiago nombra a Bernardo O'Higgins Director Supremo de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el Ejército Libertador derrota a las fuerzas españolas de Casimiro Marco del Pont",
+      "predicate": "derrotar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 12 de febrero"
+      },
+      "confidence": 0.8,
+      "notes": "'Las fuerzas españolas de Casimiro Marcó del Pont': el texto las une a Marcó del Pont, que queda como participante.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1281,
+        "char_end": 1404,
+        "text": "1817\n12 de febrero. Batalla de Chacabuco, el Ejército Libertador derrota a las fuerzas españolas de Casimiro Marco del Pont",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las fuerzas españolas de Casimiro Marco del Pont",
+      "predicate": "comandar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fuerzas españolas"
+        }
+      ],
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1817 12 de febrero"
+      },
+      "confidence": 0.7,
+      "notes": "Marcó del Pont al mando de las fuerzas españolas derrotadas.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1281,
+        "char_end": 1404,
+        "text": "1817\n12 de febrero. Batalla de Chacabuco, el Ejército Libertador derrota a las fuerzas españolas de Casimiro Marco del Pont",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 24,
+    "answered": 24,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

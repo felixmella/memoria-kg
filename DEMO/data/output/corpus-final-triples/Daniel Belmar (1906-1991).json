@@ -1,0 +1,4361 @@
+{
+  "source": {
+    "doc_id": "Daniel Belmar (1906-1991)",
+    "article_id": "Daniel Belmar (1906-1991)",
+    "title": "Daniel Belmar (1906-1991)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-578.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Daniel Belmar (1906-1991)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 23,
+        "n_chars": 2935,
+        "text_sha1": "3cbad63bf3c29e6785f16c17fe08fa2cfc1e3ca6"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Daniel Belmar (1906-1991)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 23,
+        "n_units": 21,
+        "n_chars": 1552,
+        "text_sha1": "7d7a459a0377fabe1cc4eb464e45e6928762bd72"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T20:27:55+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 44,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Daniel Belmar (1906-1991)",
+      "document_digest": "3a4d65f4ed68",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "4e6d4322783179fc48223663ddbca853",
+        "started_at": "2026-11-26T20:09:31+00:00",
+        "cost": 0.001162,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "6b6af904eeb7e9778d89c54ad149ee34",
+    "failures": [
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'publicó'\n{\"unit\": 16, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publicó\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1952\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1952\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"presentó\", \"predicate\": \"presentar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1952\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1952\"}, \"confidence\": 0.9, \"notes\": \"Mismo hecho que la publicación, con otro verbo.\"}, {\"predicate_text\": \"lanzó\", \"predicate\": \"lanzar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1953\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"sólo un año después\"}, \"confidence\": 0.9, \"notes\": \"Un año después de 1952.\"}, {\"predicate_text\": \"tituló\", \"predicate\": \"titular\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1953\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": \"sólo un año después\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Publica'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue\", \"predicate\": \"ser\", \"sujeto\": {\"entity\": \"e21\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"Su última novela\"}, \"time\": {\"value\": \"1965\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1965\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1965\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1965\"}, \"confidence\": 0.9, \"notes\": \"Implícito: la novela de 1965 fue publicada por Belmar.\"}, {\"predicate_text\": \"asolaron\", \"predicate\": \"asolar\", \"sujeto\": {\"entity\": null, \"literal\": \"los cataclismos del 21 y 22 de mayo de 1960\"}, \"objeto\": {\"entity\": \"e22\", \"literal\": null}, \"time\": {\"value\": \"1960-05-21/1960-05-22\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"del 21 y 22 de mayo de 1960\"}, \"confidence\": 0.7, \"notes\": \"Los cataclismos afectaron también ciudades del sur de Chile continental y litoral, no en el inventario; se extrae solo el par con Chiloé.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 6404,
+        "cached_tokens": 0,
+        "completion_tokens": 5897,
+        "cost": 0.0023454599999999997,
+        "entities": 0,
+        "statements": 40,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "prompt_tokens": 6377,
+        "cached_tokens": 0,
+        "completion_tokens": 1782,
+        "cost": 0.00110853,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "prompt_tokens": 6419,
+        "cached_tokens": 6144,
+        "completion_tokens": 5199,
+        "cost": 0.001695042,
+        "entities": 0,
+        "statements": 39,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          16,
+          18
+        ],
+        "prompt_tokens": 6362,
+        "cached_tokens": 6144,
+        "completion_tokens": 1334,
+        "cost": 0.0005304120000000001,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 65,
+      "text": "Daniel Belmar nació en Neuquén, Argentina, el 18 de mayo de 1906.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 66,
+      "char_end": 191,
+      "text": "Sus padres eran de nacionalidad chilena que por circunstancias laborales se encontraban en ese momento en el país trasandino.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 192,
+      "char_end": 332,
+      "text": "En 1910, la familia decidió regresar a Chile, instalándose en Nueva Imperial, donde Belmar pasó su infancia y realizó sus primeros estudios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 333,
+      "char_end": 445,
+      "text": "Posteriormente, se trasladaron a Temuco, matriculándose en el Liceo de Hombres donde terminó su enseñanza media.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 447,
+      "char_end": 586,
+      "text": "Terminado su período escolar, se trasladó a Santiago e ingresó a la Universidad de Chile, donde se recibió de Químico-Farmacéutico en 1927.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 587,
+      "char_end": 703,
+      "text": "Posteriormente, residió un tiempo en Temuco, luego en Buenos Aires y finalmente en 1935 se estableció en Concepción.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 704,
+      "char_end": 801,
+      "text": "En esta ciudad no sólo se destacó como científico sino que además comenzó su carrera de escritor.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 802,
+      "char_end": 882,
+      "text": "En 1947 publicó su primer libro, Roble huacho, el que lo consagró como escritor.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 883,
+      "char_end": 999,
+      "text": "Sólo dos años después escribió Coirón, una de sus novelas más importantes en la que rememora su infancia en Neuquén.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1000,
+      "char_end": 1167,
+      "text": "Con esta obra obtuvo el Premio Atenea de la Universidad de Concepción en 1951 y el Premio de Arte, mención literatura, de la Municipalidad de esa misma ciudad en 1955.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1169,
+      "char_end": 1345,
+      "text": "Daniel Belmar fue muy reconocido como escritor en Concepción y pronto comenzó a vincularse con su universidad, la cual lo acogió en calidad de profesor de farmacéutica en 1949.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1346,
+      "char_end": 1393,
+      "text": "Esos años fueron de gran actividad intelectual.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1394,
+      "char_end": 1609,
+      "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1610,
+      "char_end": 1699,
+      "text": "Asimismo, tuvo la oportunidad de conocer a intelectuales de otras disciplinas artísticas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1700,
+      "char_end": 1812,
+      "text": "Pasaron por su hogar gente de teatro como Delfina Guzmán, Jaime Vadell, Luis Alarcón, Gustavo Meza, entre otros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 1814,
+      "char_end": 1944,
+      "text": "A partir de 1950 publicó con mucha frecuencia y la mayoría de sus libros tuvo como escenario la ciudad de Concepción y su entorno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 1945,
+      "char_end": 2081,
+      "text": "En 1952 presentó una nueva novela Ciudad brumosa y sólo un año después lanzó un pequeño volumen de poesías, el que tituló Desembocadura.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2082,
+      "char_end": 2259,
+      "text": "En 1955 publicó Los túneles morados, obra en la que describió la vida bohemia de los jóvenes universitarios y sus noche en los bares de la década de 1950 en la ciudad penquista.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2260,
+      "char_end": 2476,
+      "text": "Su última novela fue Detrás de las máscaras en 1965, escrita días después de los cataclismos del 21 y 22 de mayo de 1960 que asolaron y desolaron tierras y ciudades del sur de Chile continental y litoral y de Chiloé.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2477,
+      "char_end": 2619,
+      "text": "En 1978, su trayectoria literaria fue reconocida con el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 2621,
+      "char_end": 2686,
+      "text": "Daniel Belmar falleció en Concepción, el 16 de diciembre de 1991.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 2687,
+      "char_end": 2854,
+      "text": "A su muerte dejó inconclusa la novela Donde nacen las turquesas que trata sobre la experiencia de un hombre que lentamente se deteriora por la enfermedad de Parkinson.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 2855,
+      "char_end": 2934,
+      "text": "Daniel Belmar fue postulado varias veces para el Premio Nacional de Literatura.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 83,
+      "text": "1906\n18 de mayo. Daniel Belmar, hijo de padres chilenos, nace en Neuquén, Argentina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 85,
+      "char_end": 150,
+      "text": "1910\nLa familia regresa a Chile y se establecen en Nueva Imperial",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 152,
+      "char_end": 212,
+      "text": "1912\nSe trasladan a Temuco, donde termina su enseñanza media",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 214,
+      "char_end": 340,
+      "text": "1927\nSe recibe como Quimico-Farmacéutico en la Universidad de Chile y regresa a Temuco para trabajar en la farmacia \"El Indio\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 342,
+      "char_end": 416,
+      "text": "1935\nSe radica en Concepción. Allí llega a trabajar al Laboratorio Larraze",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 418,
+      "char_end": 462,
+      "text": "1947\nPublica Roble huacho, su primera novela",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 464,
+      "char_end": 550,
+      "text": "1949\nComienza a trabajar como profesor de farmacéutica en la Universidad de Concepción",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 552,
+      "char_end": 585,
+      "text": "1950\nDaniel Belmar publica Coirón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 587,
+      "char_end": 669,
+      "text": "1951\nObtiene el Premio Atenea de la Universidad de Concepción por su novela Coirón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 671,
+      "char_end": 701,
+      "text": "1952\nPublica La ciudad brumosa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 703,
+      "char_end": 729,
+      "text": "1953\nPublica Desembocadura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 731,
+      "char_end": 811,
+      "text": "1955\nRecibe el \"Premio de Arte\" de la Municipal de Santiago por su novela Coirón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 813,
+      "char_end": 859,
+      "text": "1961\nDaniel Belmar publica Los túneles morados",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 861,
+      "char_end": 954,
+      "text": "1962\nSu novela Los túneles morados recibe el Premio Pen Club. Este mismo año publica Descenso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 956,
+      "char_end": 991,
+      "text": "1965\nPublica Detrás de las máscaras",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 993,
+      "char_end": 1094,
+      "text": "1966\nObtiene el Premio Mauricio Fabry de la Cámara Chilena del Libro por su libro Los túneles morados",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 1096,
+      "char_end": 1133,
+      "text": "1972\nRecibe el Premio Ricardo Latcham",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 1135,
+      "char_end": 1212,
+      "text": "1973\nSe le otorga la medalla de oro del Premio América Latina de Buenos Aires",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 1214,
+      "char_end": 1321,
+      "text": "1975\nSe le entrega el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 1323,
+      "char_end": 1414,
+      "text": "1979\nFue designado socio honorario de la Sociedad de Escritores de Chile, filial Concepción",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 1416,
+      "char_end": 1551,
+      "text": "1991\n16 de diciembre. Fallece en Concepción. A su muerte dejó inconclusa una novela, la que pretendía titular Donde nacen las turquesas",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Daniel Belmar",
+      "type": "PERSON",
+      "forms": [
+        "Daniel Belmar",
+        "Belmar"
+      ],
+      "known_as": null,
+      "description": "Escritor y químico-farmacéutico chileno nacido en Neuquén en 1906 y fallecido en Concepción en 1991.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Neuquén",
+      "type": "PLACE",
+      "forms": [
+        "Neuquén"
+      ],
+      "known_as": null,
+      "description": "Ciudad argentina donde nació Daniel Belmar.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina",
+        "país trasandino"
+      ],
+      "known_as": null,
+      "description": "País sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Nueva Imperial",
+      "type": "PLACE",
+      "forms": [
+        "Nueva Imperial"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena donde la familia de Belmar se instaló en 1910.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Temuco",
+      "type": "PLACE",
+      "forms": [
+        "Temuco"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena donde Belmar cursó su enseñanza media.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Liceo de Hombres",
+      "type": "ORG",
+      "forms": [
+        "Liceo de Hombres"
+      ],
+      "known_as": null,
+      "description": "Establecimiento educacional de Temuco donde Belmar terminó su enseñanza media.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena donde Belmar se recibió de Químico-Farmacéutico en 1927.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e4"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Capital de Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción",
+        "ciudad penquista",
+        "esa misma ciudad"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena donde Belmar se estableció en 1935 y desarrolló su carrera.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Roble huacho",
+      "type": "WORK",
+      "forms": [
+        "Roble huacho"
+      ],
+      "known_as": null,
+      "description": "Primera novela de Daniel Belmar, publicada en 1947.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Coirón",
+      "type": "WORK",
+      "forms": [
+        "Coirón"
+      ],
+      "known_as": null,
+      "description": "Novela de Daniel Belmar que rememora su infancia en Neuquén.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Premio Atenea",
+      "type": "OTHER",
+      "forms": [
+        "Premio Atenea"
+      ],
+      "known_as": "Premio Atenea de la Universidad de Concepción",
+      "description": "Distinción otorgada por la Universidad de Concepción.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Universidad de Concepción",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Concepción",
+        "su universidad"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena de Concepción que acogió a Belmar como profesor.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Premio de Arte, mención literatura",
+      "type": "OTHER",
+      "forms": [
+        "Premio de Arte, mención literatura",
+        "\"Premio de Arte\""
+      ],
+      "known_as": null,
+      "description": "Distinción de la Municipalidad de Concepción otorgada a Belmar en 1955.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Municipalidad de Concepción",
+      "type": "ORG",
+      "forms": [
+        "Municipalidad de esa misma ciudad",
+        "Municipal de Santiago"
+      ],
+      "known_as": null,
+      "description": "Municipalidad de la ciudad de Concepción.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Municipalidad de Concepción'"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "Ciudad brumosa",
+      "type": "WORK",
+      "forms": [
+        "Ciudad brumosa",
+        "La ciudad brumosa"
+      ],
+      "known_as": null,
+      "description": "Novela de Daniel Belmar publicada en 1952.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Desembocadura",
+      "type": "WORK",
+      "forms": [
+        "Desembocadura"
+      ],
+      "known_as": null,
+      "description": "Volumen de poesías de Daniel Belmar publicado en 1953.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Los túneles morados",
+      "type": "WORK",
+      "forms": [
+        "Los túneles morados"
+      ],
+      "known_as": null,
+      "description": "Novela de Daniel Belmar sobre la vida bohemia de los jóvenes universitarios.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Detrás de las máscaras",
+      "type": "WORK",
+      "forms": [
+        "Detrás de las máscaras"
+      ],
+      "known_as": null,
+      "description": "Última novela publicada de Daniel Belmar, de 1965.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "Chiloé"
+      ],
+      "known_as": null,
+      "description": "Archipiélago del sur de Chile afectado por los terremotos de 1960.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "Premio Regional de Literatura chilena",
+      "type": "OTHER",
+      "forms": [
+        "Premio Regional de Literatura chilena"
+      ],
+      "known_as": null,
+      "description": "Premio creado por el círculo literario Carlos Mondaca, otorgado a Belmar en 1978.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "círculo literario Carlos Mondaca",
+      "type": "ORG",
+      "forms": [
+        "círculo literario Carlos Mondaca"
+      ],
+      "known_as": null,
+      "description": "Agrupación literaria creadora del Premio Regional de Literatura chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Donde nacen las turquesas",
+      "type": "WORK",
+      "forms": [
+        "Donde nacen las turquesas"
+      ],
+      "known_as": null,
+      "description": "Novela inconclusa de Daniel Belmar sobre un hombre enfermo de Parkinson.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Premio Nacional de Literatura",
+      "type": "OTHER",
+      "forms": [
+        "Premio Nacional de Literatura"
+      ],
+      "known_as": null,
+      "description": "Distinción chilena para la cual Belmar fue postulado varias veces.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "farmacia \"El Indio\"",
+      "type": "PLACE",
+      "forms": [
+        "farmacia \"El Indio\""
+      ],
+      "known_as": null,
+      "description": "Farmacia de Temuco donde Belmar trabajó tras titularse.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Laboratorio Larraze",
+      "type": "ORG",
+      "forms": [
+        "Laboratorio Larraze"
+      ],
+      "known_as": null,
+      "description": "Laboratorio de Concepción donde Belmar llegó a trabajar en 1935.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Premio Pen Club",
+      "type": "OTHER",
+      "forms": [
+        "Premio Pen Club"
+      ],
+      "known_as": null,
+      "description": "Distinción recibida por Los túneles morados en 1962.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Descenso",
+      "type": "WORK",
+      "forms": [
+        "Descenso"
+      ],
+      "known_as": null,
+      "description": "Obra publicada por Belmar en 1962.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Premio Mauricio Fabry",
+      "type": "OTHER",
+      "forms": [
+        "Premio Mauricio Fabry"
+      ],
+      "known_as": null,
+      "description": "Distinción de la Cámara Chilena del Libro otorgada a Belmar en 1966.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Cámara Chilena del Libro",
+      "type": "ORG",
+      "forms": [
+        "Cámara Chilena del Libro"
+      ],
+      "known_as": null,
+      "description": "Organización gremial del libro en Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Premio Ricardo Latcham",
+      "type": "OTHER",
+      "forms": [
+        "Premio Ricardo Latcham"
+      ],
+      "known_as": null,
+      "description": "Distinción literaria recibida por Belmar en 1972.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Premio América Latina",
+      "type": "OTHER",
+      "forms": [
+        "Premio América Latina"
+      ],
+      "known_as": null,
+      "description": "Premio de Buenos Aires cuya medalla de oro recibió Belmar en 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Sociedad de Escritores de Chile, filial Concepción",
+      "type": "ORG",
+      "forms": [
+        "Sociedad de Escritores de Chile, filial Concepción"
+      ],
+      "known_as": null,
+      "description": "Filial de la Sociedad de Escritores de Chile que designó a Belmar socio honorario en 1979.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e4",
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Neruda"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, premio Nobel de Literatura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Pablo de Rokha",
+      "type": "PERSON",
+      "forms": [
+        "Pablo de Rokha"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Nicomedes Guzmán",
+      "type": "PERSON",
+      "forms": [
+        "Nicomedes Guzmán"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Nicolás Guillén",
+      "type": "PERSON",
+      "forms": [
+        "Nicolás Guillén"
+      ],
+      "known_as": null,
+      "description": "Poeta cubano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Gonzalo Rojas",
+      "type": "PERSON",
+      "forms": [
+        "Gonzalo Rojas"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Delfina Guzmán",
+      "type": "PERSON",
+      "forms": [
+        "Delfina Guzmán"
+      ],
+      "known_as": null,
+      "description": "Actriz chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Jaime Vadell",
+      "type": "PERSON",
+      "forms": [
+        "Jaime Vadell"
+      ],
+      "known_as": null,
+      "description": "Actor chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Luis Alarcón",
+      "type": "PERSON",
+      "forms": [
+        "Luis Alarcón"
+      ],
+      "known_as": null,
+      "description": "Actor chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Gustavo Meza",
+      "type": "PERSON",
+      "forms": [
+        "Gustavo Meza"
+      ],
+      "known_as": null,
+      "description": "Hombre de teatro chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906-05-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 18 de mayo de 1906"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 65,
+        "text": "Daniel Belmar nació en Neuquén, Argentina, el 18 de mayo de 1906.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906-05-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 18 de mayo de 1906"
+      },
+      "confidence": 0.8,
+      "notes": "Neuquén está en Argentina; el texto lo dice explícitamente.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 65,
+        "text": "Daniel Belmar nació en Neuquén, Argentina, el 18 de mayo de 1906.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decidió regresar a",
+      "predicate": "regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1910"
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: la familia. Como la familia no es entidad del inventario, se usa el destino Chile como participante.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 192,
+        "char_end": 332,
+        "text": "En 1910, la familia decidió regresar a Chile, instalándose en Nueva Imperial, donde Belmar pasó su infancia y realizó sus primeros estudios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instalándose",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1910"
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: la familia.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 192,
+        "char_end": 332,
+        "text": "En 1910, la familia decidió regresar a Chile, instalándose en Nueva Imperial, donde Belmar pasó su infancia y realizó sus primeros estudios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasó",
+      "predicate": "pasar su infancia en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910/1927",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Rango acotado por la llegada a Nueva Imperial (1910) y el traslado posterior.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 192,
+        "char_end": 332,
+        "text": "En 1910, la familia decidió regresar a Chile, instalándose en Nueva Imperial, donde Belmar pasó su infancia y realizó sus primeros estudios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizó",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus primeros estudios"
+        }
+      ],
+      "time": {
+        "value": "1910/1927",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 192,
+        "char_end": 332,
+        "text": "En 1910, la familia decidió regresar a Chile, instalándose en Nueva Imperial, donde Belmar pasó su infancia y realizó sus primeros estudios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se trasladaron",
+      "predicate": "trasladarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: la familia / Belmar; la cronología fecha el traslado a Temuco en 1912.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 333,
+        "char_end": 445,
+        "text": "Posteriormente, se trasladaron a Temuco, matriculándose en el Liceo de Hombres donde terminó su enseñanza media.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "matriculándose",
+      "predicate": "matricularse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: Belmar.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 333,
+        "char_end": 445,
+        "text": "Posteriormente, se trasladaron a Temuco, matriculándose en el Liceo de Hombres donde terminó su enseñanza media.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "terminó",
+      "predicate": "terminar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su enseñanza media"
+        }
+      ],
+      "time": {
+        "value": "1912/1927",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "En el Liceo de Hombres; rango acotado antes de su ingreso universitario.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 333,
+        "char_end": 445,
+        "text": "Posteriormente, se trasladaron a Temuco, matriculándose en el Liceo de Hombres donde terminó su enseñanza media.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se trasladó",
+      "predicate": "trasladarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Acotado por el año de titulación que sigue en la misma oración.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 447,
+        "char_end": 586,
+        "text": "Terminado su período escolar, se trasladó a Santiago e ingresó a la Universidad de Chile, donde se recibió de Químico-Farmacéutico en 1927.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresó",
+      "predicate": "ingresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 447,
+        "char_end": 586,
+        "text": "Terminado su período escolar, se trasladó a Santiago e ingresó a la Universidad de Chile, donde se recibió de Químico-Farmacéutico en 1927.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se recibió",
+      "predicate": "recibirse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Químico-Farmacéutico"
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 447,
+        "char_end": 586,
+        "text": "Terminado su período escolar, se trasladó a Santiago e ingresó a la Universidad de Chile, donde se recibió de Químico-Farmacéutico en 1927.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se recibió",
+      "predicate": "recibirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 447,
+        "char_end": 586,
+        "text": "Terminado su período escolar, se trasladó a Santiago e ingresó a la Universidad de Chile, donde se recibió de Químico-Farmacéutico en 1927.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "residió",
+      "predicate": "residir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Rango acotado entre su titulación y su radicación en Concepción.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 587,
+        "char_end": 703,
+        "text": "Posteriormente, residió un tiempo en Temuco, luego en Buenos Aires y finalmente en 1935 se estableció en Concepción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "residió",
+      "predicate": "residir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 587,
+        "char_end": 703,
+        "text": "Posteriormente, residió un tiempo en Temuco, luego en Buenos Aires y finalmente en 1935 se estableció en Concepción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se estableció",
+      "predicate": "establecerse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1935"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 587,
+        "char_end": 703,
+        "text": "Posteriormente, residió un tiempo en Temuco, luego en Buenos Aires y finalmente en 1935 se estableció en Concepción.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se destacó",
+      "predicate": "destacarse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "científico"
+        }
+      ],
+      "time": {
+        "value": "1935/1991",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"En esta ciudad\" es Concepción; rango acotado por su residencia allí.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 801,
+        "text": "En esta ciudad no sólo se destacó como científico sino que además comenzó su carrera de escritor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó",
+      "predicate": "comenzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su carrera de escritor"
+        }
+      ],
+      "time": {
+        "value": "1935/1947",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Acotado antes de su primer libro (1947).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 704,
+        "char_end": 801,
+        "text": "En esta ciudad no sólo se destacó como científico sino que además comenzó su carrera de escritor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1947",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1947"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 882,
+        "text": "En 1947 publicó su primer libro, Roble huacho, el que lo consagró como escritor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consagró",
+      "predicate": "consagrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1947",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1947"
+      },
+      "confidence": 0.85,
+      "notes": "\"el que lo consagró como escritor\": el relativo remite a Roble huacho.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 882,
+        "text": "En 1947 publicó su primer libro, Roble huacho, el que lo consagró como escritor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"Sólo dos años después\" de 1947 da 1949.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 883,
+        "char_end": 999,
+        "text": "Sólo dos años después escribió Coirón, una de sus novelas más importantes en la que rememora su infancia en Neuquén.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "rememora",
+      "predicate": "rememorar su infancia en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: la infancia es de Belmar, elidido en la relativa.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 883,
+        "char_end": 999,
+        "text": "Sólo dos años después escribió Coirón, una de sus novelas más importantes en la que rememora su infancia en Neuquén.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtuvo",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1951"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1000,
+        "char_end": 1167,
+        "text": "Con esta obra obtuvo el Premio Atenea de la Universidad de Concepción en 1951 y el Premio de Arte, mención literatura, de la Municipalidad de esa misma ciudad en 1955.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtuvo",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1955"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1000,
+        "char_end": 1167,
+        "text": "Con esta obra obtuvo el Premio Atenea de la Universidad de Concepción en 1951 y el Premio de Arte, mención literatura, de la Municipalidad de esa misma ciudad en 1955.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtuvo",
+      "predicate": "obtener de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1955"
+      },
+      "confidence": 0.8,
+      "notes": "\"de la Municipalidad de esa misma ciudad\": Concepción.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1000,
+        "char_end": 1167,
+        "text": "Con esta obra obtuvo el Premio Atenea de la Universidad de Concepción en 1951 y el Premio de Arte, mención literatura, de la Municipalidad de esa misma ciudad en 1955.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue muy reconocido",
+      "predicate": "ser reconocido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "escritor"
+        }
+      ],
+      "time": {
+        "value": "1935/1991",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "En Concepción.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1169,
+        "char_end": 1345,
+        "text": "Daniel Belmar fue muy reconocido como escritor en Concepción y pronto comenzó a vincularse con su universidad, la cual lo acogió en calidad de profesor de farmacéutica en 1949.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó a vincularse",
+      "predicate": "vincularse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"su universidad\" es la Universidad de Concepción; acotado por el año de acogida.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1169,
+        "char_end": 1345,
+        "text": "Daniel Belmar fue muy reconocido como escritor en Concepción y pronto comenzó a vincularse con su universidad, la cual lo acogió en calidad de profesor de farmacéutica en 1949.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acogió",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1949"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1169,
+        "char_end": 1345,
+        "text": "Daniel Belmar fue muy reconocido como escritor en Concepción y pronto comenzó a vincularse con su universidad, la cual lo acogió en calidad de profesor de farmacéutica en 1949.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acogió",
+      "predicate": "acoger como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "profesor de farmacéutica"
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1949"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1169,
+        "char_end": 1345,
+        "text": "Daniel Belmar fue muy reconocido como escritor en Concepción y pronto comenzó a vincularse con su universidad, la cual lo acogió en calidad de profesor de farmacéutica en 1949.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"Esos años\" son los de su actividad en la Universidad de Concepción.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1609,
+        "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1609,
+        "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1609,
+        "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1609,
+        "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1394,
+        "char_end": 1609,
+        "text": "En la Universidad de Concepción, se realizaron congresos y tertulias literarias donde Belmar compartió con escritores de todo el país: Pablo Neruda, Pablo de Rokha, Nicomedes Guzmán, Nicolás Guillén y Gonzalo Rojas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo la oportunidad de conocer a",
+      "predicate": "conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "intelectuales de otras disciplinas artísticas"
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"Esos años\" del contexto son los de su actividad en Concepción.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1610,
+        "char_end": 1699,
+        "text": "Asimismo, tuvo la oportunidad de conocer a intelectuales de otras disciplinas artísticas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pasaron por su hogar",
+      "predicate": "pasar por el hogar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"su hogar\" remite a Daniel Belmar.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1700,
+        "char_end": 1812,
+        "text": "Pasaron por su hogar gente de teatro como Delfina Guzmán, Jaime Vadell, Luis Alarcón, Gustavo Meza, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pasaron por su hogar",
+      "predicate": "pasar por el hogar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1700,
+        "char_end": 1812,
+        "text": "Pasaron por su hogar gente de teatro como Delfina Guzmán, Jaime Vadell, Luis Alarcón, Gustavo Meza, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pasaron por su hogar",
+      "predicate": "pasar por el hogar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1700,
+        "char_end": 1812,
+        "text": "Pasaron por su hogar gente de teatro como Delfina Guzmán, Jaime Vadell, Luis Alarcón, Gustavo Meza, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pasaron por su hogar",
+      "predicate": "pasar por el hogar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949/1965",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1700,
+        "char_end": 1812,
+        "text": "Pasaron por su hogar gente de teatro como Delfina Guzmán, Jaime Vadell, Luis Alarcón, Gustavo Meza, entre otros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó con mucha frecuencia",
+      "predicate": "publicar con mucha frecuencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A partir de 1950"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1814,
+        "char_end": 1944,
+        "text": "A partir de 1950 publicó con mucha frecuencia y la mayoría de sus libros tuvo como escenario la ciudad de Concepción y su entorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A partir de 1950"
+      },
+      "confidence": 0.7,
+      "notes": "Publicación frecuente sin obra específica como objeto; el rango abierto parte de la fecha explícita.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 1945,
+        "char_end": 2081,
+        "text": "En 1952 presentó una nueva novela Ciudad brumosa y sólo un año después lanzó un pequeño volumen de poesías, el que tituló Desembocadura.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'publicó'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "tuvo como escenario",
+      "predicate": "tener como escenario",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la mayoría de sus libros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto ('sus libros') no es entidad y va como literal; se acota el tiempo por el contexto de publicación desde 1950.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 1945,
+        "char_end": 2081,
+        "text": "En 1952 presentó una nueva novela Ciudad brumosa y sólo un año después lanzó un pequeño volumen de poesías, el que tituló Desembocadura.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la mayoría de sus libros'",
+        "predicate_text_not_in_unit: 'tuvo como escenario'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1955"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2082,
+        "char_end": 2259,
+        "text": "En 1955 publicó Los túneles morados, obra en la que describió la vida bohemia de los jóvenes universitarios y sus noche en los bares de la década de 1950 en la ciudad penquista.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "describió",
+      "predicate": "describir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1955"
+      },
+      "confidence": 0.8,
+      "notes": "El objeto literal completo sería 'la vida bohemia de los jóvenes universitarios y sus noches en los bares de la década de 1950'; se reduce a la entidad de la ciudad (regla 4).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2082,
+        "char_end": 2259,
+        "text": "En 1955 publicó Los túneles morados, obra en la que describió la vida bohemia de los jóvenes universitarios y sus noche en los bares de la década de 1950 en la ciudad penquista.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "última novela"
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1965"
+      },
+      "confidence": 0.9,
+      "notes": "El posesivo 'Su' se resuelve a Daniel Belmar; se retira del literal para no incluir la referencia pronominal.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2260,
+        "char_end": 2476,
+        "text": "Su última novela fue Detrás de las máscaras en 1965, escrita días después de los cataclismos del 21 y 22 de mayo de 1960 que asolaron y desolaron tierras y ciudades del sur de Chile continental y litoral y de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrita",
+      "predicate": "ser escrito",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1960-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "días después de los cataclismos del 21 y 22 de mayo de 1960"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho de un solo participante; la fecha se calcula desde la mención de los cataclismos de mayo de 1960. Los cataclismos no tienen nombre propio y no son entidad, y el participante del hecho ('Chiloé') no tiene un sujeto con entidad para unirse.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2260,
+        "char_end": 2476,
+        "text": "Su última novela fue Detrás de las máscaras en 1965, escrita días después de los cataclismos del 21 y 22 de mayo de 1960 que asolaron y desolaron tierras y ciudades del sur de Chile continental y litoral y de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue reconocida",
+      "predicate": "ser reconocido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "su trayectoria literaria"
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1978",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1978"
+      },
+      "confidence": 0.85,
+      "notes": "La trayectoria es la de Daniel Belmar, pero el sujeto gramatical es 'su trayectoria literaria', que no es entidad.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2477,
+        "char_end": 2619,
+        "text": "En 1978, su trayectoria literaria fue reconocida con el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creado",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participio de paso; el texto no fecha la creación.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2477,
+        "char_end": 2619,
+        "text": "En 1978, su trayectoria literaria fue reconocida con el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "falleció",
+      "predicate": "fallecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 16 de diciembre de 1991"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 2621,
+        "char_end": 2686,
+        "text": "Daniel Belmar falleció en Concepción, el 16 de diciembre de 1991.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dejó inconclusa",
+      "predicate": "dejar inconclusa",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "A su muerte"
+      },
+      "confidence": 0.9,
+      "notes": "Su muerte ocurrió en 1991 según la unidad 20.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 2687,
+        "char_end": 2854,
+        "text": "A su muerte dejó inconclusa la novela Donde nacen las turquesas que trata sobre la experiencia de un hombre que lentamente se deteriora por la enfermedad de Parkinson.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trata sobre",
+      "predicate": "tratar sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la experiencia de un hombre que lentamente se deteriora por la enfermedad de Parkinson"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 2687,
+        "char_end": 2854,
+        "text": "A su muerte dejó inconclusa la novela Donde nacen las turquesas que trata sobre la experiencia de un hombre que lentamente se deteriora por la enfermedad de Parkinson.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue postulado",
+      "predicate": "ser postulado para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 2855,
+        "char_end": 2934,
+        "text": "Daniel Belmar fue postulado varias veces para el Premio Nacional de Literatura.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nace en",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906-05-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1906 18 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 83,
+        "text": "1906\n18 de mayo. Daniel Belmar, hijo de padres chilenos, nace en Neuquén, Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nace en",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1906-05-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1906 18 de mayo"
+      },
+      "confidence": 0.8,
+      "notes": "Neuquén está en Argentina.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 83,
+        "text": "1906\n18 de mayo. Daniel Belmar, hijo de padres chilenos, nace en Neuquén, Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de padres chilenos",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "padres chilenos"
+        }
+      ],
+      "time": {
+        "value": "1906",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1906"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 83,
+        "text": "1906\n18 de mayo. Daniel Belmar, hijo de padres chilenos, nace en Neuquén, Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresa a",
+      "predicate": "regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'la familia' se resuelve como Daniel Belmar y sus padres.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 85,
+        "char_end": 150,
+        "text": "1910\nLa familia regresa a Chile y se establecen en Nueva Imperial",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se establecen en",
+      "predicate": "establecerse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto 'la familia' se resuelve como Daniel Belmar y sus padres.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 85,
+        "char_end": 150,
+        "text": "1910\nLa familia regresa a Chile y se establecen en Nueva Imperial",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se trasladan a",
+      "predicate": "trasladarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: la familia, resuelto como Daniel Belmar.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 152,
+        "char_end": 212,
+        "text": "1912\nSe trasladan a Temuco, donde termina su enseñanza media",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina",
+      "predicate": "terminar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su enseñanza media"
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 152,
+        "char_end": 212,
+        "text": "1912\nSe trasladan a Temuco, donde termina su enseñanza media",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se recibe como",
+      "predicate": "recibirse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Quimico-Farmacéutico"
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 214,
+        "char_end": 340,
+        "text": "1927\nSe recibe como Quimico-Farmacéutico en la Universidad de Chile y regresa a Temuco para trabajar en la farmacia \"El Indio\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se recibe como",
+      "predicate": "recibirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 214,
+        "char_end": 340,
+        "text": "1927\nSe recibe como Quimico-Farmacéutico en la Universidad de Chile y regresa a Temuco para trabajar en la farmacia \"El Indio\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresa a",
+      "predicate": "regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 214,
+        "char_end": 340,
+        "text": "1927\nSe recibe como Quimico-Farmacéutico en la Universidad de Chile y regresa a Temuco para trabajar en la farmacia \"El Indio\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trabajar en",
+      "predicate": "trabajar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1927"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 214,
+        "char_end": 340,
+        "text": "1927\nSe recibe como Quimico-Farmacéutico en la Universidad de Chile y regresa a Temuco para trabajar en la farmacia \"El Indio\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se radica en",
+      "predicate": "radicarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 342,
+        "char_end": 416,
+        "text": "1935\nSe radica en Concepción. Allí llega a trabajar al Laboratorio Larraze",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega a trabajar al",
+      "predicate": "trabajar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1935"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 342,
+        "char_end": 416,
+        "text": "1935\nSe radica en Concepción. Allí llega a trabajar al Laboratorio Larraze",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1947",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1947"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 418,
+        "char_end": 462,
+        "text": "1947\nPublica Roble huacho, su primera novela",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza a trabajar como",
+      "predicate": "trabajar como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "profesor de farmacéutica"
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1949"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 464,
+        "char_end": 550,
+        "text": "1949\nComienza a trabajar como profesor de farmacéutica en la Universidad de Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza a trabajar como",
+      "predicate": "trabajar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1949",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1949"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 464,
+        "char_end": 550,
+        "text": "1949\nComienza a trabajar como profesor de farmacéutica en la Universidad de Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1950"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 552,
+        "char_end": 585,
+        "text": "1950\nDaniel Belmar publica Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Obtiene",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1951"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 587,
+        "char_end": 669,
+        "text": "1951\nObtiene el Premio Atenea de la Universidad de Concepción por su novela Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Obtiene",
+      "predicate": "obtener por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1951",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1951"
+      },
+      "confidence": 0.9,
+      "notes": "El premio se obtiene por la novela Coirón.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 587,
+        "char_end": 669,
+        "text": "1951\nObtiene el Premio Atenea de la Universidad de Concepción por su novela Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1952",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1952"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 671,
+        "char_end": 701,
+        "text": "1952\nPublica La ciudad brumosa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1953",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1953"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 703,
+        "char_end": 729,
+        "text": "1953\nPublica Desembocadura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1955"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 731,
+        "char_end": 811,
+        "text": "1955\nRecibe el \"Premio de Arte\" de la Municipal de Santiago por su novela Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Recibe",
+      "predicate": "recibir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1955"
+      },
+      "confidence": 0.85,
+      "notes": "El premio lo otorga la Municipalidad.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 731,
+        "char_end": 811,
+        "text": "1955\nRecibe el \"Premio de Arte\" de la Municipal de Santiago por su novela Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Recibe",
+      "predicate": "recibir por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1955"
+      },
+      "confidence": 0.9,
+      "notes": "El premio se recibe por la novela Coirón.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 731,
+        "char_end": 811,
+        "text": "1955\nRecibe el \"Premio de Arte\" de la Municipal de Santiago por su novela Coirón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1961",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1961"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 813,
+        "char_end": 859,
+        "text": "1961\nDaniel Belmar publica Los túneles morados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.9,
+      "notes": "La novela es la que recibe el premio; el autor implícito es Daniel Belmar.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 861,
+        "char_end": 954,
+        "text": "1962\nSu novela Los túneles morados recibe el Premio Pen Club. Este mismo año publica Descenso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Daniel Belmar.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 861,
+        "char_end": 954,
+        "text": "1962\nSu novela Los túneles morados recibe el Premio Pen Club. Este mismo año publica Descenso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1965"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 956,
+        "char_end": 991,
+        "text": "1965\nPublica Detrás de las máscaras",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Obtiene",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 993,
+        "char_end": 1094,
+        "text": "1966\nObtiene el Premio Mauricio Fabry de la Cámara Chilena del Libro por su libro Los túneles morados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Obtiene",
+      "predicate": "obtener de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.85,
+      "notes": "El premio lo otorga la Cámara Chilena del Libro.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 993,
+        "char_end": 1094,
+        "text": "1966\nObtiene el Premio Mauricio Fabry de la Cámara Chilena del Libro por su libro Los túneles morados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Obtiene",
+      "predicate": "obtener por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.9,
+      "notes": "El premio se obtiene por el libro Los túneles morados.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 993,
+        "char_end": 1094,
+        "text": "1966\nObtiene el Premio Mauricio Fabry de la Cámara Chilena del Libro por su libro Los túneles morados",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Daniel Belmar.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 1096,
+        "char_end": 1133,
+        "text": "1972\nRecibe el Premio Ricardo Latcham",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se le otorga",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se le': el receptor es Daniel Belmar.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 1135,
+        "char_end": 1212,
+        "text": "1973\nSe le otorga la medalla de oro del Premio América Latina de Buenos Aires",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se le entrega",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1975",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1975"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se le': el receptor es Daniel Belmar.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 1214,
+        "char_end": 1321,
+        "text": "1975\nSe le entrega el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creado por",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El círculo literario Carlos Mondaca creó el premio.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 1214,
+        "char_end": 1321,
+        "text": "1975\nSe le entrega el Premio Regional de Literatura chilena, creado por el círculo literario Carlos Mondaca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue designado socio honorario de",
+      "predicate": "ser designado socio honorario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1979"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 1323,
+        "char_end": 1414,
+        "text": "1979\nFue designado socio honorario de la Sociedad de Escritores de Chile, filial Concepción",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fallece en",
+      "predicate": "fallecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991-12-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1991 16 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1416,
+        "char_end": 1551,
+        "text": "1991\n16 de diciembre. Fallece en Concepción. A su muerte dejó inconclusa una novela, la que pretendía titular Donde nacen las turquesas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dejó inconclusa",
+      "predicate": "dejar inconclusa",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1991"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1416,
+        "char_end": 1551,
+        "text": "1991\n16 de diciembre. Fallece en Concepción. A su muerte dejó inconclusa una novela, la que pretendía titular Donde nacen las turquesas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pretendía titular",
+      "predicate": "pretender titular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1991"
+      },
+      "confidence": 0.85,
+      "notes": "Es un título proyectado, no un hecho consumado: se conserva 'pretender'.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1416,
+        "char_end": 1551,
+        "text": "1991\n16 de diciembre. Fallece en Concepción. A su muerte dejó inconclusa una novela, la que pretendía titular Donde nacen las turquesas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 44,
+    "answered": 44,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

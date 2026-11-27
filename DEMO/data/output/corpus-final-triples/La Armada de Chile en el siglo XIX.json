@@ -1,0 +1,4906 @@
+{
+  "source": {
+    "doc_id": "La Armada de Chile en el siglo XIX",
+    "article_id": "La Armada de Chile en el siglo XIX",
+    "title": "La Armada de Chile en el siglo XIX",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3498.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Armada de Chile en el siglo XIX",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 28,
+        "n_chars": 4599,
+        "text_sha1": "2e2c07d21d1f097e916b256335cb306efbbc0faf"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Armada de Chile en el siglo XIX_Chronology",
+        "unit_kind": "block",
+        "first_unit": 28,
+        "n_units": 21,
+        "n_chars": 1731,
+        "text_sha1": "d5cd92ed4e1bf377574de9107ab058473aef79a3"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:52:15+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 49,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Armada de Chile en el siglo XIX",
+      "document_digest": "c1d50fd7193b",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "3fca5a379c6649bd316edf82ce3922d4",
+        "started_at": "2026-11-26T21:14:52+00:00",
+        "cost": 0.002111,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "e1e5c1bb91265012bbee136e8b8423e0",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'para la protección del comercio con el Perú'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se creó\", \"predicate\": \"ser creado\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"después del paso de Francis Drake por el Estrecho de Magallanes\"}, \"confidence\": 0.9, \"notes\": \"La flota permanente se identifica con la Armada del Mar del Sur; la fecha solo se acota como posterior al paso de Drake.\"}, {\"predicate_text\": \"se creó una flota permanente con sede en Callao\", \"predicate\": \"tener su sede en\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"para la protección del litoral\", \"predicate\": \"proteger\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el litoral\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Finalidad de la creación, expresada con el sustantivo 'protección' (regla 4).\"}, {\"predicate_text\": \"para la protección del comercio con el Perú\", \"predicate\": \"proteger el comercio con\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: el sustantivo 'comercio' pasa al predicado.\"}, {\"predicate_text\": \"el paso de Francis Drake por el Estrecho de Magallanes\", \"predicate\": \"pasar por\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e3\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Mencionado de paso como referencia temporal.\"}]}"
+      },
+      {
+        "units": [
+          25
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'el único vehículo de potestad gubernamental'\n{\"unit\": 25, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"constituyó\", \"predicate\": \"constituir\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el único vehículo de comunicación\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"El sujeto elidido es la Marina (e14); el tiempo se acota al siglo XIX del tema.\"}, {\"predicate_text\": \"constituyó\", \"predicate\": \"constituir\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el único vehículo de potestad gubernamental\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"El sujeto elidido es la Marina (e14).\"}]}"
+      },
+      {
+        "units": [
+          26
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue parte de'\n{\"unit\": 26, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Al ocupar\", \"predicate\": \"ocupar\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"los extremos del territorio\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Marina (e14).\"}, {\"predicate_text\": \"reprimir\", \"predicate\": \"reprimir\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"los desórdenes y rebeliones\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Marina (e14).\"}, {\"predicate_text\": \"trasladar a\", \"predicate\": \"trasladar a\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"los prisioneros\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Marina (e14).\"}, {\"predicate_text\": \"explorar\", \"predicate\": \"explorar\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Marina (e14); hecho sin objeto.\"}, {\"predicate_text\": \"levantar\", \"predicate\": \"levantar\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"cartas hidrográficas\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la Marina (e14).\"}, {\"predicate_text\": \"llevar\", \"predicate\": \"llevar\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"alimentos y correspondencia\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Sujeto elidido: la Marina (e14); el destino ('a las zonas alejadas') queda fuera por no ser entidad.\""
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 7024,
+        "cached_tokens": 0,
+        "completion_tokens": 5686,
+        "cost": 0.00233796,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "prompt_tokens": 7015,
+        "cached_tokens": 6784,
+        "completion_tokens": 4738,
+        "cost": 0.0015643019999999998,
+        "entities": 1,
+        "statements": 21,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          25,
+          26,
+          27
+        ],
+        "prompt_tokens": 7039,
+        "cached_tokens": 6784,
+        "completion_tokens": 1942,
+        "cost": 0.0007276619999999999,
+        "entities": 0,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "prompt_tokens": 7093,
+        "cached_tokens": 6784,
+        "completion_tokens": 7479,
+        "cost": 0.0023936219999999998,
+        "entities": 0,
+        "statements": 40,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          25,
+          26
+        ],
+        "prompt_tokens": 7039,
+        "cached_tokens": 6784,
+        "completion_tokens": 3073,
+        "cost": 0.001066962,
+        "entities": 0,
+        "statements": 18,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 76,
+      "text": "Durante la mayor parte del período colonial, Chile vivió de espaldas al mar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 77,
+      "char_end": 260,
+      "text": "El escaso quehacer marítimo se concentró en el apoyo a las excursiones terrestres que consolidaban o ampliaban el territorio de la gobernación, y en repeler las incursiones corsarias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 261,
+      "char_end": 474,
+      "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 475,
+      "char_end": 608,
+      "text": "Pero ésta tuvo un funcionamiento variable y a veces chocó con las fortalezas terrestres, que eran el elemento defensivo privilegiado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 609,
+      "char_end": 746,
+      "text": "Ni la Corona ni los gobernadores desplegaron una política sistemática para desarrollar la actividad naval o el dominio defensivo del mar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 748,
+      "char_end": 914,
+      "text": "A esta carencia, se sumó el carácter eminentemente rural de la colonia, la concentración demográfica en el valle central y el desinterés de los comerciantes criollos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 916,
+      "char_end": 994,
+      "text": "De esta forma, el Chile del siglo XIX no heredó una verdadera tradición naval.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 995,
+      "char_end": 1095,
+      "text": "De hecho, fue la guerra de Independencia lo que exigió la formación de la Primera Escuadra Nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1096,
+      "char_end": 1264,
+      "text": "Bernardo O'Higgins concretó esta difícil tarea, pero la falta de recursos le impuso finalmente su disolución, aún cuando su papel fue esencial para el triunfo patriota.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1265,
+      "char_end": 1439,
+      "text": "Lord Cochrane, a quien le fue encomendada la conducción de aquella flota, convertida en la Escuadra Libertadora, dejó su sello en el ethos profesional de la Marina de guerra.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1440,
+      "char_end": 1499,
+      "text": "Desde entonces ésta buscó en la marina británica su modelo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1500,
+      "char_end": 1558,
+      "text": "Valparaíso fue el espacio de su desarrollo organizacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1560,
+      "char_end": 1817,
+      "text": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1818,
+      "char_end": 1969,
+      "text": "Sin embargo, en las décadas siguientes, los gobiernos privilegiaron la organización jurídico-administrativa de la Armada antes que su poder de combate.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1970,
+      "char_end": 2137,
+      "text": "Esto permitió su mejor institucionalización pero significó también que hubiera que improvisar en materia naval para la guerra con España y para la guerra del Pacífico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2139,
+      "char_end": 2436,
+      "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2437,
+      "char_end": 2589,
+      "text": "Esta discontinuidad y reducido tamaño la hicieron extremadamente dependiente del gobierno y explica en parte su lealtad al orden establecido hasta 1891.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2591,
+      "char_end": 2805,
+      "text": "No obstante, el sacrificio de Arturo Prat en la guerra del Pacífico fecundó el mito necesario para restituir a la Marina en el estrado del heroísmo militar y entregar un símbolo incomparable al patriotismo popular.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2806,
+      "char_end": 2917,
+      "text": "Su ejemplo vigorizó la conciencia de cuerpo de los marinos y atrajo el reconocimiento del resto de la sociedad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2918,
+      "char_end": 3109,
+      "text": "La guerra en sí prestigió a la Armada y demostró la importancia de que fuera poderosa, lo que se vio confirmado después por la prolongación de los problemas limítrofes con los países vecinos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3111,
+      "char_end": 3235,
+      "text": "Sólo desde entonces, y especialmente con la política favorable del Presidente Balmaceda, la Armada comenzó su modernización.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 3236,
+      "char_end": 3324,
+      "text": "Pero no pudo sustraerse a la radicalización política vivida bajo aquella administración.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 3325,
+      "char_end": 3491,
+      "text": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 3492,
+      "char_end": 3677,
+      "text": "El éxito del bando constitucionalista y la llegada del almirante Jorge Montt a la Presidencia de la República (1891-1896) inauguró una nueva era, tanto para la Marina como para el país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "sentence",
+      "char_start": 3679,
+      "char_end": 3930,
+      "text": "Así pues, pese a su inestabilidad y postergación durante la mayor parte del siglo XIX, en comparación con las otras ramas militares, el compromiso de la Armada con las tareas del Estado fue particularmente relevante, tanto en la guerra como en la paz.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "sentence",
+      "char_start": 3931,
+      "char_end": 4117,
+      "text": "Por su disponibilidad de barcos, en un país que crecía hacia sus extremos de manera poco integrada, constituyó muchas veces el único vehículo de comunicación y de potestad gubernamental.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "sentence",
+      "char_start": 4118,
+      "char_end": 4488,
+      "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "sentence",
+      "char_start": 4489,
+      "char_end": 4598,
+      "text": "Ello constituyó su aporte a la defensa, soberanía, identidad y desarrollo del proyecto nacional decimonónico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 89,
+      "text": "1813\n5 de abril. El Cabildo de Santiago acuerda armar dos buques ante desembarco realista",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 91,
+      "char_end": 137,
+      "text": "1815\nCarrera forma una flota en Estados Unidos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 139,
+      "char_end": 231,
+      "text": "1815\n15 de octubre. Expedición corsaria contra españoles en el Pacífico, apoyada por Carrera",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 233,
+      "char_end": 362,
+      "text": "1817\nO'Higgins instituye organización administrativa y reglamento provisional de la Armada, e inaugura Academia de Guardiamarinas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 364,
+      "char_end": 457,
+      "text": "1818\nBernardo O´Higgins organiza la Primera Escuadra Nacional para la Guerra de Independencia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 459,
+      "char_end": 544,
+      "text": "1834\nLevantamiento hidrográfico de Río Bueno inicia estudios científicos de la Armada",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 546,
+      "char_end": 636,
+      "text": "1836\n16 de agosto. Se promulga la Ley para aumentar la fuerza naval promovida por Portales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 638,
+      "char_end": 688,
+      "text": "1836\nGuerra contra la Confederación Perú Boliviana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 690,
+      "char_end": 747,
+      "text": "1843\n18 de diciembre. Creación de la Secretaría de Marina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 749,
+      "char_end": 807,
+      "text": "1843\nSeptiembre. Goleta Ancud ocupa Estrecho de Magallanes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 809,
+      "char_end": 882,
+      "text": "1851\nAplacamiento de Revolución liberal y Motín de Cambiazo en Magallanes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 884,
+      "char_end": 944,
+      "text": "1859\nAdquisición de buques para enfrentar Revolución liberal",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 946,
+      "char_end": 971,
+      "text": "1865\nGuerra contra España",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 973,
+      "char_end": 1024,
+      "text": "1868\n8 de julio. Creación de la Escuela de Grumetes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 1026,
+      "char_end": 1077,
+      "text": "1877\nNoviembre. Sometimiento de motín en Magallanes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 1079,
+      "char_end": 1312,
+      "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 44,
+      "unit_kind": "block",
+      "char_start": 1314,
+      "char_end": 1402,
+      "text": "1888\nAdquisición de la Isla de Pascua a instancias del capitán de fragata Policarpo Toro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 45,
+      "unit_kind": "block",
+      "char_start": 1404,
+      "char_end": 1468,
+      "text": "1891\nAlmirante Jorge Montt Alvarez es Presidente de la República",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 46,
+      "unit_kind": "block",
+      "char_start": 1470,
+      "char_end": 1521,
+      "text": "1891\nSublevación de la Escuadra inicia Guerra Civil",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 47,
+      "unit_kind": "block",
+      "char_start": 1523,
+      "char_end": 1612,
+      "text": "1892\nCreación de la Dirección General de la Armada, adquisición y modernización de buques",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 48,
+      "unit_kind": "block",
+      "char_start": 1614,
+      "char_end": 1730,
+      "text": "1899\nCreación de la Oficina de Informaciones Técnicas de la Dirección General de Marina, precursora del Estado Mayor",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el Chile del siglo XIX",
+        "la colonia"
+      ],
+      "known_as": null,
+      "description": "País de América del Sur, antigua capitanía general colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Francis Drake",
+      "type": "PERSON",
+      "forms": [
+        "Francis Drake"
+      ],
+      "known_as": null,
+      "description": "Corsario inglés que navegó el Estrecho de Magallanes en 1578.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Estrecho de Magallanes",
+      "type": "PLACE",
+      "forms": [
+        "Estrecho de Magallanes"
+      ],
+      "known_as": null,
+      "description": "Pasaje marítimo que conecta los océanos Atlántico y Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e38"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Callao",
+      "type": "PLACE",
+      "forms": [
+        "Callao"
+      ],
+      "known_as": null,
+      "description": "Puerto del Perú, sede de la Armada del Mar del Sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Armada del Mar del Sur",
+      "type": "ORG",
+      "forms": [
+        "Armada del Mar del Sur",
+        "una flota permanente"
+      ],
+      "known_as": null,
+      "description": "Flota colonial española con sede en Callao, creada tras el paso de Drake.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "el Perú"
+      ],
+      "known_as": null,
+      "description": "País vecino de Chile en la costa del Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Corona",
+      "type": "ORG",
+      "forms": [
+        "la Corona"
+      ],
+      "known_as": null,
+      "description": "La monarquía española durante el período colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "valle central",
+      "type": "PLACE",
+      "forms": [
+        "el valle central"
+      ],
+      "known_as": null,
+      "description": "Zona central de Chile donde se concentraba la población colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "guerra de Independencia",
+      "type": "EVENT",
+      "forms": [
+        "la guerra de Independencia",
+        "Guerra de Independencia"
+      ],
+      "known_as": null,
+      "description": "Proceso bélico por el cual Chile se independizó del dominio español.",
+      "time": {
+        "value": "1810/1826",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e49"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Primera Escuadra Nacional",
+      "type": "ORG",
+      "forms": [
+        "Primera Escuadra Nacional",
+        "aquella flota"
+      ],
+      "known_as": null,
+      "description": "Primera flota de guerra chilena, organizada por O'Higgins en 1818.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Bernardo O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Bernardo O'Higgins",
+        "Bernardo O´Higgins",
+        "O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Director Supremo de Chile, organizador de la Primera Escuadra Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Lord Cochrane",
+      "type": "PERSON",
+      "forms": [
+        "Lord Cochrane"
+      ],
+      "known_as": null,
+      "description": "Almirante británico que condujo la Escuadra Libertadora.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Escuadra Libertadora",
+      "type": "ORG",
+      "forms": [
+        "Escuadra Libertadora"
+      ],
+      "known_as": null,
+      "description": "Nombre que adoptó la Primera Escuadra Nacional bajo el mando de Cochrane.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Armada de Chile",
+      "type": "ORG",
+      "forms": [
+        "la Armada",
+        "la Marina",
+        "la Marina de guerra",
+        "la Escuadra"
+      ],
+      "known_as": null,
+      "description": "Marina de guerra de Chile, tema central del documento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Armada de Chile'"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "marina británica",
+      "type": "ORG",
+      "forms": [
+        "la marina británica"
+      ],
+      "known_as": null,
+      "description": "Marina de guerra del Reino Unido, modelo de la Armada de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno, espacio del desarrollo organizacional de la Armada.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Diego Portales",
+      "type": "PERSON",
+      "forms": [
+        "el ministro Diego Portales",
+        "Portales"
+      ],
+      "known_as": null,
+      "description": "Ministro chileno que impulsó el rearme naval en la década de 1830.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Confederación Perú-Boliviana",
+      "type": "ORG",
+      "forms": [
+        "la Confederación Perú-Boliviana",
+        "Confederación Perú Boliviana"
+      ],
+      "known_as": null,
+      "description": "Estado confederado del Perú y Bolivia, adversario de Chile en la guerra de 1836-1839.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Ejército",
+      "type": "ORG",
+      "forms": [
+        "el Ejército"
+      ],
+      "known_as": null,
+      "description": "Rama terrestre de las fuerzas armadas chilenas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Guardia Nacional",
+      "type": "ORG",
+      "forms": [
+        "la Guardia Nacional"
+      ],
+      "known_as": null,
+      "description": "Cuerpo de milicias chileno del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Escuela Naval",
+      "type": "ORG",
+      "forms": [
+        "la Escuela Naval"
+      ],
+      "known_as": null,
+      "description": "Institución de formación de oficiales de la Armada de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Arturo Prat",
+      "type": "PERSON",
+      "forms": [
+        "Arturo Prat"
+      ],
+      "known_as": null,
+      "description": "Oficial naval chileno muerto en el Combate Naval de Iquique en 1879.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "guerra del Pacífico",
+      "type": "EVENT",
+      "forms": [
+        "la guerra del Pacífico",
+        "guerra del Pacífico"
+      ],
+      "known_as": null,
+      "description": "Guerra de Chile contra Perú y Bolivia (1879-1884).",
+      "time": {
+        "value": "1879/1884",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Balmaceda",
+      "type": "PERSON",
+      "forms": [
+        "el Presidente Balmaceda"
+      ],
+      "known_as": "José Manuel Balmaceda",
+      "description": "Presidente de Chile (1886-1891), favorable a la modernización de la Armada.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Congreso",
+      "type": "ORG",
+      "forms": [
+        "el Congreso"
+      ],
+      "known_as": null,
+      "description": "Congreso Nacional de Chile, bando en la guerra civil de 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "guerra civil de 1891",
+      "type": "EVENT",
+      "forms": [
+        "la guerra civil de 1891",
+        "Guerra Civil"
+      ],
+      "known_as": null,
+      "description": "Conflicto armado entre el Congreso y el presidente Balmaceda.",
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Jorge Montt",
+      "type": "PERSON",
+      "forms": [
+        "el almirante Jorge Montt",
+        "Jorge Montt Alvarez"
+      ],
+      "known_as": null,
+      "description": "Almirante y Presidente de la República de Chile (1891-1896).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Presidencia de la República",
+      "type": "ROLE",
+      "forms": [
+        "la Presidencia de la República",
+        "Presidente de la República"
+      ],
+      "known_as": null,
+      "description": "Cargo de jefe de Estado de Chile.",
+      "time": {
+        "value": "1891/1896",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1891-1896)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Cabildo de Santiago",
+      "type": "ORG",
+      "forms": [
+        "El Cabildo de Santiago"
+      ],
+      "known_as": null,
+      "description": "Corporación municipal de Santiago en la época colonial e independiente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Carrera",
+      "type": "PERSON",
+      "forms": [
+        "Carrera"
+      ],
+      "known_as": "José Miguel Carrera",
+      "description": "Dirigente patriota chileno que formó una flota en Estados Unidos en 1815.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Estados Unidos",
+      "type": "PLACE",
+      "forms": [
+        "Estados Unidos"
+      ],
+      "known_as": null,
+      "description": "País norteamericano donde Carrera formó una flota en 1815.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Academia de Guardiamarinas",
+      "type": "ORG",
+      "forms": [
+        "Academia de Guardiamarinas"
+      ],
+      "known_as": null,
+      "description": "Institución de formación naval inaugurada por O'Higgins en 1817.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Río Bueno",
+      "type": "PLACE",
+      "forms": [
+        "Río Bueno"
+      ],
+      "known_as": null,
+      "description": "Localidad del sur de Chile, objeto del levantamiento hidrográfico de 1834.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "Ley para aumentar la fuerza naval",
+      "type": "WORK",
+      "forms": [
+        "Ley para aumentar la fuerza naval"
+      ],
+      "known_as": null,
+      "description": "Ley promovida por Portales, promulgada el 16 de agosto de 1836.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Guerra contra la Confederación Perú-Boliviana",
+      "type": "EVENT",
+      "forms": [
+        "Guerra contra la Confederación Perú Boliviana"
+      ],
+      "known_as": null,
+      "description": "Guerra de Chile contra la Confederación Perú-Boliviana.",
+      "time": {
+        "value": "1836/1839",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "1836"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e6",
+        "e18"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Guerra contra la Confederación Perú-Boliviana'"
+      ]
+    },
+    {
+      "id": "e36",
+      "name": "Secretaría de Marina",
+      "type": "ORG",
+      "forms": [
+        "Secretaría de Marina"
+      ],
+      "known_as": null,
+      "description": "Órgano de gobierno creado el 18 de diciembre de 1843.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "goleta Ancud",
+      "type": "OTHER",
+      "forms": [
+        "Goleta Ancud"
+      ],
+      "known_as": null,
+      "description": "Buque chileno que ocupó el Estrecho de Magallanes en 1843.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Magallanes",
+      "type": "PLACE",
+      "forms": [
+        "Magallanes"
+      ],
+      "known_as": null,
+      "description": "Territorio austral chileno en torno al Estrecho de Magallanes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Revolución liberal",
+      "type": "EVENT",
+      "forms": [
+        "Revolución liberal"
+      ],
+      "known_as": null,
+      "description": "Levantamiento liberal contra el gobierno conservador, aplacado en 1851.",
+      "time": {
+        "value": "1851/1859",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Motín de Cambiazo",
+      "type": "EVENT",
+      "forms": [
+        "Motín de Cambiazo"
+      ],
+      "known_as": null,
+      "description": "Motín ocurrido en Magallanes, aplacado en 1851.",
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Guerra contra España",
+      "type": "EVENT",
+      "forms": [
+        "Guerra contra España",
+        "la guerra con España"
+      ],
+      "known_as": null,
+      "description": "Conflicto de Chile con España en 1865.",
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Escuela de Grumetes",
+      "type": "ORG",
+      "forms": [
+        "Escuela de Grumetes"
+      ],
+      "known_as": null,
+      "description": "Institución naval creada el 8 de julio de 1868.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Combate Naval de Iquique",
+      "type": "EVENT",
+      "forms": [
+        "Combate Naval de Iquique"
+      ],
+      "known_as": null,
+      "description": "Combate del 21 de mayo de 1879 en que el Huáscar hundió a la Esmeralda.",
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "21 de mayo"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Esmeralda",
+      "type": "OTHER",
+      "forms": [
+        "La Esmeralda"
+      ],
+      "known_as": null,
+      "description": "Buque chileno hundido en el Combate Naval de Iquique.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Huáscar",
+      "type": "OTHER",
+      "forms": [
+        "el Huáscar"
+      ],
+      "known_as": null,
+      "description": "Monitor peruano que hundió a la Esmeralda en Iquique.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Combate Naval de Punta Gruesa",
+      "type": "EVENT",
+      "forms": [
+        "Combate Naval de Punta Gruesa"
+      ],
+      "known_as": null,
+      "description": "Combate del 21 de mayo de 1879 en que la Covadonga derrotó a la Independencia.",
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "21 de mayo"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "Carlos Condell",
+      "type": "PERSON",
+      "forms": [
+        "el chileno Carlos Condell"
+      ],
+      "known_as": null,
+      "description": "Oficial naval chileno, comandante de la Covadonga en Punta Gruesa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Covadonga",
+      "type": "OTHER",
+      "forms": [
+        "la Covadonga"
+      ],
+      "known_as": null,
+      "description": "Goleta chilena vencedora en el Combate Naval de Punta Gruesa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "Independencia",
+      "type": "OTHER",
+      "forms": [
+        "la Independencia"
+      ],
+      "known_as": null,
+      "description": "Fragata peruana derrotada por la Covadonga en Punta Gruesa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "Isla de Pascua",
+      "type": "PLACE",
+      "forms": [
+        "Isla de Pascua"
+      ],
+      "known_as": null,
+      "description": "Isla del Pacífico anexada por Chile en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Policarpo Toro",
+      "type": "PERSON",
+      "forms": [
+        "el capitán de fragata Policarpo Toro"
+      ],
+      "known_as": null,
+      "description": "Oficial naval chileno que impulsó la adquisición de la Isla de Pascua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "Dirección General de la Armada",
+      "type": "ORG",
+      "forms": [
+        "Dirección General de la Armada"
+      ],
+      "known_as": null,
+      "description": "Órgano naval creado en 1892.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e53",
+      "name": "Oficina de Informaciones Técnicas de la Dirección General de Marina",
+      "type": "ORG",
+      "forms": [
+        "Oficina de Informaciones Técnicas de la Dirección General de Marina"
+      ],
+      "known_as": null,
+      "description": "Oficina creada en 1899, precursora del Estado Mayor.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "Estado Mayor",
+      "type": "ORG",
+      "forms": [
+        "el Estado Mayor"
+      ],
+      "known_as": null,
+      "description": "Órgano de planificación militar del que la Oficina de Informaciones Técnicas fue precursora.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e55",
+      "name": "comunidad británica",
+      "type": "ORG",
+      "forms": [
+        "la comunidad británica",
+        "comunidad británica"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "vivió de espaldas al mar",
+      "predicate": "vivir de espaldas al mar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "la mayor parte del período colonial"
+      },
+      "confidence": 0.6,
+      "notes": "Expresión algo metafórica, pero afirma un hecho sobre Chile colonial; el tiempo solo se acota como período colonial.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 76,
+        "text": "Durante la mayor parte del período colonial, Chile vivió de espaldas al mar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se creó",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "después del paso de Francis Drake por el Estrecho de Magallanes"
+      },
+      "confidence": 0.9,
+      "notes": "La flota permanente es la Armada del Mar del Sur (aposición). Solo se acota como posterior al paso de Drake, sin fecha en el documento.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 261,
+        "char_end": 474,
+        "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el paso de Francis Drake por el Estrecho de Magallanes",
+      "predicate": "pasar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El paso de Drake se menciona como hito temporal, sin fecha.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 261,
+        "char_end": 474,
+        "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con sede en Callao",
+      "predicate": "tener sede en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Hecho sin verbo propio: convención de sede dentro de la oración de creación.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 261,
+        "char_end": 474,
+        "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para la protección del litoral",
+      "predicate": "proteger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el litoral"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la protección del litoral' pasa al predicado.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 261,
+        "char_end": 474,
+        "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para la protección del comercio con el Perú",
+      "predicate": "proteger el comercio con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la protección del comercio con el Perú' se separa en predicado y entidad.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 261,
+        "char_end": 474,
+        "text": "De hecho, sólo después del paso de Francis Drake por el Estrecho de Magallanes se creó una flota permanente con sede en Callao, la Armada del Mar del Sur, para la protección del litoral y del comercio con el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'para la protección del comercio con el Perú'"
+      ]
+    },
+    {
+      "predicate_text": "tuvo",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un funcionamiento variable"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'Ésta' remite a la Armada del Mar del Sur de la unidad anterior.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 608,
+        "text": "Pero ésta tuvo un funcionamiento variable y a veces chocó con las fortalezas terrestres, que eran el elemento defensivo privilegiado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "chocó con",
+      "predicate": "chocar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las fortalezas terrestres"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'Ésta' remite a la Armada del Mar del Sur; las fortalezas no son entidad.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 475,
+        "char_end": 608,
+        "text": "Pero ésta tuvo un funcionamiento variable y a veces chocó con las fortalezas terrestres, que eran el elemento defensivo privilegiado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desplegaron",
+      "predicate": "desplegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una política sistemática"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "período colonial (contexto)"
+      },
+      "confidence": 0.85,
+      "notes": "Negación parcial ('ni... ni'): el texto niega que la Corona la desplegara; se conserva el hecho negado en el contexto de la coordinación.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 609,
+        "char_end": 746,
+        "text": "Ni la Corona ni los gobernadores desplegaron una política sistemática para desarrollar la actividad naval o el dominio defensivo del mar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desplegaron",
+      "predicate": "desplegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los gobernadores"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una política sistemática"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto coordinado separado; 'los gobernadores' no es entidad.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 609,
+        "char_end": 746,
+        "text": "Ni la Corona ni los gobernadores desplegaron una política sistemática para desarrollar la actividad naval o el dominio defensivo del mar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se sumó",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un carácter eminentemente rural"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "'La colonia' = Chile (e1); regla 4.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 748,
+        "char_end": 914,
+        "text": "A esta carencia, se sumó el carácter eminentemente rural de la colonia, la concentración demográfica en el valle central y el desinterés de los comerciantes criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la concentración demográfica en el valle central",
+      "predicate": "concentrarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la concentración demográfica"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo principal queda como sujeto literal y el lugar como objeto.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 748,
+        "char_end": 914,
+        "text": "A esta carencia, se sumó el carácter eminentemente rural de la colonia, la concentración demográfica en el valle central y el desinterés de los comerciantes criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no heredó",
+      "predicate": "no heredar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una verdadera tradición naval"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "el siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "Predicado con negación, tal como lo afirma el texto.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 916,
+        "char_end": 994,
+        "text": "De esta forma, el Chile del siglo XIX no heredó una verdadera tradición naval.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "exigió la formación de",
+      "predicate": "exigir la formación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810/1826",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Tiempo acotado por la guerra de Independencia.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 995,
+        "char_end": 1095,
+        "text": "De hecho, fue la guerra de Independencia lo que exigió la formación de la Primera Escuadra Nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concretó",
+      "predicate": "concretar la formación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'Esta difícil tarea' = la formación de la Primera Escuadra Nacional, resuelto con la unidad anterior y la cronología.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1096,
+        "char_end": 1264,
+        "text": "Bernardo O'Higgins concretó esta difícil tarea, pero la falta de recursos le impuso finalmente su disolución, aún cuando su papel fue esencial para el triunfo patriota.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la falta de recursos le impuso finalmente su disolución",
+      "predicate": "imponer la disolución de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la falta de recursos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'Su disolución' remite a la Primera Escuadra Nacional; el tiempo solo se acota como posterior a su formación.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1096,
+        "char_end": 1264,
+        "text": "Bernardo O'Higgins concretó esta difícil tarea, pero la falta de recursos le impuso finalmente su disolución, aún cuando su papel fue esencial para el triunfo patriota.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le fue encomendada la conducción de",
+      "predicate": "recibir la conducción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con el beneficiario como sujeto; 'aquella flota' = Primera Escuadra Nacional.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1265,
+        "char_end": 1439,
+        "text": "Lord Cochrane, a quien le fue encomendada la conducción de aquella flota, convertida en la Escuadra Libertadora, dejó su sello en el ethos profesional de la Marina de guerra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convertida en",
+      "predicate": "ser convertido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Mencionado de paso en una aposición.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1265,
+        "char_end": 1439,
+        "text": "Lord Cochrane, a quien le fue encomendada la conducción de aquella flota, convertida en la Escuadra Libertadora, dejó su sello en el ethos profesional de la Marina de guerra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dejó su sello en",
+      "predicate": "dejar su sello en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El objeto completo es 'el ethos profesional de la Marina de guerra'; la Marina es e14.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1265,
+        "char_end": 1439,
+        "text": "Lord Cochrane, a quien le fue encomendada la conducción de aquella flota, convertida en la Escuadra Libertadora, dejó su sello en el ethos profesional de la Marina de guerra.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "buscó en",
+      "predicate": "buscar su modelo en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.85,
+      "notes": "'Ésta' = la Marina de guerra; 'desde entonces' remite a la época de Cochrane.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1440,
+        "char_end": 1499,
+        "text": "Desde entonces ésta buscó en la marina británica su modelo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue el espacio de su desarrollo organizacional",
+      "predicate": "ser el espacio de desarrollo organizacional de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'Su' remite a la Marina (e14).",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1500,
+        "char_end": 1558,
+        "text": "Valparaíso fue el espacio de su desarrollo organizacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inició",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un plan de rearme de los buques de guerra"
+        }
+      ],
+      "time": {
+        "value": "1830/1839",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1830"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1560,
+        "char_end": 1817,
+        "text": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "enfrentó a",
+      "predicate": "enfrentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1836/1839",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Con los buques del plan de rearme; el tiempo se acota por la guerra contra la Confederación (1836, según la cronología).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1560,
+        "char_end": 1817,
+        "text": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico",
+      "predicate": "estar convencido de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Chile dominara el comercio del Pacífico"
+        }
+      ],
+      "time": {
+        "value": "1830/1839",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En la década de 1830"
+      },
+      "confidence": 0.6,
+      "notes": "Subordinada de contenido (regla 3); 'Chile' es e1 pero se conserva en el literal por ser la excepción de la regla 3.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1560,
+        "char_end": 1817,
+        "text": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "privilegiaron",
+      "predicate": "privilegiar la organización jurídico-administrativa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los gobiernos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "en las décadas siguientes"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo 'organización jurídico-administrativa' pasa al predicado; 'las décadas siguientes' a la de 1830 permite acotar desde 1840.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1818,
+        "char_end": 1969,
+        "text": "Sin embargo, en las décadas siguientes, los gobiernos privilegiaron la organización jurídico-administrativa de la Armada antes que su poder de combate.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permitió su mejor institucionalización",
+      "predicate": "ser institucionalizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "\"Su\" remite a la Armada; el sujeto \"Esto\" (el privilegio de la organización jurídico-administrativa) no es entidad, así que se extrae solo el hecho sobre la Armada.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1970,
+        "char_end": 2137,
+        "text": "Esto permitió su mejor institucionalización pero significó también que hubiera que improvisar en materia naval para la guerra con España y para la guerra del Pacífico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hubiera que improvisar en materia naval",
+      "predicate": "improvisar en materia naval para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto impersonal; se atribuye a la Armada. La fecha de la guerra con España se toma de la cronología [40].",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1970,
+        "char_end": 2137,
+        "text": "Esto permitió su mejor institucionalización pero significó también que hubiera que improvisar en materia naval para la guerra con España y para la guerra del Pacífico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hubiera que improvisar en materia naval",
+      "predicate": "improvisar en materia naval para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto impersonal; se atribuye a la Armada. La fecha de la guerra del Pacífico se toma de la cronología [43].",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1970,
+        "char_end": 2137,
+        "text": "Esto permitió su mejor institucionalización pero significó también que hubiera que improvisar en materia naval para la guerra con España y para la guerra del Pacífico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupó un segundo lugar respecto del",
+      "predicate": "ocupar un segundo lugar respecto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados separados en tripletas.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupó un segundo lugar respecto del",
+      "predicate": "ocupar un segundo lugar respecto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibiendo",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "menos del presupuesto militar"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "enfrentando permanentes dificultades para",
+      "predicate": "enfrentar dificultades para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "enganchar y conservar las tripulaciones"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para mantener",
+      "predicate": "mantener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para adquirir",
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "material"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2436,
+        "text": "En realidad, para la clase dirigente, la Armada ocupó un segundo lugar respecto del Ejército y la Guardia Nacional, recibiendo menos del presupuesto militar, enfrentando permanentes dificultades para enganchar y conservar las tripulaciones, para mantener la Escuela Naval y para adquirir material.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la hicieron extremadamente dependiente del",
+      "predicate": "ser dependiente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el gobierno"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "\"La\" es la Armada; \"el gobierno\" es genérico, literal.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2437,
+        "char_end": 2589,
+        "text": "Esta discontinuidad y reducido tamaño la hicieron extremadamente dependiente del gobierno y explica en parte su lealtad al orden establecido hasta 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "explica en parte su lealtad al",
+      "predicate": "tener lealtad a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el orden establecido"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "hasta 1891"
+      },
+      "confidence": 0.75,
+      "notes": "\"Su\" remite a la Armada; acotado hasta 1891.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2437,
+        "char_end": 2589,
+        "text": "Esta discontinuidad y reducido tamaño la hicieron extremadamente dependiente del gobierno y explica en parte su lealtad al orden establecido hasta 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el sacrificio de Arturo Prat en la guerra del Pacífico",
+      "predicate": "ser sacrificado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La fecha se toma de la cronología [43]. El resto de la oración (fecundar el mito) es retórica y no se extrae.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2591,
+        "char_end": 2805,
+        "text": "No obstante, el sacrificio de Arturo Prat en la guerra del Pacífico fecundó el mito necesario para restituir a la Marina en el estrado del heroísmo militar y entregar un símbolo incomparable al patriotismo popular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "prestigió a",
+      "predicate": "prestigiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879/1883",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "\"La guerra\" es la guerra del Pacífico, mencionada en la unidad anterior; el lapso del conflicto no está fechado en la unidad, se acota por el contexto. La segunda parte (\"demostró la importancia de que fuera poderosa\") es valorativa y no se extrae.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2918,
+        "char_end": 3109,
+        "text": "La guerra en sí prestigió a la Armada y demostró la importancia de que fuera poderosa, lo que se vio confirmado después por la prolongación de los problemas limítrofes con los países vecinos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó",
+      "predicate": "comenzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su modernización"
+        }
+      ],
+      "time": {
+        "value": "1879/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "desde entonces"
+      },
+      "confidence": 0.8,
+      "notes": "\"Desde entonces\" remite al prestigio tras la guerra del Pacífico.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3111,
+        "char_end": 3235,
+        "text": "Sólo desde entonces, y especialmente con la política favorable del Presidente Balmaceda, la Armada comenzó su modernización.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la política favorable del Presidente Balmaceda",
+      "predicate": "tener una política favorable a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo \"política favorable\" pasa al predicado.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3111,
+        "char_end": 3235,
+        "text": "Sólo desde entonces, y especialmente con la política favorable del Presidente Balmaceda, la Armada comenzó su modernización.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "no pudo sustraerse a",
+      "predicate": "no poder sustraerse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la radicalización política"
+        }
+      ],
+      "time": {
+        "value": "1886/1891",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "bajo aquella administración"
+      },
+      "confidence": 0.6,
+      "notes": "\"Aquella administración\" es la de Balmaceda (unidad anterior); el lapso de su gobierno no está fechado en el documento, se acota por conocimiento del período con reserva.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 3236,
+        "char_end": 3324,
+        "text": "Pero no pudo sustraerse a la radicalización política vivida bajo aquella administración.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Vinculados a",
+      "predicate": "estar vinculado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los comandantes de buques"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la oposición política"
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "de 1891"
+      },
+      "confidence": 0.7,
+      "notes": "\"Los comandantes de buques\" es un grupo genérico, literal; la fecha viene de la guerra civil de 1891 mencionada en la unidad.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3325,
+        "char_end": 3491,
+        "text": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "Vinculados a",
+      "predicate": "estar vinculado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los comandantes de buques"
+        },
+        {
+          "role": "objeto",
+          "entity": "e55",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "de 1891"
+      },
+      "confidence": 0.7,
+      "notes": "La comunidad británica falta en el inventario; se declara como n1.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3325,
+        "char_end": 3491,
+        "text": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se plegaron a la causa del",
+      "predicate": "plegarse a la causa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los comandantes de buques"
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "de 1891"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3325,
+        "char_end": 3491,
+        "text": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "protagonizaron",
+      "predicate": "protagonizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los comandantes de buques"
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "de 1891"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3325,
+        "char_end": 3491,
+        "text": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la llegada del almirante Jorge Montt a",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1891-1896)"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: \"la llegada\" pasa al predicado. El éxito del bando constitucionalista y \"inauguró una nueva era\" no se extraen por falta de entidad o vaguedad.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 3492,
+        "char_end": 3677,
+        "text": "El éxito del bando constitucionalista y la llegada del almirante Jorge Montt a la Presidencia de la República (1891-1896) inauguró una nueva era, tanto para la Marina como para el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "constituyó",
+      "predicate": "constituir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el único vehículo de comunicación y de potestad gubernamental"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: por el contexto (unidad 26: 'la Marina') es la Armada de Chile. El tiempo se acota al siglo XIX, tema del documento.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3931,
+        "char_end": 4117,
+        "text": "Por su disponibilidad de barcos, en un país que crecía hacia sus extremos de manera poco integrada, constituyó muchas veces el único vehículo de comunicación y de potestad gubernamental.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Al ocupar",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los extremos del territorio"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto: 'la Marina' (e14). Tiempo acotado al siglo XIX.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reprimir",
+      "predicate": "reprimir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los desórdenes y rebeliones"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trasladar a los prisioneros",
+      "predicate": "trasladar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los prisioneros"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "explorar",
+      "predicate": "explorar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Hecho de un solo participante.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "levantar cartas hidrográficas",
+      "predicate": "levantar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cartas hidrográficas"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevar alimentos",
+      "predicate": "llevar alimentos a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las zonas alejadas"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo 'alimentos' pasa al predicado con la preposición 'a'.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llevar correspondencia",
+      "predicate": "llevar correspondencia a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las zonas alejadas"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4; participante coordinado con 'alimentos', en tripleta separada.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'llevar correspondencia'"
+      ]
+    },
+    {
+      "predicate_text": "trasladar tropas y provisiones",
+      "predicate": "trasladar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tropas y provisiones"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vigilar la costa",
+      "predicate": "vigilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la costa"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cobrar impuestos",
+      "predicate": "cobrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "impuestos"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue parte del despliegue del Estado en formación",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el despliegue del Estado en formación"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'El Estado en formación' no es entidad con nombre propio; queda como literal.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue ... su rostro en los rincones alejados",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su rostro en los rincones alejados"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El posesivo 'su' remite a la Marina (e14); se conserva dentro del literal.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4118,
+        "char_end": 4488,
+        "text": "Al ocupar los extremos del territorio, reprimir los desórdenes y rebeliones, trasladar a los prisioneros, explorar y levantar cartas hidrográficas, llevar alimentos y correspondencia a las zonas alejadas, trasladar tropas y provisiones, vigilar la costa y cobrar impuestos, la Marina fue parte del despliegue del Estado en formación y su rostro en los rincones alejados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue ... su rostro en los rincones alejados'"
+      ]
+    },
+    {
+      "predicate_text": "acuerda armar",
+      "predicate": "acordar armar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos buques"
+        }
+      ],
+      "time": {
+        "value": "1813-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1813 5 de abril"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 89,
+        "text": "1813\n5 de abril. El Cabildo de Santiago acuerda armar dos buques ante desembarco realista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acuerda armar",
+      "predicate": "acordar armar ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "desembarco realista"
+        }
+      ],
+      "time": {
+        "value": "1813-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1813 5 de abril"
+      },
+      "confidence": 0.7,
+      "notes": "El desembarco realista es la circunstancia del acuerdo; no es entidad.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 89,
+        "text": "1813\n5 de abril. El Cabildo de Santiago acuerda armar dos buques ante desembarco realista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "forma",
+      "predicate": "formar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una flota"
+        }
+      ],
+      "time": {
+        "value": "1815",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1815"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 91,
+        "char_end": 137,
+        "text": "1815\nCarrera forma una flota en Estados Unidos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "forma",
+      "predicate": "formar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1815",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1815"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 91,
+        "char_end": 137,
+        "text": "1815\nCarrera forma una flota en Estados Unidos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoyada por",
+      "predicate": "apoyar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Expedición corsaria"
+        }
+      ],
+      "time": {
+        "value": "1815-10-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1815 15 de octubre"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente escrita en activa con Carrera como sujeto; la expedición corsaria no tiene nombre propio y no es entidad.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 139,
+        "char_end": 231,
+        "text": "1815\n15 de octubre. Expedición corsaria contra españoles en el Pacífico, apoyada por Carrera",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instituye",
+      "predicate": "instituir la organización administrativa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 233,
+        "char_end": 362,
+        "text": "1817\nO'Higgins instituye organización administrativa y reglamento provisional de la Armada, e inaugura Academia de Guardiamarinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instituye",
+      "predicate": "instituir el reglamento provisional de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; coordinación separada en dos tripletas.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 233,
+        "char_end": 362,
+        "text": "1817\nO'Higgins instituye organización administrativa y reglamento provisional de la Armada, e inaugura Academia de Guardiamarinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inaugura",
+      "predicate": "inaugurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 233,
+        "char_end": 362,
+        "text": "1817\nO'Higgins instituye organización administrativa y reglamento provisional de la Armada, e inaugura Academia de Guardiamarinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organiza",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 364,
+        "char_end": 457,
+        "text": "1818\nBernardo O´Higgins organiza la Primera Escuadra Nacional para la Guerra de Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organiza",
+      "predicate": "organizar para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.85,
+      "notes": "La finalidad de la organización es la guerra de Independencia.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 364,
+        "char_end": 457,
+        "text": "1818\nBernardo O´Higgins organiza la Primera Escuadra Nacional para la Guerra de Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inicia",
+      "predicate": "iniciar los estudios científicos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Levantamiento hidrográfico de Río Bueno"
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1834",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1834"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el levantamiento no es entidad; Río Bueno queda en el sujeto literal y la Armada en el predicado.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 544,
+        "text": "1834\nLevantamiento hidrográfico de Río Bueno inicia estudios científicos de la Armada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e33"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga",
+      "predicate": "ser promulgado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1836-08-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1836 16 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 546,
+        "char_end": 636,
+        "text": "1836\n16 de agosto. Se promulga la Ley para aumentar la fuerza naval promovida por Portales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "promovida por",
+      "predicate": "promover",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1836-08-16",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1836 16 de agosto"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente escrita en activa.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 546,
+        "char_end": 636,
+        "text": "1836\n16 de agosto. Se promulga la Ley para aumentar la fuerza naval promovida por Portales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "librar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1836",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1836"
+      },
+      "confidence": 0.6,
+      "notes": "Entrada sin verbo: el nombre del evento implica que Chile la libró contra la Confederación Perú-Boliviana.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 638,
+        "char_end": 688,
+        "text": "1836\nGuerra contra la Confederación Perú Boliviana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1843-12-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1843 18 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; convención de creación.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 690,
+        "char_end": 747,
+        "text": "1843\n18 de diciembre. Creación de la Secretaría de Marina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupa",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1843-09",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1843 Septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 749,
+        "char_end": 807,
+        "text": "1843\nSeptiembre. Goleta Ancud ocupa Estrecho de Magallanes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1843-09' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser aplacado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; el aplacador no se nombra.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 809,
+        "char_end": 882,
+        "text": "1851\nAplacamiento de Revolución liberal y Motín de Cambiazo en Magallanes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser aplacado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "confidence": 0.8,
+      "notes": "Coordinación separada en dos tripletas.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 809,
+        "char_end": 882,
+        "text": "1851\nAplacamiento de Revolución liberal y Motín de Cambiazo en Magallanes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "buques"
+        }
+      ],
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; el adquirente implícito es la Armada.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 884,
+        "char_end": 944,
+        "text": "1859\nAdquisición de buques para enfrentar Revolución liberal",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "adquirir buques para enfrentar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1859",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1859"
+      },
+      "confidence": 0.7,
+      "notes": "La finalidad declarada de la adquisición.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 884,
+        "char_end": 944,
+        "text": "1859\nAdquisición de buques para enfrentar Revolución liberal",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "librar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "confidence": 0.6,
+      "notes": "Entrada sin verbo: el nombre del evento implica que Chile la libró contra España.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 946,
+        "char_end": 971,
+        "text": "1865\nGuerra contra España",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1868-07-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1868 8 de julio"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; convención de creación.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 973,
+        "char_end": 1024,
+        "text": "1868\n8 de julio. Creación de la Escuela de Grumetes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "someter el motín en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1877-11",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1877 Noviembre"
+      },
+      "confidence": 0.7,
+      "notes": "Entrada sin verbo; el agente implícito es la Armada y el motín no es entidad (regla 4).",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 1026,
+        "char_end": 1077,
+        "text": "1877\nNoviembre. Sometimiento de motín en Magallanes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '1877-11' does not match the year format"
+      ]
+    },
+    {
+      "predicate_text": "es hundida por",
+      "predicate": "hundir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente escrita en activa.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es hundida",
+      "predicate": "ser hundido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es hundida",
+      "predicate": "ser hundido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.8,
+      "notes": "El hundimiento ocurre en el Combate Naval de Iquique, que encabeza la entrada.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "muere",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha de la entrada fecha la muerte; la edad (31 años) es coherente.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "derrota a",
+      "predicate": "derrotar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "al mando de",
+      "predicate": "estar al mando de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.85,
+      "notes": "Aposición sin verbo propio.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "derrota",
+      "predicate": "derrotar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1879 21 de mayo"
+      },
+      "confidence": 0.7,
+      "notes": "La derrota ocurre en el Combate Naval de Punta Gruesa, que encabeza la oración.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1079,
+        "char_end": 1312,
+        "text": "1879\n21 de mayo. Combate Naval de Iquique: La Esmeralda es hundida por el Huáscar. Arturo Prat muere a la edad de 31 años. Combate Naval de Punta Gruesa: el chileno Carlos Condell, al mando de la Covadonga, derrota a la Independencia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; el adquirente implícito es Chile.",
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 1314,
+        "char_end": 1402,
+        "text": "1888\nAdquisición de la Isla de Pascua a instancias del capitán de fragata Policarpo Toro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a instancias del capitán de fragata Policarpo Toro",
+      "predicate": "promover la adquisición de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e51",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'a instancias de' se lleva al predicado.",
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 1314,
+        "char_end": 1402,
+        "text": "1888\nAdquisición de la Isla de Pascua a instancias del capitán de fragata Policarpo Toro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es Presidente de la República",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 1404,
+        "char_end": 1468,
+        "text": "1891\nAlmirante Jorge Montt Alvarez es Presidente de la República",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "sublevarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'Sublevación de la Escuadra' se reparte entre sujeto (la Escuadra) y predicado.",
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 1470,
+        "char_end": 1521,
+        "text": "1891\nSublevación de la Escuadra inicia Guerra Civil",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inicia",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.8,
+      "notes": "La sublevación de la Escuadra, cuyo sujeto es la Escuadra, inicia la Guerra Civil.",
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 1470,
+        "char_end": 1521,
+        "text": "1891\nSublevación de la Escuadra inicia Guerra Civil",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1892",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1892"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; convención de creación.",
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 1523,
+        "char_end": 1612,
+        "text": "1892\nCreación de la Dirección General de la Armada, adquisición y modernización de buques",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "buques"
+        }
+      ],
+      "time": {
+        "value": "1892",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1892"
+      },
+      "confidence": 0.75,
+      "notes": "Coordinación de la entrada; agente implícito la Armada.",
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 1523,
+        "char_end": 1612,
+        "text": "1892\nCreación de la Dirección General de la Armada, adquisición y modernización de buques",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "modernizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "buques"
+        }
+      ],
+      "time": {
+        "value": "1892",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1892"
+      },
+      "confidence": 0.75,
+      "notes": "Coordinación de la entrada; agente implícito la Armada.",
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 1523,
+        "char_end": 1612,
+        "text": "1892\nCreación de la Dirección General de la Armada, adquisición y modernización de buques",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e53",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1899",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1899"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; convención de creación.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 1614,
+        "char_end": 1730,
+        "text": "1899\nCreación de la Oficina de Informaciones Técnicas de la Dirección General de Marina, precursora del Estado Mayor",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "precursora del Estado Mayor",
+      "predicate": "ser precursora de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e53",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e54",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1899",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1899"
+      },
+      "confidence": 0.85,
+      "notes": "Aposición sin verbo propio.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 1614,
+        "char_end": 1730,
+        "text": "1899\nCreación de la Oficina de Informaciones Técnicas de la Dirección General de Marina, precursora del Estado Mayor",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 49,
+    "answered": 49,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

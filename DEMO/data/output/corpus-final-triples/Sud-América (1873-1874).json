@@ -1,0 +1,4959 @@
+{
+  "source": {
+    "doc_id": "Sud-América (1873-1874)",
+    "article_id": "Sud-América (1873-1874)",
+    "title": "Sud-América (1873-1874)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-630017.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Sud-América (1873-1874)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 19,
+        "n_chars": 4901,
+        "text_sha1": "f2a906641eb73d00c6d331ed467c75e19d964147"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Sud-América (1873-1874)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 19,
+        "n_units": 13,
+        "n_chars": 2423,
+        "text_sha1": "3507472da0ed6109a63170547a3ff1c2028e8e34"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T23:27:06+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 32,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Sud-América (1873-1874)",
+      "document_digest": "3ca6cfb85249",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "5f4c4b715675426c5dc21d6bee0bf14d",
+        "started_at": "2026-11-26T22:46:41+00:00",
+        "cost": 0.001294,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 5,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "6d5364e0c87b7e40a741bf7ea7b3b139",
+    "failures": [
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue parte de'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue parte de\", \"predicate\": \"ser parte de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el conjunto de publicaciones de orientación americanista que aparecieron durante la segunda mitad del siglo XIX\"}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"la segunda mitad del siglo XIX\"}, \"confidence\": 0.9, \"notes\": \"El conjunto de publicaciones no es entidad: va como literal.\"}]}"
+      },
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'algunas de las actas de la Academia de Bellas Letras'; predicate_text_not_in_unit: 'sí se publicaron ... varios de los trabajos que fueron leídos en las sesiones de la Academia'\n{\"unit\": 7, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"sí se publicaron algunas de ellas\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"algunas de las actas de la Academia de Bellas Letras\"}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"\\\"ellas\\\" remite a los registros de las reuniones de la Academia de Bellas Letras (e5); el rango lo acota el período de publicación de la revista.\"}, {\"predicate_text\": \"sí se publicaron ... varios de los trabajos que fueron leídos en las sesiones de la Academia\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"varios de los trabajos que fueron leídos en las sesiones de la Academia\"}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Sujeto elidido: la revista.\"}]}"
+      },
+      {
+        "units": [
+          12
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se publicaron ... las respuestas de Lucrecia Undurraga Solar'; predicate_text_not_in_unit: 'se publicaron ... las respuestas de ... Luis Rodríguez Velasco'\n{\"unit\": 12, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos\", \"predicate\": \"publicar las intervenciones de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e10\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Regla 4: el sustantivo \\\"intervenciones\\\" pasa al predicado.\"}, {\"predicate_text\": \"se publicaron ... las respuestas de Lucrecia Undurraga Solar\", \"predicate\": \"publicar las respuestas de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e11\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"se publicaron ... las respuestas de ... Luis Rodríguez Velasco\", \"predicate\": \"publicar las respuestas de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e12\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          13
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'el debate que se desarrolló en 1870 en torno al problema del lujo y su extensión en la sociedad chilena'\n{\"unit\": 13, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Otro de los debates en los que participó Sud-América\", \"predicate\": \"participar en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el debate que se desarrolló en 1870 en torno al problema del lujo y su extensión en la sociedad chilena\"}, \"time\": {\"value\": \"1870\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1870\"}, \"confidence\": 0.85, \"notes\": \"El debate no es una entidad con nombre propio; va como literal.\"}]}"
+      },
+      {
+        "units": [
+          14
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'punto de reflexión que compartió con ... Rosario Orrego'\n{\"unit\": 14, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"el artículo, escrito por Marcial González\", \"predicate\": \"escribir\", \"sujeto\": {\"entity\": \"e13\", \"literal\": null}, \"objeto\": {\"entity\": \"e14\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"En la revista apareció el artículo\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e14\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"\\\"Apareció en la revista\\\" se lee como publicación en e1.\"}, {\"predicate_text\": \"punto de reflexión que compartió con las escritoras Lucrecia Undurraga\", \"predicate\": \"compartir un punto de reflexión con\", \"sujeto\": {\"entity\": \"e13\", \"literal\": null}, \"objeto\": {\"entity\": \"e11\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"punto de reflexión que compartió con ... Rosario Orrego\", \"predicate\": \"compartir un punto de reflexión con\", \"sujeto\": {\"entity\": \"e13\", \"literal\": null}, \"objeto\": {\"entity\": \"e15\", \"literal\": null}, \"time\": {\"value\": \"1873/1874\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e16\", \"literal\": null}, \"time\": {\"value\": \"1873\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en el año 1873\"}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e15\", \"literal\": null}, \"objeto\": {\"entity\": \"e16\", \"literal\": null}, \"time\": {"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'publica ... por medio de'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e8\", \"literal\": null}, \"objeto\": {\"entity\": \"e7\", \"literal\": null}, \"time\": {\"value\": \"1873-04\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Abril\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"publica ... por medio de\", \"predicate\": \"publicar por medio de\", \"sujeto\": {\"entity\": \"e8\", \"literal\": null}, \"objeto\": {\"entity\": \"e23\", \"literal\": null}, \"time\": {\"value\": \"1873-04\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Abril\"}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"ubicada en\", \"predicate\": \"estar ubicada en\", \"sujeto\": {\"entity\": \"e23\", \"literal\": null}, \"objeto\": {\"entity\": \"n1\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Dato de paso en una aposición; Santiago no estaba en el inventario.\"}]}"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'dictadas ... en'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e36\", \"literal\": null}, \"time\": {\"value\": \"1873-06/1873-07\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"1873 Junio y julio\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"dictadas por\", \"predicate\": \"dictar\", \"sujeto\": {\"entity\": \"e10\", \"literal\": null}, \"objeto\": {\"entity\": \"e36\", \"literal\": null}, \"time\": {\"value\": \"1873-06/1873-07\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"1873 Junio y julio\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"dictadas ... en\", \"predicate\": \"dictar en\", \"sujeto\": {\"entity\": \"e10\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1873-06/1873-07\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"1873 Junio y julio\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'publica ... en'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e12\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1873-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Julio\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"publica ... en\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e12\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1873-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Julio\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"En respuesta a\", \"predicate\": \"responder a\", \"sujeto\": {\"entity\": \"e12\", \"literal\": null}, \"objeto\": {\"entity\": \"e10\", \"literal\": null}, \"time\": {\"value\": \"1873-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Julio\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          25
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'En Sud-América ... publica'\n{\"unit\": 25, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e25\", \"literal\": null}, \"time\": {\"value\": \"1873-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Julio\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"En Sud-América ... publica\", \"predicate\": \"publicar en\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1873-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 Julio\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          26
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Aparece ... en Sud-América'; predicate_text_not_in_unit: 'Aparece ... en Sud-América'\n{\"unit\": 26, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Aparece ... en Sud-América\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e26\", \"literal\": null}, \"time\": {\"value\": \"1873-07-10\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 10 de julio\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Aparece ... en Sud-América\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e28\", \"literal\": null}, \"time\": {\"value\": \"1873-07-10\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 10 de julio\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"el poema de Rosario Orrego\", \"predicate\": \"escribir\", \"sujeto\": {\"entity\": \"e15\", \"literal\": null}, \"objeto\": {\"entity\": \"e26\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Autoría en aposición.\"}, {\"predicate_text\": \"de Luis Guimaraes Junior\", \"predicate\": \"escribir\", \"sujeto\": {\"entity\": \"e29\", \"literal\": null}, \"objeto\": {\"entity\": \"e28\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Autoría en aposición.\"}]}"
+      },
+      {
+        "units": [
+          29
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'lectura hecha ... en'\n{\"unit\": 29, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"publica\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e35\", \"literal\": null}, \"time\": {\"value\": \"1873-08-25\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1873 25 de agosto\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"lectura hecha por\", \"predicate\": \"leer\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e35\", \"literal\": null}, \"time\": {\"value\": \"1873-07-01\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 1 de julio\"}, \"confidence\": 0.9, \"notes\": \"El año viene de la fecha de la entrada.\"}, {\"predicate_text\": \"lectura hecha ... en\", \"predicate\": \"leer en\", \"sujeto\": {\"entity\": \"e11\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1873-07-01\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 1 de julio\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prompt_tokens": 7218,
+        "cached_tokens": 0,
+        "completion_tokens": 3694,
+        "cost": 0.00175782,
+        "entities": 3,
+        "statements": 21,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 7287,
+        "cached_tokens": 7040,
+        "completion_tokens": 4519,
+        "cost": 0.00150465,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18
+        ],
+        "prompt_tokens": 7269,
+        "cached_tokens": 7040,
+        "completion_tokens": 2851,
+        "cost": 0.00100263,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 7293,
+        "cached_tokens": 7040,
+        "completion_tokens": 5537,
+        "cost": 0.0018105900000000002,
+        "entities": 1,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          30,
+          31
+        ],
+        "prompt_tokens": 7279,
+        "cached_tokens": 7040,
+        "completion_tokens": 1833,
+        "cost": 0.00069813,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          5,
+          7,
+          12,
+          13
+        ],
+        "prompt_tokens": 7285,
+        "cached_tokens": 7040,
+        "completion_tokens": 2172,
+        "cost": 0.0008003699999999998,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          14
+        ],
+        "prompt_tokens": 7276,
+        "cached_tokens": 7040,
+        "completion_tokens": 1280,
+        "cost": 0.00053196,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          19,
+          21,
+          24,
+          25,
+          26
+        ],
+        "prompt_tokens": 7288,
+        "cached_tokens": 7040,
+        "completion_tokens": 1956,
+        "cost": 0.00073584,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          29
+        ],
+        "prompt_tokens": 7276,
+        "cached_tokens": 7040,
+        "completion_tokens": 642,
+        "cost": 0.00034056,
+        "entities": 0,
+        "statements": 3,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 203,
+      "text": "La revista Sud-América -también conocida como \"El Sud-América\"- fue una publicación científica y literaria de aparición quincenal vinculada a la intelectualidad liberal, que se publicó entre 1873 y 1874.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 204,
+      "char_end": 449,
+      "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 451,
+      "char_end": 946,
+      "text": "Bajo la premisa de que \"educar a la juventud y acostumbrarla a los trabajos de la inteligencia\" eran tareas que los \"hombres de saber y experiencia, de patriotismo y nobles aspiraciones deben consagrar sus esfuerzos\", Sud-América ofreció a los jóvenes intelectuales del tiempo un lugar \"donde dar a la luz el fruto de sus estudios y meditaciones que el público premiará con alentador aplauso o con censura imparcial y por eso provechosa\" (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. 1-2).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 948,
+      "char_end": 1269,
+      "text": "En relación con el nombre de la publicación, en el \"Prospecto\" se expresó que \"El Sud-América\" buscaba satisfacer la necesidad de formar un lazo de unión entre los \"pueblos de América\", además de indicar que sus directores \"trabajan porque corresponda a su nombre; y aspiran a hacer de él una enciclopedia sud-americana\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1270,
+      "char_end": 1508,
+      "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1509,
+      "char_end": 1660,
+      "text": "En este sentido, la revista fue parte del conjunto de publicaciones de orientación americanista que aparecieron durante la segunda mitad del siglo XIX.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1662,
+      "char_end": 1842,
+      "text": "Uno de los hitos de la publicación ocurrió en junio de 1873, cuando a la revista se le concedió la autorización para publicar las actas de la Academia de Bellas Letras (1873-1881).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1843,
+      "char_end": 2042,
+      "text": "Aunque no aparecieron todos los registros de las reuniones de esta asociación en el medio, sí se publicaron algunas de ellas y varios de los trabajos que fueron leídos en las sesiones de la Academia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2044,
+      "char_end": 2260,
+      "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2261,
+      "char_end": 2485,
+      "text": "Algunas de estas colaboraciones fueron publicadas por entregas, como fue el caso de Miguel Luis Amunátegui (1828-1888) y \"Los orígenes de la Iglesia chilena (1540-1603) por Crescente Errázuriz\", publicado en quince entregas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2486,
+      "char_end": 2698,
+      "text": "En este texto, además de analizar críticamente el libro del sacerdote, Amunátegui respondió a las críticas realizadas por Errázuriz (1839-1931) al libro de su autoría Los Precursores de la Independencia de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2700,
+      "char_end": 2856,
+      "text": "En el ámbito de la educación, Sud-América dio a conocer algunos de los artículos que participaron del debate en torno a la educación científica de la mujer.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2857,
+      "char_end": 3111,
+      "text": "En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos (1839-1903) y las respuestas de Lucrecia Undurraga Solar (1841-1901) y Luis Rodríguez Velasco (1838-1919).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3113,
+      "char_end": 3267,
+      "text": "Otro de los debates en los que participó Sud-América fue el que se desarrolló en 1870 en torno al problema del lujo y su extensión en la sociedad chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3268,
+      "char_end": 3677,
+      "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3679,
+      "char_end": 3780,
+      "text": "En Sud-América aparecieron también textos de corte literario como cuentos, obras dramáticas y poemas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3781,
+      "char_end": 3970,
+      "text": "Si bien la revista no contó con secciones fijas, por lo general, hacia el final de las ediciones se publicaban colaboraciones poéticas, algunas de las cuales correspondieron a traducciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3971,
+      "char_end": 4628,
+      "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 4630,
+      "char_end": 4900,
+      "text": "En mayo de 1874, apareció el último número de Sud-América dando término a la publicación de forma abrupta, pues no hubo aviso sobre su término y dejó inconclusa la continuación de la obra de Barros Grez, la que en el año 1883 se publicó íntegramente en formato de libro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 153,
+      "text": "1873\nAbril. Crescente Errázuriz publica el libro Los orígenes de la iglesia chilena (1540-1603) por medio de la Imprenta del Correo, ubicada en Santiago.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 155,
+      "char_end": 265,
+      "text": "1873\n1 de mayo. Se publica el primer número de Sud-América, en el que se incluye el \"Prospecto\" de la revista.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 267,
+      "char_end": 448,
+      "text": "1873\nJunio y julio. La revista Sud-América publica las conferencias sobre \"La educación científica de la mujer\" dictadas por Eugenio María de Hostos en la Academia de Bellas Letras.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 450,
+      "char_end": 636,
+      "text": "1873\n10 de junio. En el número 3 de Sud-América, se inicia la publicación de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 638,
+      "char_end": 793,
+      "text": "1873\n25 de junio. Sud-América informa que comenzará la publicación de las actas de la Academia de Bellas Letras. También aparecen las bases de la sociedad.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 795,
+      "char_end": 959,
+      "text": "1873\nJulio. En respuesta a Eugenio María de Hostos, Luis Rodríguez Velasco publica \"Ligeras observaciones sobre la educación de la mujer\" en la revista Sud-América.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 961,
+      "char_end": 1162,
+      "text": "1873\nJulio. En Sud-América, Lucrecia Undurraga publica su intervención en la Academia de Bellas Letras \"Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco\".",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1164,
+      "char_end": 1365,
+      "text": "1873\n10 de julio. Aparece el poema de Rosario Orrego \"A los jóvenes del Colegio Salvador en el cumpleaños de su director\" y el artículo \"Luis Rodríguez Velasco\" de Luis Guimaraes Junior en Sud-América.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1367,
+      "char_end": 1605,
+      "text": "1873\n27 de julio. En La Estrella de Chile, Crescente Errázuriz inicia la publicación del artículo \"Los orígenes de la iglesia chilena y el señor Amunátegui\", en respuesta a los artículos firmados por Miguel Luis Amunátegui en Sud-América.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1607,
+      "char_end": 1818,
+      "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1820,
+      "char_end": 1999,
+      "text": "1873\n25 de agosto. Sud-América publica \"Ensayo sobre la condición social de la mujer en Chile\", lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 2001,
+      "char_end": 2157,
+      "text": "1874\n15 de marzo. Aparece la última entrega de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 2159,
+      "char_end": 2422,
+      "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Sud-América",
+      "type": "WORK",
+      "forms": [
+        "revista Sud-América",
+        "El Sud-América",
+        "Sud-América",
+        "Sud América",
+        "la revista",
+        "la publicación"
+      ],
+      "known_as": null,
+      "description": "Revista científica y literaria chilena de aparición quincenal, vinculada a la intelectualidad liberal, publicada entre 1873 y 1874.",
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1873 y 1874"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Daniel Riquelme Venegas",
+      "type": "PERSON",
+      "forms": [
+        "Daniel Riquelme Venegas"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno (1857-1912), codirector de Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Luis Salinas Vega",
+      "type": "PERSON",
+      "forms": [
+        "Luis Salinas Vega"
+      ],
+      "known_as": null,
+      "description": "Diplomático boliviano, codirector de Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Prospecto",
+      "type": "WORK",
+      "forms": [
+        "\"Prospecto\"",
+        "el \"Prospecto\"",
+        "su prospecto"
+      ],
+      "known_as": null,
+      "description": "Texto programático publicado en el primer número de Sud-América (1 de mayo de 1873).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Academia de Bellas Letras",
+      "type": "ORG",
+      "forms": [
+        "Academia de Bellas Letras",
+        "Academia de Bellas Letras de Santiago",
+        "esta asociación",
+        "la Academia de Bellas Letras"
+      ],
+      "known_as": null,
+      "description": "Asociación literaria chilena (1873-1881) cuyas actas y sesiones se publicaron en Sud-América.",
+      "time": {
+        "value": "1873/1881",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1873-1881)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Miguel Luis Amunátegui",
+      "type": "PERSON",
+      "forms": [
+        "Miguel Luis Amunátegui",
+        "Amunátegui"
+      ],
+      "known_as": null,
+      "description": "Intelectual e historiador chileno (1828-1888), colaborador de Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Los orígenes de la Iglesia chilena (1540-1603) por Crescente Errázuriz",
+      "type": "WORK",
+      "forms": [
+        "\"Los orígenes de la Iglesia chilena (1540-1603) por Crescente Errázuriz\"",
+        "\"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\""
+      ],
+      "known_as": null,
+      "description": "Texto crítico de Miguel Luis Amunátegui sobre el libro de Crescente Errázuriz, publicado en quince entregas en Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Crescente Errázuriz",
+      "type": "PERSON",
+      "forms": [
+        "Crescente Errázuriz",
+        "Errázuriz",
+        "el sacerdote"
+      ],
+      "known_as": null,
+      "description": "Sacerdote e historiador chileno (1839-1931), autor de Los orígenes de la iglesia chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Los Precursores de la Independencia de Chile",
+      "type": "WORK",
+      "forms": [
+        "Los Precursores de la Independencia de Chile"
+      ],
+      "known_as": null,
+      "description": "Libro de Miguel Luis Amunátegui criticado por Crescente Errázuriz.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Eugenio María de Hostos",
+      "type": "PERSON",
+      "forms": [
+        "Eugenio María de Hostos"
+      ],
+      "known_as": null,
+      "description": "Intelectual puertorriqueño (1839-1903) que dictó conferencias sobre la educación científica de la mujer en la Academia de Bellas Letras.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e33"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Lucrecia Undurraga Solar",
+      "type": "PERSON",
+      "forms": [
+        "Lucrecia Undurraga Solar",
+        "Lucrecia Undurraga"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena (1841-1901) que participó en el debate sobre la educación científica de la mujer.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Luis Rodríguez Velasco",
+      "type": "PERSON",
+      "forms": [
+        "Luis Rodríguez Velasco"
+      ],
+      "known_as": null,
+      "description": "Intelectual chileno (1838-1919) que respondió a Hostos en el debate sobre la educación de la mujer.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Marcial González",
+      "type": "PERSON",
+      "forms": [
+        "Marcial González"
+      ],
+      "known_as": null,
+      "description": "Político e intelectual chileno (1819-1887), autor de \"Nuestro enemigo el lujo\".",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Nuestro enemigo el lujo",
+      "type": "WORK",
+      "forms": [
+        "\"Nuestro enemigo el lujo\""
+      ],
+      "known_as": null,
+      "description": "Artículo de Marcial González sobre el lujo, publicado en Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Rosario Orrego",
+      "type": "PERSON",
+      "forms": [
+        "Rosario Orrego"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena (1831-1879) que publicó sobre el lujo en la Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Revista de Valparaíso",
+      "type": "WORK",
+      "forms": [
+        "Revista de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena (1873-1874) donde escribieron Undurraga y Orrego.",
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "(1873-1874)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Fausto",
+      "type": "WORK",
+      "forms": [
+        "Fausto de Goethe",
+        "Fausto"
+      ],
+      "known_as": null,
+      "description": "Obra de Goethe traducida por Miguel Luis Amunátegui y publicada en Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Goethe",
+      "type": "PERSON",
+      "forms": [
+        "Goethe"
+      ],
+      "known_as": null,
+      "description": "Escritor alemán, autor de Fausto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Quien mucho abarca…",
+      "type": "WORK",
+      "forms": [
+        "Quien mucho abarca…"
+      ],
+      "known_as": null,
+      "description": "Obra dramática de Rafael Jover, ganadora del primer certamen dramático de la Academia de Bellas Letras de Santiago en 1874.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Rafael Jover",
+      "type": "PERSON",
+      "forms": [
+        "Rafael Jover"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno (1845-1896), autor de Quien mucho abarca…",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "La Iglesia y el Estado",
+      "type": "WORK",
+      "forms": [
+        "La Iglesia y el Estado",
+        "La iglesia y el Estado"
+      ],
+      "known_as": null,
+      "description": "Obra dramática de Daniel Barros Grez publicada en Sud-América y luego en libro en 1883.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Daniel Barros Grez",
+      "type": "PERSON",
+      "forms": [
+        "Daniel Barros Grez",
+        "Barros Grez"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno (1834-1904), autor de La Iglesia y el Estado.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Imprenta del Correo",
+      "type": "ORG",
+      "forms": [
+        "Imprenta del Correo"
+      ],
+      "known_as": null,
+      "description": "Imprenta ubicada en Santiago donde se publicó el libro de Crescente Errázuriz.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Ligeras observaciones sobre la educación de la mujer",
+      "type": "WORK",
+      "forms": [
+        "\"Ligeras observaciones sobre la educación de la mujer\""
+      ],
+      "known_as": null,
+      "description": "Texto de Luis Rodríguez Velasco en respuesta a Hostos, publicado en Sud-América en julio de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco",
+      "type": "WORK",
+      "forms": [
+        "\"Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco\""
+      ],
+      "known_as": null,
+      "description": "Intervención de Lucrecia Undurraga en la Academia de Bellas Letras, publicada en Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e12",
+        "e28"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "A los jóvenes del Colegio Salvador en el cumpleaños de su director",
+      "type": "WORK",
+      "forms": [
+        "\"A los jóvenes del Colegio Salvador en el cumpleaños de su director\""
+      ],
+      "known_as": null,
+      "description": "Poema de Rosario Orrego publicado en Sud-América el 10 de julio de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e27"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Colegio Salvador",
+      "type": "ORG",
+      "forms": [
+        "Colegio Salvador"
+      ],
+      "known_as": null,
+      "description": "Colegio mencionado en el poema de Rosario Orrego.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "Luis Rodríguez Velasco",
+      "type": "WORK",
+      "forms": [
+        "\"Luis Rodríguez Velasco\""
+      ],
+      "known_as": null,
+      "description": "Artículo de Luis Guimaraes Junior publicado en Sud-América el 10 de julio de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Luis Guimaraes Junior",
+      "type": "PERSON",
+      "forms": [
+        "Luis Guimaraes Junior"
+      ],
+      "known_as": null,
+      "description": "Autor del artículo sobre Luis Rodríguez Velasco publicado en Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "La Estrella de Chile",
+      "type": "WORK",
+      "forms": [
+        "La Estrella de Chile"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno donde Crescente Errázuriz publicó su respuesta a Amunátegui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Los orígenes de la iglesia chilena y el señor Amunátegui",
+      "type": "WORK",
+      "forms": [
+        "\"Los orígenes de la iglesia chilena y el señor Amunátegui\""
+      ],
+      "known_as": null,
+      "description": "Artículo de Crescente Errázuriz en respuesta a Amunátegui, publicado en La Estrella de Chile en 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Medina",
+      "type": "PERSON",
+      "forms": [
+        "Medina"
+      ],
+      "known_as": null,
+      "description": "Autor cuya primera publicación, una crítica de la novela María, apareció en Sud América en agosto de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "María",
+      "type": "WORK",
+      "forms": [
+        "la novela María"
+      ],
+      "known_as": null,
+      "description": "Novela del colombiano Jorge Isaac, criticada por Medina en Sud América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Jorge Isaac",
+      "type": "PERSON",
+      "forms": [
+        "Jorge Isaac"
+      ],
+      "known_as": null,
+      "description": "Escritor colombiano, autor de la novela María.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Ensayo sobre la condición social de la mujer en Chile",
+      "type": "WORK",
+      "forms": [
+        "\"Ensayo sobre la condición social de la mujer en Chile\""
+      ],
+      "known_as": null,
+      "description": "Texto de Lucrecia Undurraga leído en la Academia de Bellas Letras y publicado en Sud-América el 25 de agosto de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "La educación científica de la mujer",
+      "type": "WORK",
+      "forms": [
+        "\"La educación científica de la mujer\"",
+        "conferencias sobre \"La educación científica de la mujer\""
+      ],
+      "known_as": null,
+      "description": "Conferencias dictadas por Eugenio María de Hostos en la Academia de Bellas Letras, publicadas por Sud-América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Bolivia",
+      "type": "PLACE",
+      "forms": [
+        "Bolivia"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Ciudad donde estaba ubicada la Imprenta del Correo.",
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "fue una publicación científica y literaria de aparición quincenal",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una publicación científica y literaria de aparición quincenal"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El rango se acota por el período de publicación que la propia unidad declara.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 203,
+        "text": "La revista Sud-América -también conocida como \"El Sud-América\"- fue una publicación científica y literaria de aparición quincenal vinculada a la intelectualidad liberal, que se publicó entre 1873 y 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicó",
+      "predicate": "publicarse entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1873 y 1874"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 203,
+        "text": "La revista Sud-América -también conocida como \"El Sud-América\"- fue una publicación científica y literaria de aparición quincenal vinculada a la intelectualidad liberal, que se publicó entre 1873 y 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vinculada a",
+      "predicate": "estar vinculado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la intelectualidad liberal"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 203,
+        "text": "La revista Sud-América -también conocida como \"El Sud-América\"- fue una publicación científica y literaria de aparición quincenal vinculada a la intelectualidad liberal, que se publicó entre 1873 y 1874.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue dirigida por",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el agente (Riquelme Venegas) pasa a sujeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue dirigida por",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el agente (Salinas Vega) pasa a sujeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue dirigida por",
+      "predicate": "ser dirigido por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue dirigida por",
+      "predicate": "ser dirigido por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el escritor chileno",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "escritor chileno"
+        }
+      ],
+      "time": {
+        "value": "1857/1912",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Ocupación genérica como literal; rango acotado por las fechas vitales.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el diplomático boliviano",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "diplomático boliviano"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Ocupación genérica como literal.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 204,
+        "char_end": 449,
+        "text": "Fue dirigida por el escritor chileno Daniel Riquelme Venegas (1857-1912) y el diplomático boliviano Luis Salinas Vega (Figueroa, Pedro Pablo. Diccionario biográfico de Chile. Tomo III. Santiago: Imprenta y Encuadernación Barcelona, 1901, p. 68).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ofreció a",
+      "predicate": "ofrecer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los jóvenes intelectuales del tiempo"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 451,
+        "char_end": 946,
+        "text": "Bajo la premisa de que \"educar a la juventud y acostumbrarla a los trabajos de la inteligencia\" eran tareas que los \"hombres de saber y experiencia, de patriotismo y nobles aspiraciones deben consagrar sus esfuerzos\", Sud-América ofreció a los jóvenes intelectuales del tiempo un lugar \"donde dar a la luz el fruto de sus estudios y meditaciones que el público premiará con alentador aplauso o con censura imparcial y por eso provechosa\" (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. 1-2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ofreció",
+      "predicate": "ofrecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un lugar donde dar a la luz el fruto de sus estudios y meditaciones"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Hecho con tres participantes: se escribe una tripleta por par.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 451,
+        "char_end": 946,
+        "text": "Bajo la premisa de que \"educar a la juventud y acostumbrarla a los trabajos de la inteligencia\" eran tareas que los \"hombres de saber y experiencia, de patriotismo y nobles aspiraciones deben consagrar sus esfuerzos\", Sud-América ofreció a los jóvenes intelectuales del tiempo un lugar \"donde dar a la luz el fruto de sus estudios y meditaciones que el público premiará con alentador aplauso o con censura imparcial y por eso provechosa\" (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. 1-2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se expresó que",
+      "predicate": "expresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "El Sud-América buscaba satisfacer la necesidad de formar un lazo de unión entre los pueblos de América"
+        }
+      ],
+      "time": {
+        "value": "1873-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Subordinada de contenido sin la conjunción; la fecha se toma de la referencia al Prospecto en el Tomo 1, 1 mayo 1873.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 948,
+        "char_end": 1269,
+        "text": "En relación con el nombre de la publicación, en el \"Prospecto\" se expresó que \"El Sud-América\" buscaba satisfacer la necesidad de formar un lazo de unión entre los \"pueblos de América\", además de indicar que sus directores \"trabajan porque corresponda a su nombre; y aspiran a hacer de él una enciclopedia sud-americana\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "indicar que",
+      "predicate": "indicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus directores trabajan porque corresponda a su nombre; y aspiran a hacer de él una enciclopedia sud-americana"
+        }
+      ],
+      "time": {
+        "value": "1873-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Subordinada de contenido; los directores no se unen a una entidad del inventario en esta unidad.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 948,
+        "char_end": 1269,
+        "text": "En relación con el nombre de la publicación, en el \"Prospecto\" se expresó que \"El Sud-América\" buscaba satisfacer la necesidad de formar un lazo de unión entre los \"pueblos de América\", además de indicar que sus directores \"trabajan porque corresponda a su nombre; y aspiran a hacer de él una enciclopedia sud-americana\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaba con colaboradores de",
+      "predicate": "contar con colaboradores de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: el sustantivo 'colaboradores' pasa al predicado.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaba con colaboradores de",
+      "predicate": "contar con colaboradores de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contaba con colaboradores de",
+      "predicate": "contar con colaboradores de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "un amplio número de lectores en dichos países",
+      "predicate": "contar con lectores en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Presentado según lo expresado en su prospecto; 'dichos países' se resuelve por la coordinación anterior.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "un amplio número de lectores en dichos países",
+      "predicate": "contar con lectores en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "un amplio número de lectores en dichos países",
+      "predicate": "contar con lectores en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1270,
+        "char_end": 1508,
+        "text": "Para alcanzar este fin, la publicación contaba con colaboradores de Perú, Bolivia y Argentina y, según lo expresaron en su prospecto, un amplio número de lectores en dichos países (\"Prospecto\". Sud-América. Tomo 1, 1 mayo, 1873, p. p. 2).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue parte de",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "conjunto de publicaciones de orientación americanista"
+        }
+      ],
+      "time": {
+        "value": "1850/1900",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "la segunda mitad del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": "El conjunto de publicaciones americanistas no es una entidad (no tiene denominación propia), queda como literal.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1509,
+        "char_end": 1660,
+        "text": "En este sentido, la revista fue parte del conjunto de publicaciones de orientación americanista que aparecieron durante la segunda mitad del siglo XIX.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'fue parte de'"
+      ]
+    },
+    {
+      "predicate_text": "se le concedió la autorización",
+      "predicate": "conceder autorización a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "junio de 1873"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1662,
+        "char_end": 1842,
+        "text": "Uno de los hitos de la publicación ocurrió en junio de 1873, cuando a la revista se le concedió la autorización para publicar las actas de la Academia de Bellas Letras (1873-1881).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se le concedió la autorización para publicar",
+      "predicate": "recibir autorización para publicar las actas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "junio de 1873"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'las actas' pasa al predicado; la publicación misma no se afirma como realizada aquí, solo la autorización.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1662,
+        "char_end": 1842,
+        "text": "Uno de los hitos de la publicación ocurrió en junio de 1873, cuando a la revista se le concedió la autorización para publicar las actas de la Academia de Bellas Letras (1873-1881).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "algunas de ellas"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "\"ellas\" remite a las actas de la Academia de Bellas Letras, que no son entidad; el rango lo acota el período de publicación de la revista.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1843,
+        "char_end": 2042,
+        "text": "Aunque no aparecieron todos los registros de las reuniones de esta asociación en el medio, sí se publicaron algunas de ellas y varios de los trabajos que fueron leídos en las sesiones de la Academia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios de los trabajos"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Los trabajos leídos en las sesiones de la Academia no son entidades individualizadas; el rango lo acota el período de la revista.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1843,
+        "char_end": 2042,
+        "text": "Aunque no aparecieron todos los registros de las reuniones de esta asociación en el medio, sí se publicaron algunas de ellas y varios de los trabajos que fueron leídos en las sesiones de la Academia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron leídos",
+      "predicate": "ser leído en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "varios de los trabajos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Relativa de paso: los trabajos fueron leídos en las sesiones de la Academia de Bellas Letras.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1843,
+        "char_end": 2042,
+        "text": "Aunque no aparecieron todos los registros de las reuniones de esta asociación en el medio, sí se publicaron algunas de ellas y varios de los trabajos que fueron leídos en las sesiones de la Academia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "textos de corte lingüístico"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La unidad enumera los tipos de artículos publicados; se extrae uno por tipo.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "estudios naturalistas"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "trabajos históricos"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ensayos de carácter social"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "textos de crítica literaria"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Los artículos de la publicación fueron de diversa índole",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "artículos sobre educación"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2044,
+        "char_end": 2260,
+        "text": "Los artículos de la publicación fueron de diversa índole: textos de corte lingüístico; estudios naturalistas; trabajos históricos; ensayos de carácter social; textos de crítica literaria; y artículos sobre educación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron publicadas por entregas, como fue el caso de Miguel Luis Amunátegui",
+      "predicate": "publicar por entregas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El texto dice que la obra se publicó en quince entregas en la revista.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2261,
+        "char_end": 2485,
+        "text": "Algunas de estas colaboraciones fueron publicadas por entregas, como fue el caso de Miguel Luis Amunátegui (1828-1888) y \"Los orígenes de la Iglesia chilena (1540-1603) por Crescente Errázuriz\", publicado en quince entregas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "como fue el caso de Miguel Luis Amunátegui",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "La autoría de Amunátegui sobre la obra se deduce del caso mencionado; la cronología [22] la confirma.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2261,
+        "char_end": 2485,
+        "text": "Algunas de estas colaboraciones fueron publicadas por entregas, como fue el caso de Miguel Luis Amunátegui (1828-1888) y \"Los orígenes de la Iglesia chilena (1540-1603) por Crescente Errázuriz\", publicado en quince entregas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "además de analizar críticamente el libro del sacerdote",
+      "predicate": "analizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"Este texto\" es la obra de Amunátegui (e7); \"el libro del sacerdote\" es el de Crescente Errázuriz (e7).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2486,
+        "char_end": 2698,
+        "text": "En este texto, además de analizar críticamente el libro del sacerdote, Amunátegui respondió a las críticas realizadas por Errázuriz (1839-1931) al libro de su autoría Los Precursores de la Independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e7 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "Amunátegui respondió a las críticas realizadas por Errázuriz",
+      "predicate": "responder a las críticas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2486,
+        "char_end": 2698,
+        "text": "En este texto, además de analizar críticamente el libro del sacerdote, Amunátegui respondió a las críticas realizadas por Errázuriz (1839-1931) al libro de su autoría Los Precursores de la Independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las críticas realizadas por Errázuriz (1839-1931) al libro de su autoría Los Precursores de la Independencia de Chile",
+      "predicate": "criticar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El libro criticado es de autoría de Amunátegui (\"de su autoría\").",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2486,
+        "char_end": 2698,
+        "text": "En este texto, además de analizar críticamente el libro del sacerdote, Amunátegui respondió a las críticas realizadas por Errázuriz (1839-1931) al libro de su autoría Los Precursores de la Independencia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Sud-América dio a conocer algunos de los artículos",
+      "predicate": "dar a conocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "algunos de los artículos que participaron del debate en torno a la educación científica de la mujer"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2700,
+        "char_end": 2856,
+        "text": "En el ámbito de la educación, Sud-América dio a conocer algunos de los artículos que participaron del debate en torno a la educación científica de la mujer.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e36"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar las intervenciones de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: \"las intervenciones realizadas por Hostos\"; el año viene de la cronología (junio y julio de 1873).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2857,
+        "char_end": 3111,
+        "text": "En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos (1839-1903) y las respuestas de Lucrecia Undurraga Solar (1841-1901) y Luis Rodríguez Velasco (1838-1919).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar las respuestas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: \"las respuestas de Lucrecia Undurraga Solar\"; coordinación separada en tripletas.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2857,
+        "char_end": 3111,
+        "text": "En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos (1839-1903) y las respuestas de Lucrecia Undurraga Solar (1841-1901) y Luis Rodríguez Velasco (1838-1919).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar las respuestas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: \"las respuestas de Luis Rodríguez Velasco\".",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2857,
+        "char_end": 3111,
+        "text": "En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos (1839-1903) y las respuestas de Lucrecia Undurraga Solar (1841-1901) y Luis Rodríguez Velasco (1838-1919).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizadas",
+      "predicate": "realizar intervenciones en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Participio de paso: las intervenciones fueron realizadas por Hostos en la Academia de Bellas Letras; año por la cronología.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2857,
+        "char_end": 3111,
+        "text": "En la revista se publicaron las intervenciones realizadas en la Academia de Bellas Letras por el intelectual puertorriqueño Eugenio María de Hostos (1839-1903) y las respuestas de Lucrecia Undurraga Solar (1841-1901) y Luis Rodríguez Velasco (1838-1919).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "participó",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el debate en torno al problema del lujo"
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1870"
+      },
+      "confidence": 0.8,
+      "notes": "El debate de 1870 no tiene denominación propia que lo haga entidad; queda como literal.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3113,
+        "char_end": 3267,
+        "text": "Otro de los debates en los que participó Sud-América fue el que se desarrolló en 1870 en torno al problema del lujo y su extensión en la sociedad chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'el debate en torno al problema del lujo'"
+      ]
+    },
+    {
+      "predicate_text": "apareció",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se toma de la cronología [31], que sitúa el ensayo en el último número (1 de mayo de 1874).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrito por",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente ('escrito por Marcial González') escrita en activa; fecha de la cronología [31].",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto elidido de 'compartió' es Marcial González; participante coordinado separado en dos tripletas.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compartió",
+      "predicate": "compartir con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto elidido de 'compartió' es Marcial González.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus artículos sobre la materia"
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1873"
+      },
+      "confidence": 0.85,
+      "notes": "El objeto 'sus artículos sobre la materia' no es entidad del inventario; se copia como literal.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicaron",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1873"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus artículos sobre la materia"
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1873"
+      },
+      "confidence": 0.85,
+      "notes": "Participante coordinado ('Lucrecia Undurraga y Rosario Orrego') separado en tripletas distintas.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicaron",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1873"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3268,
+        "char_end": 3677,
+        "text": "En la revista apareció el artículo, escrito por Marcial González (1819-1887), \"Nuestro enemigo el lujo\", donde dio cuenta de los alcances negativos de la adquisición excesiva orientada a la ostentación, punto de reflexión que compartió con las escritoras Lucrecia Undurraga y Rosario Orrego (1831-1879), quienes publicaron sus artículos sobre la materia en la Revista de Valparaíso (1873-1874) en el año 1873.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En Sud-América aparecieron también textos de corte literario",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "textos de corte literario como cuentos, obras dramáticas y poemas"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"Aparecieron en Sud-América\" se lee como publicación en e1.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3679,
+        "char_end": 3780,
+        "text": "En Sud-América aparecieron también textos de corte literario como cuentos, obras dramáticas y poemas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no contó con",
+      "predicate": "no contar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "secciones fijas"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Negación conservada en el predicado; el lapso se acota por la existencia de la revista.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3781,
+        "char_end": 3970,
+        "text": "Si bien la revista no contó con secciones fijas, por lo general, hacia el final de las ediciones se publicaban colaboraciones poéticas, algunas de las cuales correspondieron a traducciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaban",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "colaboraciones poéticas"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva impersonal leída con la revista como sujeto; 'hacia el final de las ediciones' es una indicación de lugar en la edición, no de fecha.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3781,
+        "char_end": 3970,
+        "text": "Si bien la revista no contó con secciones fijas, por lo general, hacia el final de las ediciones se publicaban colaboraciones poéticas, algunas de las cuales correspondieron a traducciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "correspondieron a",
+      "predicate": "corresponder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "algunas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "traducciones"
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Ningún participante es entidad del inventario; se extrae con literales por ser un hecho afirmado sobre las colaboraciones poéticas.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3781,
+        "char_end": 3970,
+        "text": "Si bien la revista no contó con secciones fijas, por lo general, hacia el final de las ediciones se publicaban colaboraciones poéticas, algunas de las cuales correspondieron a traducciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La revista, elidida, es Sud-América; el lapso se acota por la vida de la publicación.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a cargo de",
+      "predicate": "traducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui': Amunátegui es el traductor.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de",
+      "predicate": "ser autor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'Quien mucho abarca… de Rafael Jover': autoría expresada con la preposición 'de'.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ganadora del concurso en el primer certamen dramático abierto por",
+      "predicate": "ganar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el concurso en el primer certamen dramático"
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1874"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'concurso' pasa al predicado y la Academia se separa en otra tripleta.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abierto por",
+      "predicate": "abrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer certamen dramático"
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1874"
+      },
+      "confidence": 0.85,
+      "notes": "La Academia de Bellas Letras de Santiago es la que abrió el certamen.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de Daniel Barros Grez",
+      "predicate": "ser autor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873/1874",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Autoría expresada con la preposición 'de'.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3971,
+        "char_end": 4628,
+        "text": "En el caso de las obras dramáticas, en Sud-América se publicaron tres: la traducción de Fausto de Goethe a cargo de Miguel Luis Amunátegui, Quien mucho abarca… de Rafael Jover (1845-1896) -obra ganadora del concurso en el primer certamen dramático abierto por la Academia de Bellas Letras de Santiago en 1874 (Anrique, Nicolás. Ensayo de una bibliografía Dramática Chilena. Santiago de Chile: Imprenta Cervantes,1899, p. 70)- y La Iglesia y el Estado de Daniel Barros Grez (1834-1904), obra que apareció en el contexto de la discusión sobre las relaciones entre la Iglesia y el Estado que se estaba desarrollando entre las décadas de 1870 y 1880 en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apareció",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el último número"
+        }
+      ],
+      "time": {
+        "value": "1874-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En mayo de 1874"
+      },
+      "confidence": 0.9,
+      "notes": "El último número de la revista apareció en mayo de 1874.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 4630,
+        "char_end": 4900,
+        "text": "En mayo de 1874, apareció el último número de Sud-América dando término a la publicación de forma abrupta, pues no hubo aviso sobre su término y dejó inconclusa la continuación de la obra de Barros Grez, la que en el año 1883 se publicó íntegramente en formato de libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dando término a",
+      "predicate": "dar término a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la publicación"
+        }
+      ],
+      "time": {
+        "value": "1874-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En mayo de 1874"
+      },
+      "confidence": 0.85,
+      "notes": "El último número dio término a la publicación de la revista.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 4630,
+        "char_end": 4900,
+        "text": "En mayo de 1874, apareció el último número de Sud-América dando término a la publicación de forma abrupta, pues no hubo aviso sobre su término y dejó inconclusa la continuación de la obra de Barros Grez, la que en el año 1883 se publicó íntegramente en formato de libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dejó inconclusa la continuación de",
+      "predicate": "dejar inconclusa la continuación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En mayo de 1874"
+      },
+      "confidence": 0.9,
+      "notes": "'la obra de Barros Grez' es La Iglesia y el Estado (e21), según el contexto de la unidad 17.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 4630,
+        "char_end": 4900,
+        "text": "En mayo de 1874, apareció el último número de Sud-América dando término a la publicación de forma abrupta, pues no hubo aviso sobre su término y dejó inconclusa la continuación de la obra de Barros Grez, la que en el año 1883 se publicó íntegramente en formato de libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicó íntegramente en formato de libro",
+      "predicate": "publicarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "íntegramente en formato de libro"
+        }
+      ],
+      "time": {
+        "value": "1883",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1883"
+      },
+      "confidence": 0.9,
+      "notes": "'la que' se resuelve como La Iglesia y el Estado (e21).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 4630,
+        "char_end": 4900,
+        "text": "En mayo de 1874, apareció el último número de Sud-América dando término a la publicación de forma abrupta, pues no hubo aviso sobre su término y dejó inconclusa la continuación de la obra de Barros Grez, la que en el año 1883 se publicó íntegramente en formato de libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica el libro",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Abril"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 153,
+        "text": "1873\nAbril. Crescente Errázuriz publica el libro Los orígenes de la iglesia chilena (1540-1603) por medio de la Imprenta del Correo, ubicada en Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica... por medio de",
+      "predicate": "publicar por medio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Abril"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 153,
+        "text": "1873\nAbril. Crescente Errázuriz publica el libro Los orígenes de la iglesia chilena (1540-1603) por medio de la Imprenta del Correo, ubicada en Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'publica... por medio de'"
+      ]
+    },
+    {
+      "predicate_text": "ubicada en",
+      "predicate": "estar ubicada en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 153,
+        "text": "1873\nAbril. Crescente Errázuriz publica el libro Los orígenes de la iglesia chilena (1540-1603) por medio de la Imprenta del Correo, ubicada en Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 1 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": "Se publica el primer número de la revista.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 155,
+        "char_end": 265,
+        "text": "1873\n1 de mayo. Se publica el primer número de Sud-América, en el que se incluye el \"Prospecto\" de la revista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se incluye",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 1 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 155,
+        "char_end": 265,
+        "text": "1873\n1 de mayo. Se publica el primer número de Sud-América, en el que se incluye el \"Prospecto\" de la revista.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica las conferencias",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06/1873-07",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1873 Junio y julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 267,
+        "char_end": 448,
+        "text": "1873\nJunio y julio. La revista Sud-América publica las conferencias sobre \"La educación científica de la mujer\" dictadas por Eugenio María de Hostos en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dictadas por",
+      "predicate": "dictar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06/1873-07",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1873 Junio y julio"
+      },
+      "confidence": 0.9,
+      "notes": "Hostos, elidido como sujeto de 'dictadas'.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 267,
+        "char_end": 448,
+        "text": "1873\nJunio y julio. La revista Sud-América publica las conferencias sobre \"La educación científica de la mujer\" dictadas por Eugenio María de Hostos en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dictadas... en",
+      "predicate": "dictar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06/1873-07",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1873 Junio y julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 267,
+        "char_end": 448,
+        "text": "1873\nJunio y julio. La revista Sud-América publica las conferencias sobre \"La educación científica de la mujer\" dictadas por Eugenio María de Hostos en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'dictadas... en'"
+      ]
+    },
+    {
+      "predicate_text": "se inicia la publicación de",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 10 de junio"
+      },
+      "confidence": 0.95,
+      "notes": "Comienza la publicación por entregas en el número 3.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 450,
+        "char_end": 636,
+        "text": "1873\n10 de junio. En el número 3 de Sud-América, se inicia la publicación de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrito por",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Autoría en aposición; la entrada no fecha la escritura.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 450,
+        "char_end": 636,
+        "text": "1873\n10 de junio. En el número 3 de Sud-América, se inicia la publicación de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "informa que",
+      "predicate": "informar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "comenzará la publicación de las actas de la Academia de Bellas Letras"
+        }
+      ],
+      "time": {
+        "value": "1873-06-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de junio"
+      },
+      "confidence": 0.9,
+      "notes": "Contenido de la información como subordinada; es un anuncio, no el hecho de publicar las actas.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 638,
+        "char_end": 793,
+        "text": "1873\n25 de junio. Sud-América informa que comenzará la publicación de las actas de la Academia de Bellas Letras. También aparecen las bases de la sociedad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecen",
+      "predicate": "publicar las bases de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-06-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de junio"
+      },
+      "confidence": 0.75,
+      "notes": "\"la sociedad\" se resuelve como la Academia de Bellas Letras; regla 4.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 638,
+        "char_end": 793,
+        "text": "1873\n25 de junio. Sud-América informa que comenzará la publicación de las actas de la Academia de Bellas Letras. También aparecen las bases de la sociedad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 795,
+        "char_end": 959,
+        "text": "1873\nJulio. En respuesta a Eugenio María de Hostos, Luis Rodríguez Velasco publica \"Ligeras observaciones sobre la educación de la mujer\" en la revista Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica... en la revista Sud-América",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 795,
+        "char_end": 959,
+        "text": "1873\nJulio. En respuesta a Eugenio María de Hostos, Luis Rodríguez Velasco publica \"Ligeras observaciones sobre la educación de la mujer\" en la revista Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'publica... en la revista Sud-América'"
+      ]
+    },
+    {
+      "predicate_text": "En respuesta a",
+      "predicate": "escribir en respuesta a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.8,
+      "notes": "La respuesta se refiere a la publicación de Hostos en la misma revista.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 795,
+        "char_end": 959,
+        "text": "1873\nJulio. En respuesta a Eugenio María de Hostos, Luis Rodríguez Velasco publica \"Ligeras observaciones sobre la educación de la mujer\" en la revista Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica su intervención",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 961,
+        "char_end": 1162,
+        "text": "1873\nJulio. En Sud-América, Lucrecia Undurraga publica su intervención en la Academia de Bellas Letras \"Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco\".",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En Sud-América... publica",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 961,
+        "char_end": 1162,
+        "text": "1873\nJulio. En Sud-América, Lucrecia Undurraga publica su intervención en la Academia de Bellas Letras \"Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco\".",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'En Sud-América... publica'"
+      ]
+    },
+    {
+      "predicate_text": "publica su intervención en la Academia de Bellas Letras",
+      "predicate": "publicar su intervención en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 Julio"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'su intervención en la Academia de Bellas Letras' contiene la entidad e5.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 961,
+        "char_end": 1162,
+        "text": "1873\nJulio. En Sud-América, Lucrecia Undurraga publica su intervención en la Academia de Bellas Letras \"Algunas observaciones sobre la educación de la mujer, carta al señor don Luis Rodríguez Velasco\".",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece el poema de Rosario Orrego",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 10 de julio"
+      },
+      "confidence": 0.9,
+      "notes": "'Aparece el poema de Rosario Orrego' se lee como su publicación.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1164,
+        "char_end": 1365,
+        "text": "1873\n10 de julio. Aparece el poema de Rosario Orrego \"A los jóvenes del Colegio Salvador en el cumpleaños de su director\" y el artículo \"Luis Rodríguez Velasco\" de Luis Guimaraes Junior en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece... en Sud-América",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 10 de julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1164,
+        "char_end": 1365,
+        "text": "1873\n10 de julio. Aparece el poema de Rosario Orrego \"A los jóvenes del Colegio Salvador en el cumpleaños de su director\" y el artículo \"Luis Rodríguez Velasco\" de Luis Guimaraes Junior en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Aparece... en Sud-América'"
+      ]
+    },
+    {
+      "predicate_text": "Aparece el artículo... de Luis Guimaraes Junior",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 10 de julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1164,
+        "char_end": 1365,
+        "text": "1873\n10 de julio. Aparece el poema de Rosario Orrego \"A los jóvenes del Colegio Salvador en el cumpleaños de su director\" y el artículo \"Luis Rodríguez Velasco\" de Luis Guimaraes Junior en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Aparece el artículo... de Luis Guimaraes Junior'"
+      ]
+    },
+    {
+      "predicate_text": "Aparece... en Sud-América",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 10 de julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1164,
+        "char_end": 1365,
+        "text": "1873\n10 de julio. Aparece el poema de Rosario Orrego \"A los jóvenes del Colegio Salvador en el cumpleaños de su director\" y el artículo \"Luis Rodríguez Velasco\" de Luis Guimaraes Junior en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Aparece... en Sud-América'"
+      ]
+    },
+    {
+      "predicate_text": "inicia la publicación del artículo",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 27 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1367,
+        "char_end": 1605,
+        "text": "1873\n27 de julio. En La Estrella de Chile, Crescente Errázuriz inicia la publicación del artículo \"Los orígenes de la iglesia chilena y el señor Amunátegui\", en respuesta a los artículos firmados por Miguel Luis Amunátegui en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En La Estrella de Chile",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 27 de julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1367,
+        "char_end": 1605,
+        "text": "1873\n27 de julio. En La Estrella de Chile, Crescente Errázuriz inicia la publicación del artículo \"Los orígenes de la iglesia chilena y el señor Amunátegui\", en respuesta a los artículos firmados por Miguel Luis Amunátegui en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en respuesta a los artículos firmados por",
+      "predicate": "responder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 27 de julio"
+      },
+      "confidence": 0.85,
+      "notes": "Los artículos de Amunátegui aparecieron en Sud-América.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1367,
+        "char_end": 1605,
+        "text": "1873\n27 de julio. En La Estrella de Chile, Crescente Errázuriz inicia la publicación del artículo \"Los orígenes de la iglesia chilena y el señor Amunátegui\", en respuesta a los artículos firmados por Miguel Luis Amunátegui en Sud-América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "titularse de abogado",
+      "predicate": "titularse de abogado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-03",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en marzo"
+      },
+      "confidence": 0.9,
+      "notes": "El año 1873 viene de la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1607,
+        "char_end": 1818,
+        "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparece la primera publicación de Medina",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-08-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de agosto"
+      },
+      "confidence": 0.7,
+      "notes": "La publicación no tiene título propio; el sujeto gramatical es la publicación, resuelto como hecho de Medina.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1607,
+        "char_end": 1818,
+        "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Consiste en una crítica de",
+      "predicate": "criticar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-08-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de agosto"
+      },
+      "confidence": 0.85,
+      "notes": "La crítica es la primera publicación de Medina.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1607,
+        "char_end": 1818,
+        "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "del colombiano Jorge Isaac",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Autoría en aposición.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1607,
+        "char_end": 1818,
+        "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecida en la revista Sud América",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-08-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de agosto"
+      },
+      "confidence": 0.8,
+      "notes": "La crítica de Medina apareció en la revista.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1607,
+        "char_end": 1818,
+        "text": "1873\n25 de agosto. Después de titularse de abogado en marzo, aparece la primera publicación de Medina. Consiste en una crítica de la novela María, del colombiano Jorge Isaac, aparecida en la revista Sud América.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-08-25",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 25 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha de la entrada fecha la publicación de la revista.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1820,
+        "char_end": 1999,
+        "text": "1873\n25 de agosto. Sud-América publica \"Ensayo sobre la condición social de la mujer en Chile\", lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras",
+      "predicate": "leer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 1 de julio"
+      },
+      "confidence": 0.9,
+      "notes": "El ensayo e35 fue leído por Lucrecia Undurraga (e11) en la Academia; el texto lo presenta como aposición sobre el ensayo, con su propia fecha.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1820,
+        "char_end": 1999,
+        "text": "1873\n25 de agosto. Sud-América publica \"Ensayo sobre la condición social de la mujer en Chile\", lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras",
+      "predicate": "leer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-07-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 1 de julio"
+      },
+      "confidence": 0.9,
+      "notes": "Tripleta activa con la lectora como sujeto; la fecha '1 de julio' está escrita en la unidad.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1820,
+        "char_end": 1999,
+        "text": "1873\n25 de agosto. Sud-América publica \"Ensayo sobre la condición social de la mujer en Chile\", lectura hecha por Lucrecia Undurraga el 1 de julio en la Academia de Bellas Letras.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrito por",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-03-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 15 de marzo"
+      },
+      "confidence": 0.9,
+      "notes": "La pasiva 'escrito por Miguel Luis Amunátegui' se resuelve en activa con el autor como sujeto.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 2001,
+        "char_end": 2157,
+        "text": "1874\n15 de marzo. Aparece la última entrega de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece la última entrega",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-03-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 15 de marzo"
+      },
+      "confidence": 0.7,
+      "notes": "La aparición de la última entrega de la obra; el medio (Sud-América) está implícito por el contexto del documento y no se afirma en la unidad.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 2001,
+        "char_end": 2157,
+        "text": "1874\n15 de marzo. Aparece la última entrega de \"Los orígenes de la iglesia chilena (1540-1603) por Crescente Errázuriz\", escrito por Miguel Luis Amunátegui.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica el último número",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el último número"
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": "La pasiva 'se publica el último número de Sud-América' se lee con la revista como sujeto.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecen",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": "'En esta edición aparecen' se resuelve como aparición en la revista.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de Marcial González",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.8,
+      "notes": "La fórmula 'el ensayo ... de Marcial González' indica autoría; se resuelve como tripleta activa.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conferencia hecha en",
+      "predicate": "ser hecho en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.7,
+      "notes": "El ensayo se identifica como 'conferencia hecha en la Academia de Bellas Letras'.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecen",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": "'En esta edición aparecen' se resuelve como aparición en la revista.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de Daniel Barros Grez",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874-05-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1874 1 de mayo"
+      },
+      "confidence": 0.8,
+      "notes": "La fórmula 'La iglesia y el Estado de Daniel Barros Grez' indica autoría; se resuelve como tripleta activa.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2159,
+        "char_end": 2422,
+        "text": "1874\n1 de mayo. Se publica el último número de Sud-América. En esta edición aparecen el ensayo \"Nuestro enemigo el lujo\" de Marcial González, conferencia hecha en la Academia de Bellas Letras, y la tragedia en un acto La iglesia y el Estado de Daniel Barros Grez.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 32,
+    "answered": 32,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

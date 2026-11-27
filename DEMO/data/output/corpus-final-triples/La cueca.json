@@ -1,0 +1,2857 @@
+{
+  "source": {
+    "doc_id": "La cueca",
+    "article_id": "La cueca",
+    "title": "La cueca",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La cueca",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 24,
+        "n_chars": 3339,
+        "text_sha1": "167e9233beb2194973f87a709b304431f913f237"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La cueca_Chronology",
+        "unit_kind": "block",
+        "first_unit": 24,
+        "n_units": 13,
+        "n_chars": 1112,
+        "text_sha1": "c85af3db92e05b5972d0544e6f197de8188c4f79"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:55:29+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 37,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La cueca",
+      "document_digest": "033d165c9b4f",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "dd009ec331d7fd8419ea7a47e8779f91",
+        "started_at": "2026-11-26T21:19:04+00:00",
+        "cost": 0.001082,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "32b058139b36bcf9e318393cb3bdf7aa",
+    "failures": [
+      {
+        "units": [
+          14
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'letras románticas, costumbristas'; literal_not_in_unit: 'letras relacionadas a los bajos fondos de las grandes urbes'; predicate_text_not_in_unit: 'son relacionadas a'\n{\"unit\": 14, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Sus letras son\", \"predicate\": \"tener\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"letras románticas, costumbristas\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: el sustantivo 'letras' pasa al predicado.\"}, {\"predicate_text\": \"son relacionadas a\", \"predicate\": \"tener\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"letras relacionadas a los bajos fondos de las grandes urbes\"}, \"time\": {\"value\": \"1957/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"desde fines de la década del cincuenta\"}, \"confidence\": 0.8, \"notes\": \"Regla 4; la fecha se calcula desde 'fines de la década del cincuenta'.\"}, {\"predicate_text\": \"estilo conocido como\", \"predicate\": \"ser conocido como\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1957/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"desde fines de la década del cincuenta\"}, \"confidence\": 0.7, \"notes\": \"El estilo de las letras relacionadas a los bajos fondos es la cueca brava o chora.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 6210,
+        "cached_tokens": 0,
+        "completion_tokens": 2034,
+        "cost": 0.0011691,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "prompt_tokens": 6198,
+        "cached_tokens": 6016,
+        "completion_tokens": 3536,
+        "cost": 0.001185468,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "prompt_tokens": 6207,
+        "cached_tokens": 6016,
+        "completion_tokens": 3588,
+        "cost": 0.0012018780000000002,
+        "entities": 0,
+        "statements": 23,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          14
+        ],
+        "prompt_tokens": 6171,
+        "cached_tokens": 6016,
+        "completion_tokens": 905,
+        "cost": 0.0003937380000000001,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 116,
+      "text": "El 18 de septiembre de 1979, el decreto N° 23 publicado en el Diario Oficial, promulgó la cueca como baile nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 117,
+      "char_end": 294,
+      "text": "Entre otros argumentos se destacó que dentro de la variada gama de danzas folclóricas chilenas, era esta la de mayor nivel de difusión y de más profunda significación histórica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 296,
+      "char_end": 491,
+      "text": "Existen distintas teorías respecto de su origen y de su llegada a Chile, sin embargo se ha logrado llegar a consenso en cuanto a su relación con la zamacueca y sus antecedentes arábigo-andaluces.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 492,
+      "char_end": 744,
+      "text": "Su presencia puede ser reconocida a lo largo de todo el territorio nacional, variando la forma coreográfica y musical según la zona geográfica en que se interprete, pero siempre conservando un patrón común que la hace ser un baile único y diferenciado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 745,
+      "char_end": 1019,
+      "text": "Asimismo, ha tenido dos funciones predominantes: en primer lugar, el entretenimiento, bailándose en fondas y fiestas con gran algarabía; en segundo lugar, la función documental, en la medida en que actúa como transmisora de la tradición oral en la voz de cantores populares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1021,
+      "char_end": 1198,
+      "text": "En el aspecto estrictamente musical, posee un esquema formal unitario, con una sección repetida que termina formando un fragmento musical de 52 compases, al que se le llama pie.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1199,
+      "char_end": 1244,
+      "text": "Su duración bordea el minuto veinte segundos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1245,
+      "char_end": 1287,
+      "text": "Generalmente se bailan tres pies de cueca.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1289,
+      "char_end": 1384,
+      "text": "Su estructura lírica está compuesta por dos estrofas y un remate, con rima en los versos pares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1385,
+      "char_end": 1465,
+      "text": "La primera estrofa es una cuarteta, compuesta por cuatro versos de ocho sílabas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1466,
+      "char_end": 1663,
+      "text": "La segunda es una seguidilla de siete versos que alternan entre siete y cinco sílabas; el cuarto verso se repite con el agregado de las exclamaciones \"sí\" o \"ay sí\" y se conoce como \"verso guacho\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1664,
+      "char_end": 1719,
+      "text": "La rima de la seguidilla debe ser, siempre, consonante.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1720,
+      "char_end": 1884,
+      "text": "Al momento del canto, la cueca finaliza con dos versos de siete y cinco sílabas respectivamente, con rima consonante, que se conocen como pareado, cerrojo o remate.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1886,
+      "char_end": 1957,
+      "text": "El contenido temático es variado y sumamente rico en términos poéticos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1958,
+      "char_end": 2137,
+      "text": "Sus letras son románticas, costumbristas y, desde fines de la década del cincuenta, relacionadas a los bajos fondos de las grandes urbes, estilo conocido como cueca brava o chora.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2139,
+      "char_end": 2347,
+      "text": "Si bien originalmente se interpretaba preferentemente en salones, chinganas o quintas de recreo, a medida que pasó el tiempo se hizo música frecuente en restaurantes, salones de evento y ceremonias oficiales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2348,
+      "char_end": 2567,
+      "text": "Durante el siglo XX, incluso, ocupó cierta importancia en los medios de comunicación masivos a través de la interpretación en conjuntos de música típica, identificándose así con la estilizada figura artística del huaso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2569,
+      "char_end": 2640,
+      "text": "A lo largo de la historia, la cueca ha sufrido varias transformaciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2641,
+      "char_end": 2691,
+      "text": "Hacia mediados del siglo XX surgió la cueca larga.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2692,
+      "char_end": 2781,
+      "text": "En distintas zonas del país se habla de la cueca nortina, cueca chilota o la cueca brava.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 2782,
+      "char_end": 2982,
+      "text": "Por otra parte, a fines del siglo XX se vivió un hito inédito: interpretada por la banda nacional Los Tres, la cueca se convirtió en un éxito dentro de la programación del canal juvenil de música MTV.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 2983,
+      "char_end": 3020,
+      "text": "Sin embargo, su vigencia es relativa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 3021,
+      "char_end": 3216,
+      "text": "Durante el siglo XX ha entrado en declinación hasta nuestros días, restringiéndose a instancias de exaltación de los valores nacionales, como las Fiestas Patrias, desfiles o ceremonias oficiales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 3217,
+      "char_end": 3338,
+      "text": "A pesar de ello, y como afirmaba Pablo Garrido en 1943, la cueca sigue siendo \"el símbolo más puro de nuestra identidad\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 66,
+      "text": "1800\nSe baila e interpreta la Zamacueca en vastos sectores de Perú",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 68,
+      "char_end": 100,
+      "text": "1824\nSe conoce la cueca en Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 102,
+      "char_end": 162,
+      "text": "1860\nEn Perú la cueca es conocida con el nombre de \"chilena\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 164,
+      "char_end": 282,
+      "text": "1872\nJosé Zapiola aporta con las primeras pistas respecto del origen de la cueca en su libro Recuerdos de treinta años",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 284,
+      "char_end": 330,
+      "text": "1872\nSe instala en Santiago la \"Fonda Popular\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 332,
+      "char_end": 436,
+      "text": "1884\nLa cueca en Perú cambia de nombre debido a la Guerra del Pacífico. Pasa a ser denominada \"marinera\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 438,
+      "char_end": 486,
+      "text": "1943\nPablo Garrida publica Biografía de la cueca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 488,
+      "char_end": 666,
+      "text": "1947\nEl folclorista y musicólogo argentino, Carlos Vega, publica el ensayo \"La forma de la cueca chilena\" por el Instituto de Investigaciones Musicales de la Universidad de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 668,
+      "char_end": 724,
+      "text": "1953\nAntonio Acevedo Hernández publica el libro La cueca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 726,
+      "char_end": 845,
+      "text": "1965\nRoberto Parra edita su Lp. Las cuecas de Roberto Parra, de la Serie El Folclor Urbano Vol. II, del sello Emi-Odeón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 847,
+      "char_end": 951,
+      "text": "1979\n18 de septiembre. Por decreto Nº 23 se declara oficialmente a la cueca como baile nacional de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 953,
+      "char_end": 1015,
+      "text": "1989\n17 de septiembre se declara como Día Nacional de la Cueca",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1017,
+      "char_end": 1111,
+      "text": "1995\nLos Tres interpretan, para todo el mundo, cuecas choras en el canal de música juvenil MTV",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "cueca",
+      "type": "OTHER",
+      "forms": [
+        "la cueca",
+        "baile nacional",
+        "baile único y diferenciado",
+        "el símbolo más puro de nuestra identidad"
+      ],
+      "known_as": null,
+      "description": "Baile y género musical folclórico chileno, declarado baile nacional de Chile en 1979.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "decreto N° 23",
+      "type": "OTHER",
+      "forms": [
+        "decreto N° 23",
+        "decreto Nº 23"
+      ],
+      "known_as": null,
+      "description": "Decreto promulgado el 18 de septiembre de 1979 que declaró la cueca baile nacional de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Diario Oficial",
+      "type": "WORK",
+      "forms": [
+        "Diario Oficial"
+      ],
+      "known_as": null,
+      "description": "Publicación oficial del Estado de Chile donde se publicó el decreto N° 23.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "zamacueca",
+      "type": "OTHER",
+      "forms": [
+        "zamacueca",
+        "Zamacueca"
+      ],
+      "known_as": null,
+      "description": "Danza antecedente de la cueca, bailada en Perú hacia 1800.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "cueca brava",
+      "type": "OTHER",
+      "forms": [
+        "cueca brava",
+        "chora",
+        "cuecas choras"
+      ],
+      "known_as": null,
+      "description": "Estilo de cueca relacionado con los bajos fondos de las grandes urbes, surgido desde fines de la década de 1950.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "huaso",
+      "type": "OTHER",
+      "forms": [
+        "huaso"
+      ],
+      "known_as": null,
+      "description": "Figura artística estilizada con la que se identificó la cueca en los medios de comunicación masivos durante el siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "cueca larga",
+      "type": "OTHER",
+      "forms": [
+        "cueca larga"
+      ],
+      "known_as": null,
+      "description": "Variante de la cueca surgida hacia mediados del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "cueca nortina",
+      "type": "OTHER",
+      "forms": [
+        "cueca nortina"
+      ],
+      "known_as": null,
+      "description": "Variante regional de la cueca del norte de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "cueca chilota",
+      "type": "OTHER",
+      "forms": [
+        "cueca chilota"
+      ],
+      "known_as": null,
+      "description": "Variante regional de la cueca de Chiloé.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Los Tres",
+      "type": "ORG",
+      "forms": [
+        "Los Tres",
+        "la banda nacional Los Tres"
+      ],
+      "known_as": null,
+      "description": "Banda chilena que popularizó la cueca en MTV a fines del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "MTV",
+      "type": "ORG",
+      "forms": [
+        "MTV",
+        "canal juvenil de música MTV",
+        "canal de música juvenil MTV"
+      ],
+      "known_as": null,
+      "description": "Canal juvenil de música donde Los Tres difundieron cuecas choras.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Fiestas Patrias",
+      "type": "EVENT",
+      "forms": [
+        "Fiestas Patrias"
+      ],
+      "known_as": null,
+      "description": "Celebración de las fiestas nacionales de Chile, instancia de exaltación de los valores nacionales.",
+      "time": {
+        "value": "09",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "time: value '09' does not match the date format"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "Pablo Garrido",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Garrido"
+      ],
+      "known_as": null,
+      "description": "Músico y estudioso chileno del folclore; en 1943 afirmó que la cueca es el símbolo más puro de la identidad nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": "País donde se bailaba la zamacueca hacia 1800 y donde la cueca fue conocida como 'chilena' y luego 'marinera'.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "territorio nacional"
+      ],
+      "known_as": null,
+      "description": "País donde la cueca es el baile nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "José Zapiola",
+      "type": "PERSON",
+      "forms": [
+        "José Zapiola"
+      ],
+      "known_as": null,
+      "description": "Autor que en 1872 aportó las primeras pistas sobre el origen de la cueca en su libro Recuerdos de treinta años.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Recuerdos de treinta años",
+      "type": "WORK",
+      "forms": [
+        "Recuerdos de treinta años"
+      ],
+      "known_as": null,
+      "description": "Libro de José Zapiola publicado en 1872 con las primeras pistas sobre el origen de la cueca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Fonda Popular",
+      "type": "PLACE",
+      "forms": [
+        "Fonda Popular",
+        "\"Fonda Popular\""
+      ],
+      "known_as": null,
+      "description": "Fonda instalada en Santiago en 1872.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Chile donde se instaló la Fonda Popular en 1872.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Guerra del Pacífico",
+      "type": "EVENT",
+      "forms": [
+        "Guerra del Pacífico"
+      ],
+      "known_as": null,
+      "description": "Guerra (1879-1883) por la cual la cueca en Perú cambió de nombre a 'marinera'.",
+      "time": {
+        "value": "1879/1883",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "marinera",
+      "type": "OTHER",
+      "forms": [
+        "marinera",
+        "\"marinera\""
+      ],
+      "known_as": null,
+      "description": "Nombre que adoptó la cueca en Perú a partir de 1884, debido a la Guerra del Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "chilena",
+      "type": "OTHER",
+      "forms": [
+        "chilena",
+        "\"chilena\""
+      ],
+      "known_as": null,
+      "description": "Nombre con que se conocía la cueca en Perú hacia 1860.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Biografía de la cueca",
+      "type": "WORK",
+      "forms": [
+        "Biografía de la cueca"
+      ],
+      "known_as": null,
+      "description": "Obra sobre la cueca publicada por Pablo Garrido en 1943.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Carlos Vega",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Vega",
+        "folclorista y musicólogo argentino, Carlos Vega"
+      ],
+      "known_as": null,
+      "description": "Folclorista y musicólogo argentino, autor del ensayo 'La forma de la cueca chilena' (1947).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "La forma de la cueca chilena",
+      "type": "WORK",
+      "forms": [
+        "La forma de la cueca chilena",
+        "ensayo \"La forma de la cueca chilena\""
+      ],
+      "known_as": null,
+      "description": "Ensayo de Carlos Vega publicado en 1947.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e22",
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Instituto de Investigaciones Musicales de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Instituto de Investigaciones Musicales de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Institución de la Universidad de Chile bajo la cual se publicó el ensayo de Carlos Vega.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e15",
+        "e27"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena a la que pertenece el Instituto de Investigaciones Musicales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e15"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "Antonio Acevedo Hernández",
+      "type": "PERSON",
+      "forms": [
+        "Antonio Acevedo Hernández"
+      ],
+      "known_as": null,
+      "description": "Autor que publicó en 1953 el libro La cueca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "La cueca",
+      "type": "WORK",
+      "forms": [
+        "La cueca",
+        "libro La cueca"
+      ],
+      "known_as": null,
+      "description": "Libro sobre la cueca publicado por Antonio Acevedo Hernández en 1953.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Roberto Parra",
+      "type": "PERSON",
+      "forms": [
+        "Roberto Parra"
+      ],
+      "known_as": null,
+      "description": "Músico chileno que en 1965 editó el LP Las cuecas de Roberto Parra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Las cuecas de Roberto Parra",
+      "type": "WORK",
+      "forms": [
+        "Las cuecas de Roberto Parra",
+        "Lp. Las cuecas de Roberto Parra"
+      ],
+      "known_as": null,
+      "description": "LP de Roberto Parra, de la Serie El Folclor Urbano Vol. II, editado en 1965.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e30"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Serie El Folclor Urbano Vol. II",
+      "type": "WORK",
+      "forms": [
+        "Serie El Folclor Urbano Vol. II"
+      ],
+      "known_as": null,
+      "description": "Serie discográfica a la que pertenece el LP de Roberto Parra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Emi-Odeón",
+      "type": "ORG",
+      "forms": [
+        "Emi-Odeón",
+        "sello Emi-Odeón"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico que editó el LP de Roberto Parra en 1965.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Día Nacional de la Cueca",
+      "type": "OTHER",
+      "forms": [
+        "Día Nacional de la Cueca"
+      ],
+      "known_as": null,
+      "description": "Día dedicado a la cueca, declarado el 17 de septiembre de 1989.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e29"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "promulgó",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979-09-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 18 de septiembre de 1979"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 116,
+        "text": "El 18 de septiembre de 1979, el decreto N° 23 publicado en el Diario Oficial, promulgó la cueca como baile nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicado en",
+      "predicate": "ser publicado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979-09-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 18 de septiembre de 1979"
+      },
+      "confidence": 0.9,
+      "notes": "Participio de paso; la fecha es la de la promulgación.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 116,
+        "text": "El 18 de septiembre de 1979, el decreto N° 23 publicado en el Diario Oficial, promulgó la cueca como baile nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se ha logrado llegar a consenso en cuanto a su relación con",
+      "predicate": "tener relación con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El texto afirma solo el consenso sobre la relación, no la relación como hecho establecido.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 296,
+        "char_end": 491,
+        "text": "Existen distintas teorías respecto de su origen y de su llegada a Chile, sin embargo se ha logrado llegar a consenso en cuanto a su relación con la zamacueca y sus antecedentes arábigo-andaluces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "puede ser reconocida",
+      "predicate": "ser reconocido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"a lo largo de todo el territorio nacional\" = Chile.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 492,
+        "char_end": 744,
+        "text": "Su presencia puede ser reconocida a lo largo de todo el territorio nacional, variando la forma coreográfica y musical según la zona geográfica en que se interprete, pero siempre conservando un patrón común que la hace ser un baile único y diferenciado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bailándose en",
+      "predicate": "bailarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "fondas y fiestas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Función de entretenimiento.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 745,
+        "char_end": 1019,
+        "text": "Asimismo, ha tenido dos funciones predominantes: en primer lugar, el entretenimiento, bailándose en fondas y fiestas con gran algarabía; en segundo lugar, la función documental, en la medida en que actúa como transmisora de la tradición oral en la voz de cantores populares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actúa como",
+      "predicate": "actuar como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "transmisora de la tradición oral"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Función documental.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 745,
+        "char_end": 1019,
+        "text": "Asimismo, ha tenido dos funciones predominantes: en primer lugar, el entretenimiento, bailándose en fondas y fiestas con gran algarabía; en segundo lugar, la función documental, en la medida en que actúa como transmisora de la tradición oral en la voz de cantores populares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "posee",
+      "predicate": "poseer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un esquema formal unitario"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1021,
+        "char_end": 1198,
+        "text": "En el aspecto estrictamente musical, posee un esquema formal unitario, con una sección repetida que termina formando un fragmento musical de 52 compases, al que se le llama pie.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bordea",
+      "predicate": "bordear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el minuto veinte segundos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1199,
+        "char_end": 1244,
+        "text": "Su duración bordea el minuto veinte segundos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se bailan",
+      "predicate": "bailarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tres pies de cueca"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Generalidad del texto reflejada en confidence.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1245,
+        "char_end": 1287,
+        "text": "Generalmente se bailan tres pies de cueca.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e10",
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "está compuesta por",
+      "predicate": "estar compuesta por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos estrofas y un remate"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: \"Su estructura lírica\".",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1289,
+        "char_end": 1384,
+        "text": "Su estructura lírica está compuesta por dos estrofas y un remate, con rima en los versos pares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "finaliza con",
+      "predicate": "finalizar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos versos de siete y cinco sílabas respectivamente"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Al momento del canto.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1720,
+        "char_end": 1884,
+        "text": "Al momento del canto, la cueca finaliza con dos versos de siete y cinco sílabas respectivamente, con rima consonante, que se conocen como pareado, cerrojo o remate.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "románticas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sus letras = las letras de la cueca.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1958,
+        "char_end": 2137,
+        "text": "Sus letras son románticas, costumbristas y, desde fines de la década del cincuenta, relacionadas a los bajos fondos de las grandes urbes, estilo conocido como cueca brava o chora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "costumbristas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sus letras = las letras de la cueca.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1958,
+        "char_end": 2137,
+        "text": "Sus letras son románticas, costumbristas y, desde fines de la década del cincuenta, relacionadas a los bajos fondos de las grandes urbes, estilo conocido como cueca brava o chora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son, desde fines de la década del cincuenta, relacionadas a",
+      "predicate": "ser relacionadas a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los bajos fondos de las grandes urbes"
+        }
+      ],
+      "time": {
+        "value": "1959/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde fines de la década del cincuenta"
+      },
+      "confidence": 0.85,
+      "notes": "Sus letras = las letras de la cueca; 'fines de la década del cincuenta' se acota como 1959 en adelante.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1958,
+        "char_end": 2137,
+        "text": "Sus letras son románticas, costumbristas y, desde fines de la década del cincuenta, relacionadas a los bajos fondos de las grandes urbes, estilo conocido como cueca brava o chora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'son, desde fines de la década del cincuenta, relacionadas a'"
+      ]
+    },
+    {
+      "predicate_text": "estilo conocido como",
+      "predicate": "ser conocido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1959/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde fines de la década del cincuenta"
+      },
+      "confidence": 0.7,
+      "notes": "El estilo de las letras de la cueca relacionadas con los bajos fondos es la cueca brava (también llamada chora, misma entidad e5).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1958,
+        "char_end": 2137,
+        "text": "Sus letras son románticas, costumbristas y, desde fines de la década del cincuenta, relacionadas a los bajos fondos de las grandes urbes, estilo conocido como cueca brava o chora.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se interpretaba preferentemente en",
+      "predicate": "interpretarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "salones, chinganas o quintas de recreo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Originalmente; los lugares no son entidades del inventario.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2347,
+        "text": "Si bien originalmente se interpretaba preferentemente en salones, chinganas o quintas de recreo, a medida que pasó el tiempo se hizo música frecuente en restaurantes, salones de evento y ceremonias oficiales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se hizo música frecuente en",
+      "predicate": "hacerse música frecuente en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "restaurantes, salones de evento y ceremonias oficiales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2139,
+        "char_end": 2347,
+        "text": "Si bien originalmente se interpretaba preferentemente en salones, chinganas o quintas de recreo, a medida que pasó el tiempo se hizo música frecuente en restaurantes, salones de evento y ceremonias oficiales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ocupó",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cierta importancia en los medios de comunicación masivos"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2348,
+        "char_end": 2567,
+        "text": "Durante el siglo XX, incluso, ocupó cierta importancia en los medios de comunicación masivos a través de la interpretación en conjuntos de música típica, identificándose así con la estilizada figura artística del huaso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "identificándose así con",
+      "predicate": "identificarse con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XX"
+      },
+      "confidence": 0.75,
+      "notes": "La cueca se identifica con la figura artística del huaso.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2348,
+        "char_end": 2567,
+        "text": "Durante el siglo XX, incluso, ocupó cierta importancia en los medios de comunicación masivos a través de la interpretación en conjuntos de música típica, identificándose así con la estilizada figura artística del huaso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha sufrido",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varias transformaciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "A lo largo de la historia; sin acotación posible.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2569,
+        "char_end": 2640,
+        "text": "A lo largo de la historia, la cueca ha sufrido varias transformaciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgió",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Hacia mediados del siglo XX"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2641,
+        "char_end": 2691,
+        "text": "Hacia mediados del siglo XX surgió la cueca larga.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se habla de",
+      "predicate": "hablarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Construcción impersonal; se registra la mención de cada variante.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2692,
+        "char_end": 2781,
+        "text": "En distintas zonas del país se habla de la cueca nortina, cueca chilota o la cueca brava.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se habla de",
+      "predicate": "hablarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Construcción impersonal.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2692,
+        "char_end": 2781,
+        "text": "En distintas zonas del país se habla de la cueca nortina, cueca chilota o la cueca brava.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se habla de",
+      "predicate": "hablarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Construcción impersonal.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2692,
+        "char_end": 2781,
+        "text": "En distintas zonas del país se habla de la cueca nortina, cueca chilota o la cueca brava.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretada por",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XX"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente escrita en activa: Los Tres interpretan la cueca.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 2782,
+        "char_end": 2982,
+        "text": "Por otra parte, a fines del siglo XX se vivió un hito inédito: interpretada por la banda nacional Los Tres, la cueca se convirtió en un éxito dentro de la programación del canal juvenil de música MTV.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convirtió en",
+      "predicate": "convertirse en un éxito dentro de la programación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'un éxito dentro de la programación del canal juvenil de música' pasa al predicado.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 2782,
+        "char_end": 2982,
+        "text": "Por otra parte, a fines del siglo XX se vivió un hito inédito: interpretada por la banda nacional Los Tres, la cueca se convirtió en un éxito dentro de la programación del canal juvenil de música MTV.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha entrado en",
+      "predicate": "entrar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "declinación"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3021,
+        "char_end": 3216,
+        "text": "Durante el siglo XX ha entrado en declinación hasta nuestros días, restringiéndose a instancias de exaltación de los valores nacionales, como las Fiestas Patrias, desfiles o ceremonias oficiales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "restringiéndose a",
+      "predicate": "restringirse a instancias de exaltación de los valores nacionales como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XX"
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: la expresión contiene la entidad Fiestas Patrias, dada como ejemplo.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 3021,
+        "char_end": 3216,
+        "text": "Durante el siglo XX ha entrado en declinación hasta nuestros días, restringiéndose a instancias de exaltación de los valores nacionales, como las Fiestas Patrias, desfiles o ceremonias oficiales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "afirmaba",
+      "predicate": "afirmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la cueca sigue siendo \"el símbolo más puro de nuestra identidad\""
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1943"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 3: subordinada como contenido de lo afirmado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 3217,
+        "char_end": 3338,
+        "text": "A pesar de ello, y como afirmaba Pablo Garrido en 1943, la cueca sigue siendo \"el símbolo más puro de nuestra identidad\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sigue siendo",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el símbolo más puro de nuestra identidad"
+        }
+      ],
+      "time": {
+        "value": "1943/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Afirmado por Garrido en 1943 y presentado como vigente; rango abierto desde 1943.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 3217,
+        "char_end": 3338,
+        "text": "A pesar de ello, y como afirmaba Pablo Garrido en 1943, la cueca sigue siendo \"el símbolo más puro de nuestra identidad\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se baila",
+      "predicate": "bailarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1800"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 66,
+        "text": "1800\nSe baila e interpreta la Zamacueca en vastos sectores de Perú",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpreta",
+      "predicate": "interpretarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1800",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1800"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva implícita: la Zamacueca es interpretada en Perú.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 66,
+        "text": "1800\nSe baila e interpreta la Zamacueca en vastos sectores de Perú",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se conoce",
+      "predicate": "ser conocido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1824",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1824"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 68,
+        "char_end": 100,
+        "text": "1824\nSe conoce la cueca en Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es conocida con el nombre de",
+      "predicate": "ser conocido con el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1860"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 102,
+        "char_end": 162,
+        "text": "1860\nEn Perú la cueca es conocida con el nombre de \"chilena\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es conocida",
+      "predicate": "ser conocido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1860"
+      },
+      "confidence": 0.85,
+      "notes": "\"En Perú\" indica el lugar donde se la conoce con ese nombre.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 102,
+        "char_end": 162,
+        "text": "1860\nEn Perú la cueca es conocida con el nombre de \"chilena\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aporta con",
+      "predicate": "aportar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las primeras pistas respecto del origen de la cueca"
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 164,
+        "char_end": 282,
+        "text": "1872\nJosé Zapiola aporta con las primeras pistas respecto del origen de la cueca en su libro Recuerdos de treinta años",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e29"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aporta",
+      "predicate": "aportar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.85,
+      "notes": "\"en su libro Recuerdos de treinta años\": el libro es el medio del aporte.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 164,
+        "char_end": 282,
+        "text": "1872\nJosé Zapiola aporta con las primeras pistas respecto del origen de la cueca en su libro Recuerdos de treinta años",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se instala",
+      "predicate": "instalarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 284,
+        "char_end": 330,
+        "text": "1872\nSe instala en Santiago la \"Fonda Popular\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cambia de nombre",
+      "predicate": "cambiar de nombre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.9,
+      "notes": "La cueca en Perú: se trata de la cueca en ese país.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 332,
+        "char_end": 436,
+        "text": "1884\nLa cueca en Perú cambia de nombre debido a la Guerra del Pacífico. Pasa a ser denominada \"marinera\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cambia de nombre debido a",
+      "predicate": "cambiar de nombre debido a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 332,
+        "char_end": 436,
+        "text": "1884\nLa cueca en Perú cambia de nombre debido a la Guerra del Pacífico. Pasa a ser denominada \"marinera\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Pasa a ser denominada",
+      "predicate": "ser denominado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1884"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es la cueca (en Perú).",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 332,
+        "char_end": 436,
+        "text": "1884\nLa cueca en Perú cambia de nombre debido a la Guerra del Pacífico. Pasa a ser denominada \"marinera\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1943"
+      },
+      "confidence": 0.95,
+      "notes": "\"Pablo Garrida\" en el texto es errata de Pablo Garrido (e13).",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 438,
+        "char_end": 486,
+        "text": "1943\nPablo Garrida publica Biografía de la cueca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1947",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1947"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 488,
+        "char_end": 666,
+        "text": "1947\nEl folclorista y musicólogo argentino, Carlos Vega, publica el ensayo \"La forma de la cueca chilena\" por el Instituto de Investigaciones Musicales de la Universidad de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1947",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1947"
+      },
+      "confidence": 0.8,
+      "notes": "\"por el Instituto de Investigaciones Musicales\": el Instituto es la editorial/instancia de publicación.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 488,
+        "char_end": 666,
+        "text": "1947\nEl folclorista y musicólogo argentino, Carlos Vega, publica el ensayo \"La forma de la cueca chilena\" por el Instituto de Investigaciones Musicales de la Universidad de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1953",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1953"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 668,
+        "char_end": 724,
+        "text": "1953\nAntonio Acevedo Hernández publica el libro La cueca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "edita",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1965"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 726,
+        "char_end": 845,
+        "text": "1965\nRoberto Parra edita su Lp. Las cuecas de Roberto Parra, de la Serie El Folclor Urbano Vol. II, del sello Emi-Odeón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de la Serie",
+      "predicate": "ser de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1965"
+      },
+      "confidence": 0.85,
+      "notes": "El Lp pertenece a la Serie El Folclor Urbano Vol. II.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 726,
+        "char_end": 845,
+        "text": "1965\nRoberto Parra edita su Lp. Las cuecas de Roberto Parra, de la Serie El Folclor Urbano Vol. II, del sello Emi-Odeón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "del sello",
+      "predicate": "ser de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1965"
+      },
+      "confidence": 0.85,
+      "notes": "El Lp es del sello Emi-Odeón.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 726,
+        "char_end": 845,
+        "text": "1965\nRoberto Parra edita su Lp. Las cuecas de Roberto Parra, de la Serie El Folclor Urbano Vol. II, del sello Emi-Odeón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declara oficialmente",
+      "predicate": "declarar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979-09-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "18 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el decreto Nº 23 declara a la cueca baile nacional.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 847,
+        "char_end": 951,
+        "text": "1979\n18 de septiembre. Por decreto Nº 23 se declara oficialmente a la cueca como baile nacional de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declara oficialmente",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "baile nacional de Chile"
+        }
+      ],
+      "time": {
+        "value": "1979-09-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "18 de septiembre"
+      },
+      "confidence": 0.9,
+      "notes": "\"baile nacional de Chile\" es literal, no entidad del inventario.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 847,
+        "char_end": 951,
+        "text": "1979\n18 de septiembre. Por decreto Nº 23 se declara oficialmente a la cueca como baile nacional de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1",
+        "e15"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se declara como",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1989-09-17",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "17 de septiembre"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es el Día Nacional de la Cueca, que se declara el 17 de septiembre de 1989.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 953,
+        "char_end": 1015,
+        "text": "1989\n17 de septiembre se declara como Día Nacional de la Cueca",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretan",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.95,
+      "notes": "\"cuecas choras\" corresponde a la cueca brava (e5).",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1017,
+        "char_end": 1111,
+        "text": "1995\nLos Tres interpretan, para todo el mundo, cuecas choras en el canal de música juvenil MTV",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretan",
+      "predicate": "interpretar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1017,
+        "char_end": 1111,
+        "text": "1995\nLos Tres interpretan, para todo el mundo, cuecas choras en el canal de música juvenil MTV",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 37,
+    "answered": 37,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

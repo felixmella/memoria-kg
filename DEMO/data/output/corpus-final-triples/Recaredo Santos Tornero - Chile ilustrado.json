@@ -1,0 +1,2277 @@
+{
+  "source": {
+    "doc_id": "Recaredo Santos Tornero - Chile ilustrado",
+    "article_id": "Recaredo Santos Tornero: Chile ilustrado",
+    "title": "Recaredo Santos Tornero: Chile ilustrado",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3332.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Recaredo Santos Tornero - Chile ilustrado",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 3652,
+        "text_sha1": "081d8248340c6012fe63720e65510baae23dbc97"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T23:13:07+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 21,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Recaredo Santos Tornero: Chile ilustrado",
+      "document_digest": "2368e473fe2d",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "e9244fe63bb04df9fb90b7fbbf8e5223",
+        "started_at": "2026-11-26T22:30:35+00:00",
+        "cost": 0.000839,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 2,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "0720dfb253291ea2ad618e50296e472c",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'regresó de'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Realizó sus primeros estudios en\", \"predicate\": \"realizar sus primeros estudios en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1842/1860\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.95, \"notes\": \"Rango acotado por su nacimiento y su regreso en 1860.\"}, {\"predicate_text\": \"Realizó sus primeros estudios en\", \"predicate\": \"realizar sus primeros estudios en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": \"1842/1860\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"La escuela estaba en París; participante coordinado con el Instituto Nacional.\"}, {\"predicate_text\": \"regresó de\", \"predicate\": \"regresar de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e7\", \"literal\": null}, \"time\": {\"value\": \"1860\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1860\"}, \"confidence\": 0.9, \"notes\": \"'ciudad de donde regresó' se resuelve como París.\"}, {\"predicate_text\": \"para dedicarse a\", \"predicate\": \"dedicarse a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"la actividad librera\"}, \"time\": {\"value\": \"1860\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"'en Chile' indica el lugar, no se copia en el literal por contener la entidad e8.\"}]}"
+      },
+      {
+        "units": [
+          20
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'hizo de esta obra el mejor retrato de'\n{\"unit\": 20, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"hizo de esta obra\", \"predicate\": \"hacer de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Fecha acotada por la publicación de la obra.\"}, {\"predicate_text\": \"hizo de esta obra la mejor carta de presentación de\", \"predicate\": \"hacer de la mejor carta de presentación de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4: 'la mejor carta de presentación de Chile en el extranjero' => la carta de presentación de e8.\"}, {\"predicate_text\": \"hizo de esta obra el mejor retrato de\", \"predicate\": \"hacer de el mejor retrato de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Regla 4: 'el mejor retrato del país en el siglo XIX' => el retrato de e8; valoración retórica, confidence baja.\"}, {\"predicate_text\": \"solo hemos tenido en vista el deseo de ofrecer\", \"predicate\": \"tener en vista el deseo de ofrecer\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"al extranjero i a nuestros compatriotas, una reseña exacta i circunstanciada del estado de progreso material que ha alcanzado nuestro país\"}, \"time\": {\"value\": \"1872\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Cita textual: contenido de lo declarado por el autor en el prólogo de la obra (regla 3); es un propósito, no un hecho cumplido.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 5724,
+        "cached_tokens": 0,
+        "completion_tokens": 6054,
+        "cost": 0.00233136,
+        "entities": 0,
+        "statements": 32,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 5709,
+        "cached_tokens": 5504,
+        "completion_tokens": 2651,
+        "cost": 0.000912822,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1,
+          20
+        ],
+        "prompt_tokens": 5691,
+        "cached_tokens": 5504,
+        "completion_tokens": 994,
+        "cost": 0.00041410199999999996,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 272,
+      "text": "Recaredo Santos Tornero nació en Valparaíso, el 14 de octubre de 1842, en el seno de una familia de tradición librera y periodística: hijo de Carmen Olmos de Aguilera Orrego y del inmigrante español José Santos Tornero, propietario de la primera librería pública de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 273,
+      "char_end": 467,
+      "text": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 468,
+      "char_end": 589,
+      "text": "La empresa de su padre incluía la Librería Española, la imprenta de El Mercurio y el periódico El Mercurio de Valparaíso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 590,
+      "char_end": 719,
+      "text": "Recaredo administró, a partir de 1866, la imprenta y el periódico, en tanto que la librería quedó en manos de su hermano Orestes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 721,
+      "char_end": 871,
+      "text": "Desde 1867 en adelante fue el único editor y director de El Mercurio hasta 1870, año en que conoció a Camilo Letelier, quien se convirtió en su socio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 872,
+      "char_end": 1150,
+      "text": "La administración de Recaredo Santos Tornero significó para el periódico El Mercurio un impulso importante: en 1869 se construyó un nuevo edificio para la imprenta y las oficinas del diario, que se mantuvo en pie hasta 1925, y modernizó los materiales utilizados en la imprenta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1151,
+      "char_end": 1322,
+      "text": "Además, entregó la redacción del periódico a Manuel Blanco Cuartín, un importante intelectual de la época, quien incluyó temáticas culturales y literarias en el periódico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1324,
+      "char_end": 1408,
+      "text": "En 1875, después de nueve años de gestión, vendió su parte del periódico a su socio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1409,
+      "char_end": 1575,
+      "text": "Dos años después se trasladó a Europa con su familia; allí adquirió maquinarias que, una vez en Chile, le permitieron establecer la primera fábrica de papel del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1576,
+      "char_end": 1673,
+      "text": "Regresó a Valparaíso en 1880 y estableció una librería y una imprenta en el barrio del Almendral.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1674,
+      "char_end": 1851,
+      "text": "Al año siguiente, tras la muerte de su hermano Orestes, se hizo cargo de la librería de El Mercurio, dedicada a la edición de libros de enseñanza y obras traducidas del francés.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1852,
+      "char_end": 1943,
+      "text": "En 1890 fundó el diario liberal El Comercio, que apoyaba la causa de José Manuel Balmaceda.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1944,
+      "char_end": 1985,
+      "text": "Murió en Santiago el 26 de julio de 1902.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1987,
+      "char_end": 2192,
+      "text": "En 1872, durante una breve residencia en París, Recaredo Santos Tornero publicó la novedosa obra Chile Ilustrado, bajo el sello de Librerías i Agencias de El Mercurio, principal casa editorial de la época.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2193,
+      "char_end": 2441,
+      "text": "Fue el primer álbum ilustrado de Chile, guía descriptiva, resumen histórico, político, industrial, social y estadístico del país; y la primera obra con abundante apoyo gráfico, ya que cuenta con 200 grabados en madera y 10 litografías a dos tintas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2442,
+      "char_end": 2514,
+      "text": "Por ella fue premiado en la Exposición del Libro de Filadelfia, en 1876.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2516,
+      "char_end": 2556,
+      "text": "El libro está organizado en tres partes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2557,
+      "char_end": 2963,
+      "text": "La primera de ellas agrupa, en forma de guía descriptiva, una gran cantidad de datos históricos y estadísticos sobre cada una de las capitales de provincia y sus puertos principales: descripción de cada ciudad, historia de los edificios públicos y establecimientos de beneficencia, y una reseña sobre el estado de su instrucción pública, población, recursos, producciones, comercio y empresas industriales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2964,
+      "char_end": 3100,
+      "text": "La segunda parte recopila todos los datos necesarios para el exacto conocimiento del país, dando una descripción general del territorio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3101,
+      "char_end": 3273,
+      "text": "Finalmente, la tercera entrega un bosquejo de los usos y costumbres de la sociedad chilena, conformando una interesante visión social del país de mediados del siglo pasado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3275,
+      "char_end": 3651,
+      "text": "Recaredo Santos Tornero, hizo de esta obra la mejor carta de presentación de Chile en el extranjero y el mejor retrato del país en el siglo XIX: \"Al emprender la publicación de este libro, solo hemos tenido en vista el deseo de ofrecer al extranjero i a nuestros compatriotas, una reseña exacta i circunstanciada del estado de progreso material que ha alcanzado nuestro país\".",
+      "part": "presentacion"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Recaredo Santos Tornero",
+      "type": "PERSON",
+      "forms": [
+        "Recaredo Santos Tornero",
+        "Recaredo"
+      ],
+      "known_as": null,
+      "description": "Editor, librero y escritor chileno, nacido en Valparaíso en 1842 y muerto en Santiago en 1902, autor de Chile Ilustrado.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Ciudad y puerto chileno, lugar de nacimiento de Recaredo Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Carmen Olmos de Aguilera Orrego",
+      "type": "PERSON",
+      "forms": [
+        "Carmen Olmos de Aguilera Orrego"
+      ],
+      "known_as": null,
+      "description": "Madre de Recaredo Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "José Santos Tornero",
+      "type": "PERSON",
+      "forms": [
+        "José Santos Tornero",
+        "su padre"
+      ],
+      "known_as": null,
+      "description": "Inmigrante español, padre de Recaredo Santos Tornero, propietario de la primera librería pública de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Instituto Nacional de Santiago",
+      "type": "ORG",
+      "forms": [
+        "Instituto Nacional de Santiago"
+      ],
+      "known_as": null,
+      "description": "Institución educativa de Santiago donde Recaredo Santos Tornero realizó sus primeros estudios.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e20"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "escuela superior de Comercio",
+      "type": "ORG",
+      "forms": [
+        "escuela superior de Comercio"
+      ],
+      "known_as": null,
+      "description": "Establecimiento educativo de París donde estudió Recaredo Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "París",
+      "type": "PLACE",
+      "forms": [
+        "París",
+        "ciudad"
+      ],
+      "known_as": null,
+      "description": "Capital de Francia, donde Recaredo Santos Tornero estudió y residió brevemente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país"
+      ],
+      "known_as": null,
+      "description": "País donde Recaredo Santos Tornero desarrolló su actividad librera y editorial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Librería Española",
+      "type": "ORG",
+      "forms": [
+        "Librería Española"
+      ],
+      "known_as": null,
+      "description": "Librería incluida en la empresa de José Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "imprenta de El Mercurio",
+      "type": "ORG",
+      "forms": [
+        "la imprenta de El Mercurio",
+        "la imprenta"
+      ],
+      "known_as": null,
+      "description": "Imprenta del periódico El Mercurio, administrada por Recaredo Santos Tornero desde 1866.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "El Mercurio de Valparaíso",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio de Valparaíso",
+        "el periódico El Mercurio",
+        "El Mercurio",
+        "el periódico",
+        "el diario"
+      ],
+      "known_as": null,
+      "description": "Periódico de Valparaíso del que Recaredo Santos Tornero fue editor y director entre 1867 y 1875.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Orestes",
+      "type": "PERSON",
+      "forms": [
+        "su hermano Orestes",
+        "Orestes"
+      ],
+      "known_as": null,
+      "description": "Hermano de Recaredo Santos Tornero, encargado de la librería; murió en 1881.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Camilo Letelier",
+      "type": "PERSON",
+      "forms": [
+        "Camilo Letelier",
+        "su socio"
+      ],
+      "known_as": null,
+      "description": "Socio de Recaredo Santos Tornero en El Mercurio desde 1870, a quien le vendió su parte del periódico en 1875.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Manuel Blanco Cuartín",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Blanco Cuartín"
+      ],
+      "known_as": null,
+      "description": "Intelectual de la época, encargado de la redacción de El Mercurio por Recaredo Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Europa",
+      "type": "PLACE",
+      "forms": [
+        "Europa"
+      ],
+      "known_as": null,
+      "description": "Continente al que Recaredo Santos Tornero se trasladó con su familia en 1877.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "barrio del Almendral",
+      "type": "PLACE",
+      "forms": [
+        "barrio del Almendral"
+      ],
+      "known_as": null,
+      "description": "Barrio de Valparaíso donde Recaredo Santos Tornero estableció una librería y una imprenta en 1880.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "librería de El Mercurio",
+      "type": "ORG",
+      "forms": [
+        "la librería de El Mercurio"
+      ],
+      "known_as": null,
+      "description": "Librería dedicada a la edición de libros de enseñanza y obras traducidas del francés, a cargo de Recaredo Santos Tornero desde 1881.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "El Comercio",
+      "type": "WORK",
+      "forms": [
+        "El Comercio",
+        "diario liberal El Comercio"
+      ],
+      "known_as": null,
+      "description": "Diario liberal fundado por Recaredo Santos Tornero en 1890, que apoyaba la causa de José Manuel Balmaceda.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "forms": [
+        "José Manuel Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Político chileno cuya causa apoyaba el diario El Comercio.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile, donde murió Recaredo Santos Tornero en 1902.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Chile Ilustrado",
+      "type": "WORK",
+      "forms": [
+        "Chile Ilustrado",
+        "la novedosa obra Chile Ilustrado",
+        "el libro",
+        "esta obra"
+      ],
+      "known_as": null,
+      "description": "Obra publicada por Recaredo Santos Tornero en 1872, primer álbum ilustrado de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Librerías i Agencias de El Mercurio",
+      "type": "ORG",
+      "forms": [
+        "Librerías i Agencias de El Mercurio"
+      ],
+      "known_as": null,
+      "description": "Principal casa editorial de la época, bajo cuyo sello se publicó Chile Ilustrado.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Exposición del Libro de Filadelfia",
+      "type": "EVENT",
+      "forms": [
+        "Exposición del Libro de Filadelfia"
+      ],
+      "known_as": null,
+      "description": "Exposición de 1876 en la que Chile Ilustrado fue premiado.",
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1876"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e24"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Filadelfia",
+      "type": "PLACE",
+      "forms": [
+        "Filadelfia"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Estados Unidos donde se realizó la Exposición del Libro en 1876.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-10-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 14 de octubre de 1842"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 272,
+        "text": "Recaredo Santos Tornero nació en Valparaíso, el 14 de octubre de 1842, en el seno de una familia de tradición librera y periodística: hijo de Carmen Olmos de Aguilera Orrego y del inmigrante español José Santos Tornero, propietario de la primera librería pública de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Parentesco expresado en aposición: 'hijo de Carmen Olmos de Aguilera Orrego'.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 272,
+        "text": "Recaredo Santos Tornero nació en Valparaíso, el 14 de octubre de 1842, en el seno de una familia de tradición librera y periodística: hijo de Carmen Olmos de Aguilera Orrego y del inmigrante español José Santos Tornero, propietario de la primera librería pública de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hijo de",
+      "predicate": "ser hijo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Parentesco expresado en aposición; 'del inmigrante español José Santos Tornero'.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 272,
+        "text": "Recaredo Santos Tornero nació en Valparaíso, el 14 de octubre de 1842, en el seno de una familia de tradición librera y periodística: hijo de Carmen Olmos de Aguilera Orrego y del inmigrante español José Santos Tornero, propietario de la primera librería pública de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "propietario de",
+      "predicate": "ser propietario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la primera librería pública de Chile"
+        }
+      ],
+      "time": {
+        "value": "1842/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Aposición sobre José Santos Tornero; el objeto no es entidad del inventario y va como literal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 272,
+        "text": "Recaredo Santos Tornero nació en Valparaíso, el 14 de octubre de 1842, en el seno de una familia de tradición librera y periodística: hijo de Carmen Olmos de Aguilera Orrego y del inmigrante español José Santos Tornero, propietario de la primera librería pública de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realizó sus primeros estudios en",
+      "predicate": "realizar sus primeros estudios en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842/1860",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Recaredo Santos Tornero. Rango acotado por su nacimiento (1842) y su regreso (1860).",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 273,
+        "char_end": 467,
+        "text": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Realizó sus primeros estudios en",
+      "predicate": "realizar sus primeros estudios en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842/1860",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: Recaredo Santos Tornero. La escuela está en París, que es una aposición de lugar, no un participante del hecho de estudiar.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 273,
+        "char_end": 467,
+        "text": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresó",
+      "predicate": "regresar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1860"
+      },
+      "confidence": 0.85,
+      "notes": "Regresó de París ('ciudad de donde regresó'); el pronombre relativo se resuelve con el inventario.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 273,
+        "char_end": 467,
+        "text": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para dedicarse a",
+      "predicate": "dedicarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1860",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: Recaredo. 'la actividad librera en Chile' no es entidad; se conserva el lugar como participante.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 273,
+        "char_end": 467,
+        "text": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluía",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto textual es 'la empresa de su padre'; se resuelve como José Santos Tornero.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 468,
+        "char_end": 589,
+        "text": "La empresa de su padre incluía la Librería Española, la imprenta de El Mercurio y el periódico El Mercurio de Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "incluía",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto textual es 'la empresa de su padre'; se resuelve como José Santos Tornero.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 468,
+        "char_end": 589,
+        "text": "La empresa de su padre incluía la Librería Española, la imprenta de El Mercurio y el periódico El Mercurio de Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "incluía",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto textual es 'la empresa de su padre'; se resuelve como José Santos Tornero.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 468,
+        "char_end": 589,
+        "text": "La empresa de su padre incluía la Librería Española, la imprenta de El Mercurio y el periódico El Mercurio de Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "administró",
+      "predicate": "administrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "a partir de 1866"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 590,
+        "char_end": 719,
+        "text": "Recaredo administró, a partir de 1866, la imprenta y el periódico, en tanto que la librería quedó en manos de su hermano Orestes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "administró",
+      "predicate": "administrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "a partir de 1866"
+      },
+      "confidence": 0.95,
+      "notes": "'la imprenta y el periódico': participantes coordinados.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 590,
+        "char_end": 719,
+        "text": "Recaredo administró, a partir de 1866, la imprenta y el periódico, en tanto que la librería quedó en manos de su hermano Orestes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quedó en manos de",
+      "predicate": "quedar en manos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'la librería' se resuelve como la Librería Española, mencionada en la unidad anterior; 'su hermano Orestes' es e12.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 590,
+        "char_end": 719,
+        "text": "Recaredo administró, a partir de 1866, la imprenta y el periódico, en tanto que la librería quedó en manos de su hermano Orestes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue el único editor y director de",
+      "predicate": "ser editor y director de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1867/1870",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Desde 1867 en adelante ... hasta 1870"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 721,
+        "char_end": 871,
+        "text": "Desde 1867 en adelante fue el único editor y director de El Mercurio hasta 1870, año en que conoció a Camilo Letelier, quien se convirtió en su socio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conoció a",
+      "predicate": "conocer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hasta 1870, año en que"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 721,
+        "char_end": 871,
+        "text": "Desde 1867 en adelante fue el único editor y director de El Mercurio hasta 1870, año en que conoció a Camilo Letelier, quien se convirtió en su socio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convirtió en su socio",
+      "predicate": "convertirse en socio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hasta 1870, año en que"
+      },
+      "confidence": 0.9,
+      "notes": "'su socio' se resuelve como socio de Recaredo Santos Tornero.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 721,
+        "char_end": 871,
+        "text": "Desde 1867 en adelante fue el único editor y director de El Mercurio hasta 1870, año en que conoció a Camilo Letelier, quien se convirtió en su socio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "modernizó",
+      "predicate": "modernizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los materiales utilizados"
+        }
+      ],
+      "time": {
+        "value": "1869",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto elidido; por contexto es la administración de Recaredo. El hecho va en la oración fechada en 1869. 'en la imprenta' indica el lugar (e10).",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 872,
+        "char_end": 1150,
+        "text": "La administración de Recaredo Santos Tornero significó para el periódico El Mercurio un impulso importante: en 1869 se construyó un nuevo edificio para la imprenta y las oficinas del diario, que se mantuvo en pie hasta 1925, y modernizó los materiales utilizados en la imprenta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entregó la redacción del periódico a",
+      "predicate": "entregar la redacción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Hecho con tres participantes: se separa en pares.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1151,
+        "char_end": 1322,
+        "text": "Además, entregó la redacción del periódico a Manuel Blanco Cuartín, un importante intelectual de la época, quien incluyó temáticas culturales y literarias en el periódico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "entregó la redacción del periódico a",
+      "predicate": "entregar la redacción a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1151,
+        "char_end": 1322,
+        "text": "Además, entregó la redacción del periódico a Manuel Blanco Cuartín, un importante intelectual de la época, quien incluyó temáticas culturales y literarias en el periódico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "incluyó",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "temáticas culturales y literarias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'en el periódico' indica el lugar (e11).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1151,
+        "char_end": 1322,
+        "text": "Además, entregó la redacción del periódico a Manuel Blanco Cuartín, un importante intelectual de la época, quien incluyó temáticas culturales y literarias en el periódico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "vendió su parte del periódico a su socio",
+      "predicate": "vender su parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1875"
+      },
+      "confidence": 0.95,
+      "notes": "Hecho con tres participantes: se separa en pares.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1324,
+        "char_end": 1408,
+        "text": "En 1875, después de nueve años de gestión, vendió su parte del periódico a su socio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vendió su parte del periódico a su socio",
+      "predicate": "vender a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1875"
+      },
+      "confidence": 0.95,
+      "notes": "'su socio' es Camilo Letelier, según la unidad 4.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1324,
+        "char_end": 1408,
+        "text": "En 1875, después de nueve años de gestión, vendió su parte del periódico a su socio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se trasladó a",
+      "predicate": "trasladarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1877",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Dos años después"
+      },
+      "confidence": 0.9,
+      "notes": "'Dos años después' de 1875 da 1877.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1409,
+        "char_end": 1575,
+        "text": "Dos años después se trasladó a Europa con su familia; allí adquirió maquinarias que, una vez en Chile, le permitieron establecer la primera fábrica de papel del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "adquirió",
+      "predicate": "adquirir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "maquinarias"
+        }
+      ],
+      "time": {
+        "value": "1877/1880",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Ocurrió durante su residencia en Europa, entre 1877 y su regreso en 1880.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1409,
+        "char_end": 1575,
+        "text": "Dos años después se trasladó a Europa con su familia; allí adquirió maquinarias que, una vez en Chile, le permitieron establecer la primera fábrica de papel del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permitieron establecer",
+      "predicate": "establecer la primera fábrica de papel de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'una vez en Chile': el establecimiento ocurrió tras su regreso en 1880. 'del país' se resuelve como Chile (e8).",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1409,
+        "char_end": 1575,
+        "text": "Dos años después se trasladó a Europa con su familia; allí adquirió maquinarias que, una vez en Chile, le permitieron establecer la primera fábrica de papel del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Regresó a",
+      "predicate": "regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1880"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1576,
+        "char_end": 1673,
+        "text": "Regresó a Valparaíso en 1880 y estableció una librería y una imprenta en el barrio del Almendral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estableció",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una librería"
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1880"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1576,
+        "char_end": 1673,
+        "text": "Regresó a Valparaíso en 1880 y estableció una librería y una imprenta en el barrio del Almendral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estableció",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una imprenta"
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1880"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1576,
+        "char_end": 1673,
+        "text": "Regresó a Valparaíso en 1880 y estableció una librería y una imprenta en el barrio del Almendral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estableció",
+      "predicate": "establecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1880"
+      },
+      "confidence": 0.9,
+      "notes": "Ubicación común de la librería y la imprenta.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1576,
+        "char_end": 1673,
+        "text": "Regresó a Valparaíso en 1880 y estableció una librería y una imprenta en el barrio del Almendral.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se hizo cargo de",
+      "predicate": "hacerse cargo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Al año siguiente"
+      },
+      "confidence": 0.9,
+      "notes": "'Al año siguiente' de 1880 da 1881.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1674,
+        "char_end": 1851,
+        "text": "Al año siguiente, tras la muerte de su hermano Orestes, se hizo cargo de la librería de El Mercurio, dedicada a la edición de libros de enseñanza y obras traducidas del francés.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tras la muerte de su hermano Orestes",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "tras la muerte de su hermano Orestes"
+      },
+      "confidence": 0.85,
+      "notes": "La muerte de Orestes se fecha por 'al año siguiente' de 1880.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1674,
+        "char_end": 1851,
+        "text": "Al año siguiente, tras la muerte de su hermano Orestes, se hizo cargo de la librería de El Mercurio, dedicada a la edición de libros de enseñanza y obras traducidas del francés.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dedicada a",
+      "predicate": "dedicarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la edición de libros de enseñanza y obras traducidas del francés"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1674,
+        "char_end": 1851,
+        "text": "Al año siguiente, tras la muerte de su hermano Orestes, se hizo cargo de la librería de El Mercurio, dedicada a la edición de libros de enseñanza y obras traducidas del francés.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1890",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1890"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1852,
+        "char_end": 1943,
+        "text": "En 1890 fundó el diario liberal El Comercio, que apoyaba la causa de José Manuel Balmaceda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoyaba la causa de",
+      "predicate": "apoyar la causa de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1890",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Relativa sobre El Comercio; se fecha por la fundación en 1890.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1852,
+        "char_end": 1943,
+        "text": "En 1890 fundó el diario liberal El Comercio, que apoyaba la causa de José Manuel Balmaceda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Murió en",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1902-07-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 26 de julio de 1902"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1944,
+        "char_end": 1985,
+        "text": "Murió en Santiago el 26 de julio de 1902.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1872"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1987,
+        "char_end": 2192,
+        "text": "En 1872, durante una breve residencia en París, Recaredo Santos Tornero publicó la novedosa obra Chile Ilustrado, bajo el sello de Librerías i Agencias de El Mercurio, principal casa editorial de la época.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó la novedosa obra Chile Ilustrado, bajo el sello de",
+      "predicate": "publicar bajo el sello de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1872"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'sello' pasa al predicado y la editorial queda como participante.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1987,
+        "char_end": 2192,
+        "text": "En 1872, durante una breve residencia en París, Recaredo Santos Tornero publicó la novedosa obra Chile Ilustrado, bajo el sello de Librerías i Agencias de El Mercurio, principal casa editorial de la época.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "una breve residencia en",
+      "predicate": "residir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1872, durante una breve residencia en París"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'residencia' pasa al predicado.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1987,
+        "char_end": 2192,
+        "text": "En 1872, durante una breve residencia en París, Recaredo Santos Tornero publicó la novedosa obra Chile Ilustrado, bajo el sello de Librerías i Agencias de El Mercurio, principal casa editorial de la época.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'el primer álbum ilustrado de Chile' => ser el primer álbum ilustrado de e8; fecha acotada por la publicación de 1872.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2193,
+        "char_end": 2441,
+        "text": "Fue el primer álbum ilustrado de Chile, guía descriptiva, resumen histórico, político, industrial, social y estadístico del país; y la primera obra con abundante apoyo gráfico, ya que cuenta con 200 grabados en madera y 10 litografías a dos tintas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta con",
+      "predicate": "contar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "200 grabados en madera"
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Las cantidades no son entidades; van como literal. Fecha acotada por la publicación.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2193,
+        "char_end": 2441,
+        "text": "Fue el primer álbum ilustrado de Chile, guía descriptiva, resumen histórico, político, industrial, social y estadístico del país; y la primera obra con abundante apoyo gráfico, ya que cuenta con 200 grabados en madera y 10 litografías a dos tintas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta con",
+      "predicate": "contar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "10 litografías a dos tintas"
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2193,
+        "char_end": 2441,
+        "text": "Fue el primer álbum ilustrado de Chile, guía descriptiva, resumen histórico, político, industrial, social y estadístico del país; y la primera obra con abundante apoyo gráfico, ya que cuenta con 200 grabados en madera y 10 litografías a dos tintas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue premiado en",
+      "predicate": "ser premiado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1876"
+      },
+      "confidence": 0.9,
+      "notes": "El premiado, 'Por ella', es Recaredo Santos Tornero, por la obra Chile Ilustrado.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2442,
+        "char_end": 2514,
+        "text": "Por ella fue premiado en la Exposición del Libro de Filadelfia, en 1876.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "está organizado en",
+      "predicate": "estar organizado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tres partes"
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Fecha acotada por la publicación de la obra.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2516,
+        "char_end": 2556,
+        "text": "El libro está organizado en tres partes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "emprender la publicación de",
+      "predicate": "emprender la publicación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cita textual: 'Al emprender la publicación de este libro'. 'este libro' es Chile Ilustrado; la fecha se toma de la unidad 13. El resto de la cita expresa un deseo, no un hecho, y no se extrae.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3275,
+        "char_end": 3651,
+        "text": "Recaredo Santos Tornero, hizo de esta obra la mejor carta de presentación de Chile en el extranjero y el mejor retrato del país en el siglo XIX: \"Al emprender la publicación de este libro, solo hemos tenido en vista el deseo de ofrecer al extranjero i a nuestros compatriotas, una reseña exacta i circunstanciada del estado de progreso material que ha alcanzado nuestro país\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 21,
+    "answered": 21,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

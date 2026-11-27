@@ -1,0 +1,2527 @@
+{
+  "source": {
+    "doc_id": "Fundación de Santiago",
+    "article_id": "Fundación de Santiago",
+    "title": "Fundación de Santiago",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-634.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Fundación de Santiago",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 14,
+        "n_chars": 3200,
+        "text_sha1": "c460025780692301314b848d32dcd52b8656b2fc"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Fundación de Santiago_Chronology",
+        "unit_kind": "block",
+        "first_unit": 14,
+        "n_units": 12,
+        "n_chars": 1491,
+        "text_sha1": "98bdcaee8f3a4c7b1a1ea109bce89f6160e205af"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:18:53+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 26,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Fundación de Santiago",
+      "document_digest": "6858dbcdbfab",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "9b9d4e9846ced663c6a4f537c1bca929",
+        "started_at": "2026-11-26T20:46:26+00:00",
+        "cost": 0.001445,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "28b048594b139d64db4ce1ab8259f613",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'fue levantada al amparo de'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue levantada entre\", \"predicate\": \"ser levantado entre\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"dos brazos del río\"}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"La villa, elidida, es Santiago; la fecha se acota por el hecho de la unidad 1.\"}, {\"predicate_text\": \"fue levantada al amparo de\", \"predicate\": \"ser levantado al amparo de\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"La villa, elidida, es Santiago; la fecha se acota por el hecho de la unidad 1.\"}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'en honor ... de la localidad de Extremadura'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"funda la ciudad de Santiago de la Nueva Extremadura\", \"predicate\": \"fundar\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1541\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén\", \"predicate\": \"ser fundado al poniente de\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1541\"}, \"confidence\": 0.85, \"notes\": \"Ubicación de la fundación, de paso en la entrada.\"}, {\"predicate_text\": \"en honor del Apóstol Santiago\", \"predicate\": \"ser nombrado en honor de\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e17\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1541\"}, \"confidence\": 0.8, \"notes\": \"El nombre de la ciudad honra al Apóstol Santiago.\"}, {\"predicate_text\": \"en honor ... de la localidad de Extremadura\", \"predicate\": \"ser nombrado en honor de\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1541\"}, \"confidence\": 0.8, \"notes\": \"El nombre de la ciudad honra también la localidad de Extremadura.\"}, {\"predicate_text\": \"de donde Valdivia era oriundo\", \"predicate\": \"ser oriundo de\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1541\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Hecho de paso en una relativa; se acota por la entrada.\"}, {\"predicate_text\": \"Renombra el Huelén como cerro de Santa Lucía\", \"predicate\": \"renombrar como\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"obje"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'participa activamente en el sofocamiento de la rebelión ... en el Perú'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú\", \"predicate\": \"participar en el sofocamiento de la rebelión contra la autoridad de\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1545\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1545\"}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'el rey' es entidad del inventario y pasa a objeto.\"}, {\"predicate_text\": \"participa activamente en el sofocamiento de la rebelión ... en el Perú\", \"predicate\": \"participar en el sofocamiento de la rebelión en\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e11\", \"literal\": null}, \"time\": {\"value\": \"1545\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1545\"}, \"confidence\": 0.75, \"notes\": \"Regla 4: el lugar de la rebelión es el Perú, entidad del inventario.\"}, {\"predicate_text\": \"el monarca lo confirma como gobernador de Chile\", \"predicate\": \"confirmar\", \"sujeto\": {\"entity\": \"e8\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1545\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1545\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"el monarca lo confirma como gobernador de Chile\", \"predicate\": \"ser confirmado\", \"sujeto\": {\"entity\": \"e2\", \"literal\": null}, \"objeto\": {\"entity\": \"e16\", \"literal\": null}, \"time\": {\"value\": \"1545\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1545\"}, \"confidence\": 0.9, \"notes\": \"Pasiva sin agente; regla 4: 'gobernador de Chile' es forma de e16.\"}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'recibe ... su escudo de armas'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"recibe el título de ciudad\", \"predicate\": \"recibir\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el título de ciudad\"}, \"time\": {\"value\": \"1552-04-05\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1552 5 de abril\"}, \"confidence\": 0.9, \"notes\": \"El título no es entidad.\"}, {\"predicate_text\": \"recibe ... su escudo de armas\", \"predicate\": \"recibir\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"su escudo de armas\"}, \"time\": {\"value\": \"1552-04-05\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1552 5 de abril\"}, \"confidence\": 0.9, \"notes\": \"El escudo no es entidad.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 6025,
+        "cached_tokens": 0,
+        "completion_tokens": 2694,
+        "cost": 0.00135045,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 6019,
+        "cached_tokens": 0,
+        "completion_tokens": 1311,
+        "cost": 0.00093501,
+        "entities": 0,
+        "statements": 6,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 6037,
+        "cached_tokens": 4608,
+        "completion_tokens": 5610,
+        "cost": 0.001894554,
+        "entities": 0,
+        "statements": 18,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2
+        ],
+        "prompt_tokens": 6004,
+        "cached_tokens": 4608,
+        "completion_tokens": 415,
+        "cost": 0.00033308400000000004,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          17,
+          21,
+          24
+        ],
+        "prompt_tokens": 6010,
+        "cached_tokens": 5760,
+        "completion_tokens": 3146,
+        "cost": 0.0010699799999999999,
+        "entities": 2,
+        "statements": 13,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 234,
+      "text": "La fundación de Santiago fue el primer hito importante en el proceso de colonización española de Chile, ya que la ciudad fue el punto de partida de las expediciones que iniciaron el reconocimiento y la ocupación de nuevos territorios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 235,
+      "char_end": 459,
+      "text": "El 12 de febrero de 1541 Pedro de Valdivia escogió asentarse en el valle del río Mapocho, pues consideraba que la numerosa población indígena que allí habitaba, era demostración evidente del provecho agrícola de sus tierras.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 460,
+      "char_end": 679,
+      "text": "Para garantizar la provisión de agua y su protección, la villa fue levantada entre dos brazos del río y al amparo del cerro Huelén, desde cuya cumbre se podía advertir cualquier movimiento hostil en un amplio perímetro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 681,
+      "char_end": 928,
+      "text": "La planta fue trazada en forma de damero, siguiendo el modelo tradicional del urbanismo hispano en América, comprendiendo ciento veintiséis manzanas regulares de ciento treinta y ocho varas de longitud, separadas por calles de doce varas de ancho.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 929,
+      "char_end": 1181,
+      "text": "Al centro de la población se ubicó la plaza mayor, en cuyo contorno se edificó una capilla, algunas bodegas y las casas de los principales vecinos, para lo cual se recurrió a los materiales disponibles en el entorno, como madera, paja, piedras y barro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1183,
+      "char_end": 1427,
+      "text": "Junto con el emplazamiento físico de la villa, los primeros colonos se organizaron políticamente en un Cabildo, institución española de origen medieval en la cual la comunidad confía la administración de la ciudad a los vecinos más importantes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1428,
+      "char_end": 1719,
+      "text": "Al inicio de la conquista y debido a la gran distancia de otros centros de poder y decisión, el Cabildo de Santiago asumió el gobierno de todo el territorio, con el objeto de enfrentar las dificultades políticas y militares que imponía la resistencia mapuche al avance de los conquistadores.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1720,
+      "char_end": 1996,
+      "text": "Sin embargo, la designación de un gobernador por parte del rey de España relevó al ayuntamiento de sus responsabilidades ejecutivas y de planificación militar, depositándolas en este funcionario que, por residir en Santiago, otorgó a la ciudad la calidad de capital del reino.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1998,
+      "char_end": 2059,
+      "text": "Los primeros años del asentamiento fueron duros y esforzados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2060,
+      "char_end": 2212,
+      "text": "Las riquezas minerales eran escasas, los parajes cercanos no proporcionaban abundancia de alimentos y los indígenas se resistían tenazmente a someterse.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2213,
+      "char_end": 2387,
+      "text": "El cacique Michimalonco atacó la ciudad de Santiago el 11 de septiembre de 1541, destruyendo el incipiente poblado y poniendo en peligro todo el proceso de ocupación hispana.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2389,
+      "char_end": 2833,
+      "text": "Sin embargo, transcurridos diez años de su fundación, Santiago logró consolidar su posición gracias a que la habilitación de un puerto en la bahía de Valparaíso le permitió recibir, con mayor frecuencia, refuerzos y provisiones desde el Perú, mientras que, como consecuencia del afianzamiento de la ocupación hispana en las cuencas de Aconcagua, Maipo y Cachapoal, el enfrentamiento con los indígenas se trasladó varios kilómetros hacia el sur.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2834,
+      "char_end": 2993,
+      "text": "Estas condiciones permitieron a los santiaguinos disfrutar de mayor tranquilidad y disponer de más tiempo y recursos para invertir en el adelanto de la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2995,
+      "char_end": 3199,
+      "text": "El rey de España reconoció estos progresos que posibilitaron el regular funcionamiento de las instituciones coloniales y concedió a Santiago el título de ciudad y un escudo de armas el 5 de abril de 1552.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 118,
+      "text": "1540\nEnero. Sale desde Cuzco la expedición de Pedro de Valdivia que llega a Chile y se asienta en el valle del Mapocho",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 120,
+      "char_end": 262,
+      "text": "1541\n11 de septiembre. Sublevación indígena encabezada por el cacique Michimalonco que termina con el incendio y cuasi destrucción del poblado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 264,
+      "char_end": 373,
+      "text": "1541\n14 de marzo. Constitución del primer Cabildo de Santiago que nombra a Pedro Valdivia gobernador interino",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 375,
+      "char_end": 661,
+      "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 663,
+      "char_end": 840,
+      "text": "1542\nEnero. Primera cosecha en Santiago con desalentadores resultados para los ciento dieciocho colonos españoles que sobrevivieron a la arremetida indígena de septiembre pasado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 842,
+      "char_end": 1000,
+      "text": "1543\nSeptiembre. Alonso Cortés Monroy regresa desde el Perú en el barco Santiaguillo, con provisiones y setenta hombres de refuerzo para la conquista de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 1002,
+      "char_end": 1036,
+      "text": "1544\nPrimer reparto de encomiendas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 1038,
+      "char_end": 1231,
+      "text": "1545\nPedro de Valdivia participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú. En premio a sus servicios, el monarca lo confirma como gobernador de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 1233,
+      "char_end": 1268,
+      "text": "1546\nSegundo reparto de encomiendas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 1270,
+      "char_end": 1367,
+      "text": "1548\nBartolomé Flores construye el primer molino de Santiago, en las faldas del cerro Santa Lucía",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1369,
+      "char_end": 1442,
+      "text": "1552\n5 de abril. Santiago recibe el título de ciudad y su escudo de armas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1444,
+      "char_end": 1490,
+      "text": "1553\nFundación del primer hospital en Santiago",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Fundación de Santiago",
+      "type": "EVENT",
+      "forms": [
+        "La fundación de Santiago",
+        "su fundación"
+      ],
+      "known_as": null,
+      "description": "Fundación de la capital chilena por Pedro de Valdivia en 1541, hito inicial de la colonización española de Chile.",
+      "time": {
+        "value": "1541-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 12 de febrero de 1541"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Pedro de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "Pedro de Valdivia",
+        "Pedro Valdivia"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, fundador de Santiago y gobernador de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "Territorio colonizado por los españoles a partir de 1541.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "valle del río Mapocho",
+      "type": "PLACE",
+      "forms": [
+        "el valle del río Mapocho",
+        "el valle del Mapocho"
+      ],
+      "known_as": null,
+      "description": "Valle donde Pedro de Valdivia decidió asentarse para fundar Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "cerro Huelén",
+      "type": "PLACE",
+      "forms": [
+        "el cerro Huelén",
+        "el Huelén",
+        "cerro de Santa Lucía",
+        "el cerro Santa Lucía",
+        "cerro Santa Lucía"
+      ],
+      "known_as": "cerro Santa Lucía",
+      "description": "Cerro de Santiago junto al cual se levantó la ciudad; renombrado Santa Lucía por Valdivia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Santiago de la Nueva Extremadura",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "la ciudad",
+        "la villa",
+        "el poblado",
+        "el incipiente poblado",
+        "la ciudad de Santiago",
+        "Santiago de la Nueva Extremadura",
+        "la ciudad de Santiago de la Nueva Extremadura"
+      ],
+      "known_as": null,
+      "description": "Ciudad fundada por Pedro de Valdivia en 1541, capital del reino de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e18"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Cabildo de Santiago",
+      "type": "ORG",
+      "forms": [
+        "un Cabildo",
+        "el Cabildo",
+        "el Cabildo de Santiago",
+        "el primer Cabildo de Santiago",
+        "el ayuntamiento"
+      ],
+      "known_as": null,
+      "description": "Institución española de gobierno local constituida en Santiago en 1541.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "rey de España",
+      "type": "PERSON",
+      "forms": [
+        "el rey de España",
+        "el monarca",
+        "el rey"
+      ],
+      "known_as": null,
+      "description": "Monarca español que designó gobernadores y concedió a Santiago el título de ciudad.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e25"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Sublevación indígena de 1541",
+      "type": "EVENT",
+      "forms": [
+        "Sublevación indígena encabezada por el cacique Michimalonco",
+        "la arremetida indígena de septiembre pasado"
+      ],
+      "known_as": null,
+      "description": "Ataque de Michimalonco a Santiago el 11 de septiembre de 1541, que destruyó el incipiente poblado.",
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "11 de septiembre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Sublevación indígena de 1541'"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "Michimalonco",
+      "type": "PERSON",
+      "forms": [
+        "El cacique Michimalonco",
+        "el cacique Michimalonco"
+      ],
+      "known_as": null,
+      "description": "Cacique indígena que lideró el ataque contra Santiago en 1541.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "el Perú"
+      ],
+      "known_as": null,
+      "description": "Virreinato desde el cual llegaron refuerzos y provisiones a Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "bahía de Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "la bahía de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Bahía donde se habilitó un puerto que permitió abastecer a Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "Aconcagua",
+      "type": "PLACE",
+      "forms": [
+        "Aconcagua"
+      ],
+      "known_as": null,
+      "description": "Cuenca del norte de Santiago ocupada por los españoles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "Maipo",
+      "type": "PLACE",
+      "forms": [
+        "Maipo"
+      ],
+      "known_as": null,
+      "description": "Cuenca ocupada por los españoles tras la fundación de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Cachapoal",
+      "type": "PLACE",
+      "forms": [
+        "Cachapoal"
+      ],
+      "known_as": null,
+      "description": "Cuenca ocupada por los españoles tras la fundación de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "gobernador de Chile",
+      "type": "ROLE",
+      "forms": [
+        "gobernador",
+        "gobernador interino",
+        "gobernador de Chile"
+      ],
+      "known_as": null,
+      "description": "Cargo designado por el rey de España al que Valdivia fue confirmado en 1545.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Apóstol Santiago",
+      "type": "PERSON",
+      "forms": [
+        "el Apóstol Santiago"
+      ],
+      "known_as": null,
+      "description": "Santo patrono de España, en cuyo honor fue nombrada la ciudad de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Extremadura",
+      "type": "PLACE",
+      "forms": [
+        "la localidad de Extremadura",
+        "Extremadura"
+      ],
+      "known_as": null,
+      "description": "Localidad española de origen de Valdivia, que dio nombre a la Nueva Extremadura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "expedición de Pedro de Valdivia",
+      "type": "EVENT",
+      "forms": [
+        "la expedición de Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Expedición que partió desde Cuzco en enero de 1540 y llegó a Chile.",
+      "time": {
+        "value": "1540-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1540 Enero"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Cuzco",
+      "type": "PLACE",
+      "forms": [
+        "Cuzco"
+      ],
+      "known_as": null,
+      "description": "Ciudad del Perú desde la que partió la expedición de Valdivia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Alonso Cortés Monroy",
+      "type": "PERSON",
+      "forms": [
+        "Alonso Cortés Monroy"
+      ],
+      "known_as": null,
+      "description": "Colono que regresó del Perú en 1543 con provisiones y refuerzos para Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "barco Santiaguillo",
+      "type": "OTHER",
+      "forms": [
+        "el barco Santiaguillo"
+      ],
+      "known_as": null,
+      "description": "Nave que en 1543 trajo desde el Perú provisiones y refuerzos a Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Bartolomé Flores",
+      "type": "PERSON",
+      "forms": [
+        "Bartolomé Flores"
+      ],
+      "known_as": null,
+      "description": "Colono que construyó el primer molino de Santiago en 1548.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "primer molino de Santiago",
+      "type": "OTHER",
+      "forms": [
+        "el primer molino de Santiago"
+      ],
+      "known_as": null,
+      "description": "Molino construido por Bartolomé Flores en 1548 en las faldas del cerro Santa Lucía.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "rebelión contra la autoridad del rey en el Perú",
+      "type": "EVENT",
+      "forms": [
+        "la rebelión contra la autoridad del rey en el Perú"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "fue el primer hito importante en el proceso de colonización española de Chile",
+      "predicate": "ser el primer hito importante en el proceso de colonización española de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo principal 'hito importante en el proceso de colonización española' pasa al predicado y Chile queda como participante.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 234,
+        "text": "La fundación de Santiago fue el primer hito importante en el proceso de colonización española de Chile, ya que la ciudad fue el punto de partida de las expediciones que iniciaron el reconocimiento y la ocupación de nuevos territorios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue el punto de partida de las expediciones",
+      "predicate": "ser el punto de partida de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las expediciones"
+        }
+      ],
+      "time": {
+        "value": "1541/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'La ciudad' se resuelve como Santiago por el inventario; 'las expediciones' no es una entidad del inventario y va como literal.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 234,
+        "text": "La fundación de Santiago fue el primer hito importante en el proceso de colonización española de Chile, ya que la ciudad fue el punto de partida de las expediciones que iniciaron el reconocimiento y la ocupación de nuevos territorios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escogió asentarse en",
+      "predicate": "escoger asentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 12 de febrero de 1541"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 235,
+        "char_end": 459,
+        "text": "El 12 de febrero de 1541 Pedro de Valdivia escogió asentarse en el valle del río Mapocho, pues consideraba que la numerosa población indígena que allí habitaba, era demostración evidente del provecho agrícola de sus tierras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue levantada",
+      "predicate": "ser levantado entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos brazos del río"
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La villa es Santiago de la Nueva Extremadura; el levantamiento se fecha por la fundación de 1541 (unidad 17).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 460,
+        "char_end": 679,
+        "text": "Para garantizar la provisión de agua y su protección, la villa fue levantada entre dos brazos del río y al amparo del cerro Huelén, desde cuya cumbre se podía advertir cualquier movimiento hostil en un amplio perímetro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue levantada",
+      "predicate": "ser levantado al amparo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La villa es Santiago de la Nueva Extremadura; el levantamiento se fecha por la fundación de 1541 (unidad 17).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 460,
+        "char_end": 679,
+        "text": "Para garantizar la provisión de agua y su protección, la villa fue levantada entre dos brazos del río y al amparo del cerro Huelén, desde cuya cumbre se podía advertir cualquier movimiento hostil en un amplio perímetro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue trazada en",
+      "predicate": "ser trazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "forma de damero"
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La planta se refiere al trazado de la villa, es decir Santiago; la fecha se acota por el hecho de la unidad 1.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 681,
+        "char_end": 928,
+        "text": "La planta fue trazada en forma de damero, siguiendo el modelo tradicional del urbanismo hispano en América, comprendiendo ciento veintiséis manzanas regulares de ciento treinta y ocho varas de longitud, separadas por calles de doce varas de ancho.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se organizaron políticamente en",
+      "predicate": "organizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros colonos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Los colonos no son entidad del inventario y van como literal; la fecha se acota por el momento de la fundación.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1183,
+        "char_end": 1427,
+        "text": "Junto con el emplazamiento físico de la villa, los primeros colonos se organizaron políticamente en un Cabildo, institución española de origen medieval en la cual la comunidad confía la administración de la ciudad a los vecinos más importantes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumió",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el gobierno de todo el territorio"
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La fecha se acota por 'al inicio de la conquista', es decir el momento de la fundación.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1428,
+        "char_end": 1719,
+        "text": "Al inicio de la conquista y debido a la gran distancia de otros centros de poder y decisión, el Cabildo de Santiago asumió el gobierno de todo el territorio, con el objeto de enfrentar las dificultades políticas y militares que imponía la resistencia mapuche al avance de los conquistadores.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la designación de un gobernador por parte del rey de España",
+      "predicate": "designar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: la designación de un gobernador se lee como el rey designa a un gobernador; el cargo coincide con 'gobernador de Chile' del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1720,
+        "char_end": 1996,
+        "text": "Sin embargo, la designación de un gobernador por parte del rey de España relevó al ayuntamiento de sus responsabilidades ejecutivas y de planificación militar, depositándolas en este funcionario que, por residir en Santiago, otorgó a la ciudad la calidad de capital del reino.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "relevó",
+      "predicate": "relevar de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto gramatical es 'la designación de un gobernador por parte del rey'; se resuelve como el rey de España. El ayuntamiento es el Cabildo de Santiago.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1720,
+        "char_end": 1996,
+        "text": "Sin embargo, la designación de un gobernador por parte del rey de España relevó al ayuntamiento de sus responsabilidades ejecutivas y de planificación militar, depositándolas en este funcionario que, por residir en Santiago, otorgó a la ciudad la calidad de capital del reino.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "otorgó a la ciudad la calidad de capital del reino",
+      "predicate": "otorgar la calidad de capital del reino a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "'Este funcionario' es el gobernador designado por residir en Santiago; regla 4 para 'la calidad de capital del reino'.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1720,
+        "char_end": 1996,
+        "text": "Sin embargo, la designación de un gobernador por parte del rey de España relevó al ayuntamiento de sus responsabilidades ejecutivas y de planificación militar, depositándolas en este funcionario que, por residir en Santiago, otorgó a la ciudad la calidad de capital del reino.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "atacó",
+      "predicate": "atacar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de septiembre de 1541"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2213,
+        "char_end": 2387,
+        "text": "El cacique Michimalonco atacó la ciudad de Santiago el 11 de septiembre de 1541, destruyendo el incipiente poblado y poniendo en peligro todo el proceso de ocupación hispana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "destruyendo",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de septiembre de 1541"
+      },
+      "confidence": 0.9,
+      "notes": "Gerundio que depende del ataque de Michimalonco; el objeto 'el incipiente poblado' es Santiago.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2213,
+        "char_end": 2387,
+        "text": "El cacique Michimalonco atacó la ciudad de Santiago el 11 de septiembre de 1541, destruyendo el incipiente poblado y poniendo en peligro todo el proceso de ocupación hispana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "logró consolidar su posición",
+      "predicate": "consolidar su posición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1551",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "transcurridos diez años de su fundación"
+      },
+      "confidence": 0.85,
+      "notes": "Diez años tras la fundación de 1541.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2389,
+        "char_end": 2833,
+        "text": "Sin embargo, transcurridos diez años de su fundación, Santiago logró consolidar su posición gracias a que la habilitación de un puerto en la bahía de Valparaíso le permitió recibir, con mayor frecuencia, refuerzos y provisiones desde el Perú, mientras que, como consecuencia del afianzamiento de la ocupación hispana en las cuencas de Aconcagua, Maipo y Cachapoal, el enfrentamiento con los indígenas se trasladó varios kilómetros hacia el sur.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le permitió recibir",
+      "predicate": "recibir refuerzos y provisiones desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1551",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'refuerzos y provisiones' pasa al predicado; la habilitación del puerto en Valparaíso es la causa, sin agente explícito.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2389,
+        "char_end": 2833,
+        "text": "Sin embargo, transcurridos diez años de su fundación, Santiago logró consolidar su posición gracias a que la habilitación de un puerto en la bahía de Valparaíso le permitió recibir, con mayor frecuencia, refuerzos y provisiones desde el Perú, mientras que, como consecuencia del afianzamiento de la ocupación hispana en las cuencas de Aconcagua, Maipo y Cachapoal, el enfrentamiento con los indígenas se trasladó varios kilómetros hacia el sur.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concedió",
+      "predicate": "conceder el título de ciudad a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1552-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 5 de abril de 1552"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'el título de ciudad' pasa al predicado.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2995,
+        "char_end": 3199,
+        "text": "El rey de España reconoció estos progresos que posibilitaron el regular funcionamiento de las instituciones coloniales y concedió a Santiago el título de ciudad y un escudo de armas el 5 de abril de 1552.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "concedió",
+      "predicate": "conceder un escudo de armas a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1552-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 5 de abril de 1552"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2995,
+        "char_end": 3199,
+        "text": "El rey de España reconoció estos progresos que posibilitaron el regular funcionamiento de las instituciones coloniales y concedió a Santiago el título de ciudad y un escudo de armas el 5 de abril de 1552.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Sale desde Cuzco",
+      "predicate": "salir desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1540 Enero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 118,
+        "text": "1540\nEnero. Sale desde Cuzco la expedición de Pedro de Valdivia que llega a Chile y se asienta en el valle del Mapocho",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega a Chile",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es la expedición de Pedro de Valdivia; la llegada no está fechada en la unidad, se acota al año de la entrada.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 118,
+        "text": "1540\nEnero. Sale desde Cuzco la expedición de Pedro de Valdivia que llega a Chile y se asienta en el valle del Mapocho",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se asienta en el valle del Mapocho",
+      "predicate": "asentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es la expedición de Pedro de Valdivia.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 118,
+        "text": "1540\nEnero. Sale desde Cuzco la expedición de Pedro de Valdivia que llega a Chile y se asienta en el valle del Mapocho",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "encabezada por el cacique Michimalonco",
+      "predicate": "ser encabezado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 11 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 120,
+        "char_end": 262,
+        "text": "1541\n11 de septiembre. Sublevación indígena encabezada por el cacique Michimalonco que termina con el incendio y cuasi destrucción del poblado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina con el incendio y cuasi destrucción del poblado",
+      "predicate": "terminar con el incendio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 11 de septiembre"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'el poblado' es forma de e6; el sustantivo 'incendio' pasa al predicado.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 120,
+        "char_end": 262,
+        "text": "1541\n11 de septiembre. Sublevación indígena encabezada por el cacique Michimalonco que termina con el incendio y cuasi destrucción del poblado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "termina con el incendio y cuasi destrucción del poblado",
+      "predicate": "terminar con la cuasi destrucción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 11 de septiembre"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'el poblado' es forma de e6; 'cuasi destrucción' pasa al predicado.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 120,
+        "char_end": 262,
+        "text": "1541\n11 de septiembre. Sublevación indígena encabezada por el cacique Michimalonco que termina con el incendio y cuasi destrucción del poblado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser constituido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-03-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 14 de marzo"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho sin verbo en una convención: 'Constitución del primer Cabildo de Santiago'.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 264,
+        "char_end": 373,
+        "text": "1541\n14 de marzo. Constitución del primer Cabildo de Santiago que nombra a Pedro Valdivia gobernador interino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombra a Pedro Valdivia gobernador interino",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-03-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 14 de marzo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 264,
+        "char_end": 373,
+        "text": "1541\n14 de marzo. Constitución del primer Cabildo de Santiago que nombra a Pedro Valdivia gobernador interino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombra a Pedro Valdivia gobernador interino",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541-03-14",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1541 14 de marzo"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente; regla 4: 'gobernador interino' es forma de e16.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 264,
+        "char_end": 373,
+        "text": "1541\n14 de marzo. Constitución del primer Cabildo de Santiago que nombra a Pedro Valdivia gobernador interino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda la ciudad de Santiago de la Nueva Extremadura",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén",
+      "predicate": "fundarse al poniente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.85,
+      "notes": "La ubicación de la ciudad fundada respecto del cerro Huelén.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda la ciudad de Santiago de la Nueva Extremadura, en honor del Apóstol Santiago",
+      "predicate": "fundar en honor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'funda la ciudad de Santiago de la Nueva Extremadura, en honor del Apóstol Santiago'"
+      ]
+    },
+    {
+      "predicate_text": "funda la ciudad de Santiago de la Nueva Extremadura, en honor... de la localidad de Extremadura",
+      "predicate": "fundar en honor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.9,
+      "notes": "Participantes coordinados en la dedicatoria del nombre.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'funda la ciudad de Santiago de la Nueva Extremadura, en honor... de la localidad de Extremadura'"
+      ]
+    },
+    {
+      "predicate_text": "santo patrono de España",
+      "predicate": "ser santo patrono de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "atemporal",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Aposición sobre el Apóstol Santiago; España no estaba en el inventario.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de donde Valdivia era oriundo",
+      "predicate": "ser oriundo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Hecho mencionado de paso en una relativa; sin fecha en la unidad.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Renombra el Huelén como cerro de Santa Lucía",
+      "predicate": "renombrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1541",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1541"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: es Pedro de Valdivia, sujeto de la oración anterior. Ambas denominaciones corresponden a e5 en el inventario.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 661,
+        "text": "1541\nPedro de Valdivia funda la ciudad de Santiago de la Nueva Extremadura, al poniente de las faldas del cerro Huelén, en honor del Apóstol Santiago, santo patrono de España, y de la localidad de Extremadura, de donde Valdivia era oriundo. Renombra el Huelén como cerro de Santa Lucía.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ocurrir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Primera cosecha"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1542-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1542 Enero"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho sin verbo; 'la primera cosecha' no es entidad, pero la tripleta tiene a Santiago como participante.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 663,
+        "char_end": 840,
+        "text": "1542\nEnero. Primera cosecha en Santiago con desalentadores resultados para los ciento dieciocho colonos españoles que sobrevivieron a la arremetida indígena de septiembre pasado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sobrevivieron a la arremetida indígena de septiembre pasado",
+      "predicate": "sobrevivir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los ciento dieciocho colonos españoles"
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1542-01",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Los colonos no son entidad; la arremetida de septiembre pasado es e9.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 663,
+        "char_end": 840,
+        "text": "1542\nEnero. Primera cosecha en Santiago con desalentadores resultados para los ciento dieciocho colonos españoles que sobrevivieron a la arremetida indígena de septiembre pasado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresa desde el Perú",
+      "predicate": "regresar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1543-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1543 Septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 842,
+        "char_end": 1000,
+        "text": "1543\nSeptiembre. Alonso Cortés Monroy regresa desde el Perú en el barco Santiaguillo, con provisiones y setenta hombres de refuerzo para la conquista de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "regresa desde el Perú en el barco Santiaguillo",
+      "predicate": "regresar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1543-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1543 Septiembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 842,
+        "char_end": 1000,
+        "text": "1543\nSeptiembre. Alonso Cortés Monroy regresa desde el Perú en el barco Santiaguillo, con provisiones y setenta hombres de refuerzo para la conquista de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con provisiones y setenta hombres de refuerzo",
+      "predicate": "traer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "provisiones y setenta hombres de refuerzo"
+        }
+      ],
+      "time": {
+        "value": "1543-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1543 Septiembre"
+      },
+      "confidence": 0.85,
+      "notes": "Lo traído no es entidad; se copia como literal.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 842,
+        "char_end": 1000,
+        "text": "1543\nSeptiembre. Alonso Cortés Monroy regresa desde el Perú en el barco Santiaguillo, con provisiones y setenta hombres de refuerzo para la conquista de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para la conquista de Chile",
+      "predicate": "regresar para la conquista de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1543-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1543 Septiembre"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'Chile' es entidad del inventario y pasa a objeto.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 842,
+        "char_end": 1000,
+        "text": "1543\nSeptiembre. Alonso Cortés Monroy regresa desde el Perú en el barco Santiaguillo, con provisiones y setenta hombres de refuerzo para la conquista de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú",
+      "predicate": "participar en el sofocamiento de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.9,
+      "notes": "La rebelión no estaba en el inventario; se declara como evento.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1038,
+        "char_end": 1231,
+        "text": "1545\nPedro de Valdivia participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú. En premio a sus servicios, el monarca lo confirma como gobernador de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la rebelión contra la autoridad del rey en el Perú",
+      "predicate": "ocurrir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.85,
+      "notes": "Ubicación de la rebelión, separada del literal para no incluir la entidad Perú.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1038,
+        "char_end": 1231,
+        "text": "1545\nPedro de Valdivia participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú. En premio a sus servicios, el monarca lo confirma como gobernador de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el monarca lo confirma",
+      "predicate": "confirmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.95,
+      "notes": "\"lo\" remite a Pedro de Valdivia.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1038,
+        "char_end": 1231,
+        "text": "1545\nPedro de Valdivia participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú. En premio a sus servicios, el monarca lo confirma como gobernador de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo confirma como gobernador de Chile",
+      "predicate": "ser confirmado como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1545",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1545"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente explícito en la unidad; el agente es el monarca (e8).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1038,
+        "char_end": 1231,
+        "text": "1545\nPedro de Valdivia participa activamente en el sofocamiento de la rebelión contra la autoridad del rey en el Perú. En premio a sus servicios, el monarca lo confirma como gobernador de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "construye el primer molino de Santiago",
+      "predicate": "construir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1548",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1548"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1270,
+        "char_end": 1367,
+        "text": "1548\nBartolomé Flores construye el primer molino de Santiago, en las faldas del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en las faldas del cerro Santa Lucía",
+      "predicate": "ser construido en las faldas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1548",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1548"
+      },
+      "confidence": 0.85,
+      "notes": "Ubicación del molino, de paso en la entrada; 'cerro Santa Lucía' es forma de e5.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1270,
+        "char_end": 1367,
+        "text": "1548\nBartolomé Flores construye el primer molino de Santiago, en las faldas del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe el título de ciudad",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el título de ciudad"
+        }
+      ],
+      "time": {
+        "value": "1552-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1552 5 de abril"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1369,
+        "char_end": 1442,
+        "text": "1552\n5 de abril. Santiago recibe el título de ciudad y su escudo de armas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe... su escudo de armas",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su escudo de armas"
+        }
+      ],
+      "time": {
+        "value": "1552-04-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1552 5 de abril"
+      },
+      "confidence": 0.95,
+      "notes": "Participantes coordinados del verbo recibir, en tripletas separadas.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1369,
+        "char_end": 1442,
+        "text": "1552\n5 de abril. Santiago recibe el título de ciudad y su escudo de armas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'recibe... su escudo de armas'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "primer hospital"
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1553",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1553"
+      },
+      "confidence": 0.7,
+      "notes": "Hecho sin verbo; el hospital no es entidad, pero la tripleta tiene a Santiago como participante.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1444,
+        "char_end": 1490,
+        "text": "1553\nFundación del primer hospital en Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 26,
+    "answered": 26,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

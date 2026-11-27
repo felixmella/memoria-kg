@@ -1,0 +1,2960 @@
+{
+  "source": {
+    "doc_id": "Escritores del Maule",
+    "article_id": "Escritores del Maule",
+    "title": "Escritores del Maule",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-616.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Escritores del Maule",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 9,
+        "n_chars": 3309,
+        "text_sha1": "c08d5f0bf970319d4f8784480ef07fb1660f5528"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Escritores del Maule_Chronology",
+        "unit_kind": "block",
+        "first_unit": 9,
+        "n_units": 10,
+        "n_chars": 869,
+        "text_sha1": "7fc7777fd85d024f7467c1cfe1b2d40a616cd286"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:01:26+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 19,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Escritores del Maule",
+      "document_digest": "cb8023000aad",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "eb303262ef48350bfdbbad55af47ce6f",
+        "started_at": "2026-11-26T20:38:50+00:00",
+        "cost": 0.001333,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "6ef4a94fa227fa6583b0095434b42218",
+    "failures": [
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se ha manifestado a través de la publicación de'\n{\"unit\": 7, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se ha manifestado a través del rescate de la obra de los escritores del Maule en diversos medios de prensa\", \"predicate\": \"rescatar la obra de los escritores de\", \"sujeto\": {\"entity\": \"e33\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"Regla 4: el sustantivo principal (el rescate) pasa al predicado; \\\"los escritores del Maule\\\" no es entidad, la región sí.\"}, {\"predicate_text\": \"se ha manifestado a través de la publicación de\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e33\", \"literal\": null}, \"objeto\": {\"entity\": \"e34\", \"literal\": null}, \"time\": {\"value\": \"1984\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Regla 4: \\\"la publicación de\\\" pasa al predicado; la fecha 1984 proviene de la cronología (unidad 18), explicit=false.\"}]}"
+      },
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'comienza a gestarse en'; predicate_text_not_in_unit: 'estudiaban en'; predicate_text_not_in_unit: 'estudiaban en'\n{\"unit\": 16, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"comienza a gestarse\", \"predicate\": \"comenzar a gestarse\", \"sujeto\": {\"entity\": \"e49\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1932\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1932\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"comienza a gestarse en\", \"predicate\": \"comenzar a gestarse en\", \"sujeto\": {\"entity\": \"e49\", \"literal\": null}, \"objeto\": {\"entity\": \"e48\", \"literal\": null}, \"time\": {\"value\": \"1932\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1932\"}, \"confidence\": 0.9, \"notes\": \"'En los patios del Liceo de Hombres de Talca'.\"}, {\"predicate_text\": \"llegada de\", \"predicate\": \"llegar a\", \"sujeto\": {\"entity\": \"e3\", \"literal\": null}, \"objeto\": {\"entity\": \"e48\", \"literal\": null}, \"time\": {\"value\": \"1932\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1932\"}, \"confidence\": 0.9, \"notes\": \"'tras la llegada de Braulio Arenas al liceo'.\"}, {\"predicate_text\": \"estudiaban en\", \"predicate\": \"estudiar en\", \"sujeto\": {\"entity\": \"e4\", \"literal\": null}, \"objeto\": {\"entity\": \"e48\", \"literal\": null}, \"time\": {\"value\": \"1932\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"'en que estudiaban Teófilo Cid y Enrique Gómez-Correa'; el antecedente de 'en que' es el liceo.\"}, {\"predicate_text\": \"estudiaban en\", \"predicate\": \"estudiar en\", \"sujeto\": {\"entity\": \"e14\", \"literal\": null}, \"objeto\": {\"entity\": \"e48\", \"literal\": null}, \"time\": {\"value\": \"1932\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prompt_tokens": 6441,
+        "cached_tokens": 0,
+        "completion_tokens": 3380,
+        "cost": 0.00159369,
+        "entities": 0,
+        "statements": 24,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 6432,
+        "cached_tokens": 6272,
+        "completion_tokens": 2113,
+        "cost": 0.000761196,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "prompt_tokens": 6453,
+        "cached_tokens": 6272,
+        "completion_tokens": 1646,
+        "cost": 0.000622986,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          7
+        ],
+        "prompt_tokens": 6426,
+        "cached_tokens": 6272,
+        "completion_tokens": 389,
+        "cost": 0.000243456,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          16
+        ],
+        "prompt_tokens": 6426,
+        "cached_tokens": 6272,
+        "completion_tokens": 347,
+        "cost": 0.000230856,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 241,
+      "text": "Dentro de la rica geografía literaria nacional, que incluye desde la particular obra creada en el norte hasta la variada producción poética y narrativa de Magallanes, la región del Maule tiene ganado un lugar de excepción por derecho propio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 242,
+      "char_end": 563,
+      "text": "Esto se debe no sólo al gran número de escritores y poetas que se reconocen, por nacimiento o adopción (como Braulio Arenas y Teófilo Cid, quienes estudiaron en Talca), de esta zona, sino principalmente por la importancia y trascendencia que la obra de estos creadores ha tenido en el desarrollo de las letras nacionales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 565,
+      "char_end": 930,
+      "text": "Ya desde fines del siglo XIX, a través de la obra de Pedro Antonio González, la región del Maule comenzó a mostrar la enorme influencia que tendría sobre la literatura chilena, lo que fue ratificado en el transcurso del siglo XX, que vio nacer en estos paisajes a dos de los más grandes poetas chilenos, además de gigantescos rivales: Pablo de Rokha y Pablo Neruda.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 931,
+      "char_end": 1177,
+      "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1179,
+      "char_end": 1728,
+      "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1729,
+      "char_end": 1952,
+      "text": "El aporte en otras áreas, como la historia, el ensayo, la política y el periodismo, va de la mano de nombres como Guillermo Blanco -también prosista de calidad-, Ricardo Donoso, Francisco Antonio Encina y Valentín Letelier.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1954,
+      "char_end": 2623,
+      "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 2625,
+      "char_end": 2968,
+      "text": "En el marco de la labor de difusión del acervo literario de la región, la figura de Matías Rafide resalta por su dedicación al tema, que no sólo se ha manifestado a través del rescate de la obra de los escritores del Maule en diversos medios de prensa, sino que en la publicación de un monumental Diccionario de autores de la Región del Maule.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2969,
+      "char_end": 3308,
+      "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 61,
+      "text": "1895\nSe publica el poemario Ritmos, de Pedro Antonio González",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "block",
+      "char_start": 63,
+      "char_end": 109,
+      "text": "1912\nMariano Latorre publica Cuentos del Maule",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "block",
+      "char_start": 111,
+      "char_end": 154,
+      "text": "1913\nNace en Talca la poeta Stella Corvalán",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "block",
+      "char_start": 156,
+      "char_end": 206,
+      "text": "1916\nPablo de Rokha publica sus Versos de infancia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 208,
+      "char_end": 337,
+      "text": "1919\nNeftalí Reyes obtiene el tercer lugar en los Juegos Florales del Maule, un año antes de adoptar el seudónimo de Pablo Neruda",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 339,
+      "char_end": 422,
+      "text": "1920\nMariano Latorre publica su novela Zurzulita, ambientada en la región del Maule",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 424,
+      "char_end": 535,
+      "text": "1924\nEl poeta Jorge González Bastías publica El poema de las tierras pobres, inspirado en su amor por la región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 537,
+      "char_end": 731,
+      "text": "1932\nEn los patios del Liceo de Hombres de Talca comienza a gestarse la aventura de La Mandrágora, tras la llegada de Braulio Arenas al liceo en que estudiaban Teófilo Cid y Enrique Gómez-Correa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 733,
+      "char_end": 791,
+      "text": "1966\nLicantén declara Hijo Ilustre al poeta Pablo de Rokha",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 793,
+      "char_end": 868,
+      "text": "1984\nMatías Rafide publica su Diccionario de autores de la región del Maule",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "región del Maule",
+      "type": "PLACE",
+      "forms": [
+        "la región del Maule",
+        "esta zona",
+        "la región",
+        "región del Maule"
+      ],
+      "known_as": null,
+      "description": "Región de Chile con destacada tradición literaria.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Magallanes",
+      "type": "PLACE",
+      "forms": [
+        "Magallanes"
+      ],
+      "known_as": null,
+      "description": "Región austral de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Braulio Arenas",
+      "type": "PERSON",
+      "forms": [
+        "Braulio Arenas"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, fundador del grupo La Mandrágora.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Teófilo Cid",
+      "type": "PERSON",
+      "forms": [
+        "Teófilo Cid"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno vinculado a La Mandrágora.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Talca",
+      "type": "PLACE",
+      "forms": [
+        "Talca",
+        "esta ciudad"
+      ],
+      "known_as": null,
+      "description": "Ciudad capital de la región del Maule, Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Pedro Antonio González",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Antonio González"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno de fines del siglo XIX, nacido en el Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Pablo de Rokha",
+      "type": "PERSON",
+      "forms": [
+        "Pablo de Rokha"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno nacido en el Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Neruda",
+        "Neftalí Reyes"
+      ],
+      "known_as": "Neftalí Reyes Basoalto",
+      "description": "Poeta chileno, premio Nobel de Literatura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Generación Literaria de 1920",
+      "type": "EVENT",
+      "forms": [
+        "Generación Literaria de 1920"
+      ],
+      "known_as": null,
+      "description": "Generación literaria chilena de la década de 1920.",
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Raimundo Echavarría y Larrazábal",
+      "type": "PERSON",
+      "forms": [
+        "Raimundo Echavarría y Larrazábal"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno de la Generación de 1920, originario del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Armando Ulloa",
+      "type": "PERSON",
+      "forms": [
+        "Armando Ulloa"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno de la Generación de 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Víctor Barberis",
+      "type": "PERSON",
+      "forms": [
+        "Víctor Barberis"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno de la Generación de 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Joaquín Cifuentes Sepúlveda",
+      "type": "PERSON",
+      "forms": [
+        "Joaquín Cifuentes Sepúlveda"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno de la Generación de 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Enrique Gómez-Correa",
+      "type": "PERSON",
+      "forms": [
+        "Enrique Gómez-Correa"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno del grupo La Mandrágora.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Omar Cáceres",
+      "type": "PERSON",
+      "forms": [
+        "Omar Cáceres"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno vanguardista.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Efraín Barquero",
+      "type": "PERSON",
+      "forms": [
+        "Efraín Barquero"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno de estilo tradicional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "Jorge González Bastías",
+      "type": "PERSON",
+      "forms": [
+        "Jorge González Bastías"
+      ],
+      "known_as": null,
+      "description": "Poeta y narrador chileno del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Juan Marín",
+      "type": "PERSON",
+      "forms": [
+        "Juan Marín"
+      ],
+      "known_as": null,
+      "description": "Narrador chileno vinculado al Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Claudio Giaconi",
+      "type": "PERSON",
+      "forms": [
+        "Claudio Giaconi"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Mariano Latorre",
+      "type": "PERSON",
+      "forms": [
+        "Mariano Latorre"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno, considerado fundador del criollismo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Lautaro Yankas",
+      "type": "PERSON",
+      "forms": [
+        "Lautaro Yankas"
+      ],
+      "known_as": null,
+      "description": "Narrador chileno del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Manuel Astica Fuentes",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Astica Fuentes"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno, pionero de la ciencia ficción nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Guillermo Blanco",
+      "type": "PERSON",
+      "forms": [
+        "Guillermo Blanco"
+      ],
+      "known_as": null,
+      "description": "Escritor, periodista e historiador chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Ricardo Donoso",
+      "type": "PERSON",
+      "forms": [
+        "Ricardo Donoso"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Francisco Antonio Encina",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Antonio Encina"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno, autor de una monumental Historia de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Valentín Letelier",
+      "type": "PERSON",
+      "forms": [
+        "Valentín Letelier"
+      ],
+      "known_as": null,
+      "description": "Educador, jurista y ensayista chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Max Jara",
+      "type": "PERSON",
+      "forms": [
+        "Max Jara"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Eduardo Anguita",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Anguita"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Universidad de Talca",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Talca"
+      ],
+      "known_as": null,
+      "description": "Universidad pública chilena con sede en Talca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Feria del Libro de Talca",
+      "type": "EVENT",
+      "forms": [
+        "la Feria del Libro de esta ciudad"
+      ],
+      "known_as": null,
+      "description": "Feria del libro realizada en Talca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Feria del Libro de Talca'"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "Sociedad de Escritores del Maule",
+      "type": "ORG",
+      "forms": [
+        "la Sociedad de Escritores local"
+      ],
+      "known_as": null,
+      "description": "Agrupación local que difunde el patrimonio literario del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Sociedad de Escritores del Maule'"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "Concurso Stella Corvalán",
+      "type": "EVENT",
+      "forms": [
+        "el Concurso Stella Corvalán"
+      ],
+      "known_as": null,
+      "description": "Concurso literario impulsado por la Sociedad de Escritores local.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e43"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Matías Rafide",
+      "type": "PERSON",
+      "forms": [
+        "Matías Rafide"
+      ],
+      "known_as": null,
+      "description": "Investigador y difusor de la literatura del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Diccionario de autores de la Región del Maule",
+      "type": "WORK",
+      "forms": [
+        "un monumental Diccionario de autores de la Región del Maule",
+        "Diccionario de autores de la región del Maule"
+      ],
+      "known_as": null,
+      "description": "Obra de Matías Rafide sobre los escritores del Maule, publicada en 1984.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Mario Meléndez",
+      "type": "PERSON",
+      "forms": [
+        "Mario Meléndez"
+      ],
+      "known_as": null,
+      "description": "Poeta y antólogo chileno del Maule.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Vuelo subterráneo",
+      "type": "WORK",
+      "forms": [
+        "Vuelo subterráneo"
+      ],
+      "known_as": null,
+      "description": "Poemario de Mario Meléndez, 1996.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Las calles de tu piel",
+      "type": "WORK",
+      "forms": [
+        "Las calles de tu piel"
+      ],
+      "known_as": null,
+      "description": "Poemario de Mario Meléndez, 2001.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Travesía por el río de las nieblas: (antología de la nueva poesía maulina)",
+      "type": "WORK",
+      "forms": [
+        "Travesía por el río de las nieblas: (antología de la nueva poesía maulina)"
+      ],
+      "known_as": null,
+      "description": "Antología de Mario Meléndez, 2000.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Apuntes para una leyenda",
+      "type": "WORK",
+      "forms": [
+        "Apuntes para una leyenda"
+      ],
+      "known_as": null,
+      "description": "Antología de Mario Meléndez, 2003.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Faluchos: (30 poetas maulinos)",
+      "type": "WORK",
+      "forms": [
+        "Faluchos: (30 poetas maulinos)"
+      ],
+      "known_as": null,
+      "description": "Antología de Mario Meléndez, 2004.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Ritmos",
+      "type": "WORK",
+      "forms": [
+        "Ritmos"
+      ],
+      "known_as": null,
+      "description": "Poemario de Pedro Antonio González, publicado en 1895.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Cuentos del Maule",
+      "type": "WORK",
+      "forms": [
+        "Cuentos del Maule"
+      ],
+      "known_as": null,
+      "description": "Libro de cuentos de Mariano Latorre, publicado en 1912.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Stella Corvalán",
+      "type": "PERSON",
+      "forms": [
+        "Stella Corvalán"
+      ],
+      "known_as": null,
+      "description": "Poeta chilena nacida en Talca en 1913.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Versos de infancia",
+      "type": "WORK",
+      "forms": [
+        "Versos de infancia"
+      ],
+      "known_as": null,
+      "description": "Obra de Pablo de Rokha, publicada en 1916.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Juegos Florales del Maule",
+      "type": "EVENT",
+      "forms": [
+        "los Juegos Florales del Maule"
+      ],
+      "known_as": null,
+      "description": "Certamen literario en que Neftalí Reyes obtuvo el tercer lugar en 1919.",
+      "time": {
+        "value": "1919",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1919"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Zurzulita",
+      "type": "WORK",
+      "forms": [
+        "Zurzulita"
+      ],
+      "known_as": null,
+      "description": "Novela de Mariano Latorre, publicada en 1920.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "El poema de las tierras pobres",
+      "type": "WORK",
+      "forms": [
+        "El poema de las tierras pobres"
+      ],
+      "known_as": null,
+      "description": "Poemario de Jorge González Bastías, publicado en 1924.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Liceo de Hombres de Talca",
+      "type": "ORG",
+      "forms": [
+        "Liceo de Hombres de Talca",
+        "el liceo"
+      ],
+      "known_as": null,
+      "description": "Liceo de Talca donde estudiaron Braulio Arenas, Teófilo Cid y Enrique Gómez-Correa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e49",
+      "name": "La Mandrágora",
+      "type": "ORG",
+      "forms": [
+        "La Mandrágora"
+      ],
+      "known_as": null,
+      "description": "Grupo surrealista chileno gestado en 1932.",
+      "time": {
+        "value": "1932",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1932"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e50",
+      "name": "Licantén",
+      "type": "PLACE",
+      "forms": [
+        "Licantén"
+      ],
+      "known_as": null,
+      "description": "Comuna del Maule que declaró Hijo Ilustre a Pablo de Rokha en 1966.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Hijo Ilustre de Licantén",
+      "type": "OTHER",
+      "forms": [
+        "Hijo Ilustre"
+      ],
+      "known_as": null,
+      "description": "Distinción otorgada por Licantén a Pablo de Rokha en 1966.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e50"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Hijo Ilustre de Licantén'"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "estudiaron en Talca",
+      "predicate": "estudiar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 242,
+        "char_end": 563,
+        "text": "Esto se debe no sólo al gran número de escritores y poetas que se reconocen, por nacimiento o adopción (como Braulio Arenas y Teófilo Cid, quienes estudiaron en Talca), de esta zona, sino principalmente por la importancia y trascendencia que la obra de estos creadores ha tenido en el desarrollo de las letras nacionales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estudiaron en Talca",
+      "predicate": "estudiar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 242,
+        "char_end": 563,
+        "text": "Esto se debe no sólo al gran número de escritores y poetas que se reconocen, por nacimiento o adopción (como Braulio Arenas y Teófilo Cid, quienes estudiaron en Talca), de esta zona, sino principalmente por la importancia y trascendencia que la obra de estos creadores ha tenido en el desarrollo de las letras nacionales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vio nacer en estos paisajes",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "el siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "El texto dice que el siglo XX vio nacer en estos paisajes (la región del Maule) a Pablo de Rokha y Pablo Neruda.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 565,
+        "char_end": 930,
+        "text": "Ya desde fines del siglo XIX, a través de la obra de Pedro Antonio González, la región del Maule comenzó a mostrar la enorme influencia que tendría sobre la literatura chilena, lo que fue ratificado en el transcurso del siglo XX, que vio nacer en estos paisajes a dos de los más grandes poetas chilenos, además de gigantescos rivales: Pablo de Rokha y Pablo Neruda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vio nacer en estos paisajes",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "el siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "El texto dice que el siglo XX vio nacer en estos paisajes (la región del Maule) a Pablo de Rokha y Pablo Neruda.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 565,
+        "char_end": 930,
+        "text": "Ya desde fines del siglo XIX, a través de la obra de Pedro Antonio González, la región del Maule comenzó a mostrar la enorme influencia que tendría sobre la literatura chilena, lo que fue ratificado en el transcurso del siglo XX, que vio nacer en estos paisajes a dos de los más grandes poetas chilenos, además de gigantescos rivales: Pablo de Rokha y Pablo Neruda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es originaria de la región",
+      "predicate": "ser originario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La unidad afirma que una parte de la Generación Literaria de 1920, como estos autores, es originaria de la región.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es originaria de la región",
+      "predicate": "ser originario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es originaria de la región",
+      "predicate": "ser originario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es originaria de la región",
+      "predicate": "ser originario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la llamada Generación Literaria de 1920",
+      "predicate": "ser miembro de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Se presentan como parte de la Generación Literaria de 1920.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la llamada Generación Literaria de 1920",
+      "predicate": "ser miembro de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la llamada Generación Literaria de 1920",
+      "predicate": "ser miembro de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la llamada Generación Literaria de 1920",
+      "predicate": "ser miembro de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 931,
+        "char_end": 1177,
+        "text": "Incluso una parte importante de la llamada Generación Literaria de 1920, formada principalmente por amigos de Neruda, es originaria de la región, como Raimundo Echavarría y Larrazábal, Armando Ulloa, Víctor Barberis y Joaquín Cifuentes Sepúlveda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "experimentadas por",
+      "predicate": "experimentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las poéticas vanguardistas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "experimentadas por",
+      "predicate": "experimentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las poéticas vanguardistas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan las obras de",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la narrativa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El texto destaca sus obras en el plano de la narrativa.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan las obras de",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la narrativa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan las obras de",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la narrativa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan las obras de",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la narrativa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan las obras de",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la narrativa"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pioneros de la ciencia ficción en nuestro país",
+      "predicate": "ser pionero de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la ciencia ficción en nuestro país"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1179,
+        "char_end": 1728,
+        "text": "Tierra cargada de contrastes, los creadores de la región han abordado asimismo las más diversas tendencias y estilos literarios, desde las poéticas vanguardistas experimentadas por Enrique Gómez-Correa y Omar Cáceres hasta la poesía más tradicional de Efraín Barquero, sin dejar de lado los aportes realizado en el plano de la narrativa, donde destacan las obras de Jorge González Bastías, Juan Marín, Claudio Giaconi, Mariano Latorre y Lautaro Yankas, así como la de uno de los pioneros de la ciencia ficción en nuestro país, Manuel Astica Fuentes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "va de la mano de nombres como",
+      "predicate": "aportar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la historia, el ensayo, la política y el periodismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El texto asocia estos nombres al aporte en otras áreas.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1729,
+        "char_end": 1952,
+        "text": "El aporte en otras áreas, como la historia, el ensayo, la política y el periodismo, va de la mano de nombres como Guillermo Blanco -también prosista de calidad-, Ricardo Donoso, Francisco Antonio Encina y Valentín Letelier.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "va de la mano de nombres como",
+      "predicate": "aportar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la historia, el ensayo, la política y el periodismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1729,
+        "char_end": 1952,
+        "text": "El aporte en otras áreas, como la historia, el ensayo, la política y el periodismo, va de la mano de nombres como Guillermo Blanco -también prosista de calidad-, Ricardo Donoso, Francisco Antonio Encina y Valentín Letelier.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "va de la mano de nombres como",
+      "predicate": "aportar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la historia, el ensayo, la política y el periodismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1729,
+        "char_end": 1952,
+        "text": "El aporte en otras áreas, como la historia, el ensayo, la política y el periodismo, va de la mano de nombres como Guillermo Blanco -también prosista de calidad-, Ricardo Donoso, Francisco Antonio Encina y Valentín Letelier.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "va de la mano de nombres como",
+      "predicate": "aportar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la historia, el ensayo, la política y el periodismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1729,
+        "char_end": 1952,
+        "text": "El aporte en otras áreas, como la historia, el ensayo, la política y el periodismo, va de la mano de nombres como Guillermo Blanco -también prosista de calidad-, Ricardo Donoso, Francisco Antonio Encina y Valentín Letelier.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar entre los poetas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Max Jara figura entre los poetas de la región; el sujeto general de la oración es la historia de la región.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar entre los poetas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Eduardo Anguita figura entre los poetas de la región.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "resalta",
+      "predicate": "resaltar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "La Universidad de Talca resalta en la prolífica actividad literaria de la región.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "resalta",
+      "predicate": "resaltar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "\"la Feria del Libro de esta ciudad\" se resuelve como la Feria del Libro de Talca (e30).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantiene",
+      "predicate": "mantener el accionar en torno al patrimonio literario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo principal del grupo nominal pasa al predicado; \"la región\" es e1.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impulsa",
+      "predicate": "impulsar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El Concurso Stella Corvalán es una de las actividades que la Sociedad de Escritores impulsa.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1954,
+        "char_end": 2623,
+        "text": "Con una fuerte presencia de poetas en su historia, entre los que destacan -además de los ya mencionados- figuras como Max Jara y Eduardo Anguita, la impronta literaria de la región se manifiesta también en una prolífica actividad, en la que resalta la Universidad de Talca y la Feria del Libro de esta ciudad, así como la permanente labor de difusión realizada por la Sociedad de Escritores local, que mantiene no sólo un accionar constante en torno al patrimonio literario de la región, sino que impulsa diversas actividades que promueven la creación literaria en nuevas generaciones de escritores y poetas maulinos y de todo el país, como el Concurso Stella Corvalán.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se ha manifestado a través del rescate de la obra de los escritores del Maule en diversos medios de prensa",
+      "predicate": "rescatar la obra de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'los escritores del Maule' pasa al predicado y queda la entidad región del Maule.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2625,
+        "char_end": 2968,
+        "text": "En el marco de la labor de difusión del acervo literario de la región, la figura de Matías Rafide resalta por su dedicación al tema, que no sólo se ha manifestado a través del rescate de la obra de los escritores del Maule en diversos medios de prensa, sino que en la publicación de un monumental Diccionario de autores de la Región del Maule.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en la publicación de",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La unidad no fecha la publicación; la cronología (1984) no se traslada porque el hecho pertenece a esta unidad.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2625,
+        "char_end": 2968,
+        "text": "En el marco de la labor de difusión del acervo literario de la región, la figura de Matías Rafide resalta por su dedicación al tema, que no sólo se ha manifestado a través del rescate de la obra de los escritores del Maule en diversos medios de prensa, sino que en la publicación de un monumental Diccionario de autores de la Región del Maule.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta entre sus publicaciones",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1996",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1996)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2969,
+        "char_end": 3308,
+        "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta entre sus publicaciones",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2001",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(2001)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2969,
+        "char_end": 3308,
+        "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta entre sus publicaciones",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(2000)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2969,
+        "char_end": 3308,
+        "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta entre sus publicaciones",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(2003)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2969,
+        "char_end": 3308,
+        "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cuenta entre sus publicaciones",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2004",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(2004)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2969,
+        "char_end": 3308,
+        "text": "Cabe también destacar la fructífera labor de Mario Meléndez, quien cuenta entre sus publicaciones los poemarios Vuelo subterráneo (1996), Las calles de tu piel (2001) y las antologías Travesía por el río de las nieblas: (antología de la nueva poesía maulina) (2000), Apuntes para una leyenda (2003) y Faluchos: (30 poetas maulinos) (2004).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1895",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1895"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 61,
+        "text": "1895\nSe publica el poemario Ritmos, de Pedro Antonio González",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica el poemario",
+      "predicate": "ser autor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1895",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1895"
+      },
+      "confidence": 0.9,
+      "notes": "'de Pedro Antonio González' indica la autoría.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 61,
+        "text": "1895\nSe publica el poemario Ritmos, de Pedro Antonio González",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1912"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 63,
+        "char_end": 109,
+        "text": "1912\nMariano Latorre publica Cuentos del Maule",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nace en",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1913",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1913"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 111,
+        "char_end": 154,
+        "text": "1913\nNace en Talca la poeta Stella Corvalán",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1916",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1916"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 156,
+        "char_end": 206,
+        "text": "1916\nPablo de Rokha publica sus Versos de infancia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtiene el tercer lugar en",
+      "predicate": "obtener el tercer lugar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1919",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1919"
+      },
+      "confidence": 0.95,
+      "notes": "'Neftalí Reyes' es Pablo Neruda según el inventario.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 208,
+        "char_end": 337,
+        "text": "1919\nNeftalí Reyes obtiene el tercer lugar en los Juegos Florales del Maule, un año antes de adoptar el seudónimo de Pablo Neruda",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "adoptar el seudónimo de",
+      "predicate": "adoptar el seudónimo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "un año antes"
+      },
+      "confidence": 0.8,
+      "notes": "El seudónimo adoptado es 'Pablo Neruda'; sujeto y objeto son la misma persona, resuelto por el contexto.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 208,
+        "char_end": 337,
+        "text": "1919\nNeftalí Reyes obtiene el tercer lugar en los Juegos Florales del Maule, un año antes de adoptar el seudónimo de Pablo Neruda",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "same_entity_twice: e8 is both sujeto and objeto"
+      ]
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 339,
+        "char_end": 422,
+        "text": "1920\nMariano Latorre publica su novela Zurzulita, ambientada en la región del Maule",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ambientada en",
+      "predicate": "ser ambientado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1920",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1920"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 339,
+        "char_end": 422,
+        "text": "1920\nMariano Latorre publica su novela Zurzulita, ambientada en la región del Maule",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 424,
+        "char_end": 535,
+        "text": "1924\nEl poeta Jorge González Bastías publica El poema de las tierras pobres, inspirado en su amor por la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inspirado en su amor por",
+      "predicate": "ser inspirado en el amor por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.85,
+      "notes": "'la región' se resuelve como la región del Maule.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 424,
+        "char_end": 535,
+        "text": "1924\nEl poeta Jorge González Bastías publica El poema de las tierras pobres, inspirado en su amor por la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "declara Hijo Ilustre al",
+      "predicate": "declarar Hijo Ilustre a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: el cargo Hijo Ilustre (e51) pasa al predicado; el declarado es Pablo de Rokha.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 537,
+        "char_end": 731,
+        "text": "1932\nEn los patios del Liceo de Hombres de Talca comienza a gestarse la aventura de La Mandrágora, tras la llegada de Braulio Arenas al liceo en que estudiaban Teófilo Cid y Enrique Gómez-Correa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'declara Hijo Ilustre al'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "declara Hijo Ilustre al",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e51",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: el declarado es el sujeto y el cargo queda como objeto.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 537,
+        "char_end": 731,
+        "text": "1932\nEn los patios del Liceo de Hombres de Talca comienza a gestarse la aventura de La Mandrágora, tras la llegada de Braulio Arenas al liceo en que estudiaban Teófilo Cid y Enrique Gómez-Correa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'declara Hijo Ilustre al'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "declara Hijo Ilustre al",
+      "predicate": "declarar Hijo Ilustre a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 733,
+        "char_end": 791,
+        "text": "1966\nLicantén declara Hijo Ilustre al poeta Pablo de Rokha",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "declara Hijo Ilustre al",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e51",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1966"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 733,
+        "char_end": 791,
+        "text": "1966\nLicantén declara Hijo Ilustre al poeta Pablo de Rokha",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 793,
+        "char_end": 868,
+        "text": "1984\nMatías Rafide publica su Diccionario de autores de la región del Maule",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 19,
+    "answered": 19,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

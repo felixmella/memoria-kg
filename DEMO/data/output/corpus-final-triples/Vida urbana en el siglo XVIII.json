@@ -1,0 +1,3679 @@
+{
+  "source": {
+    "doc_id": "Vida urbana en el siglo XVIII",
+    "article_id": "Vida urbana en el siglo XVIII",
+    "title": "Vida urbana en el siglo XVIII",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3549.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Vida urbana en el siglo XVIII",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 18,
+        "n_chars": 3277,
+        "text_sha1": "4ba35a01ab16a187d4a21461847d2e6004fab8a8"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Vida urbana en el siglo XVIII_Chronology",
+        "unit_kind": "block",
+        "first_unit": 18,
+        "n_units": 20,
+        "n_chars": 2177,
+        "text_sha1": "f902eba70156534cfb9b066aef07c123a3ad7673"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T17:36:02+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 38,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Vida urbana en el siglo XVIII",
+      "document_digest": "3b5a5e957df7",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "0e6b8f07c06cda87e8a3dd0afbe2f967",
+        "started_at": "2026-11-25T21:19:50+00:00",
+        "cost": 0.00133,
+        "run": "eval100-glm-5.3-flash"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "a7bf9d0f94b186a4cde5adb95c502c4d",
+    "failures": [
+      {
+        "units": [
+          36
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'La jura real de Carlos IV se celebra'; literal_not_in_unit: 'los retratos'; predicate_text_not_in_unit: 'se celebra con la exhibición'; literal_not_in_unit: 'procesiones de las corporaciones'; predicate_text_not_in_unit: 'Hubo procesiones'; literal_not_in_unit: 'las salvas del cañón'; predicate_text_not_in_unit: 'resonaron'\n{\"unit\": 36, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"La jura real de Carlos IV se celebra\", \"predicate\": \"ser jurado\", \"sujeto\": {\"entity\": \"e46\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": null}, \"time\": {\"value\": \"1789\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1789\"}, \"confidence\": 0.85, \"notes\": \"Regla 4: 'la jura real de Carlos IV' se celebra; el sustantivo 'jura' va al predicado y Carlos IV queda como participante.\"}, {\"predicate_text\": \"se celebra con la exhibición\", \"predicate\": \"ser exhibido en\", \"sujeto\": {\"entity\": null, \"literal\": \"los retratos\"}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1789\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1789\"}, \"confidence\": 0.8, \"notes\": \"'de los reyes' remite a Carlos IV (e46); el literal se recorta para no incluir la entidad.\"}, {\"predicate_text\": \"Hubo procesiones\", \"predicate\": \"llegar hasta\", \"sujeto\": {\"entity\": null, \"literal\": \"procesiones de las corporaciones\"}, \"objeto\": {\"entity\": \"e11\", \"literal\": null}, \"time\": {\"value\": \"1789\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1789\"}, \"confidence\": 0.85, \"notes\": \"'la plaza de armas de la ciudad' es forma de e11.\"}, {\"predicate_text\": \"resonaron\", \"predicate\": \"resonar en\", \"sujeto\": {\"entity\": null, \"literal\": \"las salvas del cañón\"}, \"objeto\": {\"entity\": \"e47\", \"literal\": null}, \"time\": {\"value\": \"1789\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1789\"}, \"confidence\": 0.7, \"notes\": \"El literal se recorta para no incluir 'cerro Santa Lucía' (e47); 'las iglesias tocaron sus campanas' no se extrae por carecer de entidad.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "prompt_tokens": 6658,
+        "cached_tokens": 0,
+        "completion_tokens": 3190,
+        "cost": 0.0015562199999999999,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 6652,
+        "cached_tokens": 0,
+        "completion_tokens": 3445,
+        "cost": 0.00163218,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "prompt_tokens": 6685,
+        "cached_tokens": 6400,
+        "completion_tokens": 5625,
+        "cost": 0.0018283499999999996,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          37
+        ],
+        "prompt_tokens": 6631,
+        "cached_tokens": 6400,
+        "completion_tokens": 1323,
+        "cost": 0.0005328900000000001,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          36
+        ],
+        "prompt_tokens": 6631,
+        "cached_tokens": 6400,
+        "completion_tokens": 2128,
+        "cost": 0.0007743900000000001,
+        "entities": 1,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 153,
+      "text": "Durante el siglo XVIII en Chile y bajo el impulso de la corona y de gobernadores eficientes se llevó a cabo un proceso de fundación de villas y ciudades.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 154,
+      "char_end": 364,
+      "text": "Asimismo la obra del arquitecto Joaquín Toesca cambió la fisonomía de Santiago, señalando un progreso urbano que modificó la vida de sus habitantes, realidad que se manifestaba claramente a fines de la Colonia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 366,
+      "char_end": 574,
+      "text": "El testimonio de los contemporáneos, en especial de los extranjeros que visitaron nuestro territorio, nos permite evocar la fisonomía de estos cambios en la vida urbana de las ciudades chilenas dieciochescas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 576,
+      "char_end": 856,
+      "text": "Amadeé Frezier, que estuvo en Chile entre 1712 y 1713, describió La Serena como una ciudad con calles sin pavimentar que parecían campos pues estaban \"orladas de higueras, olivos, naranjos, palmas que le dan agradable follaje\" y casas edificadas de barro y cubiertas de rastrojos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 857,
+      "char_end": 981,
+      "text": "Según este mismo viajero, Valparaíso estaba compuesto de un centenar de pobres casas mal dispuestas y de diferentes niveles.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 982,
+      "char_end": 1078,
+      "text": "Las edificaciones se extendían a lo largo de la playa donde se encontraban las bodegas de trigo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1079,
+      "char_end": 1214,
+      "text": "Treinta años más tarde, el marino inglés John Byron se expresó de modo similar respecto del puerto, aunque reconocía ciertos adelantos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1215,
+      "char_end": 1307,
+      "text": "Sin embargo, las referencias de los viajeros sobre la capital del reino eran más halagüeñas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1308,
+      "char_end": 1615,
+      "text": "Aunque George Vancouver de paso por Chile en 1795 advertía sobre la suciedad de las calles, Byron expresaba que Santiago era una ciudad emplazada en una \"hermosísima llanura\", bien pavimentada con abundantes naranjos, floripondios y \"toda suerte de flores que perfuman las casas y a veces la ciudad entera\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1616,
+      "char_end": 1736,
+      "text": "Agregaba que \"en el medio de la ciudad se halla la plaza mayor, llamada plaza real, en la cual desembocan ocho avenidas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1737,
+      "char_end": 2138,
+      "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2140,
+      "char_end": 2252,
+      "text": "Como en siglos anteriores, las ciudades continuaron celebrando diferentes funciones públicas y entretenimientos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2253,
+      "char_end": 2424,
+      "text": "En efecto, la recepción de los gobernadores, la jura de los reyes, el nacimiento de algún infante y las fiestas y procesiones religiosas marcaban el transcurso del tiempo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2425,
+      "char_end": 2566,
+      "text": "Los juegos y diversiones, dentro o fuera de las casas, se esparcieron por todo el territorio y alcanzaron al finalizar el siglo gran acogida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2567,
+      "char_end": 2724,
+      "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2725,
+      "char_end": 2866,
+      "text": "Las tertulias y recitales poéticos eran diversiones de las clases más acomodadas y eran amenizados por el clavicordio y los toques de flauta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2867,
+      "char_end": 3004,
+      "text": "La juventud de los barrios populares bailaba al ritmo del fandango y el zapateo y paulatinamente se introdujo el minuet y la contradanza.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3006,
+      "char_end": 3276,
+      "text": "Hacia finales del siglo XVIII el desarrollo del comercio lícito o ilegal había logrado introducir modas, costumbres, diversiones y objetos europeos que no tardaron en expandirse entre la población del reino y de paso abrir los horizontes para la llegada de nuevas ideas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 92,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 94,
+      "char_end": 186,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 188,
+      "char_end": 279,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 281,
+      "char_end": 373,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 375,
+      "char_end": 467,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 469,
+      "char_end": 561,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 563,
+      "char_end": 655,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 657,
+      "char_end": 749,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 751,
+      "char_end": 843,
+      "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 845,
+      "char_end": 926,
+      "text": "1714\nSe concluye en Santiago el edificio del Gobernador, Audiencia y Cajas Reales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 928,
+      "char_end": 1049,
+      "text": "1748\nLlegada a Chile de los hermanos coadjutores de la Compañía de Jesús, quienes introducen la influencia barroca bávara",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1051,
+      "char_end": 1205,
+      "text": "1748\nEn la ciudad de La Serena se improvisa una sala de teatro para festejar el ascenso al trono de Fernando VI. En esa ocasión se representaron dos obras",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1207,
+      "char_end": 1305,
+      "text": "1751\nMaremoto en Concepción que lleva a levantar la nueva ciudad, esta vez en el valle de la Mocha",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1307,
+      "char_end": 1459,
+      "text": "1759\nEn Valdivia la jura de Carlos III fue conmemorada con las obras: El triunfo del deseo, El desdén con desdén y Las labores de los trapiches de cañas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1461,
+      "char_end": 1511,
+      "text": "1759\nAdvenimiento de Carlos III al trono de España",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1513,
+      "char_end": 1627,
+      "text": "1760\nEn Valdivia, el ascenso de Carlos III se honra con corridas de toros, carros alegóricos y fuegos artificiales",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1629,
+      "char_end": 1707,
+      "text": "1777\nFue prohibido el juego de bolos por las riñas y pendencias que ocasionaba",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1709,
+      "char_end": 1768,
+      "text": "1777\nFunciona en Santiago la compañía de cómicos José Rubio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1770,
+      "char_end": 1873,
+      "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 1875,
+      "char_end": 2176,
+      "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "nuestro territorio",
+        "el reino",
+        "el territorio"
+      ],
+      "known_as": null,
+      "description": "Territorio de la Capitanía General de Chile durante la Colonia",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "corona",
+      "type": "ORG",
+      "forms": [
+        "la corona"
+      ],
+      "known_as": "Corona de España",
+      "description": "La monarquía española, autoridad impulsora de la fundación de villas en Chile",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Colonia",
+      "type": "EVENT",
+      "forms": [
+        "la Colonia",
+        "fines de la Colonia"
+      ],
+      "known_as": null,
+      "description": "Período colonial chileno, bajo dominio del Imperio español",
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "fines de la Colonia"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "Joaquín Toesca",
+      "type": "PERSON",
+      "forms": [
+        "el arquitecto Joaquín Toesca",
+        "Joaquín Toesca",
+        "discípulo de Francisco Sabatini"
+      ],
+      "known_as": "Joaquín Toesca y Ricci",
+      "description": "Arquitecto italiano activo en Chile a fines del siglo XVIII, autor de obras emblemáticas de Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "la capital del reino",
+        "la ciudad"
+      ],
+      "known_as": "Santiago de Chile",
+      "description": "Capital de la Capitanía General de Chile en la época colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Amadeé Frezier",
+      "type": "PERSON",
+      "forms": [
+        "Amadeé Frezier",
+        "este mismo viajero"
+      ],
+      "known_as": "Amédée-François Frézier",
+      "description": "Ingeniero y viajero francés que visitó Chile entre 1712 y 1713",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "La Serena",
+      "type": "PLACE",
+      "forms": [
+        "La Serena",
+        "la ciudad de La Serena"
+      ],
+      "known_as": null,
+      "description": "Ciudad del norte de Chile fundada en el siglo XVI",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso",
+        "el puerto"
+      ],
+      "known_as": null,
+      "description": "Puerto principal de Chile en la época colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "John Byron",
+      "type": "PERSON",
+      "forms": [
+        "el marino inglés John Byron",
+        "John Byron",
+        "Byron"
+      ],
+      "known_as": null,
+      "description": "Marino inglés que visitó Chile hacia 1740",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "George Vancouver",
+      "type": "PERSON",
+      "forms": [
+        "George Vancouver"
+      ],
+      "known_as": null,
+      "description": "Navegante y explorador inglés que pasó por Chile en 1795",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "plaza real",
+      "type": "PLACE",
+      "forms": [
+        "la plaza mayor, llamada plaza real",
+        "plaza real",
+        "la plaza de armas de la ciudad"
+      ],
+      "known_as": "Plaza de Armas de Santiago",
+      "description": "Plaza mayor de Santiago colonial, centro de la ciudad",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "catedral",
+      "type": "PLACE",
+      "forms": [
+        "la catedral"
+      ],
+      "known_as": "Catedral de Santiago",
+      "description": "Catedral de Santiago, ubicada en el costado poniente de la plaza mayor",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "palacio episcopal",
+      "type": "PLACE",
+      "forms": [
+        "el palacio episcopal"
+      ],
+      "known_as": null,
+      "description": "Residencia del obispo, junto a la catedral en la plaza mayor de Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "palacio del presidente",
+      "type": "PLACE",
+      "forms": [
+        "el palacio del presidente"
+      ],
+      "known_as": null,
+      "description": "Edificio sede del gobernador de Chile en la plaza mayor de Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Real Audiencia",
+      "type": "ORG",
+      "forms": [
+        "la Real Audiencia"
+      ],
+      "known_as": "Real Audiencia de Chile",
+      "description": "Tribunal superior de justicia de la Capitanía General de Chile",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Cabildo",
+      "type": "ORG",
+      "forms": [
+        "el Cabildo"
+      ],
+      "known_as": "Cabildo de Santiago",
+      "description": "Corporación municipal de Santiago colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "cárcel",
+      "type": "PLACE",
+      "forms": [
+        "la cárcel"
+      ],
+      "known_as": null,
+      "description": "Cárcel ubicada en el costado norte de la plaza mayor de Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "clavicordio",
+      "type": "OTHER",
+      "forms": [
+        "el clavicordio"
+      ],
+      "known_as": null,
+      "description": "Instrumento musical que amenizaba las tertulias del siglo XVIII",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "riñas de gallos",
+      "type": "OTHER",
+      "forms": [
+        "las riñas de gallos"
+      ],
+      "known_as": null,
+      "description": "Entretenimiento popular del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "corridas de toros",
+      "type": "OTHER",
+      "forms": [
+        "las corridas de toros",
+        "corridas de toros"
+      ],
+      "known_as": null,
+      "description": "Espectáculo popular celebrado en las ciudades chilenas coloniales",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "juego del volantín",
+      "type": "OTHER",
+      "forms": [
+        "el juego del volantín"
+      ],
+      "known_as": null,
+      "description": "Juego popular del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "juego del trompo",
+      "type": "OTHER",
+      "forms": [
+        "del trompo"
+      ],
+      "known_as": null,
+      "description": "Juego popular del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'juego del trompo'"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "juego de bolos",
+      "type": "OTHER",
+      "forms": [
+        "de los bolos",
+        "el juego de bolos"
+      ],
+      "known_as": null,
+      "description": "Juego popular prohibido en 1777 por las riñas que ocasionaba",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "lotería",
+      "type": "OTHER",
+      "forms": [
+        "la lotería"
+      ],
+      "known_as": null,
+      "description": "Juego de azar popular en el Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "naipes",
+      "type": "OTHER",
+      "forms": [
+        "los naipes"
+      ],
+      "known_as": null,
+      "description": "Juego de cartas popular en el Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "tertulias",
+      "type": "OTHER",
+      "forms": [
+        "Las tertulias",
+        "las tertulias musicales"
+      ],
+      "known_as": null,
+      "description": "Reuniones sociales y musicales de las clases acomodadas coloniales",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "fandango",
+      "type": "OTHER",
+      "forms": [
+        "el fandango"
+      ],
+      "known_as": null,
+      "description": "Baile popular difundido en el Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "zapateo",
+      "type": "OTHER",
+      "forms": [
+        "el zapateo"
+      ],
+      "known_as": null,
+      "description": "Baile popular del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "minuet",
+      "type": "OTHER",
+      "forms": [
+        "el minuet"
+      ],
+      "known_as": null,
+      "description": "Baile europeo introducido en Chile a fines del siglo XVIII",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "contradanza",
+      "type": "OTHER",
+      "forms": [
+        "la contradanza"
+      ],
+      "known_as": null,
+      "description": "Baile europeo introducido en Chile a fines del siglo XVIII",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "edificio del Gobernador, Audiencia y Cajas Reales",
+      "type": "PLACE",
+      "forms": [
+        "el edificio del Gobernador, Audiencia y Cajas Reales"
+      ],
+      "known_as": "Palacio de la Real Audiencia de Santiago",
+      "description": "Edificio concluido en Santiago en 1714 que albergaba al gobernador, la Audiencia y las Cajas Reales",
+      "time": {
+        "value": "1714",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1714"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Compañía de Jesús",
+      "type": "ORG",
+      "forms": [
+        "la Compañía de Jesús",
+        "los hermanos coadjutores de la Compañía de Jesús"
+      ],
+      "known_as": "Compañía de Jesús (jesuitas)",
+      "description": "Orden religiosa cuyos coadjutores llegaron a Chile en 1748 introduciendo la influencia barroca bávara",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Fernando VI",
+      "type": "PERSON",
+      "forms": [
+        "Fernando VI"
+      ],
+      "known_as": "Fernando VI de España",
+      "description": "Rey de España cuyo ascenso al trono se festejó en La Serena en 1748",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e34",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile, destruida por un maremoto en 1751 y refundada en el valle de la Mocha",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "valle de la Mocha",
+      "type": "PLACE",
+      "forms": [
+        "el valle de la Mocha"
+      ],
+      "known_as": null,
+      "description": "Valle donde se levantó la nueva ciudad de Concepción tras el maremoto de 1751",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Valdivia",
+      "type": "PLACE",
+      "forms": [
+        "Valdivia"
+      ],
+      "known_as": null,
+      "description": "Ciudad y plaza fuerte del sur de Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e37",
+      "name": "Carlos III",
+      "type": "PERSON",
+      "forms": [
+        "Carlos III"
+      ],
+      "known_as": "Carlos III de España",
+      "description": "Rey de España cuyo advenimiento al trono se conmemoró en Chile en 1759-1760",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "El triunfo del deseo",
+      "type": "WORK",
+      "forms": [
+        "El triunfo del deseo"
+      ],
+      "known_as": null,
+      "description": "Obra teatral representada en Valdivia en 1759 con motivo de la jura de Carlos III",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "El desdén con desdén",
+      "type": "WORK",
+      "forms": [
+        "El desdén con desdén"
+      ],
+      "known_as": null,
+      "description": "Obra teatral representada en Valdivia en 1759 con motivo de la jura de Carlos III",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Las labores de los trapiches de cañas",
+      "type": "WORK",
+      "forms": [
+        "Las labores de los trapiches de cañas"
+      ],
+      "known_as": null,
+      "description": "Obra teatral representada en Valdivia en 1759 con motivo de la jura de Carlos III",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "Reino de la corona española, metrópoli del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "compañía de cómicos José Rubio",
+      "type": "ORG",
+      "forms": [
+        "la compañía de cómicos José Rubio"
+      ],
+      "known_as": null,
+      "description": "Compañía teatral que funcionó en Santiago en 1777",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e43"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "José Rubio",
+      "type": "PERSON",
+      "forms": [
+        "José Rubio"
+      ],
+      "known_as": null,
+      "description": "Director de la compañía de cómicos que actuó en Santiago en 1777",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e44",
+      "name": "Francisco Sabatini",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Sabatini"
+      ],
+      "known_as": "Francesco Sabatini",
+      "description": "Arquitecto italiano activo en Madrid, maestro de Joaquín Toesca",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e45",
+      "name": "Madrid",
+      "type": "PLACE",
+      "forms": [
+        "Madrid"
+      ],
+      "known_as": null,
+      "description": "Capital de España, ciudad transformada por Sabatini",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "Carlos IV",
+      "type": "PERSON",
+      "forms": [
+        "Carlos IV",
+        "los reyes"
+      ],
+      "known_as": "Carlos IV de España",
+      "description": "Rey de España cuya jura real se celebró en Santiago en 1789",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "cerro Santa Lucía",
+      "type": "PLACE",
+      "forms": [
+        "el cerro Santa Lucía"
+      ],
+      "known_as": null,
+      "description": "Cerro de Santiago desde donde resonaron las salvas de cañón en 1789",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "jura real de Carlos IV",
+      "type": "EVENT",
+      "forms": [
+        "la jura real de Carlos IV",
+        "La jura real de Carlos IV"
+      ],
+      "known_as": null,
+      "description": "Celebración de la jura de Carlos IV en Santiago en 1789",
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "origin": "statements",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se llevó a cabo",
+      "predicate": "llevarse a cabo en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un proceso de fundación de villas y ciudades"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": "El proceso es el sujeto real de 'se llevó a cabo'; ocurre en Chile.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 153,
+        "text": "Durante el siglo XVIII en Chile y bajo el impulso de la corona y de gobernadores eficientes se llevó a cabo un proceso de fundación de villas y ciudades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bajo el impulso de",
+      "predicate": "impulsar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un proceso de fundación de villas y ciudades"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Durante el siglo XVIII"
+      },
+      "confidence": 0.85,
+      "notes": "La corona impulsa el proceso; 'gobernadores eficientes' es una descripción sin denominación propia, no entidad.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 153,
+        "text": "Durante el siglo XVIII en Chile y bajo el impulso de la corona y de gobernadores eficientes se llevó a cabo un proceso de fundación de villas y ciudades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cambió",
+      "predicate": "cambiar la fisonomía de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines de la Colonia"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'la fisonomía de Santiago' pasa al predicado y la entidad queda como objeto.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 154,
+        "char_end": 364,
+        "text": "Asimismo la obra del arquitecto Joaquín Toesca cambió la fisonomía de Santiago, señalando un progreso urbano que modificó la vida de sus habitantes, realidad que se manifestaba claramente a fines de la Colonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estuvo en Chile",
+      "predicate": "estar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1712/1713",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1712 y 1713"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 576,
+        "char_end": 856,
+        "text": "Amadeé Frezier, que estuvo en Chile entre 1712 y 1713, describió La Serena como una ciudad con calles sin pavimentar que parecían campos pues estaban \"orladas de higueras, olivos, naranjos, palmas que le dan agradable follaje\" y casas edificadas de barro y cubiertas de rastrojos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "describió",
+      "predicate": "describir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1712/1713",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1712 y 1713"
+      },
+      "confidence": 0.95,
+      "notes": "La descripción del aspecto de la ciudad (calles sin pavimentar, casas de barro) es contenido de la descripción, no hechos separados.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 576,
+        "char_end": 856,
+        "text": "Amadeé Frezier, que estuvo en Chile entre 1712 y 1713, describió La Serena como una ciudad con calles sin pavimentar que parecían campos pues estaban \"orladas de higueras, olivos, naranjos, palmas que le dan agradable follaje\" y casas edificadas de barro y cubiertas de rastrojos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaba compuesto de",
+      "predicate": "estar compuesto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un centenar de pobres casas mal dispuestas y de diferentes niveles"
+        }
+      ],
+      "time": {
+        "value": "1712/1713",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'este mismo viajero' es Amadeé Frezier; el tiempo se acota por su estadía en Chile.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 857,
+        "char_end": 981,
+        "text": "Según este mismo viajero, Valparaíso estaba compuesto de un centenar de pobres casas mal dispuestas y de diferentes niveles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se expresó de modo similar respecto del puerto",
+      "predicate": "expresarse de modo similar respecto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1742/1743",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Treinta años más tarde"
+      },
+      "confidence": 0.85,
+      "notes": "'el puerto' es Valparaíso; 'treinta años más tarde' tras la visita de Frezier (1712-1713) da ~1742-1743.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1079,
+        "char_end": 1214,
+        "text": "Treinta años más tarde, el marino inglés John Byron se expresó de modo similar respecto del puerto, aunque reconocía ciertos adelantos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reconocía",
+      "predicate": "reconocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ciertos adelantos"
+        }
+      ],
+      "time": {
+        "value": "1742/1743",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Treinta años más tarde"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1079,
+        "char_end": 1214,
+        "text": "Treinta años más tarde, el marino inglés John Byron se expresó de modo similar respecto del puerto, aunque reconocía ciertos adelantos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de paso por Chile",
+      "predicate": "estar de paso por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1795",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1795"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1308,
+        "char_end": 1615,
+        "text": "Aunque George Vancouver de paso por Chile en 1795 advertía sobre la suciedad de las calles, Byron expresaba que Santiago era una ciudad emplazada en una \"hermosísima llanura\", bien pavimentada con abundantes naranjos, floripondios y \"toda suerte de flores que perfuman las casas y a veces la ciudad entera\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "advertía sobre",
+      "predicate": "advertir sobre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la suciedad de las calles"
+        }
+      ],
+      "time": {
+        "value": "1795",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1795"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1308,
+        "char_end": 1615,
+        "text": "Aunque George Vancouver de paso por Chile en 1795 advertía sobre la suciedad de las calles, Byron expresaba que Santiago era una ciudad emplazada en una \"hermosísima llanura\", bien pavimentada con abundantes naranjos, floripondios y \"toda suerte de flores que perfuman las casas y a veces la ciudad entera\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "expresaba que",
+      "predicate": "expresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Santiago era una ciudad emplazada en una \"hermosísima llanura\", bien pavimentada con abundantes naranjos, floripondios y \"toda suerte de flores que perfuman las casas y a veces la ciudad entera\""
+        }
+      ],
+      "time": {
+        "value": "1742/1743",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Subordinada de lo dicho por Byron, como contenido (regla 3); el tiempo se acota por su visita ~1742-1743.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1308,
+        "char_end": 1615,
+        "text": "Aunque George Vancouver de paso por Chile en 1795 advertía sobre la suciedad de las calles, Byron expresaba que Santiago era una ciudad emplazada en una \"hermosísima llanura\", bien pavimentada con abundantes naranjos, floripondios y \"toda suerte de flores que perfuman las casas y a veces la ciudad entera\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se halla",
+      "predicate": "hallarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'la plaza mayor, llamada plaza real' es e11; 'la ciudad' es Santiago en el contexto de la descripción.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1616,
+        "char_end": 1736,
+        "text": "Agregaba que \"en el medio de la ciudad se halla la plaza mayor, llamada plaza real, en la cual desembocan ocho avenidas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desembocan",
+      "predicate": "desembocar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "ocho avenidas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1616,
+        "char_end": 1736,
+        "text": "Agregaba que \"en el medio de la ciudad se halla la plaza mayor, llamada plaza real, en la cual desembocan ocho avenidas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo ocupan",
+      "predicate": "ocupar el costado poniente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Descripción de Byron sobre Santiago; el siglo se acota por el contexto del documento.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo ocupan",
+      "predicate": "ocupar el costado poniente de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encuentran",
+      "predicate": "ocupar el costado norte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encuentran",
+      "predicate": "ocupar el costado norte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encuentran",
+      "predicate": "ocupar el costado norte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encuentran",
+      "predicate": "ocupar el costado norte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1737,
+        "char_end": 2138,
+        "text": "El costado poniente lo ocupan la catedral y el palacio episcopal; en el costado norte se encuentran el palacio del presidente, la Real Audiencia, el Cabildo y la cárcel; al costado sur hay una hilera de portales a todo lo largo de la cual están las tiendas y encima una galería para ver las corridas de toros; y en el costado oriente hay algunas grandes casas que pertenecen a personas de distinción\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se esparcieron por todo el territorio",
+      "predicate": "esparcirse por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los juegos y diversiones"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "al finalizar el siglo"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto no es entidad; el territorio es Chile (e1).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2425,
+        "char_end": 2566,
+        "text": "Los juegos y diversiones, dentro o fuera de las casas, se esparcieron por todo el territorio y alcanzaron al finalizar el siglo gran acogida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Los más populares son los juegos y diversiones de la unidad anterior.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "La pasión por los naipes: el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los más populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "La pasión por la lotería: el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2567,
+        "char_end": 2724,
+        "text": "Los más populares fueron las riñas de gallos, las corridas de toros, el juego del volantín, del trompo, de los bolos y la pasión por los naipes y la lotería.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "eran diversiones de las clases más acomodadas",
+      "predicate": "ser diversion de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las clases más acomodadas"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2725,
+        "char_end": 2866,
+        "text": "Las tertulias y recitales poéticos eran diversiones de las clases más acomodadas y eran amenizados por el clavicordio y los toques de flauta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "eran amenizados por",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente escrita en activa con el agente como sujeto.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2725,
+        "char_end": 2866,
+        "text": "Las tertulias y recitales poéticos eran diversiones de las clases más acomodadas y eran amenizados por el clavicordio y los toques de flauta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bailaba al ritmo del",
+      "predicate": "bailar al ritmo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La juventud de los barrios populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2867,
+        "char_end": 3004,
+        "text": "La juventud de los barrios populares bailaba al ritmo del fandango y el zapateo y paulatinamente se introdujo el minuet y la contradanza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bailaba al ritmo del",
+      "predicate": "bailar al ritmo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La juventud de los barrios populares"
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2867,
+        "char_end": 3004,
+        "text": "La juventud de los barrios populares bailaba al ritmo del fandango y el zapateo y paulatinamente se introdujo el minuet y la contradanza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se introdujo",
+      "predicate": "ser introducido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2867,
+        "char_end": 3004,
+        "text": "La juventud de los barrios populares bailaba al ritmo del fandango y el zapateo y paulatinamente se introdujo el minuet y la contradanza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se introdujo",
+      "predicate": "ser introducido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2867,
+        "char_end": 3004,
+        "text": "La juventud de los barrios populares bailaba al ritmo del fandango y el zapateo y paulatinamente se introdujo el minuet y la contradanza.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había logrado introducir",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el desarrollo del comercio lícito o ilegal"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "modas, costumbres, diversiones y objetos europeos"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Hacia finales del siglo XVIII"
+      },
+      "confidence": 0.85,
+      "notes": "El auxiliar 'había logrado' se omite en la normalización.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3006,
+        "char_end": 3276,
+        "text": "Hacia finales del siglo XVIII el desarrollo del comercio lícito o ilegal había logrado introducir modas, costumbres, diversiones y objetos europeos que no tardaron en expandirse entre la población del reino y de paso abrir los horizontes para la llegada de nuevas ideas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "no tardaron en expandirse entre",
+      "predicate": "expandirse entre la población de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "modas, costumbres, diversiones y objetos europeos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Hacia finales del siglo XVIII"
+      },
+      "confidence": 0.8,
+      "notes": "'la población del reino' contiene la forma 'el reino' de e1; el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3006,
+        "char_end": 3276,
+        "text": "Hacia finales del siglo XVIII el desarrollo del comercio lícito o ilegal había logrado introducir modas, costumbres, diversiones y objetos europeos que no tardaron en expandirse entre la población del reino y de paso abrir los horizontes para la llegada de nuevas ideas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "La entrada dice 'desde los primeros años del siglo XVIII'; uso la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 92,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 94,
+        "char_end": 186,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 188,
+        "char_end": 279,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 281,
+        "char_end": 373,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 375,
+        "char_end": 467,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 469,
+        "char_end": 561,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 563,
+        "char_end": 655,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 657,
+        "char_end": 749,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ameniza",
+      "predicate": "amenizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1700"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada repetida.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 751,
+        "char_end": 843,
+        "text": "1700\nDesde los primeros años del siglo XVIII el clavicordio ameniza las tertulias musicales.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se concluye",
+      "predicate": "ser concluido en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1714",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1714"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; el lugar 'en Santiago' va como objeto del predicado con preposición.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 845,
+        "char_end": 926,
+        "text": "1714\nSe concluye en Santiago el edificio del Gobernador, Audiencia y Cajas Reales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llegada",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1748",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1748"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo conjugado; 'Llegada a Chile de los hermanos coadjutores'.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 928,
+        "char_end": 1049,
+        "text": "1748\nLlegada a Chile de los hermanos coadjutores de la Compañía de Jesús, quienes introducen la influencia barroca bávara",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "introducen",
+      "predicate": "introducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la influencia barroca bávara"
+        }
+      ],
+      "time": {
+        "value": "1748",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1748"
+      },
+      "confidence": 0.9,
+      "notes": "Relativa sobre los hermanos coadjutores; 'la influencia barroca bávara' no es entidad.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 928,
+        "char_end": 1049,
+        "text": "1748\nLlegada a Chile de los hermanos coadjutores de la Compañía de Jesús, quienes introducen la influencia barroca bávara",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se improvisa",
+      "predicate": "improvisarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una sala de teatro"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1748",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1748"
+      },
+      "confidence": 0.9,
+      "notes": "'Una sala de teatro' no es entidad; el lugar es La Serena.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1051,
+        "char_end": 1205,
+        "text": "1748\nEn la ciudad de La Serena se improvisa una sala de teatro para festejar el ascenso al trono de Fernando VI. En esa ocasión se representaron dos obras",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se representaron",
+      "predicate": "ser representado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "dos obras"
+        }
+      ],
+      "time": {
+        "value": "1748",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1748"
+      },
+      "confidence": 0.85,
+      "notes": "'En esa ocasión' remite a la sala improvisada en La Serena; las obras no están nombradas, así que no son entidades.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1051,
+        "char_end": 1205,
+        "text": "1748\nEn la ciudad de La Serena se improvisa una sala de teatro para festejar el ascenso al trono de Fernando VI. En esa ocasión se representaron dos obras",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ocurrir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Maremoto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1751",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1751"
+      },
+      "confidence": 0.85,
+      "notes": "El maremoto no tiene nombre propio, no es entidad; va como literal.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1207,
+        "char_end": 1305,
+        "text": "1751\nMaremoto en Concepción que lleva a levantar la nueva ciudad, esta vez en el valle de la Mocha",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lleva a levantar",
+      "predicate": "ser levantado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la nueva ciudad"
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1751",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1751"
+      },
+      "confidence": 0.85,
+      "notes": "La nueva ciudad de Concepción, levantada en el valle de la Mocha a causa del maremoto.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1207,
+        "char_end": 1305,
+        "text": "1751\nMaremoto en Concepción que lleva a levantar la nueva ciudad, esta vez en el valle de la Mocha",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e5"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue conmemorada con las obras",
+      "predicate": "conmemorar la jura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1759",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1759"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la jura de Carlos III' pasa al predicado; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1307,
+        "char_end": 1459,
+        "text": "1759\nEn Valdivia la jura de Carlos III fue conmemorada con las obras: El triunfo del deseo, El desdén con desdén y Las labores de los trapiches de cañas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue conmemorada con las obras",
+      "predicate": "conmemorar la jura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1759",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1759"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1307,
+        "char_end": 1459,
+        "text": "1759\nEn Valdivia la jura de Carlos III fue conmemorada con las obras: El triunfo del deseo, El desdén con desdén y Las labores de los trapiches de cañas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue conmemorada con las obras",
+      "predicate": "conmemorar la jura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1759",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1759"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1307,
+        "char_end": 1459,
+        "text": "1759\nEn Valdivia la jura de Carlos III fue conmemorada con las obras: El triunfo del deseo, El desdén con desdén y Las labores de los trapiches de cañas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "acceder al trono de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1759",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1759"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo: 'Advenimiento de Carlos III al trono de España'.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1461,
+        "char_end": 1511,
+        "text": "1759\nAdvenimiento de Carlos III al trono de España",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se honra con",
+      "predicate": "honrar el ascenso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1760",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1760"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'el ascenso de Carlos III' pasa al predicado; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1513,
+        "char_end": 1627,
+        "text": "1760\nEn Valdivia, el ascenso de Carlos III se honra con corridas de toros, carros alegóricos y fuegos artificiales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se honra con",
+      "predicate": "honrar el ascenso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "carros alegóricos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1760",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1760"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1513,
+        "char_end": 1627,
+        "text": "1760\nEn Valdivia, el ascenso de Carlos III se honra con corridas de toros, carros alegóricos y fuegos artificiales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se honra con",
+      "predicate": "honrar el ascenso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "fuegos artificiales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1760",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1760"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; lugar Valdivia.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1513,
+        "char_end": 1627,
+        "text": "1760\nEn Valdivia, el ascenso de Carlos III se honra con corridas de toros, carros alegóricos y fuegos artificiales",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue prohibido",
+      "predicate": "ser prohibido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1777",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1777"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; la causa ('las riñas y pendencias que ocasionaba') es genérica y no corresponde a e19, riñas de gallos.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1629,
+        "char_end": 1707,
+        "text": "1777\nFue prohibido el juego de bolos por las riñas y pendencias que ocasionaba",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Funciona",
+      "predicate": "funcionar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1777",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1777"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1709,
+        "char_end": 1768,
+        "text": "1777\nFunciona en Santiago la compañía de cómicos José Rubio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La jura real de Carlos IV se celebra",
+      "predicate": "ser jura de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.9,
+      "notes": "La jura real de Carlos IV se declara como nuevo evento n1; une el evento con el monarca jurado.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1770,
+        "char_end": 1873,
+        "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'La jura real de Carlos IV se celebra'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "La jura real de Carlos IV se celebra",
+      "predicate": "celebrarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.9,
+      "notes": "\"en Santiago\" indica el lugar de la celebración; Santiago es e5 (\"la ciudad\").",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1770,
+        "char_end": 1873,
+        "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'La jura real de Carlos IV se celebra'",
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata",
+      "predicate": "celebrarse con la exhibición de los retratos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo \"exhibición de los retratos de\" pasa al predicado y \"los reyes\" (forma de e46) queda como participante.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1770,
+        "char_end": 1873,
+        "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad",
+      "predicate": "llegar hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "procesiones de las corporaciones"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.7,
+      "notes": "\"las corporaciones\" no es entidad del inventario y queda en el literal del sujeto; \"la plaza de armas de la ciudad\" es e11.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1770,
+        "char_end": 1873,
+        "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'procesiones de las corporaciones'",
+        "predicate_text_not_in_unit: 'Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad'",
+        "marker_not_in_unit: 'hasta'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "resonaron las salvas del cañón del cerro Santa Lucía",
+      "predicate": "resonar con las salvas del cañón",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: el núcleo \"salvas del cañón\" va al predicado y el cerro Santa Lucía (e47), contenido en la expresión, queda como único participante. \"Las iglesias tocaron sus campanas\" no se extrae: \"las iglesias\" es genérico y no hay entidad participante.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1770,
+        "char_end": 1873,
+        "text": "1780\nLlega a Chile Joaquín Toesca, discípulo de Francisco Sabatini quien transforma la ciudad de Madrid",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'resonaron las salvas del cañón del cerro Santa Lucía'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "se celebra",
+      "predicate": "celebrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la jura real"
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto es la nominalización 'la jura real de Carlos IV'; el sustantivo principal 'jura' queda en el sujeto literal y Carlos IV como objeto.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1875,
+        "char_end": 2176,
+        "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se celebra con la exhibición",
+      "predicate": "exhibir los retratos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la exhibición"
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: 'los retratos de los reyes' contiene la entidad e46 ('los reyes'); el sustantivo principal 'retratos' pasa al predicado.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1875,
+        "char_end": 2176,
+        "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Hubo procesiones de las corporaciones hasta",
+      "predicate": "hacer procesiones hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las corporaciones"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.7,
+      "notes": "'Las corporaciones' es genérico, no entidad; 'la plaza de armas de la ciudad' es forma de e11.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1875,
+        "char_end": 2176,
+        "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tocaron",
+      "predicate": "tocar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las iglesias"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus campanas"
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.85,
+      "notes": "'Las iglesias' es genérico, no entidad del inventario; 'sus campanas' es literal.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1875,
+        "char_end": 2176,
+        "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "resonaron",
+      "predicate": "resonar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las salvas del cañón"
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1789",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1789"
+      },
+      "confidence": 0.8,
+      "notes": "'El cañón del cerro Santa Lucía' ubica el hecho en e47; el sujeto es el literal 'las salvas del cañón'.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1875,
+        "char_end": 2176,
+        "text": "1789\nLa jura real de Carlos IV se celebra con la exhibición en Santiago, por tres días, de los retratos de los reyes en marcos de plata. Hubo procesiones de las corporaciones hasta la plaza de armas de la ciudad. Las iglesias tocaron sus campanas y resonaron las salvas del cañón del cerro Santa Lucía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 38,
+    "answered": 38,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

@@ -1,0 +1,3196 @@
+{
+  "source": {
+    "doc_id": "Manuel Rodríguez Erdoíza (1785-1818)",
+    "article_id": "Manuel Rodríguez Erdoíza (1785-1818)",
+    "title": "Manuel Rodríguez Erdoíza (1785-1818)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-740.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Manuel Rodríguez Erdoíza (1785-1818)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 12,
+        "n_chars": 2025,
+        "text_sha1": "94bf5012f802695c63fcafcea11a426c8f593651"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Manuel Rodríguez Erdoíza (1785-1818)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 12,
+        "n_units": 18,
+        "n_chars": 1592,
+        "text_sha1": "46c958662c24948d34ffa841de2c8b39ca6236e2"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:34:32+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 30,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Manuel Rodríguez Erdoíza (1785-1818)",
+      "document_digest": "996e5a866610",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "0540bc5e0e7af4773b93e05c0eff0630",
+        "started_at": "2026-11-26T21:54:13+00:00",
+        "cost": 0.000913,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "a447634f99d3c7dcaac6fbf0db9b7235",
+    "failures": [
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'preparando el terreno para la ofensiva del Ejército Libertador'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"cruzó\", \"predicate\": \"cruzar\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e3\", \"literal\": null}, \"time\": {\"value\": \"1814/1817\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": \"Sujeto elidido; hecho situado en el periodo de la Reconquista.\"}, {\"predicate_text\": \"trayendo y llevando mensajes secretos de José de San Martín\", \"predicate\": \"llevar mensajes secretos de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": \"1814/1817\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'mensajes secretos' pasa al predicado; San Martín queda como entidad.\"}, {\"predicate_text\": \"preparando el terreno en Santiago\", \"predicate\": \"preparar el terreno en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1814/1817\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Gerundio con sujeto elidido.\"}, {\"predicate_text\": \"preparando el terreno para la ofensiva del Ejército Libertador\", \"predicate\": \"preparar el terreno para la ofensiva de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": \"1814/1817\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'la ofensiva de' va en el predicado; el Ejército Libertador queda como entidad.\"}]}"
+      },
+      {
+        "units": [
+          12
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'constituyendo el tema de'; predicate_text_not_in_unit: 'de Pedro Sienna'\n{\"unit\": 12, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"constituyendo el tema de\", \"predicate\": \"ser tema de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e13\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"La figura de Manuel Rodríguez es el tema de la película.\"}, {\"predicate_text\": \"de Pedro Sienna\", \"predicate\": \"ser dirigido por\", \"sujeto\": {\"entity\": \"e13\", \"literal\": null}, \"objeto\": {\"entity\": \"e14\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.5, \"notes\": \"El texto solo dice 'de Pedro Sienna'; se interpreta como autoría de la película.\"}]}"
+      },
+      {
+        "units": [
+          14
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'abogado'; predicate_text_not_in_unit: 'Se titula de abogado'\n{\"unit\": 14, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Se titula de abogado\", \"predicate\": \"titularse de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"abogado\"}, \"time\": {\"value\": \"1809\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1809\"}, \"confidence\": 0.95, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          15
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Es elegido diputado, representando a'; literal_not_in_unit: 'ejerza el cargo'; predicate_text_not_in_unit: 'el Congreso impide que ejerza el cargo'\n{\"unit\": 15, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es elegido diputado, representando a\", \"predicate\": \"ser elegido diputado por\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e15\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"el Congreso impide que ejerza el cargo\", \"predicate\": \"impedir\", \"sujeto\": {\"entity\": \"e16\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"ejerza el cargo\"}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.85, \"notes\": \"Subordinada como contenido, sin 'que'. No se afirma que Rodríguez ejerciera el cargo.\"}]}"
+      },
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Es incorporado al'; predicate_text_not_in_unit: 'nombrado Secretario del general José Miguel Carrera'; literal_not_in_unit: 'capitán'; predicate_text_not_in_unit: 'Es incorporado al Ejército con grado de capitán'\n{\"unit\": 16, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es incorporado al\", \"predicate\": \"ser incorporado a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e17\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"nombrado Secretario del general José Miguel Carrera\", \"predicate\": \"ser nombrado secretario de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": \"Regla 4: el cargo contiene una entidad, 'Secretario de' pasa al predicado.\"}, {\"predicate_text\": \"Es incorporado al Ejército con grado de capitán\", \"predicate\": \"tener el grado de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"capitán\"}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.8, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Es elegido diputado por la ciudad de'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es elegido diputado por la ciudad de\", \"predicate\": \"ser elegido diputado por\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": \"El elegido, elidido, es Manuel Rodríguez.\"}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Es designado Secretario de Guerra por'; predicate_text_not_in_unit: 'Es designado Secretario de Guerra'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es designado Secretario de Guerra por\", \"predicate\": \"designar\", \"sujeto\": {\"entity\": \"e19\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": \"Pasiva con agente: la Junta de Gobierno es el sujeto de la tripleta activa.\"}, {\"predicate_text\": \"Es designado Secretario de Guerra\", \"predicate\": \"ser designado\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1811\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Participa en la junta de gobierno de ese año'; predicate_text_not_in_unit: 'junto a Carrera'; predicate_text_not_in_unit: 'junto a de la Cerda'; predicate_text_not_in_unit: 'junto a Portales'; predicate_text_not_in_unit: 'se enemista con los miembros de la junta'; predicate_text_not_in_unit: 'se vuelve su adversario'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Participa en la junta de gobierno de ese año\", \"predicate\": \"participar en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"junto a Carrera\", \"predicate\": \"participar junto con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"junto a de la Cerda\", \"predicate\": \"participar junto con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e20\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"junto a Portales\", \"predicate\": \"participar junto con\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"se enemista con los miembros de la junta\", \"predicate\": \"enemistarse con los miembros de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'los miembros de la junta' contiene la entidad junta.\"}, {\"predicate_text\": \"se vuelve su adversario\", \"predicate\": \"volverse adversario de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1812\"}, \"confidence\": 0.7, \"notes\": \"'su' remite a los miembros de la junta.\"}]}"
+      },
+      {
+        "units": [
+          20
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Huye a'\n{\"unit\": 20, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Huye a\", \"predicate\": \"huir a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e22\", \"literal\": null}, \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1813\"}, \"confidence\": 0.9, \"notes\": \"La huida ocurre luego del desastre de Rancagua.\"}]}"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Es mandado apresar por'; predicate_text_not_in_unit: 'posteriormente indultado'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es mandado apresar por\", \"predicate\": \"mandar apresar\", \"sujeto\": {\"entity\": \"e8\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1813\"}, \"confidence\": 0.9, \"notes\": \"Pasiva con agente en activa.\"}, {\"predicate_text\": \"posteriormente indultado\", \"predicate\": \"ser indultado\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1813\"}, \"confidence\": 0.85, \"notes\": \"A petición de su padre; el padre no es entidad del inventario.\"}]}"
+      },
+      {
+        "units": [
+          22
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'como espía mensajero entre Chile'\n{\"unit\": 22, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se pone al servicio de\", \"predicate\": \"ponerse al servicio de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": \"1816\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1816\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"como espía mensajero entre Argentina\", \"predicate\": \"servir como espía mensajero entre\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1816\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1816\"}, \"confidence\": 0.8, \"notes\": \"Participantes coordinados en tripletas separadas.\"}, {\"predicate_text\": \"como espía mensajero entre Chile\", \"predicate\": \"servir como espía mensajero entre\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e25\", \"literal\": null}, \"time\": {\"value\": \"1816\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1816\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"prepara el terreno para la ofensiva del Ejército Libertador\", \"predicate\": \"preparar el terreno para la ofensiva de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e6\", \"literal\": null}, \"time\": {\"value\": \"1816\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1816\"}, \"confidence\": 0.9, \"notes\": \"Regla 4.\"}]}"
+      },
+      {
+        "units": [
+          29
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Luis de la Cruz es designado Director Supremo'\n{\"unit\": 29, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"es designado Director Supremo\", \"predicate\": \"ser designado\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e28\", \"literal\": null}, \"time\": {\"value\": \"1818-03-23\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1818 23 de marzo\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Luis de la Cruz es designado Director Supremo\", \"predicate\": \"ser designado\", \"sujeto\": {\"entity\": \"e29\", \"literal\": null}, \"objeto\": {\"entity\": \"e28\", \"literal\": null}, \"time\": {\"value\": \"1818-03-23\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1818 23 de marzo\"}, \"confidence\": 0.85, \"notes\": \"Participantes coordinados ('junto a Luis de la Cruz') en tripletas separadas.\"}, {\"predicate_text\": \"Decreta la organización de los Husares de la Muerte\", \"predicate\": \"decretar la organización de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1818-03-23\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1818 23 de marzo\"}, \"confidence\": 0.9, \"notes\": \"Regla 4.\"}, {\"predicate_text\": \"del cual él mismo sería comandante\", \"predicate\": \"ser comandante de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1818-03-23\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1818 23 de marzo\"}, \"confidence\": 0.8, \"notes\": \"'él mismo' remite a Manuel Rodríguez.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 5771,
+        "cached_tokens": 0,
+        "completion_tokens": 4264,
+        "cost": 0.0017985899999999999,
+        "entities": 0,
+        "statements": 19,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11
+        ],
+        "prompt_tokens": 5741,
+        "cached_tokens": 0,
+        "completion_tokens": 883,
+        "cost": 0.00078159,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 5792,
+        "cached_tokens": 5504,
+        "completion_tokens": 6442,
+        "cost": 0.002057592,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3
+        ],
+        "prompt_tokens": 5741,
+        "cached_tokens": 5504,
+        "completion_tokens": 719,
+        "cost": 0.000336102,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "prompt_tokens": 5768,
+        "cached_tokens": 5504,
+        "completion_tokens": 3785,
+        "cost": 0.0012583319999999998,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          29
+        ],
+        "prompt_tokens": 5741,
+        "cached_tokens": 5504,
+        "completion_tokens": 648,
+        "cost": 0.000314802,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 82,
+      "text": "Manuel Xavier Rodríguez y Erdoíza es una figura legendaria en la historia chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 83,
+      "char_end": 195,
+      "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 196,
+      "char_end": 335,
+      "text": "Pero ninguno de todos sus cargos oficiales le dieron tanta fama como su trabajo en la clandestinidad, durante el periodo de la Reconquista.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 336,
+      "char_end": 529,
+      "text": "En múltiples ocasiones cruzó la cordillera de los Andes trayendo y llevando mensajes secretos de José de San Martín y preparando el terreno en Santiago para la ofensiva del Ejército Libertador.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 530,
+      "char_end": 574,
+      "text": "Llegó a ser el hombre más buscado del reino.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 575,
+      "char_end": 832,
+      "text": "Su biografía está llena de escenas de aventuras en las que aparece burlando a sus perseguidores una y otra vez, disfrazado de fraile o de huaso, o desnudo en la noche escabulléndose por entre decenas de soldados talaveras y cruzando a nado el río Mataquito.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 834,
+      "char_end": 1116,
+      "text": "No obstante lo anterior, su trabajo para la causa patriótica comenzó mucho antes de la Reconquista, luchando en las campañas del sur en 1813, exhortando al ejército y aplicando toda su locuacidad y persuasión en la prédica de los ideales independentistas entre las clases populares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1118,
+      "char_end": 1238,
+      "text": "Su relación con otros caudillos de la Independencia osciló entre la alianza más estrecha y el más profundo de los odios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1239,
+      "char_end": 1435,
+      "text": "Trabajó codo a codo con José Miguel Carrera, de quien había sido compañero durante la enseñanza primaria en el colegio Carolino, lo cual no impidió que Carrera lo enviara a la cárcel varias veces.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1436,
+      "char_end": 1701,
+      "text": "Con Bernardo O'Higgins, su relación personal fue aún más compleja, debido a sus posturas políticas disímiles en cuanto al ejerció del poder y sus prácticas, además de que los propios vínculos entre Rodríguez y la familia Carrera propiciaron desacuerdos entre ambos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1703,
+      "char_end": 1800,
+      "text": "Manuel Rodríguez murió asesinado en Til-Til, cuando sólo contaba con treinta y tres años de edad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1801,
+      "char_end": 2024,
+      "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 41,
+      "text": "1785\n24 de febrero. Nace Manuel Rodríguez",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 43,
+      "char_end": 68,
+      "text": "1809\nSe titula de abogado",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 70,
+      "char_end": 183,
+      "text": "1811\nEs elegido diputado, representando a la ciudad de Talca. Sin embargo, el Congreso impide que ejerza el cargo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 185,
+      "char_end": 291,
+      "text": "1811\nEs incorporado al Ejército con grado de capitán y nombrado Secretario del general José Miguel Carrera",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 293,
+      "char_end": 343,
+      "text": "1811\nEs elegido diputado por la ciudad de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 345,
+      "char_end": 408,
+      "text": "1811\nEs designado Secretario de Guerra por la Junta de Gobierno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 410,
+      "char_end": 583,
+      "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 585,
+      "char_end": 635,
+      "text": "1813\nHuye a Mendoza luego del desastre de Rancagua",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 637,
+      "char_end": 734,
+      "text": "1813\nEs mandado apresar por José Miguel Carrera y posteriormente indultado a petición de su padre",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 736,
+      "char_end": 782,
+      "text": "1813\nConcurre a pelear en las campañas del sur",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 784,
+      "char_end": 954,
+      "text": "1816\nManuel Rodríguez se pone al servicio de José de San Martín como espía mensajero entre Argentina y Chile y prepara el terreno para la ofensiva del Ejército Libertador",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 956,
+      "char_end": 1005,
+      "text": "1817\nToma Melipilla, junto a un puñado de hombres",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1007,
+      "char_end": 1156,
+      "text": "1817\n12 de febrero. Batalla de Chacabuco, triunfo patriota. Terminan las actividades clandestinas de Manuel Rodríguez, siendo incorporado al Ejército",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1158,
+      "char_end": 1226,
+      "text": "1817\nSan Martín designa a Manuel Rodríguez como Coronel de Ejército.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1228,
+      "char_end": 1288,
+      "text": "1818\n26 de mayo. Manuel Rodríguez muere asesinado en Til-Til",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1290,
+      "char_end": 1333,
+      "text": "1818\nBernardo O'Higgins reasume el gobierno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1335,
+      "char_end": 1384,
+      "text": "1818\nO'Higgins hace aprehender a Manuel Rodríguez",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1386,
+      "char_end": 1591,
+      "text": "1818\n23 de marzo. Manuel Rodríquez es designado Director Supremo junto a Luis de la Cruz. Decreta la organización de los Husares de la Muerte, un regimiento de caballería del cual él mismo sería comandante",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Manuel Xavier Rodríguez y Erdoíza",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Xavier Rodríguez y Erdoíza",
+        "Manuel Rodríguez",
+        "Rodríguez",
+        "Manuel Rodríquez"
+      ],
+      "known_as": null,
+      "description": "Guerrillero y patriota chileno de la Independencia (1785-1818), figura legendaria de la clandestinidad durante la Reconquista.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Reconquista",
+      "type": "EVENT",
+      "forms": [
+        "la Reconquista",
+        "el periodo de la Reconquista"
+      ],
+      "known_as": null,
+      "description": "Período de dominación española de Chile tras el desastre de Rancagua (1814-1817).",
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "cordillera de los Andes",
+      "type": "PLACE",
+      "forms": [
+        "la cordillera de los Andes"
+      ],
+      "known_as": null,
+      "description": "Cordillera que separa Chile y Argentina, cruzada por Rodríguez como mensajero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "José de San Martín",
+      "type": "PERSON",
+      "forms": [
+        "José de San Martín"
+      ],
+      "known_as": null,
+      "description": "General argentino, libertador de Chile y Perú.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Ejército Libertador",
+      "type": "ORG",
+      "forms": [
+        "el Ejército Libertador"
+      ],
+      "known_as": null,
+      "description": "Ejército expedicionario hispanoamericano al mando de San Martín que liberó Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e17"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "río Mataquito",
+      "type": "PLACE",
+      "forms": [
+        "el río Mataquito"
+      ],
+      "known_as": null,
+      "description": "Río de Chile que Rodríguez cruzó a nado huyendo de sus perseguidores.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "José Miguel Carrera",
+      "type": "PERSON",
+      "forms": [
+        "José Miguel Carrera",
+        "Carrera"
+      ],
+      "known_as": null,
+      "description": "Caudillo chileno de la Independencia, compañero de estudios de Rodríguez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "colegio Carolino",
+      "type": "ORG",
+      "forms": [
+        "el colegio Carolino"
+      ],
+      "known_as": null,
+      "description": "Colegio donde Rodríguez y Carrera fueron compañeros de enseñanza primaria.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Bernardo O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Bernardo O'Higgins",
+        "O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Director Supremo de Chile, figura central de la Independencia chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "familia Carrera",
+      "type": "ORG",
+      "forms": [
+        "la familia Carrera"
+      ],
+      "known_as": null,
+      "description": "Familia del caudillo José Miguel Carrera, con la que Rodríguez mantuvo vínculos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Til-Til",
+      "type": "PLACE",
+      "forms": [
+        "Til-Til"
+      ],
+      "known_as": null,
+      "description": "Localidad chilena donde Manuel Rodríguez fue asesinado en 1818.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "El húsar de la muerte",
+      "type": "WORK",
+      "forms": [
+        "El húsar de la muerte"
+      ],
+      "known_as": null,
+      "description": "Primera película chilena, dirigida por Pedro Sienna, inspirada en la figura de Manuel Rodríguez.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Pedro Sienna",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Sienna"
+      ],
+      "known_as": null,
+      "description": "Director de la película El húsar de la muerte.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Talca",
+      "type": "PLACE",
+      "forms": [
+        "Talca"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena que Rodríguez representó como diputado en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Congreso",
+      "type": "ORG",
+      "forms": [
+        "el Congreso"
+      ],
+      "known_as": null,
+      "description": "Congreso nacional que impidió a Rodríguez ejercer su cargo de diputado en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Ejército",
+      "type": "ORG",
+      "forms": [
+        "Ejército",
+        "el Ejército"
+      ],
+      "known_as": null,
+      "description": "Ejército de Chile, al que Rodríguez fue incorporado con grado de capitán.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Secretario de Guerra",
+      "type": "ROLE",
+      "forms": [
+        "Secretario de Guerra",
+        "secretario de guerra"
+      ],
+      "known_as": null,
+      "description": "Cargo ministerial que Rodríguez ejerció en 1811.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Junta de Gobierno",
+      "type": "ORG",
+      "forms": [
+        "la Junta de Gobierno",
+        "junta de gobierno"
+      ],
+      "known_as": null,
+      "description": "Junta de gobierno de 1811-1812 que designó a Rodríguez Secretario de Guerra.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "de la Cerda",
+      "type": "PERSON",
+      "forms": [
+        "de la Cerda"
+      ],
+      "known_as": null,
+      "description": "Miembro de la junta de gobierno de 1812 junto a Carrera y Portales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Portales",
+      "type": "PERSON",
+      "forms": [
+        "Portales"
+      ],
+      "known_as": null,
+      "description": "Miembro de la junta de gobierno de 1812 junto a Carrera y de la Cerda.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Mendoza",
+      "type": "PLACE",
+      "forms": [
+        "Mendoza"
+      ],
+      "known_as": null,
+      "description": "Ciudad argentina a la que Rodríguez huyó tras el desastre de Rancagua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "desastre de Rancagua",
+      "type": "EVENT",
+      "forms": [
+        "el desastre de Rancagua"
+      ],
+      "known_as": null,
+      "description": "Derrota patriota de 1814 que provocó la huida a Mendoza y el inicio de la Reconquista.",
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina"
+      ],
+      "known_as": null,
+      "description": "País desde y hacia el cual Rodríguez actuó como espía mensajero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País natal de Manuel Rodríguez, escenario de sus acciones.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Melipilla",
+      "type": "PLACE",
+      "forms": [
+        "Melipilla"
+      ],
+      "known_as": null,
+      "description": "Localidad chilena tomada por Rodríguez en 1817.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Batalla de Chacabuco",
+      "type": "EVENT",
+      "forms": [
+        "Batalla de Chacabuco"
+      ],
+      "known_as": null,
+      "description": "Triunfo patriota del 12 de febrero de 1817 que puso fin a las actividades clandestinas de Rodríguez.",
+      "time": {
+        "value": "1817-02-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "12 de febrero"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "Director Supremo",
+      "type": "ROLE",
+      "forms": [
+        "Director Supremo"
+      ],
+      "known_as": null,
+      "description": "Cargo supremo del gobierno de Chile que Rodríguez ejerció brevemente en 1818.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Luis de la Cruz",
+      "type": "PERSON",
+      "forms": [
+        "Luis de la Cruz"
+      ],
+      "known_as": null,
+      "description": "Designado junto a Manuel Rodríguez como Director Supremo en 1818.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Husares de la Muerte",
+      "type": "ORG",
+      "forms": [
+        "los Husares de la Muerte"
+      ],
+      "known_as": null,
+      "description": "Regimiento de caballería organizado por decreto de Rodríguez en 1818, del cual fue comandante.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "figura legendaria"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Afirmación descriptiva del texto; el literal no incluye entidades.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 82,
+        "text": "Manuel Xavier Rodríguez y Erdoíza es una figura legendaria en la historia chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Hombre acaudalado"
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Unidad sin verbo; sujeto elidido, es Manuel Rodríguez. Rango acotado por su vida.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "abogado de profesión"
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Unidad sin verbo; sujeto elidido.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "diputado"
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Unidad sin verbo; sujeto elidido.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Unidad sin verbo; 'secretario de guerra' es el cargo e18.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser capitán de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'capitán de Ejército' pasa 'capitán de' al predicado y Ejército queda como entidad.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Unidad sin verbo; 'Director Supremo' es el cargo e28.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 83,
+        "char_end": 195,
+        "text": "Hombre acaudalado, abogado de profesión, diputado, secretario de guerra, capitán de Ejército y Director Supremo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su trabajo en la clandestinidad",
+      "predicate": "trabajar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la clandestinidad"
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante el periodo de la Reconquista"
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido; el tiempo se acota por el periodo de la Reconquista (e2).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 196,
+        "char_end": 335,
+        "text": "Pero ninguno de todos sus cargos oficiales le dieron tanta fama como su trabajo en la clandestinidad, durante el periodo de la Reconquista.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cruzó",
+      "predicate": "cruzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En múltiples ocasiones"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido es Manuel Rodríguez. El lapso se acota por la cronología: en 1816 se pone al servicio de San Martín y en 1817 terminan sus actividades clandestinas.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 336,
+        "char_end": 529,
+        "text": "En múltiples ocasiones cruzó la cordillera de los Andes trayendo y llevando mensajes secretos de José de San Martín y preparando el terreno en Santiago para la ofensiva del Ejército Libertador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trayendo y llevando",
+      "predicate": "llevar mensajes secretos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En múltiples ocasiones"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'mensajes secretos' pasa al predicado y San Martín queda como participante. El sujeto elidido es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 336,
+        "char_end": 529,
+        "text": "En múltiples ocasiones cruzó la cordillera de los Andes trayendo y llevando mensajes secretos de José de San Martín y preparando el terreno en Santiago para la ofensiva del Ejército Libertador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "preparando",
+      "predicate": "preparar el terreno en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En múltiples ocasiones"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'el terreno' pasa al predicado. El sujeto elidido es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 336,
+        "char_end": 529,
+        "text": "En múltiples ocasiones cruzó la cordillera de los Andes trayendo y llevando mensajes secretos de José de San Martín y preparando el terreno en Santiago para la ofensiva del Ejército Libertador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "preparando",
+      "predicate": "preparar el terreno para la ofensiva de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En múltiples ocasiones"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'el terreno' pasa al predicado. El sujeto elidido es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 336,
+        "char_end": 529,
+        "text": "En múltiples ocasiones cruzó la cordillera de los Andes trayendo y llevando mensajes secretos de José de San Martín y preparando el terreno en Santiago para la ofensiva del Ejército Libertador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llegó a ser",
+      "predicate": "llegar a ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el hombre más buscado del reino"
+        }
+      ],
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido; el tiempo se acota por el periodo de la Reconquista.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 530,
+        "char_end": 574,
+        "text": "Llegó a ser el hombre más buscado del reino.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cruzando a nado",
+      "predicate": "cruzar a nado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Gerundio dentro de una escena narrativa; se extrae el hecho de cruzar a nado el río Mataquito.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 575,
+        "char_end": 832,
+        "text": "Su biografía está llena de escenas de aventuras en las que aparece burlando a sus perseguidores una y otra vez, disfrazado de fraile o de huaso, o desnudo en la noche escabulléndose por entre decenas de soldados talaveras y cruzando a nado el río Mataquito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "luchando en",
+      "predicate": "luchar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las campañas del sur"
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1813"
+      },
+      "confidence": 0.85,
+      "notes": "Gerundio con sujeto elidido; 'campañas del sur' no es entidad con nombre propio.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 834,
+        "char_end": 1116,
+        "text": "No obstante lo anterior, su trabajo para la causa patriótica comenzó mucho antes de la Reconquista, luchando en las campañas del sur en 1813, exhortando al ejército y aplicando toda su locuacidad y persuasión en la prédica de los ideales independentistas entre las clases populares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aplicando toda su locuacidad y persuasión en la prédica de",
+      "predicate": "predicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los ideales independentistas entre las clases populares"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'prédica de' pasa al predicado; la unidad no fecha este hecho.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 834,
+        "char_end": 1116,
+        "text": "No obstante lo anterior, su trabajo para la causa patriótica comenzó mucho antes de la Reconquista, luchando en las campañas del sur en 1813, exhortando al ejército y aplicando toda su locuacidad y persuasión en la prédica de los ideales independentistas entre las clases populares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Trabajó codo a codo con",
+      "predicate": "trabajar codo a codo con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1435,
+        "text": "Trabajó codo a codo con José Miguel Carrera, de quien había sido compañero durante la enseñanza primaria en el colegio Carolino, lo cual no impidió que Carrera lo enviara a la cárcel varias veces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había sido compañero",
+      "predicate": "ser compañero de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1800",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "durante la enseñanza primaria"
+      },
+      "confidence": 0.8,
+      "notes": "Rango acotado por la infancia de Rodríguez.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1435,
+        "text": "Trabajó codo a codo con José Miguel Carrera, de quien había sido compañero durante la enseñanza primaria en el colegio Carolino, lo cual no impidió que Carrera lo enviara a la cárcel varias veces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "estudiar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785/1800",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Implícito en haber sido compañero de Carrera durante la enseñanza primaria en el colegio Carolino.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1435,
+        "text": "Trabajó codo a codo con José Miguel Carrera, de quien había sido compañero durante la enseñanza primaria en el colegio Carolino, lo cual no impidió que Carrera lo enviara a la cárcel varias veces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo enviara a la cárcel",
+      "predicate": "enviar a la cárcel",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'varias veces' no se fecha; regla 4: 'a la cárcel' va en el predicado.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1435,
+        "text": "Trabajó codo a codo con José Miguel Carrera, de quien había sido compañero durante la enseñanza primaria en el colegio Carolino, lo cual no impidió que Carrera lo enviara a la cárcel varias veces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "propiciaron desacuerdos entre",
+      "predicate": "propiciar desacuerdos entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Los desacuerdos son entre Rodríguez y O'Higgins; una tripleta por cada participante.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1436,
+        "char_end": 1701,
+        "text": "Con Bernardo O'Higgins, su relación personal fue aún más compleja, debido a sus posturas políticas disímiles en cuanto al ejerció del poder y sus prácticas, además de que los propios vínculos entre Rodríguez y la familia Carrera propiciaron desacuerdos entre ambos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "propiciaron desacuerdos entre",
+      "predicate": "propiciar desacuerdos entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "'ambos' remite a Rodríguez y O'Higgins.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1436,
+        "char_end": 1701,
+        "text": "Con Bernardo O'Higgins, su relación personal fue aún más compleja, debido a sus posturas políticas disímiles en cuanto al ejerció del poder y sus prácticas, además de que los propios vínculos entre Rodríguez y la familia Carrera propiciaron desacuerdos entre ambos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "murió asesinado en",
+      "predicate": "morir asesinado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha 1818 se toma de la cronología (unidad 26); la edad de 33 años la confirma.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1703,
+        "char_end": 1800,
+        "text": "Manuel Rodríguez murió asesinado en Til-Til, cuando sólo contaba con treinta y tres años de edad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convirtió en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un mito"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto 'Su figura' es Manuel Rodríguez; 'un mito' no es entidad.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1801,
+        "char_end": 2024,
+        "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha inspirado",
+      "predicate": "inspirar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un mito"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "poetas y compositores chilenos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El antecedente de 'que' es 'un mito', que se refiere a la figura de Manuel Rodríguez; los destinatarios son literales, no entidades.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1801,
+        "char_end": 2024,
+        "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ha inspirado",
+      "predicate": "inspirar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un mito"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cineastas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Participante coordinado separado en su propia tripleta.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1801,
+        "char_end": 2024,
+        "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "constituyendo",
+      "predicate": "constituir el tema de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La figura de Manuel Rodríguez es el tema de la película El húsar de la muerte.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1801,
+        "char_end": 2024,
+        "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "La aposición 'de Pedro Sienna' atribuye la película a su director; el texto no tiene verbo, por eso predicate_text es null.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1801,
+        "char_end": 2024,
+        "text": "Su figura, romántica y popular, se convirtió en un mito que ha inspirado tanto a poetas y compositores chilenos, como a cineastas, constituyendo el tema de la primera película chilena El húsar de la muerte, de Pedro Sienna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785-02-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1785 24 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada de cronología sin verbo; no se menciona lugar de nacimiento.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 41,
+        "text": "1785\n24 de febrero. Nace Manuel Rodríguez",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1785-02-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1785 24 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada de cronología sin verbo ni lugar.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 43,
+        "char_end": 68,
+        "text": "1809\nSe titula de abogado",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "Es elegido diputado, representando a",
+      "predicate": "ser elegido diputado representando a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'diputado' es ocupación genérica y queda en el predicado; la ciudad representada es la entidad.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 70,
+        "char_end": 183,
+        "text": "1811\nEs elegido diputado, representando a la ciudad de Talca. Sin embargo, el Congreso impide que ejerza el cargo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impide que ejerza el cargo",
+      "predicate": "impedir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "que ejerza el cargo"
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "Subordinada como contenido (regla 3); el que no puede ejercer el cargo es Rodríguez, elidido.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 70,
+        "char_end": 183,
+        "text": "1811\nEs elegido diputado, representando a la ciudad de Talca. Sin embargo, el Congreso impide que ejerza el cargo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es incorporado al",
+      "predicate": "ser incorporado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "El incorporado, elidido, es Manuel Rodríguez; 'con grado de capitán' es un literal no extraído.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 185,
+        "char_end": 291,
+        "text": "1811\nEs incorporado al Ejército con grado de capitán y nombrado Secretario del general José Miguel Carrera",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombrado Secretario del general",
+      "predicate": "ser nombrado Secretario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'Secretario' pasa al predicado y Carrera queda como entidad.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 185,
+        "char_end": 291,
+        "text": "1811\nEs incorporado al Ejército con grado de capitán y nombrado Secretario del general José Miguel Carrera",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es elegido diputado por la ciudad de",
+      "predicate": "ser elegido diputado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "El elegido, elidido, es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 293,
+        "char_end": 343,
+        "text": "1811\nEs elegido diputado por la ciudad de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "designado Secretario de Guerra por",
+      "predicate": "designar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: la Junta de Gobierno es el sujeto de la tripleta activa.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 345,
+        "char_end": 408,
+        "text": "1811\nEs designado Secretario de Guerra por la Junta de Gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "designado Secretario de Guerra",
+      "predicate": "ser designado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1811"
+      },
+      "confidence": 0.9,
+      "notes": "El designado, elidido, es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 345,
+        "char_end": 408,
+        "text": "1811\nEs designado Secretario de Guerra por la Junta de Gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participa en la junta de gobierno",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participa en la junta de gobierno",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.85,
+      "notes": "Participante coordinado ('junto a Carrera').",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participa en la junta de gobierno",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.85,
+      "notes": "Participante coordinado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Participa en la junta de gobierno",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.85,
+      "notes": "Participante coordinado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se enemista con los miembros de la junta",
+      "predicate": "enemistarse con los miembros de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'miembros' pasa al predicado; 'los miembros de la junta' contiene la entidad junta.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vuelve su adversario",
+      "predicate": "volverse adversario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.8,
+      "notes": "'su' se resuelve como los miembros de la junta.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 410,
+        "char_end": 583,
+        "text": "1812\nParticipa en la junta de gobierno de ese año, junto a Carrera, de la Cerda y Portales. Posteriormente se enemista con los miembros de la junta y se vuelve su adversario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Huye a",
+      "predicate": "huir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.9,
+      "notes": "'luego del desastre de Rancagua' se toma como circunstancia temporal, no como argumento.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 585,
+        "char_end": 635,
+        "text": "1813\nHuye a Mendoza luego del desastre de Rancagua",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es mandado apresar por",
+      "predicate": "mandar apresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: Carrera es el sujeto de la tripleta activa.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 637,
+        "char_end": 734,
+        "text": "1813\nEs mandado apresar por José Miguel Carrera y posteriormente indultado a petición de su padre",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "indultado",
+      "predicate": "ser indultado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.85,
+      "notes": "'a petición de su padre' no se extrae: el padre no es entidad (sin nombre propio) y contiene un pronombre.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 637,
+        "char_end": 734,
+        "text": "1813\nEs mandado apresar por José Miguel Carrera y posteriormente indultado a petición de su padre",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Concurre a pelear en",
+      "predicate": "concurrir a pelear en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las campañas del sur"
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.85,
+      "notes": "'las campañas del sur' no es entidad (sin denominación propia); va como literal.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 736,
+        "char_end": 782,
+        "text": "1813\nConcurre a pelear en las campañas del sur",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pone al servicio de",
+      "predicate": "ponerse al servicio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.9,
+      "notes": "Verbo pronominal.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 784,
+        "char_end": 954,
+        "text": "1816\nManuel Rodríguez se pone al servicio de José de San Martín como espía mensajero entre Argentina y Chile y prepara el terreno para la ofensiva del Ejército Libertador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "como espía mensajero entre",
+      "predicate": "ser espía mensajero entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'espía mensajero' pasa al predicado; un tripleta por cada lugar del trayecto.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 784,
+        "char_end": 954,
+        "text": "1816\nManuel Rodríguez se pone al servicio de José de San Martín como espía mensajero entre Argentina y Chile y prepara el terreno para la ofensiva del Ejército Libertador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "como espía mensajero entre",
+      "predicate": "ser espía mensajero entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4; participante coordinado del trayecto.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 784,
+        "char_end": 954,
+        "text": "1816\nManuel Rodríguez se pone al servicio de José de San Martín como espía mensajero entre Argentina y Chile y prepara el terreno para la ofensiva del Ejército Libertador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "prepara el terreno para la ofensiva del",
+      "predicate": "preparar el terreno para la ofensiva de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1816",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1816"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'prepara el terreno para la ofensiva' va al predicado y el Ejército Libertador queda como entidad.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 784,
+        "char_end": 954,
+        "text": "1816\nManuel Rodríguez se pone al servicio de José de San Martín como espía mensajero entre Argentina y Chile y prepara el terreno para la ofensiva del Ejército Libertador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Toma",
+      "predicate": "tomar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.9,
+      "notes": "Junto a un puñado de hombres, no identificados.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 956,
+        "char_end": 1005,
+        "text": "1817\nToma Melipilla, junto a un puñado de hombres",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Terminan las actividades clandestinas de Manuel Rodríguez",
+      "predicate": "terminar sus actividades clandestinas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo principal pasa al predicado.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1007,
+        "char_end": 1156,
+        "text": "1817\n12 de febrero. Batalla de Chacabuco, triunfo patriota. Terminan las actividades clandestinas de Manuel Rodríguez, siendo incorporado al Ejército",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo incorporado al Ejército",
+      "predicate": "ser incorporado a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho fechado por la entrada; la Batalla de Chacabuco se menciona sin relación directa con Rodríguez.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1007,
+        "char_end": 1156,
+        "text": "1817\n12 de febrero. Batalla de Chacabuco, triunfo patriota. Terminan las actividades clandestinas de Manuel Rodríguez, siendo incorporado al Ejército",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "San Martín designa a Manuel Rodríguez como",
+      "predicate": "designar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1158,
+        "char_end": 1226,
+        "text": "1817\nSan Martín designa a Manuel Rodríguez como Coronel de Ejército.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "designa a Manuel Rodríguez como Coronel de Ejército",
+      "predicate": "ser designado coronel de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1817",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1817"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el cargo contiene la entidad Ejército.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1158,
+        "char_end": 1226,
+        "text": "1817\nSan Martín designa a Manuel Rodríguez como Coronel de Ejército.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "muere asesinado en",
+      "predicate": "morir asesinado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818-05-26",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1818 26 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1228,
+        "char_end": 1288,
+        "text": "1818\n26 de mayo. Manuel Rodríguez muere asesinado en Til-Til",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reasume",
+      "predicate": "reasumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el gobierno"
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1290,
+        "char_end": 1333,
+        "text": "1818\nBernardo O'Higgins reasume el gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hace aprehender a",
+      "predicate": "hacer aprehender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1335,
+        "char_end": 1384,
+        "text": "1818\nO'Higgins hace aprehender a Manuel Rodríguez",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es designado",
+      "predicate": "ser designado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818-03-23",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1818 23 de marzo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1386,
+        "char_end": 1591,
+        "text": "1818\n23 de marzo. Manuel Rodríquez es designado Director Supremo junto a Luis de la Cruz. Decreta la organización de los Husares de la Muerte, un regimiento de caballería del cual él mismo sería comandante",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es designado",
+      "predicate": "ser designado junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818-03-23",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1818 23 de marzo"
+      },
+      "confidence": 0.9,
+      "notes": "Designación conjunta con Luis de la Cruz al cargo de Director Supremo.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1386,
+        "char_end": 1591,
+        "text": "1818\n23 de marzo. Manuel Rodríquez es designado Director Supremo junto a Luis de la Cruz. Decreta la organización de los Husares de la Muerte, un regimiento de caballería del cual él mismo sería comandante",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Decreta",
+      "predicate": "decretar la organización de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818-03-23",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1818 23 de marzo"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'la organización de los Husares de la Muerte'.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1386,
+        "char_end": 1591,
+        "text": "1818\n23 de marzo. Manuel Rodríquez es designado Director Supremo junto a Luis de la Cruz. Decreta la organización de los Husares de la Muerte, un regimiento de caballería del cual él mismo sería comandante",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sería comandante",
+      "predicate": "ser comandante de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818 23 de marzo"
+      },
+      "confidence": 0.8,
+      "notes": "El texto lo afirma en futuro ('él mismo sería comandante'); el sujeto elidido es Manuel Rodríguez.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1386,
+        "char_end": 1591,
+        "text": "1818\n23 de marzo. Manuel Rodríquez es designado Director Supremo junto a Luis de la Cruz. Decreta la organización de los Husares de la Muerte, un regimiento de caballería del cual él mismo sería comandante",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 30,
+    "answered": 30,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

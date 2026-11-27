@@ -1,0 +1,3690 @@
+{
+  "source": {
+    "doc_id": "Mapudungun",
+    "article_id": "Mapudungun",
+    "title": "Mapudungun",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3594.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Mapudungun",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 22,
+        "n_chars": 4594,
+        "text_sha1": "eb9f116054725101796ec378f6635f56848cda4d"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Mapudungun_Chronology",
+        "unit_kind": "block",
+        "first_unit": 22,
+        "n_units": 11,
+        "n_chars": 1443,
+        "text_sha1": "fe2ef28d39332f504c31b594cea049bc22f2678b"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:35:08+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 33,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Mapudungun",
+      "document_digest": "d3ab6a51a70a",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "257b7b0488db1e7d8886f5c04c63dbe0",
+        "started_at": "2026-11-26T21:55:06+00:00",
+        "cost": 0.0015,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "5da8c2e1f7476988d674698aa103ae5f",
+    "failures": [
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'había 100.000 hablantes'\n{\"unit\": 16, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se estimaba que\", \"predicate\": \"estimar\", \"sujeto\": {\"entity\": \"e28\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"en 1982 había 202.000 hablantes de mapudungun en Chile\"}, \"time\": {\"value\": \"1982\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1982\"}, \"confidence\": 0.8, \"notes\": \"Subordinada de lo estimado, sin la conjunción; se atribuye a Zúñiga ('Según el lingüista Fernando Zúñiga').\"}, {\"predicate_text\": \"incluyendo los dialectos\", \"predicate\": \"ser dialecto de\", \"sujeto\": {\"entity\": \"e30\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1982\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1982\"}, \"confidence\": 0.75, \"notes\": \"El texto presenta al pehuenche como dialecto del mapudungun.\"}, {\"predicate_text\": \"incluyendo los dialectos\", \"predicate\": \"ser dialecto de\", \"sujeto\": {\"entity\": \"e31\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1982\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1982\"}, \"confidence\": 0.75, \"notes\": \"El texto presenta al huilliche como dialecto del mapudungun.\"}, {\"predicate_text\": \"había 100.000 hablantes\", \"predicate\": \"ser hablado en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e32\", \"literal\": null}, \"time\": {\"value\": \"2000\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"del año 2000\"}, \"confidence\": 0.75, \"notes\": \"El texto dice '100.000 hablantes en Argentina según sondeos del año 2000'; se normaliza como hecho de habla.\"}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "señalar {sujeto: \"Encuestas recientes\", objeto: \"existen entre 140.000 y 400.000 personas que hablan mapudungun\"}"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_not_infinitive: 'podría convertirse en'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"podría rápidamente convertirse en\", \"predicate\": \"podría convertirse en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"una lengua minoritaria\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.5, \"notes\": \"El texto lo presenta como posibilidad, no como hecho: el verbo modal 'podría' se conserva en el predicado. 'Esta lengua' se resuelve como el mapudungun (e1).\"}]}"
+      },
+      {
+        "units": [
+          26
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "configurar {sujeto: \"la alianza puelche-huilliche\", objeto: \"una red de instalaciones defensivas piemontanas\"}, 1580"
+      },
+      {
+        "units": [
+          31
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "ser publicado {sujeto: \"poesía mapuche\"}, 1938"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "prompt_tokens": 6905,
+        "cached_tokens": 0,
+        "completion_tokens": 2936,
+        "cost": 0.00150225,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "prompt_tokens": 6908,
+        "cached_tokens": 6656,
+        "completion_tokens": 4721,
+        "cost": 0.0015587880000000002,
+        "entities": 0,
+        "statements": 18,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          19,
+          20,
+          21
+        ],
+        "prompt_tokens": 6887,
+        "cached_tokens": 6656,
+        "completion_tokens": 569,
+        "cost": 0.000311298,
+        "entities": 0,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "prompt_tokens": 6911,
+        "cached_tokens": 6656,
+        "completion_tokens": 3227,
+        "cost": 0.001110858,
+        "entities": 0,
+        "statements": 21,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          19
+        ],
+        "prompt_tokens": 7130,
+        "cached_tokens": 6656,
+        "completion_tokens": 1768,
+        "cost": 0.0006928680000000001,
+        "entities": 0,
+        "statements": 7,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          26,
+          31
+        ],
+        "prompt_tokens": 7157,
+        "cached_tokens": 6656,
+        "completion_tokens": 1299,
+        "cost": 0.000554598,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 428,
+      "text": "Tal como observaron los primeros cronistas que se internaron en el territorio americano meridional, en una vasta ocupación territorial, que se extendía desde las cumbres volcánicas andinas hasta las desembocaduras de los ríos al sur del Itata, existían concentraciones poblacionales prehispánicas -como Pitrén (300 DC - 1200 DC) y Vergel (1100 DC - 1600 DC)- que compartían una misma lengua conocida como mapuzugun o mapudungun.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 430,
+      "char_end": 599,
+      "text": "A pesar de la unidad lingüística, las investigaciones que han ahondado en el desarrollo cultural del territorio mapuche reconocen algunas variaciones en las tradiciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 600,
+      "char_end": 790,
+      "text": "Estas diferencias obedecerían principalmente a las distintas experiencias humanas ocurridas en medios naturales tan diversos como la costa, la cordillera, las pampas orientales y los valles.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 791,
+      "char_end": 1022,
+      "text": "La singularidad de cada uno de estos espacios, y las diferentes formas de adaptación al medio que los grupos generan para su subsistencia, produjeron con el tiempo manifestaciones culturales diversas al interior del pueblo mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1024,
+      "char_end": 1134,
+      "text": "Antes del siglo XVI, el mapudungun era hablado hasta los territorios semiáridos atravesados por el río Choapa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1135,
+      "char_end": 1477,
+      "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1479,
+      "char_end": 1601,
+      "text": "En tiempos históricos, las comunidades que utilizaban el mapudungun como lengua franca se autodenominaban mapuche o reche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1602,
+      "char_end": 1791,
+      "text": "Más adelante estas comunidades serían conocidas por los españoles como araucanos, término que pudo tener su origen en el denominativo auka o purun auka que recibieron de parte de los incas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1792,
+      "char_end": 1980,
+      "text": "Este vocablo quechua era utilizado por los incas para referirse a aquellas poblaciones rebeldes, enemigos o salvajes, ubicadas en los confines del Tawantinsuyu durante los siglos XV y XVI.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1982,
+      "char_end": 2163,
+      "text": "La prolongada Guerra de Arauco permitió un aislamiento cultural y también lingüístico que se mantuvo hasta fines del siglo XIX, época en la que comenzó la ocupación de la Araucanía.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2164,
+      "char_end": 2302,
+      "text": "Desde entonces, progresivamente la cultura y la lengua española se internó en el territorio araucano, donde anteriormente poco se conocía.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2303,
+      "char_end": 2490,
+      "text": "El fomento y la expansión educacional desplegada en la zona, fueron ambos procesos formativos que finalmente fomentaron la incorporación del castellano y el bilingüismo entre los mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2492,
+      "char_end": 2756,
+      "text": "El estudio del mapudungun fue iniciado en el siglo XVII por el padre Luis de Valdivia y continuado más adelante por Rodolfo Lenz quien, a finales del siglo XIX publicó sus Estudios Araucanos dando inicio a una prolífica edición de trabajos sobre la lengua mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2757,
+      "char_end": 2905,
+      "text": "Decenios más tarde, el capuchino Félix José de Augusta editó la primera Gramática Araucana (1903) y el Diccionario fundamental de la lengua en 1916.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2906,
+      "char_end": 3033,
+      "text": "Tres décadas después de estas ediciones se publicó el primer glosario de topónimos escrito por Wilheim de Möesbach el año 1944.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 3035,
+      "char_end": 3413,
+      "text": "En tiempos recientes, y luego de numerosos trabajos sobre literatura oral en mapudungun divulgados desde la década de los setenta, Adalberto Salas publicó Lingüística mapuche y El mapuche o araucano, texto que además de una importante antología de cuentos, contiene traducciones bilingües al inglés y español de gran importancia para la docencia y difusión de la lengua mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3415,
+      "char_end": 3631,
+      "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3632,
+      "char_end": 3824,
+      "text": "Encuestas recientes señalan que existen entre 140.000 y 400.000 personas que hablan mapudungun, dependiendo de qué significa ser hablante y de cuántas personas se autoidentifican como mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3825,
+      "char_end": 3956,
+      "text": "Según el mismo autor, el diagnóstico superficial vislumbra una notoria disminución en la importancia y la vitalidad del mapudungun.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3957,
+      "char_end": 4104,
+      "text": "Todo apunta a que esta lengua podría rápidamente convertirse en una lengua minoritaria al ser abandonada por un número sustancial de sus hablantes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 4105,
+      "char_end": 4493,
+      "text": "Por esta razón, junto al deber del Estado y las entidades privadas de fomentar el habla y el estudio del mapudungun en ciertas situaciones y contextos sociales específicos, el gran desafío planteado por la situación actual de esta lengua dice relación con el desarrollo de métodos mediante los cuales los especialistas promuevan el habla del mapudungun entre padres parlantes y sus hijos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 4494,
+      "char_end": 4593,
+      "text": "De esta forma la lengua sería conservada en vigencia al ser traspasada de generación en generación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 181,
+      "text": "0300\nPoblaciones asentadas al sur del río Biobío, desde el mar hasta la provincia de Neuquén y río Negro, utilizaban como ofrenda funeraria una alfarería monocroma denominada Pitrén",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 183,
+      "char_end": 366,
+      "text": "1100\nEntre los ríos Biobío y Toltén, grupos agroalfareros con contactos andinos septentrionales elaboran una nueva cerámica de pintura blanca decorada con rojo conocida como El Vergel",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 368,
+      "char_end": 499,
+      "text": "1300\nEn la actual localidad de Lumaco se inicia la construcción de cuel, enormes construcciones ceremoniales en forma de montículos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 501,
+      "char_end": 573,
+      "text": "1574\nSe publica el poema épico La Araucana de Alonso de Ercilla y Zúñiga",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 575,
+      "char_end": 740,
+      "text": "1580\nSe desarrolla la guerra del malal en la cual la alianza puelche-huilliche configura una red de instalaciones defensivas piemontanas desde Villlarrica al Riñihue",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 742,
+      "char_end": 831,
+      "text": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Biobío",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 833,
+      "char_end": 946,
+      "text": "1766\nSe produce una gran rebelión de los mapuche debido a la oposición que generó la idea de reducirlos a pueblos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 948,
+      "char_end": 1064,
+      "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1066,
+      "char_end": 1186,
+      "text": "1910\nRodolfo Lenz publica el Diccionario etimológico de las voces chilenas derivadas de las lenguas indígenas americanas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1188,
+      "char_end": 1251,
+      "text": "1938\nSe publica poesía mapuche en el periódico La voz de Arauco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1253,
+      "char_end": 1442,
+      "text": "1990\nLeonel Lienlaf recibe el Premio Municipal de Literatura de Santiago por su libro Se ha despertado el ave de mi corazón. Se convierte en el primer poeta mapuche que recibe este galardón",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "mapuzugun",
+      "type": "OTHER",
+      "forms": [
+        "mapuzugun",
+        "mapudungun",
+        "esta lengua",
+        "la lengua mapuche",
+        "lengua franca"
+      ],
+      "known_as": "mapudungun",
+      "description": "Lengua del pueblo mapuche, hablada en el centro sur de Chile y Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Pitrén",
+      "type": "EVENT",
+      "forms": [
+        "Pitrén"
+      ],
+      "known_as": null,
+      "description": "Complejo cultural prehispánico del sur de Chile, caracterizado por alfarería monocroma.",
+      "time": {
+        "value": "0300/1200",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "300 DC - 1200 DC"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Vergel",
+      "type": "EVENT",
+      "forms": [
+        "Vergel",
+        "El Vergel"
+      ],
+      "known_as": null,
+      "description": "Complejo cultural agroalfarero con cerámica decorada en blanco y rojo, entre los ríos Biobío y Toltén.",
+      "time": {
+        "value": "1100/1600",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1100 DC - 1600 DC"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "río Choapa",
+      "type": "PLACE",
+      "forms": [
+        "río Choapa"
+      ],
+      "known_as": null,
+      "description": "Río del norte de Chile, límite septentrional histórico del mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Aconcagua",
+      "type": "PLACE",
+      "forms": [
+        "el Aconcagua"
+      ],
+      "known_as": null,
+      "description": "Valle y río de Chile central.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Maipo",
+      "type": "PLACE",
+      "forms": [
+        "el Maipo"
+      ],
+      "known_as": null,
+      "description": "Valle y río de Chile central.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Mapocho",
+      "type": "PLACE",
+      "forms": [
+        "el Mapocho"
+      ],
+      "known_as": null,
+      "description": "Río de Chile central.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Cachapoal",
+      "type": "PLACE",
+      "forms": [
+        "el Cachapoal"
+      ],
+      "known_as": null,
+      "description": "Valle y río de Chile central.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Maule",
+      "type": "PLACE",
+      "forms": [
+        "el Maule"
+      ],
+      "known_as": null,
+      "description": "Valle y río de Chile central.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "isla grande de Chiloé"
+      ],
+      "known_as": null,
+      "description": "Isla grande del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "mapuche",
+      "type": "OTHER",
+      "forms": [
+        "mapuche",
+        "reche",
+        "pueblo mapuche"
+      ],
+      "known_as": null,
+      "description": "Pueblo indígena del centro sur de Chile y Argentina que habla el mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "araucanos",
+      "type": "OTHER",
+      "forms": [
+        "araucanos"
+      ],
+      "known_as": null,
+      "description": "Denominación dada por los españoles a los mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "incas",
+      "type": "ORG",
+      "forms": [
+        "los incas"
+      ],
+      "known_as": null,
+      "description": "Pueblo y estado andino que denominaba auka a las poblaciones rebeldes de sus confines.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Tawantinsuyu",
+      "type": "PLACE",
+      "forms": [
+        "Tawantinsuyu"
+      ],
+      "known_as": null,
+      "description": "Denominación quechua del territorio del imperio inca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Guerra de Arauco",
+      "type": "EVENT",
+      "forms": [
+        "Guerra de Arauco"
+      ],
+      "known_as": null,
+      "description": "Prolongado conflicto entre mapuche y españoles en la Araucanía.",
+      "time": {
+        "value": "XVI/XIX",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Araucanía",
+      "type": "PLACE",
+      "forms": [
+        "Araucanía",
+        "territorio araucano"
+      ],
+      "known_as": null,
+      "description": "Territorio mapuche del sur de Chile, ocupado por el Estado chileno a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Luis de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "el padre Luis de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Misionero jesuita que inició el estudio del mapudungun en el siglo XVII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Rodolfo Lenz",
+      "type": "PERSON",
+      "forms": [
+        "Rodolfo Lenz"
+      ],
+      "known_as": null,
+      "description": "Lingüista alemán-chileno que estudió el mapudungun a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Estudios Araucanos",
+      "type": "WORK",
+      "forms": [
+        "Estudios Araucanos"
+      ],
+      "known_as": null,
+      "description": "Publicación de Rodolfo Lenz sobre la lengua mapuche.",
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Félix José de Augusta",
+      "type": "PERSON",
+      "forms": [
+        "el capuchino Félix José de Augusta"
+      ],
+      "known_as": null,
+      "description": "Misionero capuchino que editó la primera gramática y un diccionario del mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Gramática Araucana",
+      "type": "WORK",
+      "forms": [
+        "Gramática Araucana"
+      ],
+      "known_as": null,
+      "description": "Primera gramática del mapudungun, editada por Félix José de Augusta.",
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Diccionario fundamental de la lengua",
+      "type": "WORK",
+      "forms": [
+        "Diccionario fundamental de la lengua"
+      ],
+      "known_as": null,
+      "description": "Diccionario del mapudungun editado por Félix José de Augusta.",
+      "time": {
+        "value": "1916",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1916"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Wilheim de Möesbach",
+      "type": "PERSON",
+      "forms": [
+        "Wilheim de Möesbach"
+      ],
+      "known_as": null,
+      "description": "Misionero capuchino autor del primer glosario de topónimos mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "glosario de topónimos",
+      "type": "WORK",
+      "forms": [
+        "primer glosario de topónimos"
+      ],
+      "known_as": null,
+      "description": "Glosario de topónimos mapuche escrito por Wilheim de Möesbach.",
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el año 1944"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Adalberto Salas",
+      "type": "PERSON",
+      "forms": [
+        "Adalberto Salas"
+      ],
+      "known_as": null,
+      "description": "Lingüista chileno especialista en mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Lingüística mapuche",
+      "type": "WORK",
+      "forms": [
+        "Lingüística mapuche"
+      ],
+      "known_as": null,
+      "description": "Obra de Adalberto Salas sobre la lengua mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "El mapuche o araucano",
+      "type": "WORK",
+      "forms": [
+        "El mapuche o araucano"
+      ],
+      "known_as": null,
+      "description": "Texto de Adalberto Salas con antología de cuentos y traducciones bilingües.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Fernando Zúñiga",
+      "type": "PERSON",
+      "forms": [
+        "el lingüista Fernando Zúñiga"
+      ],
+      "known_as": null,
+      "description": "Lingüista que estimó el número de hablantes de mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "centro sur de Chile"
+      ],
+      "known_as": null,
+      "description": "País del cono sur americano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "pehuenche",
+      "type": "OTHER",
+      "forms": [
+        "pehuenche"
+      ],
+      "known_as": null,
+      "description": "Dialecto del mapudungun hablado en la zona cordillerana.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "huilliche",
+      "type": "OTHER",
+      "forms": [
+        "huilliche"
+      ],
+      "known_as": null,
+      "description": "Dialecto del mapudungun hablado en el sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina",
+        "pampas orientales"
+      ],
+      "known_as": null,
+      "description": "País donde también se habla mapudungun.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "río Biobío",
+      "type": "PLACE",
+      "forms": [
+        "río Biobío",
+        "Biobío",
+        "al sur del Biobío"
+      ],
+      "known_as": null,
+      "description": "Río del sur de Chile, límite histórico relevante.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Neuquén",
+      "type": "PLACE",
+      "forms": [
+        "provincia de Neuquén"
+      ],
+      "known_as": null,
+      "description": "Provincia argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e35",
+      "name": "río Negro",
+      "type": "PLACE",
+      "forms": [
+        "río Negro"
+      ],
+      "known_as": null,
+      "description": "Provincia argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e36",
+      "name": "río Toltén",
+      "type": "PLACE",
+      "forms": [
+        "Toltén"
+      ],
+      "known_as": null,
+      "description": "Río del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Toltén'"
+      ]
+    },
+    {
+      "id": "e37",
+      "name": "Lumaco",
+      "type": "PLACE",
+      "forms": [
+        "Lumaco"
+      ],
+      "known_as": null,
+      "description": "Localidad de Chile donde se construyeron cuel.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "cuel",
+      "type": "OTHER",
+      "forms": [
+        "cuel"
+      ],
+      "known_as": null,
+      "description": "Construcciones ceremoniales mapuche en forma de montículos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "La Araucana",
+      "type": "WORK",
+      "forms": [
+        "La Araucana"
+      ],
+      "known_as": null,
+      "description": "Poema épico de Alonso de Ercilla y Zúñiga.",
+      "time": {
+        "value": "1574",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1574"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Alonso de Ercilla y Zúñiga",
+      "type": "PERSON",
+      "forms": [
+        "Alonso de Ercilla y Zúñiga"
+      ],
+      "known_as": null,
+      "description": "Poeta español autor de La Araucana.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "guerra del malal",
+      "type": "EVENT",
+      "forms": [
+        "guerra del malal"
+      ],
+      "known_as": null,
+      "description": "Conflicto de 1580 en que la alianza puelche-huilliche configuró instalaciones defensivas piemontanas.",
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Villarrica",
+      "type": "PLACE",
+      "forms": [
+        "Villlarrica"
+      ],
+      "known_as": null,
+      "description": "Localidad del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Villarrica'"
+      ]
+    },
+    {
+      "id": "e43",
+      "name": "Riñihue",
+      "type": "PLACE",
+      "forms": [
+        "Riñihue"
+      ],
+      "known_as": null,
+      "description": "Localidad del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Alzamiento general mapuche",
+      "type": "EVENT",
+      "forms": [
+        "Alzamiento general mapuche"
+      ],
+      "known_as": null,
+      "description": "Levantamiento mapuche de 1598 con destrucción de las ciudades españolas al sur del Biobío.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "rebelión mapuche de 1766",
+      "type": "EVENT",
+      "forms": [
+        "gran rebelión de los mapuche"
+      ],
+      "known_as": null,
+      "description": "Rebelión mapuche por oposición a ser reducidos a pueblos.",
+      "time": {
+        "value": "1766",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1766"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'rebelión mapuche de 1766'"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "tercer remate de tierras mapuche",
+      "type": "EVENT",
+      "forms": [
+        "tercer remate de tierras mapuche"
+      ],
+      "known_as": null,
+      "description": "Remate de tierras mapuche de Lumaco, Purén y Los Sauces hasta el Malleco.",
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "Purén",
+      "type": "PLACE",
+      "forms": [
+        "Purén"
+      ],
+      "known_as": null,
+      "description": "Localidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Los Sauces",
+      "type": "PLACE",
+      "forms": [
+        "Los Sauces"
+      ],
+      "known_as": null,
+      "description": "Localidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "río Malleco",
+      "type": "PLACE",
+      "forms": [
+        "Malleco"
+      ],
+      "known_as": null,
+      "description": "Río del sur de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Malleco'"
+      ]
+    },
+    {
+      "id": "e50",
+      "name": "Diccionario etimológico de las voces chilenas derivadas de las lenguas indígenas americanas",
+      "type": "WORK",
+      "forms": [
+        "Diccionario etimológico de las voces chilenas derivadas de las lenguas indígenas americanas"
+      ],
+      "known_as": null,
+      "description": "Obra de Rodolfo Lenz publicada en 1910.",
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "La voz de Arauco",
+      "type": "WORK",
+      "forms": [
+        "periódico La voz de Arauco"
+      ],
+      "known_as": null,
+      "description": "Periódico donde se publicó poesía mapuche en 1938.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "Leonel Lienlaf",
+      "type": "PERSON",
+      "forms": [
+        "Leonel Lienlaf"
+      ],
+      "known_as": null,
+      "description": "Poeta mapuche, primer poeta mapuche en recibir el Premio Municipal de Literatura de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e53",
+      "name": "Premio Municipal de Literatura de Santiago",
+      "type": "OTHER",
+      "forms": [
+        "Premio Municipal de Literatura de Santiago",
+        "galardón"
+      ],
+      "known_as": null,
+      "description": "Premio literario de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "Se ha despertado el ave de mi corazón",
+      "type": "WORK",
+      "forms": [
+        "Se ha despertado el ave de mi corazón"
+      ],
+      "known_as": null,
+      "description": "Libro de Leonel Lienlaf.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "compartían",
+      "predicate": "compartir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "300/1200",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Pitrén (300 DC - 1200 DC)"
+      },
+      "confidence": 0.9,
+      "notes": "Las concentraciones poblacionales Pitrén compartían la lengua mapuzugun.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 428,
+        "text": "Tal como observaron los primeros cronistas que se internaron en el territorio americano meridional, en una vasta ocupación territorial, que se extendía desde las cumbres volcánicas andinas hasta las desembocaduras de los ríos al sur del Itata, existían concentraciones poblacionales prehispánicas -como Pitrén (300 DC - 1200 DC) y Vergel (1100 DC - 1600 DC)- que compartían una misma lengua conocida como mapuzugun o mapudungun.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: value '300/1200' does not match the period format"
+      ]
+    },
+    {
+      "predicate_text": "compartían",
+      "predicate": "compartir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1100/1600",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Vergel (1100 DC - 1600 DC)"
+      },
+      "confidence": 0.9,
+      "notes": "Las concentraciones poblacionales Vergel compartían la lengua mapuzugun.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 428,
+        "text": "Tal como observaron los primeros cronistas que se internaron en el territorio americano meridional, en una vasta ocupación territorial, que se extendía desde las cumbres volcánicas andinas hasta las desembocaduras de los ríos al sur del Itata, existían concentraciones poblacionales prehispánicas -como Pitrén (300 DC - 1200 DC) y Vergel (1100 DC - 1600 DC)- que compartían una misma lengua conocida como mapuzugun o mapudungun.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era hablado",
+      "predicate": "ser hablado hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "Antes del siglo XVI"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1024,
+        "char_end": 1134,
+        "text": "Antes del siglo XVI, el mapudungun era hablado hasta los territorios semiáridos atravesados por el río Choapa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraba",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La extensión de la lengua abarcaba los valles listados; una tripleta por cada valle.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraba",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraba",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraba",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraba",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abarcando",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Abarcaba todo el centro sur de Chile.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abarcando",
+      "predicate": "abarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Hasta llegar a la isla grande de Chiloé.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1135,
+        "char_end": 1477,
+        "text": "Aunque hasta hoy se discute sobre las familias lingüísticas y la procedencia de esta lengua, se cree que su extensión involucraba la serie de valles fértiles que descendían desde los Andes hacia el sur: el Aconcagua, el Maipo, el Mapocho, el Cachapoal y el Maule, abarcando todo el centro sur de Chile hasta llegar a la isla grande de Chiloé.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "utilizaban",
+      "predicate": "utilizar como lengua franca",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Las comunidades que utilizaban el mapudungun se autodenominaban mapuche o reche; la autodenominación se omite porque el objeto sería la propia entidad e11.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1479,
+        "char_end": 1601,
+        "text": "En tiempos históricos, las comunidades que utilizaban el mapudungun como lengua franca se autodenominaban mapuche o reche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "serían conocidas",
+      "predicate": "ser conocido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Las comunidades mapuche serían conocidas por los españoles como araucanos.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1602,
+        "char_end": 1791,
+        "text": "Más adelante estas comunidades serían conocidas por los españoles como araucanos, término que pudo tener su origen en el denominativo auka o purun auka que recibieron de parte de los incas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pudo tener su origen",
+      "predicate": "tener su origen en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "auka o purun auka"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El texto lo presenta como posibilidad ('pudo tener'); se conserva el modal en predicate_text.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1602,
+        "char_end": 1791,
+        "text": "Más adelante estas comunidades serían conocidas por los españoles como araucanos, término que pudo tener su origen en el denominativo auka o purun auka que recibieron de parte de los incas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibieron",
+      "predicate": "recibir de parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El denominativo auka o purun auka que recibieron de parte de los incas.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1602,
+        "char_end": 1791,
+        "text": "Más adelante estas comunidades serían conocidas por los españoles como araucanos, término que pudo tener su origen en el denominativo auka o purun auka que recibieron de parte de los incas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era utilizado",
+      "predicate": "utilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "vocablo quechua"
+        }
+      ],
+      "time": {
+        "value": "XV/XVI",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "durante los siglos XV y XVI"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente escrita en activa: los incas utilizaban el vocablo quechua.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1792,
+        "char_end": 1980,
+        "text": "Este vocablo quechua era utilizado por los incas para referirse a aquellas poblaciones rebeldes, enemigos o salvajes, ubicadas en los confines del Tawantinsuyu durante los siglos XV y XVI.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era utilizado",
+      "predicate": "referirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "aquellas poblaciones rebeldes, enemigos o salvajes"
+        }
+      ],
+      "time": {
+        "value": "XV/XVI",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "durante los siglos XV y XVI"
+      },
+      "confidence": 0.7,
+      "notes": "Los incas usaban el vocablo para referirse a esas poblaciones, ubicadas en los confines del Tawantinsuyu.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1792,
+        "char_end": 1980,
+        "text": "Este vocablo quechua era utilizado por los incas para referirse a aquellas poblaciones rebeldes, enemigos o salvajes, ubicadas en los confines del Tawantinsuyu durante los siglos XV y XVI.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permitió",
+      "predicate": "permitir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un aislamiento cultural y también lingüístico"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1982,
+        "char_end": 2163,
+        "text": "La prolongada Guerra de Arauco permitió un aislamiento cultural y también lingüístico que se mantuvo hasta fines del siglo XIX, época en la que comenzó la ocupación de la Araucanía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó la ocupación de la Araucanía",
+      "predicate": "ser ocupado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "fines del siglo XIX"
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo 'ocupación' pasa al predicado y la Araucanía queda como participante; la fecha se toma de 'fines del siglo XIX' en la misma unidad.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1982,
+        "char_end": 2163,
+        "text": "La prolongada Guerra de Arauco permitió un aislamiento cultural y también lingüístico que se mantuvo hasta fines del siglo XIX, época en la que comenzó la ocupación de la Araucanía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se internó en",
+      "predicate": "internarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la cultura y la lengua española"
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.8,
+      "notes": "'Desde entonces' remite a fines del siglo XIX mencionado en la unidad anterior.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2164,
+        "char_end": 2302,
+        "text": "Desde entonces, progresivamente la cultura y la lengua española se internó en el territorio araucano, donde anteriormente poco se conocía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fomentaron",
+      "predicate": "fomentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El fomento y la expansión educacional"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la incorporación del castellano"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2303,
+        "char_end": 2490,
+        "text": "El fomento y la expansión educacional desplegada en la zona, fueron ambos procesos formativos que finalmente fomentaron la incorporación del castellano y el bilingüismo entre los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "fomentaron",
+      "predicate": "fomentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El fomento y la expansión educacional"
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El bilingüismo es 'entre los mapuche'; el grupo étnico queda como participante.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2303,
+        "char_end": 2490,
+        "text": "El fomento y la expansión educacional desplegada en la zona, fueron ambos procesos formativos que finalmente fomentaron la incorporación del castellano y el bilingüismo entre los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue iniciado",
+      "predicate": "iniciar el estudio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "en el siglo XVII"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: el iniciador es el sujeto de la tripleta activa.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2492,
+        "char_end": 2756,
+        "text": "El estudio del mapudungun fue iniciado en el siglo XVII por el padre Luis de Valdivia y continuado más adelante por Rodolfo Lenz quien, a finales del siglo XIX publicó sus Estudios Araucanos dando inicio a una prolífica edición de trabajos sobre la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuado",
+      "predicate": "continuar el estudio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "a finales del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": "El estudio del mapudungun, elidido, es el objeto; la fecha viene de 'a finales del siglo XIX'.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2492,
+        "char_end": 2756,
+        "text": "El estudio del mapudungun fue iniciado en el siglo XVII por el padre Luis de Valdivia y continuado más adelante por Rodolfo Lenz quien, a finales del siglo XIX publicó sus Estudios Araucanos dando inicio a una prolífica edición de trabajos sobre la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "a finales del siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2492,
+        "char_end": 2756,
+        "text": "El estudio del mapudungun fue iniciado en el siglo XVII por el padre Luis de Valdivia y continuado más adelante por Rodolfo Lenz quien, a finales del siglo XIX publicó sus Estudios Araucanos dando inicio a una prolífica edición de trabajos sobre la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dando inicio a",
+      "predicate": "dar inicio a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una prolífica edición de trabajos sobre"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": "a finales del siglo XIX"
+      },
+      "confidence": 0.7,
+      "notes": "El literal se trunca antes de 'la lengua mapuche', forma del inventario (e1).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2492,
+        "char_end": 2756,
+        "text": "El estudio del mapudungun fue iniciado en el siglo XVII por el padre Luis de Valdivia y continuado más adelante por Rodolfo Lenz quien, a finales del siglo XIX publicó sus Estudios Araucanos dando inicio a una prolífica edición de trabajos sobre la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editó",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1903)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2757,
+        "char_end": 2905,
+        "text": "Decenios más tarde, el capuchino Félix José de Augusta editó la primera Gramática Araucana (1903) y el Diccionario fundamental de la lengua en 1916.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editó",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1916",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1916"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2757,
+        "char_end": 2905,
+        "text": "Decenios más tarde, el capuchino Félix José de Augusta editó la primera Gramática Araucana (1903) y el Diccionario fundamental de la lengua en 1916.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrito por",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el año 1944"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente convertida en activa.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2906,
+        "char_end": 3033,
+        "text": "Tres décadas después de estas ediciones se publicó el primer glosario de topónimos escrito por Wilheim de Möesbach el año 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se publicó",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el año 1944"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2906,
+        "char_end": 3033,
+        "text": "Tres décadas después de estas ediciones se publicó el primer glosario de topónimos escrito por Wilheim de Möesbach el año 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La 'década de los setenta' se refiere a los trabajos de literatura oral, no fechable con certeza para esta obra.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3035,
+        "char_end": 3413,
+        "text": "En tiempos recientes, y luego de numerosos trabajos sobre literatura oral en mapudungun divulgados desde la década de los setenta, Adalberto Salas publicó Lingüística mapuche y El mapuche o araucano, texto que además de una importante antología de cuentos, contiene traducciones bilingües al inglés y español de gran importancia para la docencia y difusión de la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3035,
+        "char_end": 3413,
+        "text": "En tiempos recientes, y luego de numerosos trabajos sobre literatura oral en mapudungun divulgados desde la década de los setenta, Adalberto Salas publicó Lingüística mapuche y El mapuche o araucano, texto que además de una importante antología de cuentos, contiene traducciones bilingües al inglés y español de gran importancia para la docencia y difusión de la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contiene",
+      "predicate": "contener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una importante antología de cuentos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3035,
+        "char_end": 3413,
+        "text": "En tiempos recientes, y luego de numerosos trabajos sobre literatura oral en mapudungun divulgados desde la década de los setenta, Adalberto Salas publicó Lingüística mapuche y El mapuche o araucano, texto que además de una importante antología de cuentos, contiene traducciones bilingües al inglés y español de gran importancia para la docencia y difusión de la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contiene",
+      "predicate": "contener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "traducciones bilingües al inglés y español"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 3035,
+        "char_end": 3413,
+        "text": "En tiempos recientes, y luego de numerosos trabajos sobre literatura oral en mapudungun divulgados desde la década de los setenta, Adalberto Salas publicó Lingüística mapuche y El mapuche o araucano, texto que además de una importante antología de cuentos, contiene traducciones bilingües al inglés y español de gran importancia para la docencia y difusión de la lengua mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se estimaba que",
+      "predicate": "estimar la existencia de hablantes de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1982",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1982"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'hablantes de mapudungun' pasa al predicado y la entidad e1 queda como argumento; la cifra 202.000 queda fuera por ser cantidad.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3415,
+        "char_end": 3631,
+        "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había 202.000 hablantes de mapudungun en Chile",
+      "predicate": "ser hablado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1982",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1982"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho implícito en la estimación de Zúñiga: el mapudungun se hablaba en Chile.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3415,
+        "char_end": 3631,
+        "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluyendo",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1982",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1982"
+      },
+      "confidence": 0.8,
+      "notes": "Los hablantes contados incluyen el dialecto pehuenche.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3415,
+        "char_end": 3631,
+        "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluyendo",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1982",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1982"
+      },
+      "confidence": 0.8,
+      "notes": "Los hablantes contados incluyen el dialecto huilliche.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3415,
+        "char_end": 3631,
+        "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había 100.000 hablantes",
+      "predicate": "ser hablado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2000",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "del año 2000"
+      },
+      "confidence": 0.85,
+      "notes": "100.000 hablantes en Argentina según sondeos del año 2000.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3415,
+        "char_end": 3631,
+        "text": "Según el lingüista Fernando Zúñiga, se estimaba que en 1982 había 202.000 hablantes de mapudungun en Chile, incluyendo los dialectos pehuenche y huilliche, y 100.000 hablantes en Argentina según sondeos del año 2000.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'había 100.000 hablantes'"
+      ]
+    },
+    {
+      "predicate_text": "señalan que existen entre 140.000 y 400.000 personas que hablan mapudungun",
+      "predicate": "señalar la existencia de hablantes de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Encuestas recientes"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Corrección aplicada: regla 4; 'Encuestas recientes' no es entidad y queda como literal sujeto, pero e1 (mapudungun) es participante como argumento del predicado; las cifras 140.000-400.000 son cantidades y no se extraen.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3632,
+        "char_end": 3824,
+        "text": "Encuestas recientes señalan que existen entre 140.000 y 400.000 personas que hablan mapudungun, dependiendo de qué significa ser hablante y de cuántas personas se autoidentifican como mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vislumbra",
+      "predicate": "vislumbrar una disminución en la vitalidad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo 'disminución en la importancia y la vitalidad' pasa al predicado; 'el mismo autor' remite a Fernando Zúñiga.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3825,
+        "char_end": 3956,
+        "text": "Según el mismo autor, el diagnóstico superficial vislumbra una notoria disminución en la importancia y la vitalidad del mapudungun.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vislumbra una notoria disminución en la importancia y la vitalidad del mapudungun",
+      "predicate": "vislumbrar una disminución en la importancia y la vitalidad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "'el mismo autor' se resuelve como Fernando Zúñiga (e28), mencionado en la unidad 16; regla 4: la entidad e1 va como argumento y el sustantivo rector pasa al predicado.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3957,
+        "char_end": 4104,
+        "text": "Todo apunta a que esta lengua podría rápidamente convertirse en una lengua minoritaria al ser abandonada por un número sustancial de sus hablantes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'vislumbra una notoria disminución en la importancia y la vitalidad del mapudungun'"
+      ]
+    },
+    {
+      "predicate_text": "utilizaban como ofrenda funeraria una alfarería monocroma denominada Pitrén",
+      "predicate": "utilizar como ofrenda funeraria",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Poblaciones asentadas al sur del río Biobío, desde el mar hasta la provincia de Neuquén y río Negro"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0300",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0300"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: las poblaciones descritas en la entrada.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 181,
+        "text": "0300\nPoblaciones asentadas al sur del río Biobío, desde el mar hasta la provincia de Neuquén y río Negro, utilizaban como ofrenda funeraria una alfarería monocroma denominada Pitrén",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e33",
+        "e34",
+        "e35"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asentadas",
+      "predicate": "estar asentado al sur de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Poblaciones"
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "0300",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "0300"
+      },
+      "confidence": 0.7,
+      "notes": "Ubicación de las poblaciones descritas.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 181,
+        "text": "0300\nPoblaciones asentadas al sur del río Biobío, desde el mar hasta la provincia de Neuquén y río Negro, utilizaban como ofrenda funeraria una alfarería monocroma denominada Pitrén",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "elaboran una nueva cerámica de pintura blanca decorada con rojo conocida como El Vergel",
+      "predicate": "elaborar la cerámica conocida como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "grupos agroalfareros con contactos andinos septentrionales"
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1100",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1100"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 366,
+        "text": "1100\nEntre los ríos Biobío y Toltén, grupos agroalfareros con contactos andinos septentrionales elaboran una nueva cerámica de pintura blanca decorada con rojo conocida como El Vergel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "elaboran",
+      "predicate": "estar entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "grupos agroalfareros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1100",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1100"
+      },
+      "confidence": 0.6,
+      "notes": "Ubicación entre los ríos Biobío y Toltén; solo se une al Biobío por falta de entidad del Toltén aparte de e36.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 366,
+        "text": "1100\nEntre los ríos Biobío y Toltén, grupos agroalfareros con contactos andinos septentrionales elaboran una nueva cerámica de pintura blanca decorada con rojo conocida como El Vergel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "elaboran",
+      "predicate": "estar entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "grupos agroalfareros"
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1100",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1100"
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 366,
+        "text": "1100\nEntre los ríos Biobío y Toltén, grupos agroalfareros con contactos andinos septentrionales elaboran una nueva cerámica de pintura blanca decorada con rojo conocida como El Vergel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se inicia la construcción de cuel",
+      "predicate": "iniciar la construcción de",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1300",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1300"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto impersonal; el hecho se une a la entidad cuel.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 368,
+        "char_end": 499,
+        "text": "1300\nEn la actual localidad de Lumaco se inicia la construcción de cuel, enormes construcciones ceremoniales en forma de montículos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se inicia",
+      "predicate": "iniciar la construcción en",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1300",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1300"
+      },
+      "confidence": 0.7,
+      "notes": "Lugar de la construcción: la actual localidad de Lumaco.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 368,
+        "char_end": 499,
+        "text": "1300\nEn la actual localidad de Lumaco se inicia la construcción de cuel, enormes construcciones ceremoniales en forma de montículos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1574",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1574"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 501,
+        "char_end": 573,
+        "text": "1574\nSe publica el poema épico La Araucana de Alonso de Ercilla y Zúñiga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica el poema épico La Araucana de Alonso de Ercilla y Zúñiga",
+      "predicate": "ser autor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1574",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1574"
+      },
+      "confidence": 0.9,
+      "notes": "Autoría implícita en la fórmula 'de Alonso de Ercilla y Zúñiga'.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 501,
+        "char_end": 573,
+        "text": "1574\nSe publica el poema épico La Araucana de Alonso de Ercilla y Zúñiga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se desarrolla",
+      "predicate": "desarrollarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 575,
+        "char_end": 740,
+        "text": "1580\nSe desarrolla la guerra del malal en la cual la alianza puelche-huilliche configura una red de instalaciones defensivas piemontanas desde Villlarrica al Riñihue",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "configura",
+      "predicate": "configurar una red de instalaciones defensivas piemontanas desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto 'la alianza puelche-huilliche' no es entidad; por la regla 4 se resuelve a su componente del inventario, e31 (huilliche); 'puelche' no está en el inventario y se pierde del sujeto, lo que se anota.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 575,
+        "char_end": 740,
+        "text": "1580\nSe desarrolla la guerra del malal en la cual la alianza puelche-huilliche configura una red de instalaciones defensivas piemontanas desde Villlarrica al Riñihue",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "configura",
+      "predicate": "configurar una red de instalaciones defensivas piemontanas hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1580",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1580"
+      },
+      "confidence": 0.8,
+      "notes": "Mismo sujeto resuelto a e31; 'desde Villlarrica al Riñihue' se reparte en dos tripletas, una por cada lugar.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 575,
+        "char_end": 740,
+        "text": "1580\nSe desarrolla la guerra del malal en la cual la alianza puelche-huilliche configura una red de instalaciones defensivas piemontanas desde Villlarrica al Riñihue",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'hasta'"
+      ]
+    },
+    {
+      "predicate_text": "Alzamiento general mapuche y destrucción de las ciudades españolas al sur del Biobío",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las ciudades españolas"
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.85,
+      "notes": "Las ciudades destruidas estaban al sur del Biobío; el lugar queda en el literal por no ser una entidad del inventario.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 742,
+        "char_end": 831,
+        "text": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Biobío",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se produce",
+      "predicate": "producirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1766",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1766"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 833,
+        "char_end": 946,
+        "text": "1766\nSe produce una gran rebelión de los mapuche debido a la oposición que generó la idea de reducirlos a pueblos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "generó la idea de reducirlos a pueblos",
+      "predicate": "generar oposición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la idea de reducirlos a pueblos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1766",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1766"
+      },
+      "confidence": 0.7,
+      "notes": "La idea de reducción generó la oposición que motivó la rebelión.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 833,
+        "char_end": 946,
+        "text": "1766\nSe produce una gran rebelión de los mapuche debido a la oposición que generó la idea de reducirlos a pueblos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se realiza",
+      "predicate": "ser realizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 948,
+        "char_end": 1064,
+        "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "correspondientes a",
+      "predicate": "corresponder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.85,
+      "notes": "Tierras correspondientes a Lumaco, Purén y Los Sauces hasta el Malleco; una tripleta por cada lugar.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 948,
+        "char_end": 1064,
+        "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "correspondientes a",
+      "predicate": "corresponder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 948,
+        "char_end": 1064,
+        "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "correspondientes a",
+      "predicate": "corresponder a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 948,
+        "char_end": 1064,
+        "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "hasta el Malleco",
+      "predicate": "extenderse hasta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1878",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1878"
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 948,
+        "char_end": 1064,
+        "text": "1878\nSe realiza el tercer remate de tierras mapuche, correspondientes a Lumaco, Purén, y Los Sauces hasta el Malleco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1066,
+        "char_end": 1186,
+        "text": "1910\nRodolfo Lenz publica el Diccionario etimológico de las voces chilenas derivadas de las lenguas indígenas americanas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica poesía",
+      "predicate": "ser publicado poesía",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'poesía mapuche' contiene la entidad e11 (mapuche); el sustantivo 'poesía' pasa al predicado y la entidad queda como sujeto.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1251,
+        "text": "1938\nSe publica poesía mapuche en el periódico La voz de Arauco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica poesía",
+      "predicate": "ser publicado poesía en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e51",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.85,
+      "notes": "Mismo hecho con el medio de publicación, e51 (periódico La voz de Arauco).",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1251,
+        "text": "1938\nSe publica poesía mapuche en el periódico La voz de Arauco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e53",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1253,
+        "char_end": 1442,
+        "text": "1990\nLeonel Lienlaf recibe el Premio Municipal de Literatura de Santiago por su libro Se ha despertado el ave de mi corazón. Se convierte en el primer poeta mapuche que recibe este galardón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recibe el Premio Municipal de Literatura de Santiago por su libro",
+      "predicate": "recibir por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e54",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.85,
+      "notes": "El premio fue recibido por su libro Se ha despertado el ave de mi corazón.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1253,
+        "char_end": 1442,
+        "text": "1990\nLeonel Lienlaf recibe el Premio Municipal de Literatura de Santiago por su libro Se ha despertado el ave de mi corazón. Se convierte en el primer poeta mapuche que recibe este galardón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se convierte en el primer poeta mapuche que recibe este galardón",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e52",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer poeta mapuche que recibe este galardón"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.9,
+      "notes": "El literal contiene la referencia al galardón (e53); se mantiene como literal por ser una descripción con relativo.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1253,
+        "char_end": 1442,
+        "text": "1990\nLeonel Lienlaf recibe el Premio Municipal de Literatura de Santiago por su libro Se ha despertado el ave de mi corazón. Se convierte en el primer poeta mapuche que recibe este galardón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e11",
+        "e53"
+      ],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 33,
+    "answered": 33,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      17,
+      26,
+      31
+    ]
+  }
+}

@@ -1,0 +1,4266 @@
+{
+  "source": {
+    "doc_id": "Rubén Darío en Chile (1886-1889)",
+    "article_id": "Rubén Darío en Chile (1886-1889)",
+    "title": "Rubén Darío en Chile (1886-1889)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3700.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Rubén Darío en Chile (1886-1889)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 24,
+        "n_chars": 2858,
+        "text_sha1": "0db7072bb1e4c305ba43f7eff84368c57e1089ac"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Rubén Darío en Chile (1886-1889)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 24,
+        "n_units": 14,
+        "n_chars": 2214,
+        "text_sha1": "981880b1a2cc52e78b25716bc681615871db4804"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T23:23:05+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 38,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Rubén Darío en Chile (1886-1889)",
+      "document_digest": "00c950ea2ba8",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "4be727396265173e1d11aeaf082daea9",
+        "started_at": "2026-11-26T22:40:56+00:00",
+        "cost": 0.001413,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "e5088d0ede3d64edb6f12b8aaa7f617c",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: '¡Ve a Chile!'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"le comentó\", \"predicate\": \"comentar\", \"sujeto\": {\"entity\": \"e3\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"¡Ve a Chile!\"}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"Cita de lo que Cañas dijo a Darío; 'de inmediato' y el tema permiten acotar 1886.\"}, {\"predicate_text\": \"motivando de inmediato su partida\", \"predicate\": \"motivar la partida de\", \"sujeto\": {\"entity\": \"e3\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"'su partida' remite a Rubén Darío.\"}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Sale con credenciales de corresponsal del... El Imparcial'; predicate_text_not_in_unit: 'Sale con credenciales de corresponsal del... El Diario de la tarde'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"parte a Chile\", \"predicate\": \"partir a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"parte a Chile a bordo del vapor alemán Uarda\", \"predicate\": \"partir a bordo de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e29\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"a bordo del vapor alemán Uarda, de la compañía Kosmos\", \"predicate\": \"pertenecer a\", \"sujeto\": {\"entity\": \"e29\", \"literal\": null}, \"objeto\": {\"entity\": \"e30\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.85, \"notes\": \"El vapor Uarda pertenece a la compañía Kosmos.\"}, {\"predicate_text\": \"Sale con credenciales de corresponsal del Diario Nicaragüense\", \"predicate\": \"salir con credenciales de corresponsal de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e31\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Sale con credenciales de corresponsal del... El Imparcial\", \"predicate\": \"salir con credenciales de corresponsal de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e32\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1886\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"Sale con credenciales de corresponsal del... El Diario de la tarde\", \"predicate\": \"salir con credenciales de corresponsal de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e33\", \"literal\": null}, \"time\": {\"value\": \"1886\", \"kind\": \"year\", \"explicit\": true, \"raw_me"
+      },
+      {
+        "units": [
+          25
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'escrito... en honor al recién fallecido Benjamín Vicuña Mackenna'\n{\"unit\": 25, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Es publicado en El Mercurio de Valparaíso un emotivo texto\", \"predicate\": \"publicar\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"un emotivo texto\"}, \"time\": {\"value\": \"1886-04-07\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"7 de abril\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"escrito con anterioridad por Rubén Darío\", \"predicate\": \"escribir\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"un emotivo texto\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": \"con anterioridad\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"escrito... en honor al recién fallecido Benjamín Vicuña Mackenna\", \"predicate\": \"escribir en honor a\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e34\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"escrito con anterioridad por Rubén Darío en Managua\", \"predicate\": \"escribir en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e35\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          32
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'auspiciado por... Eduardo Poirier'\n{\"unit\": 32, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"En Valparaíso se imprime Azul... de Rubén Darío\", \"predicate\": \"ser impreso en\", \"sujeto\": {\"entity\": \"e19\", \"literal\": null}, \"objeto\": {\"entity\": \"e5\", \"literal\": null}, \"time\": {\"value\": \"1888\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1888\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"auspiciado por el poeta Eduardo de la Barra\", \"predicate\": \"auspiciar\", \"sujeto\": {\"entity\": \"e37\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1888\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1888\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"auspiciado por... Eduardo Poirier\", \"predicate\": \"auspiciar\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e19\", \"literal\": null}, \"time\": {\"value\": \"1888\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1888\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"El libro reúne todo el material publicado en diarios y revistas chilenas\", \"predicate\": \"reunir\", \"sujeto\": {\"entity\": \"e19\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"todo el material publicado en diarios y revistas chilenas\"}, \"time\": {\"value\": \"1886-12/1888-06\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"entre diciembre de 1886 y junio de 1888\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          37
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'con presentación... a cargo de'; predicate_text_not_in_unit: 'con... transcripciones a cargo de'\n{\"unit\": 37, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Se publica\", \"predicate\": \"ser publicado\", \"sujeto\": {\"entity\": \"e42\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"2004\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"2004\"}, \"confidence\": 0.95, \"notes\": \"Pasiva sin agente.\"}, {\"predicate_text\": \"con presentación... a cargo de\", \"predicate\": \"presentar\", \"sujeto\": {\"entity\": \"e41\", \"literal\": null}, \"objeto\": {\"entity\": \"e42\", \"literal\": null}, \"time\": {\"value\": \"2004\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"2004\"}, \"confidence\": 0.8, \"notes\": \"Regla 4: 'presentación a cargo de Jorge Eduardo Arellano' se lee como Arellano presentando la obra.\"}, {\"predicate_text\": \"con... transcripciones a cargo de\", \"predicate\": \"transcribir\", \"sujeto\": {\"entity\": \"e41\", \"literal\": null}, \"objeto\": {\"entity\": \"e42\", \"literal\": null}, \"time\": {\"value\": \"2004\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"2004\"}, \"confidence\": 0.75, \"notes\": \"Regla 4: 'transcripciones a cargo de Jorge Eduardo Arellano' se lee como Arellano transcribiendo la obra.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 6643,
+        "cached_tokens": 0,
+        "completion_tokens": 4900,
+        "cost": 0.0020678700000000003,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "prompt_tokens": 6619,
+        "cached_tokens": 6400,
+        "completion_tokens": 2419,
+        "cost": 0.0008606099999999999,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "prompt_tokens": 6631,
+        "cached_tokens": 6400,
+        "completion_tokens": 5164,
+        "cost": 0.0016851899999999998,
+        "entities": 0,
+        "statements": 27,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          36,
+          37
+        ],
+        "prompt_tokens": 6601,
+        "cached_tokens": 6400,
+        "completion_tokens": 1341,
+        "cost": 0.0005355900000000001,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2
+        ],
+        "prompt_tokens": 6598,
+        "cached_tokens": 6400,
+        "completion_tokens": 512,
+        "cost": 0.00028662,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          24,
+          25,
+          32,
+          37
+        ],
+        "prompt_tokens": 6607,
+        "cached_tokens": 6400,
+        "completion_tokens": 2597,
+        "cost": 0.0009129299999999998,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 145,
+      "text": "El viaje de Rubén Darío a Chile ocurrió en un momento en que nuestro país cruzaba por un período de esplendor y verdadero florecimiento cultural.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 146,
+      "char_end": 159,
+      "text": "\"¡Ve a Chile!",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 160,
+      "char_end": 268,
+      "text": "Chile es la gloria...\", le comentó el escritor salvadoreño Juan J. Cañas, motivando de inmediato su partida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 270,
+      "char_end": 397,
+      "text": "El joven poeta salió desde su tierra natal, Nicaragua, en mayo de 1886, arribando a Valparaíso el 24 de junio de ese mismo año.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 398,
+      "char_end": 573,
+      "text": "A su llegada, fue recibido por Eduardo Poirier, quien le dio la bienvenida oficial y lo presentó ante la intelectualidad chilena mediante un artículo publicado en El Mercurio.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 575,
+      "char_end": 693,
+      "text": "Mientras permaneció en la ciudad porteña, se dedicó a escribir Emelina, novela que fue expuesta en el certamen Varela.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 694,
+      "char_end": 800,
+      "text": "Esta obra fue su primera creación en Chile y aunque fue terminada en diez días, recién se publicó en 1887.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 802,
+      "char_end": 925,
+      "text": "En agosto partió a Santiago, con el fin de mostrarse ante la juventud letrada y trabajar como redactor del diario La Época.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 926,
+      "char_end": 1121,
+      "text": "Sus primeras impresiones quedaron grabadas en su autobiografía: \"vivir de arenques y cerveza en un casa alemana para poder vestir elegantemente, como correspondía a mis amistades aristocráticas\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1123,
+      "char_end": 1335,
+      "text": "La publicación de sus cuentos y poemas motivó el aplauso inmediato de sus coetáneos, quienes apreciaron la novedad de sus escritos y vislumbraron el asomo de una nueva corriente literaria en Chile: el modernismo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1336,
+      "char_end": 1490,
+      "text": "De este modo, Rubén Darío se ubicó en el centro de la discusión intelectual, siendo fundamental su participación en las tertulias de Pedro Balmaceda Toro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1491,
+      "char_end": 1555,
+      "text": "En ese tiempo publicó su segundo libro en Chile: Abrojos (1887).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1557,
+      "char_end": 1657,
+      "text": "Santiago fue para Darío una ciudad fascinante que inspiró muchos de sus poemas, cuentos y artículos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1658,
+      "char_end": 1772,
+      "text": "Frecuentaba el Parque Cousiño, el Cerro Santa Lucía, la Alameda de las Delicias y la Biblioteca Nacional de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1773,
+      "char_end": 1868,
+      "text": "Aquellos lugares inspiraron sus obras más notorias del período chileno: la más importante Azul.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 1870,
+      "char_end": 2019,
+      "text": "En marzo de 1887 partió a Valparaíso, donde obtuvo un puesto como Inspector de Aduanas, experiencia que le sirvió para escribir su cuento \"El Fardo\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2020,
+      "char_end": 2176,
+      "text": "En esta ciudad, además, escribió Canto Épico a las glorias de Chile, poema que narra el Combate Naval de Iquique, y Las rosas andinas: rimas y contra-rimas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2178,
+      "char_end": 2253,
+      "text": "En 1889 zarpó desde Valparaíso, a bordo del Cachapoal, hacia nuevos rumbos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2254,
+      "char_end": 2363,
+      "text": "Lejos de Chile se enteró de la muerte de su amigo Pedro Balmaceda y escribió un sentido libro, A. de Gilbert.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2365,
+      "char_end": 2600,
+      "text": "A pesar de la distancia, mantuvo correspondencia con escritores chilenos y argentinos -especialmente con Luis Orrego Luco, a quién manifestó siempre su anhelo de volver- y continuó colaborando con periódicos de Santiago y Buenos Aires.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 2601,
+      "char_end": 2640,
+      "text": "Sin embargo, \"no regresó Darío a Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 2641,
+      "char_end": 2712,
+      "text": "Y cuando una vez quiso hacerlo hacia 1912, la vida le desvió el camino.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 2713,
+      "char_end": 2739,
+      "text": "Estaba cerca de la muerte.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 2740,
+      "char_end": 2857,
+      "text": "Y atraído por ella, él que la temía y la sentía trágicamente, se dirigió a su tierra nativa para morir como un niño\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 200,
+      "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 202,
+      "char_end": 386,
+      "text": "1886\n7 de abril. Es publicado en El Mercurio de Valparaíso un emotivo texto, escrito con anterioridad por Rubén Darío en Managua, en honor al recién fallecido Benjamín Vicuña Mackenna.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 388,
+      "char_end": 576,
+      "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 578,
+      "char_end": 780,
+      "text": "1886\nAgosto. Se traslada a Santiago. Es recomendado para un puesto de redacción en el diario La Época. Allí conoce a destacados escritores nacionales, con quienes comparte numerosas tertulias literarias",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 782,
+      "char_end": 966,
+      "text": "1887\nTras ser suspendido de su trabajo en el diario La Época, se va a Valparaíso, donde es nombrado Inspector de Aduana. En esta ciudad colabora en cuatro números del diario El Heraldo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 968,
+      "char_end": 1089,
+      "text": "1887\nPublica en Santiago un libro de poemas titulado Abrojos, con el apoyo incondicional de su amigo Pedro Balmaceda Toro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1091,
+      "char_end": 1163,
+      "text": "1887\nAparece en Valparaíso su primera novela impresa en el país: Emelina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1165,
+      "char_end": 1360,
+      "text": "1887\nJunio-Julio. Escribe Canto Épico a las glorias de Chile, poema magnífico en que narra el Combate Naval de Iquique. Primero aparece en revistas y en 1918 es publicado por la Imprenta El Globo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1362,
+      "char_end": 1592,
+      "text": "1888\nEn Valparaíso se imprime Azul... de Rubén Darío, auspiciado por el poeta Eduardo de la Barra y Eduardo Poirier. El libro reúne todo el material publicado en diarios y revistas chilenas entre diciembre de 1886 y junio de 1888.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1594,
+      "char_end": 1669,
+      "text": "1889\n9 de febrero. Rubén Darío zarpa a su país a bordo de la nave Cachapoal",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1671,
+      "char_end": 1796,
+      "text": "1889\nRubén Darío escribe A de Gilbert, libro dedicado a la memoria de su amigo Pedro Balmaceda Toro, fallecido tempranamente.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1798,
+      "char_end": 1839,
+      "text": "1899\nRubén Darío publica \"El Modernismo\".",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1841,
+      "char_end": 2090,
+      "text": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 2092,
+      "char_end": 2213,
+      "text": "2004\nSe publica Rubén Darío: nuevos poemas inéditos, con presentación y transcripciones a cargo de Jorge Eduardo Arellano",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Rubén Darío",
+      "type": "PERSON",
+      "forms": [
+        "Rubén Darío",
+        "el joven poeta",
+        "Darío"
+      ],
+      "known_as": "Félix Rubén García Sarmiento",
+      "description": "Poeta nicaragüense (1867-1916), iniciador del modernismo, que vivió en Chile entre 1886 y 1889.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País de América del Sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Juan J. Cañas",
+      "type": "PERSON",
+      "forms": [
+        "el escritor salvadoreño Juan J. Cañas"
+      ],
+      "known_as": null,
+      "description": "Escritor salvadoreño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Nicaragua",
+      "type": "PLACE",
+      "forms": [
+        "Nicaragua",
+        "su tierra natal",
+        "su país",
+        "su tierra nativa"
+      ],
+      "known_as": null,
+      "description": "País de América Central, tierra natal de Rubén Darío.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso",
+        "la ciudad porteña",
+        "esta ciudad"
+      ],
+      "known_as": null,
+      "description": "Ciudad portuaria chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Eduardo Poirier",
+      "type": "PERSON",
+      "forms": [
+        "Eduardo Poirier"
+      ],
+      "known_as": null,
+      "description": "Intelectual chileno que recibió a Rubén Darío a su llegada a Valparaíso en 1886.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "El Mercurio",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio",
+        "El Mercurio de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Diario chileno fundado en 1827.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Emelina",
+      "type": "WORK",
+      "forms": [
+        "Emelina"
+      ],
+      "known_as": null,
+      "description": "Novela escrita por Rubén Darío y Eduardo Poirier en 1886, publicada en 1887.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "certamen Varela",
+      "type": "EVENT",
+      "forms": [
+        "certamen Varela",
+        "Certamen Varela"
+      ],
+      "known_as": null,
+      "description": "Certamen literario chileno al que se presentó la novela Emelina.",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "La Época",
+      "type": "WORK",
+      "forms": [
+        "diario La Época",
+        "el diario La Época"
+      ],
+      "known_as": null,
+      "description": "Diario chileno en el que Rubén Darío trabajó como redactor.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "modernismo",
+      "type": "OTHER",
+      "forms": [
+        "el modernismo",
+        "El Modernismo"
+      ],
+      "known_as": null,
+      "description": "Corriente literaria iniciada por Rubén Darío a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "Pedro Balmaceda Toro",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Balmaceda Toro",
+        "Pedro Balmaceda",
+        "su amigo Pedro Balmaceda"
+      ],
+      "known_as": null,
+      "description": "Intelectual chileno, amigo y mecenas de Rubén Darío en Chile, fallecido tempranamente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Abrojos",
+      "type": "WORK",
+      "forms": [
+        "Abrojos"
+      ],
+      "known_as": null,
+      "description": "Libro de poemas de Rubén Darío publicado en Santiago en 1887.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Parque Cousiño",
+      "type": "PLACE",
+      "forms": [
+        "Parque Cousiño"
+      ],
+      "known_as": null,
+      "description": "Parque de Santiago frecuentado por Rubén Darío.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Cerro Santa Lucía",
+      "type": "PLACE",
+      "forms": [
+        "Cerro Santa Lucía"
+      ],
+      "known_as": null,
+      "description": "Cerro emblemático de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Alameda de las Delicias",
+      "type": "PLACE",
+      "forms": [
+        "Alameda de las Delicias"
+      ],
+      "known_as": null,
+      "description": "Avenida principal de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Biblioteca Nacional de Chile",
+      "type": "ORG",
+      "forms": [
+        "Biblioteca Nacional de Chile"
+      ],
+      "known_as": null,
+      "description": "Principal biblioteca de Chile, en Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Azul",
+      "type": "WORK",
+      "forms": [
+        "Azul",
+        "Azul..."
+      ],
+      "known_as": null,
+      "description": "Libro de Rubén Darío impreso en Valparaíso en 1888, obra fundacional del modernismo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Inspector de Aduanas",
+      "type": "ROLE",
+      "forms": [
+        "Inspector de Aduanas",
+        "Inspector de Aduana"
+      ],
+      "known_as": null,
+      "description": "Cargo que Rubén Darío ocupó en Valparaíso en 1887.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "El Fardo",
+      "type": "WORK",
+      "forms": [
+        "\"El Fardo\""
+      ],
+      "known_as": null,
+      "description": "Cuento de Rubén Darío inspirado en su experiencia como inspector de aduanas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Canto Épico a las glorias de Chile",
+      "type": "WORK",
+      "forms": [
+        "Canto Épico a las glorias de Chile"
+      ],
+      "known_as": null,
+      "description": "Poema de Rubén Darío escrito en 1887, publicado en 1918 por la Imprenta El Globo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Combate Naval de Iquique",
+      "type": "EVENT",
+      "forms": [
+        "Combate Naval de Iquique"
+      ],
+      "known_as": null,
+      "description": "Combate de la Guerra del Pacífico ocurrido el 21 de mayo de 1879.",
+      "time": {
+        "value": "1879-05-21",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Las rosas andinas: rimas y contra-rimas",
+      "type": "WORK",
+      "forms": [
+        "Las rosas andinas: rimas y contra-rimas"
+      ],
+      "known_as": null,
+      "description": "Obra poética de Rubén Darío escrita en Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Cachapoal",
+      "type": "OTHER",
+      "forms": [
+        "Cachapoal",
+        "la nave Cachapoal",
+        "del Cachapoal"
+      ],
+      "known_as": null,
+      "description": "Nave a bordo de la cual Rubén Darío zarpó de Valparaíso en 1889.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "A. de Gilbert",
+      "type": "WORK",
+      "forms": [
+        "A. de Gilbert",
+        "A de Gilbert"
+      ],
+      "known_as": null,
+      "description": "Libro de Rubén Darío (1889) dedicado a la memoria de Pedro Balmaceda Toro.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Luis Orrego Luco",
+      "type": "PERSON",
+      "forms": [
+        "Luis Orrego Luco",
+        "Orrego Luco"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno, corresponsal y amigo de Rubén Darío.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Capital de Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Uarda",
+      "type": "OTHER",
+      "forms": [
+        "vapor alemán Uarda"
+      ],
+      "known_as": null,
+      "description": "Vapor alemán de la compañía Kosmos en que Rubén Darío viajó a Chile en 1886.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Kosmos",
+      "type": "ORG",
+      "forms": [
+        "compañía Kosmos"
+      ],
+      "known_as": null,
+      "description": "Compañía naviera alemana.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Diario Nicaragüense",
+      "type": "WORK",
+      "forms": [
+        "Diario Nicaragüense"
+      ],
+      "known_as": null,
+      "description": "Diario nicaragüense para el que Rubén Darío viajó como corresponsal.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "El Imparcial",
+      "type": "WORK",
+      "forms": [
+        "El Imparcial"
+      ],
+      "known_as": null,
+      "description": "Diario nicaragüense para el que Rubén Darío viajó como corresponsal.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "El Diario de la tarde",
+      "type": "WORK",
+      "forms": [
+        "El Diario de la tarde"
+      ],
+      "known_as": null,
+      "description": "Diario nicaragüense para el que Rubén Darío viajó como corresponsal.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Benjamín Vicuña Mackenna",
+      "type": "PERSON",
+      "forms": [
+        "Benjamín Vicuña Mackenna"
+      ],
+      "known_as": null,
+      "description": "Intelectual y político chileno fallecido en 1886, a quien Darío dedicó un texto en El Mercurio.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Managua",
+      "type": "PLACE",
+      "forms": [
+        "Managua"
+      ],
+      "known_as": null,
+      "description": "Capital de Nicaragua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "El Heraldo",
+      "type": "WORK",
+      "forms": [
+        "diario El Heraldo"
+      ],
+      "known_as": null,
+      "description": "Diario de Valparaíso en el que colaboró Rubén Darío en 1887.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Eduardo de la Barra",
+      "type": "PERSON",
+      "forms": [
+        "poeta Eduardo de la Barra"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno que auspició la impresión de Azul... en 1888.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Imprenta El Globo",
+      "type": "ORG",
+      "forms": [
+        "Imprenta El Globo"
+      ],
+      "known_as": null,
+      "description": "Imprenta que publicó el Canto Épico a las glorias de Chile en 1918.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Pacífico Magazine",
+      "type": "WORK",
+      "forms": [
+        "revista Pacífico Magazine"
+      ],
+      "known_as": null,
+      "description": "Revista chilena donde Orrego Luco publicó el artículo \"Rubén Darío en Chile\" en 1921.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Rubén Darío en Chile",
+      "type": "WORK",
+      "forms": [
+        "\"Rubén Darío en Chile\""
+      ],
+      "known_as": null,
+      "description": "Artículo de Luis Orrego Luco publicado en Pacífico Magazine en enero de 1921.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Jorge Eduardo Arellano",
+      "type": "PERSON",
+      "forms": [
+        "Jorge Eduardo Arellano"
+      ],
+      "known_as": null,
+      "description": "Escritor nicaragüense, estudioso de Rubén Darío.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Rubén Darío: nuevos poemas inéditos",
+      "type": "WORK",
+      "forms": [
+        "Rubén Darío: nuevos poemas inéditos"
+      ],
+      "known_as": null,
+      "description": "Publicación de 2004 con presentación y transcripciones de Jorge Eduardo Arellano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "\"El Modernismo\"",
+      "type": "WORK",
+      "forms": [
+        "\"El Modernismo\""
+      ],
+      "known_as": null,
+      "description": "Publicación de Rubén Darío de 1899.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e12"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "El viaje de Rubén Darío a Chile ocurrió",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1889",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El viaje se acota por el período chileno del tema (1886-1889).",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 145,
+        "text": "El viaje de Rubén Darío a Chile ocurrió en un momento en que nuestro país cruzaba por un período de esplendor y verdadero florecimiento cultural.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le comentó",
+      "predicate": "comentar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El destinatario del comentario, 'le', es Rubén Darío, resuelto por el contexto (motiva su partida a Chile).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 160,
+        "char_end": 268,
+        "text": "Chile es la gloria...\", le comentó el escritor salvadoreño Juan J. Cañas, motivando de inmediato su partida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "motivando de inmediato su partida",
+      "predicate": "motivar la partida de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'su partida' no es entidad; el sustantivo pasa al predicado y Darío queda como participante. La fecha se acota por el contexto (partió en mayo de 1886).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 160,
+        "char_end": 268,
+        "text": "Chile es la gloria...\", le comentó el escritor salvadoreño Juan J. Cañas, motivando de inmediato su partida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "salió desde",
+      "predicate": "salir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en mayo de 1886"
+      },
+      "confidence": 0.95,
+      "notes": "'su tierra natal' es Nicaragua.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 270,
+        "char_end": 397,
+        "text": "El joven poeta salió desde su tierra natal, Nicaragua, en mayo de 1886, arribando a Valparaíso el 24 de junio de ese mismo año.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "arribando a",
+      "predicate": "arribar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-06-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 24 de junio de ese mismo año"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 270,
+        "char_end": 397,
+        "text": "El joven poeta salió desde su tierra natal, Nicaragua, en mayo de 1886, arribando a Valparaíso el 24 de junio de ese mismo año.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue recibido por",
+      "predicate": "recibir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-06",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "A su llegada"
+      },
+      "confidence": 0.9,
+      "notes": "La llegada es la del 24 de junio de 1886 (unidad 3).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 398,
+        "char_end": 573,
+        "text": "A su llegada, fue recibido por Eduardo Poirier, quien le dio la bienvenida oficial y lo presentó ante la intelectualidad chilena mediante un artículo publicado en El Mercurio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "lo presentó ante",
+      "predicate": "presentar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la intelectualidad chilena"
+        }
+      ],
+      "time": {
+        "value": "1886-06",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 398,
+        "char_end": 573,
+        "text": "A su llegada, fue recibido por Eduardo Poirier, quien le dio la bienvenida oficial y lo presentó ante la intelectualidad chilena mediante un artículo publicado en El Mercurio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicado en",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-06",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El artículo con que Poirier presentó a Darío fue publicado en El Mercurio.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 398,
+        "char_end": 573,
+        "text": "A su llegada, fue recibido por Eduardo Poirier, quien le dio la bienvenida oficial y lo presentó ante la intelectualidad chilena mediante un artículo publicado en El Mercurio.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dedicó a escribir",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Durante su primer mes en Valparaíso (1886, según la cronología).",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 575,
+        "char_end": 693,
+        "text": "Mientras permaneció en la ciudad porteña, se dedicó a escribir Emelina, novela que fue expuesta en el certamen Varela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue expuesta en",
+      "predicate": "ser expuesto en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 575,
+        "char_end": 693,
+        "text": "Mientras permaneció en la ciudad porteña, se dedicó a escribir Emelina, novela que fue expuesta en el certamen Varela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue terminada",
+      "predicate": "ser terminado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Escrita durante su primer mes en Chile (1886); 'en diez días' es la duración, no la fecha.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 694,
+        "char_end": 800,
+        "text": "Esta obra fue su primera creación en Chile y aunque fue terminada en diez días, recién se publicó en 1887.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recién se publicó",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1887"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 694,
+        "char_end": 800,
+        "text": "Esta obra fue su primera creación en Chile y aunque fue terminada en diez días, recién se publicó en 1887.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue su primera creación en Chile",
+      "predicate": "ser la primera creación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'su primera creación en Chile' une la obra con su autor.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 694,
+        "char_end": 800,
+        "text": "Esta obra fue su primera creación en Chile y aunque fue terminada en diez días, recién se publicó en 1887.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "partió a",
+      "predicate": "partir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "En agosto"
+      },
+      "confidence": 0.9,
+      "notes": "El año (1886) se toma del contexto del documento.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 925,
+        "text": "En agosto partió a Santiago, con el fin de mostrarse ante la juventud letrada y trabajar como redactor del diario La Época.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "trabajar como redactor del diario La Época",
+      "predicate": "trabajar como redactor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'redactor del diario La Época'.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 802,
+        "char_end": 925,
+        "text": "En agosto partió a Santiago, con el fin de mostrarse ante la juventud letrada y trabajar como redactor del diario La Época.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vivir de arenques y cerveza en un casa alemana",
+      "predicate": "vivir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "arenques y cerveza"
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Cita de su autobiografía sobre su vida en Santiago; el resto de la cita es circunstancial.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 926,
+        "char_end": 1121,
+        "text": "Sus primeras impresiones quedaron grabadas en su autobiografía: \"vivir de arenques y cerveza en un casa alemana para poder vestir elegantemente, como correspondía a mis amistades aristocráticas\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "motivó el aplauso inmediato de",
+      "predicate": "motivar el aplauso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus coetáneos"
+        }
+      ],
+      "time": {
+        "value": "1886/1888",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "La publicación de sus cuentos y poemas en Chile; acotado por el período chileno. El resto de la unidad es valoración retórica.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1123,
+        "char_end": 1335,
+        "text": "La publicación de sus cuentos y poemas motivó el aplauso inmediato de sus coetáneos, quienes apreciaron la novedad de sus escritos y vislumbraron el asomo de una nueva corriente literaria en Chile: el modernismo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo fundamental su participación en las tertulias de",
+      "predicate": "participar en las tertulias de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En ese tiempo"
+      },
+      "confidence": 0.8,
+      "notes": "'En ese tiempo' remite a su estadía en Santiago (1886-1887).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1336,
+        "char_end": 1490,
+        "text": "De este modo, Rubén Darío se ubicó en el centro de la discusión intelectual, siendo fundamental su participación en las tertulias de Pedro Balmaceda Toro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Abrojos (1887)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1491,
+        "char_end": 1555,
+        "text": "En ese tiempo publicó su segundo libro en Chile: Abrojos (1887).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inspiró",
+      "predicate": "inspirar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "muchos de sus poemas, cuentos y artículos"
+        }
+      ],
+      "time": {
+        "value": "1886/1889",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Acotado por el período chileno de Darío.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1557,
+        "char_end": 1657,
+        "text": "Santiago fue para Darío una ciudad fascinante que inspiró muchos de sus poemas, cuentos y artículos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Frecuentaba",
+      "predicate": "frecuentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Durante su estadía en Santiago.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1658,
+        "char_end": 1772,
+        "text": "Frecuentaba el Parque Cousiño, el Cerro Santa Lucía, la Alameda de las Delicias y la Biblioteca Nacional de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Frecuentaba",
+      "predicate": "frecuentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1658,
+        "char_end": 1772,
+        "text": "Frecuentaba el Parque Cousiño, el Cerro Santa Lucía, la Alameda de las Delicias y la Biblioteca Nacional de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Frecuentaba",
+      "predicate": "frecuentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1658,
+        "char_end": 1772,
+        "text": "Frecuentaba el Parque Cousiño, el Cerro Santa Lucía, la Alameda de las Delicias y la Biblioteca Nacional de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Frecuentaba",
+      "predicate": "frecuentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1887",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1658,
+        "char_end": 1772,
+        "text": "Frecuentaba el Parque Cousiño, el Cerro Santa Lucía, la Alameda de las Delicias y la Biblioteca Nacional de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "partió a",
+      "predicate": "partir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887-03",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En marzo de 1887"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1870,
+        "char_end": 2019,
+        "text": "En marzo de 1887 partió a Valparaíso, donde obtuvo un puesto como Inspector de Aduanas, experiencia que le sirvió para escribir su cuento \"El Fardo\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtuvo un puesto como",
+      "predicate": "obtener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887-03",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'un puesto como Inspector de Aduanas'.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1870,
+        "char_end": 2019,
+        "text": "En marzo de 1887 partió a Valparaíso, donde obtuvo un puesto como Inspector de Aduanas, experiencia que le sirvió para escribir su cuento \"El Fardo\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le sirvió para escribir",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El cuento se escribe tras obtener el puesto en 1887.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1870,
+        "char_end": 2019,
+        "text": "En marzo de 1887 partió a Valparaíso, donde obtuvo un puesto como Inspector de Aduanas, experiencia que le sirvió para escribir su cuento \"El Fardo\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido es Rubén Darío; la fecha se toma del contexto (marzo de 1887 en la unidad 15).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2020,
+        "char_end": 2176,
+        "text": "En esta ciudad, además, escribió Canto Épico a las glorias de Chile, poema que narra el Combate Naval de Iquique, y Las rosas andinas: rimas y contra-rimas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Rubén Darío.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2020,
+        "char_end": 2176,
+        "text": "En esta ciudad, además, escribió Canto Épico a las glorias de Chile, poema que narra el Combate Naval de Iquique, y Las rosas andinas: rimas y contra-rimas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "narra",
+      "predicate": "narrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El poema Canto Épico narra el Combate Naval de Iquique.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2020,
+        "char_end": 2176,
+        "text": "En esta ciudad, además, escribió Canto Épico a las glorias de Chile, poema que narra el Combate Naval de Iquique, y Las rosas andinas: rimas y contra-rimas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "zarpó desde",
+      "predicate": "zarpar desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1889"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2178,
+        "char_end": 2253,
+        "text": "En 1889 zarpó desde Valparaíso, a bordo del Cachapoal, hacia nuevos rumbos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "zarpó",
+      "predicate": "zarpar a bordo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1889"
+      },
+      "confidence": 0.9,
+      "notes": "Viaja a bordo del Cachapoal.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2178,
+        "char_end": 2253,
+        "text": "En 1889 zarpó desde Valparaíso, a bordo del Cachapoal, hacia nuevos rumbos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se enteró de",
+      "predicate": "enterarse de la muerte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se enteró de la muerte de su amigo Pedro Balmaceda; la fecha se acota por el contexto (1889, tras zarpar).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2254,
+        "char_end": 2363,
+        "text": "Lejos de Chile se enteró de la muerte de su amigo Pedro Balmaceda y escribió un sentido libro, A. de Gilbert.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "La cronología (unidad 34) fecha el libro en 1889.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2254,
+        "char_end": 2363,
+        "text": "Lejos de Chile se enteró de la muerte de su amigo Pedro Balmaceda y escribió un sentido libro, A. de Gilbert.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "mantuvo correspondencia con",
+      "predicate": "mantener correspondencia con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Especialmente con Luis Orrego Luco; desde su partida en 1889.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2365,
+        "char_end": 2600,
+        "text": "A pesar de la distancia, mantuvo correspondencia con escritores chilenos y argentinos -especialmente con Luis Orrego Luco, a quién manifestó siempre su anhelo de volver- y continuó colaborando con periódicos de Santiago y Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "colaborando con",
+      "predicate": "colaborar con periódicos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'periódicos de Santiago'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2365,
+        "char_end": 2600,
+        "text": "A pesar de la distancia, mantuvo correspondencia con escritores chilenos y argentinos -especialmente con Luis Orrego Luco, a quién manifestó siempre su anhelo de volver- y continuó colaborando con periódicos de Santiago y Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "colaborando con",
+      "predicate": "colaborar con periódicos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'periódicos de Buenos Aires'.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2365,
+        "char_end": 2600,
+        "text": "A pesar de la distancia, mantuvo correspondencia con escritores chilenos y argentinos -especialmente con Luis Orrego Luco, a quién manifestó siempre su anhelo de volver- y continuó colaborando con periódicos de Santiago y Buenos Aires.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no regresó",
+      "predicate": "no regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "El texto niega el regreso; el predicado conserva la negación. Desde su partida en 1889.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 2601,
+        "char_end": 2640,
+        "text": "Sin embargo, \"no regresó Darío a Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quiso hacerlo",
+      "predicate": "intentar regresar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hacia 1912"
+      },
+      "confidence": 0.85,
+      "notes": "'hacerlo' remite a regresar a Chile; el verbo 'quiso' se conserva como intento.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 2641,
+        "char_end": 2712,
+        "text": "Y cuando una vez quiso hacerlo hacia 1912, la vida le desvió el camino.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "se dirigió a",
+      "predicate": "dirigirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "'su tierra nativa' es Nicaragua; el texto no fecha el hecho.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2740,
+        "char_end": 2857,
+        "text": "Y atraído por ella, él que la temía y la sentía trágicamente, se dirigió a su tierra nativa para morir como un niño\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para morir",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Se dirigió a su tierra nativa para morir; el texto no fecha el hecho.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2740,
+        "char_end": 2857,
+        "text": "Y atraído por ella, él que la temía y la sentía trágicamente, se dirigió a su tierra nativa para morir como un niño\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "parte a",
+      "predicate": "partir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto elidido es Rubén Darío; la edad (19 años) y su nacimiento en 1867 coinciden con 1886.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a bordo del vapor alemán Uarda",
+      "predicate": "viajar a bordo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "de la compañía Kosmos",
+      "predicate": "ser de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.8,
+      "notes": "El vapor Uarda pertenece a la compañía Kosmos.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Sale con credenciales de corresponsal del",
+      "predicate": "salir como corresponsal de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Sale con credenciales de corresponsal del",
+      "predicate": "salir como corresponsal de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Sale con credenciales de corresponsal del",
+      "predicate": "salir como corresponsal de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 200,
+        "text": "1886\nA los 19 años, parte a Chile a bordo del vapor alemán Uarda, de la compañía Kosmos. Sale con credenciales de corresponsal del Diario Nicaragüense, El Imparcial y El Diario de la tarde, de su país",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es publicado en",
+      "predicate": "ser publicado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un emotivo texto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-04-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 7 de abril"
+      },
+      "confidence": 0.9,
+      "notes": "El texto no tiene título propio, por lo que va como literal.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 202,
+        "char_end": 386,
+        "text": "1886\n7 de abril. Es publicado en El Mercurio de Valparaíso un emotivo texto, escrito con anterioridad por Rubén Darío en Managua, en honor al recién fallecido Benjamín Vicuña Mackenna.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escrito con anterioridad por Rubén Darío en",
+      "predicate": "escribir un emotivo texto en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Escrito en Managua con anterioridad a su publicación; solo se acota a 1886 o antes.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 202,
+        "char_end": 386,
+        "text": "1886\n7 de abril. Es publicado en El Mercurio de Valparaíso un emotivo texto, escrito con anterioridad por Rubén Darío en Managua, en honor al recién fallecido Benjamín Vicuña Mackenna.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en honor al recién fallecido",
+      "predicate": "ser escrito en honor a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un emotivo texto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Vicuña Mackenna había fallecido recientemente; el texto se escribió antes de su publicación.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 202,
+        "char_end": 386,
+        "text": "1886\n7 de abril. Es publicado en El Mercurio de Valparaíso un emotivo texto, escrito con anterioridad por Rubén Darío en Managua, en honor al recién fallecido Benjamín Vicuña Mackenna.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Rubén Darío desembarca en Valparaíso",
+      "predicate": "desembarcar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-06-24",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "24 de junio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 388,
+        "char_end": 576,
+        "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribe una novela en conjunto con Eduardo Poirier",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Durante su primer mes"
+      },
+      "confidence": 0.95,
+      "notes": "La novela es Emelina, nombrada a continuación.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 388,
+        "char_end": 576,
+        "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribe una novela en conjunto con Eduardo Poirier",
+      "predicate": "escribir en conjunto con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Durante su primer mes"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 388,
+        "char_end": 576,
+        "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la presentan al Certamen Varela",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 388,
+        "char_end": 576,
+        "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la presentan al Certamen Varela",
+      "predicate": "presentar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1886"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 388,
+        "char_end": 576,
+        "text": "1886\n24 de junio. Rubén Darío desembarca en Valparaíso. Durante su primer mes escribe una novela en conjunto con Eduardo Poirier, cuyo título es Emelina, y la presentan al Certamen Varela.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se traslada a Santiago",
+      "predicate": "trasladarse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 Agosto"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 578,
+        "char_end": 780,
+        "text": "1886\nAgosto. Se traslada a Santiago. Es recomendado para un puesto de redacción en el diario La Época. Allí conoce a destacados escritores nacionales, con quienes comparte numerosas tertulias literarias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Es recomendado para un puesto de redacción en el diario La Época",
+      "predicate": "ser recomendado para un puesto de redacción en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 Agosto"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 578,
+        "char_end": 780,
+        "text": "1886\nAgosto. Se traslada a Santiago. Es recomendado para un puesto de redacción en el diario La Época. Allí conoce a destacados escritores nacionales, con quienes comparte numerosas tertulias literarias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Allí conoce a destacados escritores nacionales",
+      "predicate": "conocer a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "destacados escritores nacionales"
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 Agosto"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 578,
+        "char_end": 780,
+        "text": "1886\nAgosto. Se traslada a Santiago. Es recomendado para un puesto de redacción en el diario La Época. Allí conoce a destacados escritores nacionales, con quienes comparte numerosas tertulias literarias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con quienes comparte numerosas tertulias literarias",
+      "predicate": "compartir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosas tertulias literarias"
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 Agosto"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 578,
+        "char_end": 780,
+        "text": "1886\nAgosto. Se traslada a Santiago. Es recomendado para un puesto de redacción en el diario La Época. Allí conoce a destacados escritores nacionales, con quienes comparte numerosas tertulias literarias",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Tras ser suspendido de su trabajo en el diario La Época",
+      "predicate": "ser suspendido de su trabajo en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 782,
+        "char_end": 966,
+        "text": "1887\nTras ser suspendido de su trabajo en el diario La Época, se va a Valparaíso, donde es nombrado Inspector de Aduana. En esta ciudad colabora en cuatro números del diario El Heraldo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se va a Valparaíso",
+      "predicate": "irse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 782,
+        "char_end": 966,
+        "text": "1887\nTras ser suspendido de su trabajo en el diario La Época, se va a Valparaíso, donde es nombrado Inspector de Aduana. En esta ciudad colabora en cuatro números del diario El Heraldo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado Inspector de Aduana",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 782,
+        "char_end": 966,
+        "text": "1887\nTras ser suspendido de su trabajo en el diario La Época, se va a Valparaíso, donde es nombrado Inspector de Aduana. En esta ciudad colabora en cuatro números del diario El Heraldo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "colabora en cuatro números del diario El Heraldo",
+      "predicate": "colaborar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 782,
+        "char_end": 966,
+        "text": "1887\nTras ser suspendido de su trabajo en el diario La Época, se va a Valparaíso, donde es nombrado Inspector de Aduana. En esta ciudad colabora en cuatro números del diario El Heraldo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica en Santiago un libro de poemas titulado Abrojos",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 968,
+        "char_end": 1089,
+        "text": "1887\nPublica en Santiago un libro de poemas titulado Abrojos, con el apoyo incondicional de su amigo Pedro Balmaceda Toro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Publica en Santiago",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 968,
+        "char_end": 1089,
+        "text": "1887\nPublica en Santiago un libro de poemas titulado Abrojos, con el apoyo incondicional de su amigo Pedro Balmaceda Toro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con el apoyo incondicional de su amigo Pedro Balmaceda Toro",
+      "predicate": "apoyar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": "El apoyo es a la publicación de Abrojos por Darío.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 968,
+        "char_end": 1089,
+        "text": "1887\nPublica en Santiago un libro de poemas titulado Abrojos, con el apoyo incondicional de su amigo Pedro Balmaceda Toro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece en Valparaíso su primera novela impresa en el país: Emelina",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1091,
+        "char_end": 1163,
+        "text": "1887\nAparece en Valparaíso su primera novela impresa en el país: Emelina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Escribe Canto Épico a las glorias de Chile",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887-06/1887-07",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Junio-Julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1165,
+        "char_end": 1360,
+        "text": "1887\nJunio-Julio. Escribe Canto Épico a las glorias de Chile, poema magnífico en que narra el Combate Naval de Iquique. Primero aparece en revistas y en 1918 es publicado por la Imprenta El Globo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "poema magnífico en que narra el Combate Naval de Iquique",
+      "predicate": "narrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887-06/1887-07",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Junio-Julio"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1165,
+        "char_end": 1360,
+        "text": "1887\nJunio-Julio. Escribe Canto Épico a las glorias de Chile, poema magnífico en que narra el Combate Naval de Iquique. Primero aparece en revistas y en 1918 es publicado por la Imprenta El Globo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Primero aparece en revistas",
+      "predicate": "aparecer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "revistas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1165,
+        "char_end": 1360,
+        "text": "1887\nJunio-Julio. Escribe Canto Épico a las glorias de Chile, poema magnífico en que narra el Combate Naval de Iquique. Primero aparece en revistas y en 1918 es publicado por la Imprenta El Globo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en 1918 es publicado por la Imprenta El Globo",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1918",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1918"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1165,
+        "char_end": 1360,
+        "text": "1887\nJunio-Julio. Escribe Canto Épico a las glorias de Chile, poema magnífico en que narra el Combate Naval de Iquique. Primero aparece en revistas y en 1918 es publicado por la Imprenta El Globo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se imprime",
+      "predicate": "ser impreso en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1362,
+        "char_end": 1592,
+        "text": "1888\nEn Valparaíso se imprime Azul... de Rubén Darío, auspiciado por el poeta Eduardo de la Barra y Eduardo Poirier. El libro reúne todo el material publicado en diarios y revistas chilenas entre diciembre de 1886 y junio de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "auspiciado por",
+      "predicate": "auspiciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1362,
+        "char_end": 1592,
+        "text": "1888\nEn Valparaíso se imprime Azul... de Rubén Darío, auspiciado por el poeta Eduardo de la Barra y Eduardo Poirier. El libro reúne todo el material publicado en diarios y revistas chilenas entre diciembre de 1886 y junio de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "auspiciado por",
+      "predicate": "auspiciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.9,
+      "notes": "Participantes coordinados en tripletas separadas.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1362,
+        "char_end": 1592,
+        "text": "1888\nEn Valparaíso se imprime Azul... de Rubén Darío, auspiciado por el poeta Eduardo de la Barra y Eduardo Poirier. El libro reúne todo el material publicado en diarios y revistas chilenas entre diciembre de 1886 y junio de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reúne",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "todo el material publicado en diarios y revistas chilenas"
+        }
+      ],
+      "time": {
+        "value": "1888",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1888"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1362,
+        "char_end": 1592,
+        "text": "1888\nEn Valparaíso se imprime Azul... de Rubén Darío, auspiciado por el poeta Eduardo de la Barra y Eduardo Poirier. El libro reúne todo el material publicado en diarios y revistas chilenas entre diciembre de 1886 y junio de 1888.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Rubén Darío zarpa a su país",
+      "predicate": "zarpar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889-02-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "9 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1594,
+        "char_end": 1669,
+        "text": "1889\n9 de febrero. Rubén Darío zarpa a su país a bordo de la nave Cachapoal",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "zarpa a su país a bordo de la nave Cachapoal",
+      "predicate": "zarpar a bordo de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889-02-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "9 de febrero"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1594,
+        "char_end": 1669,
+        "text": "1889\n9 de febrero. Rubén Darío zarpa a su país a bordo de la nave Cachapoal",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Rubén Darío escribe A de Gilbert",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1889"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1671,
+        "char_end": 1796,
+        "text": "1889\nRubén Darío escribe A de Gilbert, libro dedicado a la memoria de su amigo Pedro Balmaceda Toro, fallecido tempranamente.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "libro dedicado a la memoria de su amigo Pedro Balmaceda Toro",
+      "predicate": "dedicar a la memoria de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1889"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1671,
+        "char_end": 1796,
+        "text": "1889\nRubén Darío escribe A de Gilbert, libro dedicado a la memoria de su amigo Pedro Balmaceda Toro, fallecido tempranamente.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fallecido tempranamente",
+      "predicate": "fallecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mención de paso, sin fecha en la unidad.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1671,
+        "char_end": 1796,
+        "text": "1889\nRubén Darío escribe A de Gilbert, libro dedicado a la memoria de su amigo Pedro Balmaceda Toro, fallecido tempranamente.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Rubén Darío publica \"El Modernismo\"",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1899",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1899"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1798,
+        "char_end": 1839,
+        "text": "1899\nRubén Darío publica \"El Modernismo\".",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribe una carta a",
+      "predicate": "escribir una carta a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912-07-30",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1912 30 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1841,
+        "char_end": 2090,
+        "text": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "expresa",
+      "predicate": "expresar su añoranza por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1912-07-30",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1912 30 de julio"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo principal 'añoranza' pasa al predicado porque el grupo nominal contiene la entidad Chile.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1841,
+        "char_end": 2090,
+        "text": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1921-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en enero de 1921"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1841,
+        "char_end": 2090,
+        "text": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó en",
+      "predicate": "publicar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1921-01",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en enero de 1921"
+      },
+      "confidence": 0.9,
+      "notes": "El artículo 'Rubén Darío en Chile' fue publicado por Orrego Luco en Pacífico Magazine.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1841,
+        "char_end": 2090,
+        "text": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "ser publicado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2004",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2004"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2092,
+        "char_end": 2213,
+        "text": "2004\nSe publica Rubén Darío: nuevos poemas inéditos, con presentación y transcripciones a cargo de Jorge Eduardo Arellano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con presentación y transcripciones a cargo de",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2004",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2004"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'presentación' pasa al predicado.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2092,
+        "char_end": 2213,
+        "text": "2004\nSe publica Rubén Darío: nuevos poemas inéditos, con presentación y transcripciones a cargo de Jorge Eduardo Arellano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con presentación y transcripciones a cargo de",
+      "predicate": "transcribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2004",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2004"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'transcripciones' pasa al predicado.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2092,
+        "char_end": 2213,
+        "text": "2004\nSe publica Rubén Darío: nuevos poemas inéditos, con presentación y transcripciones a cargo de Jorge Eduardo Arellano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 38,
+    "answered": 38,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

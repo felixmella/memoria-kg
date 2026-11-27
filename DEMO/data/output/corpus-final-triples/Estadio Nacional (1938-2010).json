@@ -1,0 +1,4978 @@
+{
+  "source": {
+    "doc_id": "Estadio Nacional (1938-2010)",
+    "article_id": "Estadio Nacional (1938-2010)",
+    "title": "Estadio Nacional (1938-2010)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-100628.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Estadio Nacional (1938-2010)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 29,
+        "n_chars": 3824,
+        "text_sha1": "be95351b23a7d6660fb9796a8b66288939013403"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Estadio Nacional (1938-2010)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 29,
+        "n_units": 21,
+        "n_chars": 2266,
+        "text_sha1": "44e8e98e39a7c0f7ce851578758e7c9ae5a934cd"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:13:32+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 50,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Estadio Nacional (1938-2010)",
+      "document_digest": "1f1fc0405e15",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "7ba2c53d34fdc5bcb37da6d60bf4e1d2",
+        "started_at": "2026-11-26T20:39:52+00:00",
+        "cost": 0.00265,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "a6314cb35f0ce5fb2333c87e10ab06be",
+    "failures": [
+      {
+        "units": [
+          16
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se celebró el paso de'; predicate_text_not_in_unit: 'tuvo lugar una multitudinaria celebración de los partidarios'; predicate_text_not_in_unit: 'luego del triunfo presidencial de'\n{\"unit\": 16, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se celebró el paso de\", \"predicate\": \"celebrar el paso de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e17\", \"literal\": null}, \"time\": {\"value\": \"1968\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1968\"}, \"confidence\": 0.85, \"notes\": \"El sujeto elidido es el Estadio Nacional.\"}, {\"predicate_text\": \"tuvo lugar una multitudinaria celebración de los partidarios\", \"predicate\": \"celebrar en\", \"sujeto\": {\"entity\": \"e18\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1968\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1968\"}, \"confidence\": 0.8, \"notes\": \"Los partidarios de la Unidad Popular celebran en el Estadio.\"}, {\"predicate_text\": \"luego del triunfo presidencial de\", \"predicate\": \"triunfar presidencialmente\", \"sujeto\": {\"entity\": \"e19\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1968\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1968\"}, \"confidence\": 0.85, \"notes\": \"El triunfo presidencial de Salvador Allende, mencionado como causa de la celebración.\"}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'un extensísimo discurso'; predicate_text_not_in_unit: 'pronunció'; predicate_text_not_in_unit: 'hubo un masivo homenaje al recién galardonado'; predicate_text_not_in_unit: 'hubo un masivo homenaje al'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"pronunció\", \"predicate\": \"pronunciar\", \"sujeto\": {\"entity\": \"e20\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"un extensísimo discurso\"}, \"time\": {\"value\": \"1971\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"En 1971\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"hubo un masivo homenaje al recién galardonado\", \"predicate\": \"ser galardonado con\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e21\", \"literal\": null}, \"time\": {\"value\": \"1972\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"al año siguiente\"}, \"confidence\": 0.9, \"notes\": \"Al año siguiente de 1971 es 1972.\"}, {\"predicate_text\": \"hubo un masivo homenaje al\", \"predicate\": \"recibir un homenaje en\", \"sujeto\": {\"entity\": \"e22\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1972\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"al año siguiente\"}, \"confidence\": 0.9, \"notes\": \"El homenaje a Neruda tuvo lugar en el Estadio.\"}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'jugando sus partidos de local en'; predicate_text_not_in_unit: 'destacado fue el segundo lugar de'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"jugando sus partidos de local en\", \"predicate\": \"jugar de local en\", \"sujeto\": {\"entity\": \"e23\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"de 1973\"}, \"confidence\": 0.95, \"notes\": \"El Coloso de Ñuñoa es el Estadio Nacional.\"}, {\"predicate_text\": \"destacado fue el segundo lugar de\", \"predicate\": \"obtener el segundo lugar en\", \"sujeto\": {\"entity\": \"e23\", \"literal\": null}, \"objeto\": {\"entity\": \"e24\", \"literal\": null}, \"time\": {\"value\": \"1973\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"de 1973\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'campo de concentración y tortura de prisioneros políticos'; predicate_text_not_in_unit: 'se convirtió en'; predicate_text_not_in_unit: 'se convirtió en campo de concentración de'; predicate_text_not_in_unit: 'luego de 35 años de servir al deporte'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se convirtió en\", \"predicate\": \"convertirse en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"campo de concentración y tortura de prisioneros políticos\"}, \"time\": {\"value\": \"1973-09\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"En septiembre de 1973\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"se convirtió en campo de concentración de\", \"predicate\": \"convertirse en campo de concentración de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e18\", \"literal\": null}, \"time\": {\"value\": \"1973-09\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"En septiembre de 1973\"}, \"confidence\": 0.85, \"notes\": \"Los prisioneros eran políticos de la Unidad Popular.\"}, {\"predicate_text\": \"luego de 35 años de servir al deporte\", \"predicate\": \"servir al deporte\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"1938/1973\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"35 años\"}, \"confidence\": 0.8, \"notes\": \"El lapso se acota por la inauguración en 1938.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 7094,
+        "cached_tokens": 0,
+        "completion_tokens": 5624,
+        "cost": 0.00232566,
+        "entities": 0,
+        "statements": 34,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "prompt_tokens": 7085,
+        "cached_tokens": 6912,
+        "completion_tokens": 5717,
+        "cost": 0.001855086,
+        "entities": 0,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "prompt_tokens": 7103,
+        "cached_tokens": 6912,
+        "completion_tokens": 5810,
+        "cost": 0.001884606,
+        "entities": 0,
+        "statements": 37,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          48,
+          49
+        ],
+        "prompt_tokens": 7052,
+        "cached_tokens": 6912,
+        "completion_tokens": 1312,
+        "cost": 0.000530616,
+        "entities": 0,
+        "statements": 6,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "prompt_tokens": 7058,
+        "cached_tokens": 6912,
+        "completion_tokens": 2590,
+        "cost": 0.000914556,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 86,
+      "text": "El Estadio Nacional ocupa un lugar paradójico en la memoria colectiva de nuestro país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 87,
+      "char_end": 169,
+      "text": "Hasta hoy en día, es concebido como un lugar complejo y de múltiples significados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 170,
+      "char_end": 228,
+      "text": "Por una parte, es el principal recinto deportivo nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 229,
+      "char_end": 309,
+      "text": "Por otra, fue centro de detención y tortura después del Golpe de Estado de 1973.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 311,
+      "char_end": 457,
+      "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 458,
+      "char_end": 530,
+      "text": "La construcción en tanto, fue realizada por la Empresa Salinas y Fabres.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 531,
+      "char_end": 647,
+      "text": "El recinto fue inaugurado por el presidente Arturo Alessandri en 1938, en lo que eran los Campos de Sports de Ñuñoa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 648,
+      "char_end": 783,
+      "text": "Su capacidad era de 52 mil personas, y estaba constituido por una cancha profesional de fútbol y una pista de velódromo en su contorno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 784,
+      "char_end": 995,
+      "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 996,
+      "char_end": 1161,
+      "text": "Sin embargo, rápidamente el Estadio acogió numerosos deportes, como el atletismo, el motociclismo y el ciclismo, congregando de esta forma a un público considerable.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1162,
+      "char_end": 1238,
+      "text": "Fue además la cancha donde la Selección Chilena de Fútbol jugaba como local.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1239,
+      "char_end": 1397,
+      "text": "Desde aquellos años, comenzaron a desarrollarse los partidos entre los equipos de fútbol de las Universidades de Chile y Católica los clásicos universitarios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1399,
+      "char_end": 1493,
+      "text": "El principal hito deportivo vivido por el recinto fue el Campeonato Mundial de Fútbol de 1962.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1494,
+      "char_end": 1629,
+      "text": "El Estadio amplió su capacidad a 80 mil personas, siendo escenario de varios partidos, incluida la final entre Brasil y Checoslovaquia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1630,
+      "char_end": 1767,
+      "text": "Hacia finales de la década de los sesenta e inicios de los setenta, el centro deportivo albergó importantes actos políticos y culturales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 1768,
+      "char_end": 1976,
+      "text": "En 1968, se celebró el paso de la Reina Isabel de Inglaterra por Chile, y tuvo lugar una multitudinaria celebración de los partidarios de la Unidad Popular, luego del triunfo presidencial de Salvador Allende.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 1977,
+      "char_end": 2185,
+      "text": "En 1971, el líder cubano Fidel Castro pronunció un extensísimo discurso a sus partidarios, mientras que al año siguiente hubo un masivo homenaje al recién galardonado Premio Nobel de Literatura, Pablo Neruda.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2186,
+      "char_end": 2338,
+      "text": "En el plano deportivo, destacado fue el segundo lugar de Colo-Colo en la Copa Libertadores de 1973, jugando sus partidos de local en el Coloso de Ñuñoa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2340,
+      "char_end": 2519,
+      "text": "En septiembre de 1973, y luego de 35 años de servir al deporte, el Estadio Nacional se convirtió en campo de concentración y tortura de prisioneros políticos de la Unidad Popular.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2520,
+      "char_end": 2709,
+      "text": "Se calcula que fueron unas veinte mil personas quienes pasaron por allí, los que debieron permanecer hacinados en baños y galerías, mal alimentados, además de ser interrogados y torturados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 2710,
+      "char_end": 2770,
+      "text": "Decenas fueron ejecutados en este recinto por los militares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 2771,
+      "char_end": 2864,
+      "text": "Desde entonces, el Estadio Nacional quedó marcado por los hechos de violencia allí ocurridos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 2865,
+      "char_end": 2960,
+      "text": "La memoria popular lo ha calificado como un estadio \"maldito\" por el drama vivido en ese lugar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 2962,
+      "char_end": 3130,
+      "text": "En 1990, el presidente Patricio Aylwin pronunció un histórico discurso donde buscó recobrar el carácter cívico del lugar, además de recordar a los ejecutados políticos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "sentence",
+      "char_start": 3131,
+      "char_end": 3266,
+      "text": "Tras la dictadura militar, la tendencia de los usos que se le ha otorgado a este recinto ha sido el deporte y los espectáculos masivos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "sentence",
+      "char_start": 3267,
+      "char_end": 3386,
+      "text": "Desde 1985 comenzaron a realizarse numerosos recitales de rock en el Estadio, el Velódromo y el Court Central de Tenis.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "sentence",
+      "char_start": 3387,
+      "char_end": 3508,
+      "text": "Paralelamente, se desarrolló un campeonato sudamericano de fútbol y varias clasificatorias a Mundiales de esa disciplina.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "sentence",
+      "char_start": 3509,
+      "char_end": 3688,
+      "text": "En cuanto a su función cívica, desde el retorno a la democracia, el Estadio Nacional ha funcionado como el mayor centro de votación del país, con 185 mesas y casi 60.000 votantes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "sentence",
+      "char_start": 3690,
+      "char_end": 3823,
+      "text": "En la primera década del siglo XXI el Coloso de Ñuñoa experimentó varios cambios, que incluso involucraron una compleja remodelación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 74,
+      "text": "1938\nInauguración del Estadio Nacional. Su capacidad es de 52 mil personas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 76,
+      "char_end": 181,
+      "text": "1941\nEn el marco del Cuarto Centenario de Santiago, el recinto acoge el Campeonato Sudamericano de Fútbol",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 183,
+      "char_end": 325,
+      "text": "1958\nSe inaugura el \"Discóbolo\", estatua donada por el gobierno de Grecia y que se conoce popularmente como \"El Pilucho\" del Estadio Nacional.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 327,
+      "char_end": 450,
+      "text": "1962\nEl Estadio alberga varios partidos del Campeonato Mundial de Fútbol, incluyendo la final entre Brasil y Checoslovaquia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 452,
+      "char_end": 538,
+      "text": "1962\nRécord de público en el estadio. 85.268 personas asisten al clásico universitario",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 540,
+      "char_end": 616,
+      "text": "1968\nLa Reina de Inglaterra, Isabel II, es homenajeada en el Coloso de Ñuñoa",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 618,
+      "char_end": 713,
+      "text": "1971\nEl líder cubano Fidel Castro efectúa un discurso de varias horas ante numerosos asistentes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 715,
+      "char_end": 794,
+      "text": "1972\nHomenaje al poeta Pablo Neruda, recién nombrado Premio Nobel de Literatura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 796,
+      "char_end": 937,
+      "text": "1973\nPara la Copa Libertadores de América, el Estadio Nacional acoge los partidos de local de Colo-Colo. Este equipo alcanza el subcampeonato",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 939,
+      "char_end": 1096,
+      "text": "1973\nDespués del Golpe de Estado del 11 de septiembre, y durante varios meses, el Estadio Nacional se convierte en campo de concentración de presos políticos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 1098,
+      "char_end": 1219,
+      "text": "1976\nEl Court Central del Estadio es escenario de la final de la Copa Davis de tenis, entre los equipos de Chile e Italia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 1221,
+      "char_end": 1335,
+      "text": "1986\nSe produce el récord de público en un partido entre Colo-Colo y Universidad de Chile, con 77.848 espectadores",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 1337,
+      "char_end": 1444,
+      "text": "1987\nEn su visita a Chile, el pontífice católico Juan Pablo II pronuncia un histórico mensaje a los jóvenes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 1446,
+      "char_end": 1542,
+      "text": "1989\nEl cantante pop Rod Stewart protagoniza el primer recital masivo en la historia del recinto",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 1544,
+      "char_end": 1636,
+      "text": "1990\nSe desarrolla el recital Amnistía Internacional, con músicos como Sting y Peter Gabriel",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 44,
+      "unit_kind": "block",
+      "char_start": 1638,
+      "char_end": 1764,
+      "text": "1990\nDespués de años de prohibición, el cantautor cubano Silvio Rodríguez se presenta en el recinto de Ñuñoa ante una multitud",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 45,
+      "unit_kind": "block",
+      "char_start": 1766,
+      "char_end": 1851,
+      "text": "1991\nEl Estadio Nacional es escenario de varios partidos de la Copa América de Fútbol",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 46,
+      "unit_kind": "block",
+      "char_start": 1853,
+      "char_end": 1930,
+      "text": "1995\nThe Rolling Stones realiza un concierto ante más de sesenta mil personas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 47,
+      "unit_kind": "block",
+      "char_start": 1932,
+      "char_end": 1969,
+      "text": "2003\nSe le declara Monumento Nacional",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 48,
+      "unit_kind": "block",
+      "char_start": 1971,
+      "char_end": 2124,
+      "text": "2008\nEl Estadio es rebautizado con el nombre de \"Estadio Nacional Julio Martínez Prádanos\", en honor del destacado periodista deportivo fallecido ese año",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 49,
+      "unit_kind": "block",
+      "char_start": 2126,
+      "char_end": 2265,
+      "text": "2009\nEl Estadio Nacional cierra sus puertas para ser remodelado completamente. Estos trabajos disminuyen su capacidad a 49 mil espectadores",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Estadio Nacional",
+      "type": "PLACE",
+      "forms": [
+        "Estadio Nacional",
+        "El Estadio",
+        "el recinto",
+        "el centro deportivo",
+        "el Coloso de Ñuñoa",
+        "el Estadio Nacional",
+        "el estadio",
+        "el recinto de Ñuñoa",
+        "el Estadio Nacional Julio Martínez Prádanos"
+      ],
+      "known_as": null,
+      "description": "Principal recinto deportivo de Chile, inaugurado en 1938 en Ñuñoa, Santiago; fue centro de detención tras el Golpe de Estado de 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Golpe de Estado de 1973",
+      "type": "EVENT",
+      "forms": [
+        "Golpe de Estado de 1973",
+        "Golpe de Estado del 11 de septiembre"
+      ],
+      "known_as": null,
+      "description": "Golpe militar del 11 de septiembre de 1973 en Chile que derrocó a Salvador Allende.",
+      "time": {
+        "value": "1973-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "11 de septiembre"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Ricardo Muller",
+      "type": "PERSON",
+      "forms": [
+        "Ricardo Muller"
+      ],
+      "known_as": null,
+      "description": "Arquitecto del Ministerio de Obras Públicas, codesignador del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Aníbal Fuentealba",
+      "type": "PERSON",
+      "forms": [
+        "Aníbal Fuentealba"
+      ],
+      "known_as": null,
+      "description": "Arquitecto del Ministerio de Obras Públicas, codesignador del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Roberto Cormatches",
+      "type": "PERSON",
+      "forms": [
+        "Roberto Cormatches"
+      ],
+      "known_as": null,
+      "description": "Arquitecto del Ministerio de Obras Públicas, codesignador del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Ministerio de Obras Públicas",
+      "type": "ORG",
+      "forms": [
+        "Ministerio de Obras Públicas"
+      ],
+      "known_as": null,
+      "description": "Institución estatal chilena a la que pertenecían los arquitectos del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Empresa Salinas y Fabres",
+      "type": "ORG",
+      "forms": [
+        "Empresa Salinas y Fabres"
+      ],
+      "known_as": null,
+      "description": "Empresa constructora que edificó el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Arturo Alessandri",
+      "type": "PERSON",
+      "forms": [
+        "el presidente Arturo Alessandri"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile que inauguró el Estadio Nacional en 1938.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Campos de Sports de Ñuñoa",
+      "type": "PLACE",
+      "forms": [
+        "Campos de Sports de Ñuñoa"
+      ],
+      "known_as": null,
+      "description": "Recinto deportivo predecesor del Estadio Nacional en Ñuñoa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e51"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Selección Chilena de Fútbol",
+      "type": "ORG",
+      "forms": [
+        "Selección Chilena de Fútbol"
+      ],
+      "known_as": null,
+      "description": "Selección nacional de fútbol de Chile, que jugaba de local en el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidades de Chile",
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena cuyo equipo de fútbol disputa los clásicos universitarios.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e31"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Universidad Católica",
+      "type": "ORG",
+      "forms": [
+        "Universidades... Católica",
+        "Católica"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena cuyo equipo de fútbol disputa los clásicos universitarios.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Universidades... Católica'",
+        "name_not_in_document: 'Universidad Católica'"
+      ]
+    },
+    {
+      "id": "e13",
+      "name": "clásicos universitarios",
+      "type": "EVENT",
+      "forms": [
+        "los clásicos universitarios",
+        "clásico universitario"
+      ],
+      "known_as": null,
+      "description": "Partidos de fútbol entre los equipos de la Universidad de Chile y la Universidad Católica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Campeonato Mundial de Fútbol de 1962",
+      "type": "EVENT",
+      "forms": [
+        "Campeonato Mundial de Fútbol de 1962",
+        "Campeonato Mundial de Fútbol"
+      ],
+      "known_as": null,
+      "description": "Copa Mundial de Fútbol de 1962 celebrada en Chile, con partidos en el Estadio Nacional.",
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Brasil",
+      "type": "ORG",
+      "forms": [
+        "Brasil"
+      ],
+      "known_as": null,
+      "description": "Selección de fútbol de Brasil, ganadora de la final del Mundial de 1962.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Checoslovaquia",
+      "type": "ORG",
+      "forms": [
+        "Checoslovaquia"
+      ],
+      "known_as": null,
+      "description": "Selección de fútbol de Checoslovaquia, subcampeona del Mundial de 1962.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Reina Isabel de Inglaterra",
+      "type": "PERSON",
+      "forms": [
+        "la Reina Isabel de Inglaterra",
+        "La Reina de Inglaterra, Isabel II"
+      ],
+      "known_as": "Isabel II del Reino Unido",
+      "description": "Monarca británica homenajeada en el Estadio Nacional durante su visita a Chile en 1968.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Unidad Popular",
+      "type": "ORG",
+      "forms": [
+        "Unidad Popular",
+        "partidarios de la Unidad Popular"
+      ],
+      "known_as": null,
+      "description": "Coalición política chilena de izquierda que llevó a Salvador Allende a la presidencia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Salvador Allende",
+      "type": "PERSON",
+      "forms": [
+        "Salvador Allende"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile electo en 1970, derrocado por el Golpe de Estado de 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Fidel Castro",
+      "type": "PERSON",
+      "forms": [
+        "el líder cubano Fidel Castro",
+        "Fidel Castro"
+      ],
+      "known_as": null,
+      "description": "Líder cubano que pronunció un extenso discurso en el Estadio Nacional en 1971.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Premio Nobel de Literatura",
+      "type": "OTHER",
+      "forms": [
+        "Premio Nobel de Literatura"
+      ],
+      "known_as": null,
+      "description": "Distinción otorgada a Pablo Neruda en 1971.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Neruda",
+        "el poeta Pablo Neruda"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, Premio Nobel de Literatura 1971, homenajeado en el Estadio Nacional en 1972.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Colo-Colo",
+      "type": "ORG",
+      "forms": [
+        "Colo-Colo"
+      ],
+      "known_as": null,
+      "description": "Club de fútbol chileno, subcampeón de la Copa Libertadores 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Copa Libertadores de 1973",
+      "type": "EVENT",
+      "forms": [
+        "Copa Libertadores de 1973",
+        "Copa Libertadores de América"
+      ],
+      "known_as": null,
+      "description": "Torneo continental de fútbol en el que Colo-Colo fue subcampeón en 1973.",
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Patricio Aylwin",
+      "type": "PERSON",
+      "forms": [
+        "el presidente Patricio Aylwin"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile que en 1990 pronunció un histórico discurso en el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "dictadura militar",
+      "type": "EVENT",
+      "forms": [
+        "la dictadura militar"
+      ],
+      "known_as": null,
+      "description": "Período de régimen militar en Chile tras el Golpe de Estado de 1973.",
+      "time": {
+        "value": "1973/1990",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "Velódromo",
+      "type": "PLACE",
+      "forms": [
+        "Velódromo",
+        "pista de velódromo"
+      ],
+      "known_as": null,
+      "description": "Recinto anexo al Estadio Nacional donde se realizaron recitales de rock.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Court Central de Tenis",
+      "type": "PLACE",
+      "forms": [
+        "Court Central de Tenis",
+        "Court Central del Estadio"
+      ],
+      "known_as": null,
+      "description": "Recinto de tenis del Estadio Nacional, sede de la final de la Copa Davis 1976.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "campeonato sudamericano de fútbol",
+      "type": "EVENT",
+      "forms": [
+        "campeonato sudamericano de fútbol",
+        "Campeonato Sudamericano de Fútbol"
+      ],
+      "known_as": null,
+      "description": "Torneo de fútbol sudamericano acogido por el Estadio Nacional (1941, en el marco del Cuarto Centenario de Santiago).",
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Copa Davis",
+      "type": "EVENT",
+      "forms": [
+        "Copa Davis"
+      ],
+      "known_as": null,
+      "description": "Torneo internacional de tenis cuya final de 1976 entre Chile e Italia se jugó en el Court Central del Estadio.",
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1976"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Chile",
+      "type": "ORG",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "Equipo de tenis de Chile, finalista de la Copa Davis 1976.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Italia",
+      "type": "ORG",
+      "forms": [
+        "Italia"
+      ],
+      "known_as": null,
+      "description": "Equipo de tenis de Italia, finalista de la Copa Davis 1976.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Juan Pablo II",
+      "type": "PERSON",
+      "forms": [
+        "el pontífice católico Juan Pablo II"
+      ],
+      "known_as": null,
+      "description": "Papa católico que en su visita a Chile de 1987 pronunció un mensaje a los jóvenes en el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Rod Stewart",
+      "type": "PERSON",
+      "forms": [
+        "el cantante pop Rod Stewart"
+      ],
+      "known_as": null,
+      "description": "Cantante británico que protagonizó el primer recital masivo del Estadio Nacional en 1989.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "recital Amnistía Internacional",
+      "type": "EVENT",
+      "forms": [
+        "recital Amnistía Internacional"
+      ],
+      "known_as": null,
+      "description": "Concierto benéfico de 1990 en el Estadio Nacional con músicos como Sting y Peter Gabriel.",
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Sting",
+      "type": "PERSON",
+      "forms": [
+        "Sting"
+      ],
+      "known_as": null,
+      "description": "Músico británico que participó en el recital de Amnistía Internacional de 1990.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Peter Gabriel",
+      "type": "PERSON",
+      "forms": [
+        "Peter Gabriel"
+      ],
+      "known_as": null,
+      "description": "Músico británico que participó en el recital de Amnistía Internacional de 1990.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Silvio Rodríguez",
+      "type": "PERSON",
+      "forms": [
+        "el cantautor cubano Silvio Rodríguez"
+      ],
+      "known_as": null,
+      "description": "Cantautor cubano que se presentó en el Estadio Nacional en 1990 tras años de prohibición.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Copa América de Fútbol",
+      "type": "EVENT",
+      "forms": [
+        "Copa América de Fútbol"
+      ],
+      "known_as": null,
+      "description": "Torneo continental de fútbol del que el Estadio Nacional fue sede de varios partidos en 1991.",
+      "time": {
+        "value": "1991",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1991"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "The Rolling Stones",
+      "type": "ORG",
+      "forms": [
+        "The Rolling Stones"
+      ],
+      "known_as": null,
+      "description": "Banda de rock británica que dio un concierto en el Estadio Nacional en 1995.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Monumento Nacional",
+      "type": "OTHER",
+      "forms": [
+        "Monumento Nacional"
+      ],
+      "known_as": null,
+      "description": "Declaración patrimonial otorgada al Estadio Nacional en 2003.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Julio Martínez Prádanos",
+      "type": "PERSON",
+      "forms": [
+        "Julio Martínez Prádanos",
+        "el destacado periodista deportivo"
+      ],
+      "known_as": null,
+      "description": "Periodista deportivo chileno fallecido en 2008 en cuyo honor fue rebautizado el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Cuarto Centenario de Santiago",
+      "type": "EVENT",
+      "forms": [
+        "Cuarto Centenario de Santiago"
+      ],
+      "known_as": null,
+      "description": "Conmemoración de los 400 años de Santiago, en cuyo marco se realizó el Campeonato Sudamericano de Fútbol de 1941.",
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e52"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Discóbolo",
+      "type": "WORK",
+      "forms": [
+        "\"Discóbolo\"",
+        "\"El Pilucho\""
+      ],
+      "known_as": null,
+      "description": "Estatua donada por el gobierno de Grecia, inaugurada en 1958 en el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "gobierno de Grecia",
+      "type": "ORG",
+      "forms": [
+        "el gobierno de Grecia"
+      ],
+      "known_as": null,
+      "description": "Gobierno que donó la estatua del Discóbolo al Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Grecia",
+      "type": "PLACE",
+      "forms": [
+        "Grecia"
+      ],
+      "known_as": null,
+      "description": "País europeo cuyo gobierno donó el Discóbolo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e47",
+      "name": "avenida Grecia",
+      "type": "PLACE",
+      "forms": [
+        "avenidas Grecia"
+      ],
+      "known_as": null,
+      "description": "Avenida que limita el predio del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e46"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'avenida Grecia'"
+      ]
+    },
+    {
+      "id": "e48",
+      "name": "avenida Pedro de Valdivia",
+      "type": "PLACE",
+      "forms": [
+        "Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Avenida que limita el predio del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'avenida Pedro de Valdivia'"
+      ]
+    },
+    {
+      "id": "e49",
+      "name": "avenida Marathon",
+      "type": "PLACE",
+      "forms": [
+        "Marathon"
+      ],
+      "known_as": null,
+      "description": "Avenida que limita el predio del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'avenida Marathon'"
+      ]
+    },
+    {
+      "id": "e50",
+      "name": "avenida Guillermo Mann",
+      "type": "PLACE",
+      "forms": [
+        "Guillermo Mann"
+      ],
+      "known_as": null,
+      "description": "Avenida que limita el predio del Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'avenida Guillermo Mann'"
+      ]
+    },
+    {
+      "id": "e51",
+      "name": "Ñuñoa",
+      "type": "PLACE",
+      "forms": [
+        "Ñuñoa"
+      ],
+      "known_as": null,
+      "description": "Comuna de Santiago donde se emplaza el Estadio Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e52",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "es",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el principal recinto deportivo nacional"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 170,
+        "char_end": 228,
+        "text": "Por una parte, es el principal recinto deportivo nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser centro de detención y tortura",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "después del Golpe de Estado de 1973"
+      },
+      "confidence": 0.95,
+      "notes": "La fecha se deduce de la mención al Golpe de Estado de 1973.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 229,
+        "char_end": 309,
+        "text": "Por otra, fue centro de detención y tortura después del Golpe de Estado de 1973.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue diseñado por",
+      "predicate": "diseñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el diseñador es el sujeto de la tripleta activa.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue diseñado por",
+      "predicate": "diseñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Participante coordinado; tripleta separada.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue diseñado por",
+      "predicate": "diseñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Participante coordinado; tripleta separada.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funcionarios del",
+      "predicate": "ser funcionario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funcionarios del",
+      "predicate": "ser funcionario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funcionarios del",
+      "predicate": "ser funcionario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 311,
+        "char_end": 457,
+        "text": "El Estadio fue diseñado por los arquitectos Ricardo Muller, Aníbal Fuentealba y Roberto Cormatches, funcionarios del Ministerio de Obras Públicas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue realizada por",
+      "predicate": "realizar la construcción de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: la empresa es el sujeto de la tripleta activa; regla 4 (la construcción).",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 458,
+        "char_end": 530,
+        "text": "La construcción en tanto, fue realizada por la Empresa Salinas y Fabres.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "fue inaugurado por",
+      "predicate": "inaugurar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1938"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 647,
+        "text": "El recinto fue inaugurado por el presidente Arturo Alessandri en 1938, en lo que eran los Campos de Sports de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue inaugurado por",
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1938"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 647,
+        "text": "El recinto fue inaugurado por el presidente Arturo Alessandri en 1938, en lo que eran los Campos de Sports de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en lo que eran",
+      "predicate": "estar emplazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1938"
+      },
+      "confidence": 0.6,
+      "notes": "El texto indica que la inauguración ocurrió en lo que eran los Campos de Sports de Ñuñoa.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 647,
+        "text": "El recinto fue inaugurado por el presidente Arturo Alessandri en 1938, en lo que eran los Campos de Sports de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "era de",
+      "predicate": "tener una capacidad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "52 mil personas"
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La capacidad inicial de 52 mil se fecha por la cronología (unidad 29).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 648,
+        "char_end": 783,
+        "text": "Su capacidad era de 52 mil personas, y estaba constituido por una cancha profesional de fútbol y una pista de velódromo en su contorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaba constituido por",
+      "predicate": "estar constituido por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una cancha profesional de fútbol"
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 648,
+        "char_end": 783,
+        "text": "Su capacidad era de 52 mil personas, y estaba constituido por una cancha profesional de fútbol y una pista de velódromo en su contorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estaba constituido por",
+      "predicate": "estar constituido por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La pista de velódromo corresponde al Velódromo del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 648,
+        "char_end": 783,
+        "text": "Su capacidad era de 52 mil personas, y estaba constituido por una cancha profesional de fútbol y una pista de velódromo en su contorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Emplazado en",
+      "predicate": "estar emplazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 784,
+        "char_end": 995,
+        "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Emplazado en",
+      "predicate": "estar emplazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 784,
+        "char_end": 995,
+        "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Emplazado en",
+      "predicate": "estar emplazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 784,
+        "char_end": 995,
+        "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Emplazado en",
+      "predicate": "estar emplazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 784,
+        "char_end": 995,
+        "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "denominándolo",
+      "predicate": "ser denominado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el elefante blanco"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Los críticos quedan como sujetos indefinidos; se extrae la denominación del recinto.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 784,
+        "char_end": 995,
+        "text": "Emplazado en sesenta hectáreas entre las avenidas Grecia, Pedro de Valdivia, Marathon y Guillermo Mann, en un principio algunos criticaron su gran tamaño, denominándolo en un principio como \"el elefante blanco\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acogió",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el atletismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 996,
+        "char_end": 1161,
+        "text": "Sin embargo, rápidamente el Estadio acogió numerosos deportes, como el atletismo, el motociclismo y el ciclismo, congregando de esta forma a un público considerable.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acogió",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el motociclismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 996,
+        "char_end": 1161,
+        "text": "Sin embargo, rápidamente el Estadio acogió numerosos deportes, como el atletismo, el motociclismo y el ciclismo, congregando de esta forma a un público considerable.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acogió",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el ciclismo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 996,
+        "char_end": 1161,
+        "text": "Sin embargo, rápidamente el Estadio acogió numerosos deportes, como el atletismo, el motociclismo y el ciclismo, congregando de esta forma a un público considerable.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "jugaba como local",
+      "predicate": "jugar como local en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1162,
+        "char_end": 1238,
+        "text": "Fue además la cancha donde la Selección Chilena de Fútbol jugaba como local.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "comenzaron a desarrollarse",
+      "predicate": "desarrollarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1397,
+        "text": "Desde aquellos años, comenzaron a desarrollarse los partidos entre los equipos de fútbol de las Universidades de Chile y Católica los clásicos universitarios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "los partidos entre los equipos de fútbol de las Universidades de Chile y Católica",
+      "predicate": "ser entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Los clásicos universitarios enfrentan a la Universidad de Chile.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1397,
+        "text": "Desde aquellos años, comenzaron a desarrollarse los partidos entre los equipos de fútbol de las Universidades de Chile y Católica los clásicos universitarios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "los partidos entre los equipos de fútbol de las Universidades de Chile y Católica",
+      "predicate": "ser entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Los clásicos universitarios enfrentan a la Universidad Católica.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1239,
+        "char_end": 1397,
+        "text": "Desde aquellos años, comenzaron a desarrollarse los partidos entre los equipos de fútbol de las Universidades de Chile y Católica los clásicos universitarios.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "vivir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El recinto vivió como principal hito el Campeonato Mundial de Fútbol de 1962; la fecha viene del nombre del evento.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1399,
+        "char_end": 1493,
+        "text": "El principal hito deportivo vivido por el recinto fue el Campeonato Mundial de Fútbol de 1962.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "amplió",
+      "predicate": "ampliar su capacidad a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "80 mil personas"
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La ampliación se fecha por el contexto del Campeonato Mundial de 1962.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1494,
+        "char_end": 1629,
+        "text": "El Estadio amplió su capacidad a 80 mil personas, siendo escenario de varios partidos, incluida la final entre Brasil y Checoslovaquia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo escenario de",
+      "predicate": "ser escenario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios partidos"
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1494,
+        "char_end": 1629,
+        "text": "El Estadio amplió su capacidad a 80 mil personas, siendo escenario de varios partidos, incluida la final entre Brasil y Checoslovaquia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la final entre",
+      "predicate": "jugar la final contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La final del Campeonato Mundial de 1962 enfrentó a Brasil y Checoslovaquia.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1494,
+        "char_end": 1629,
+        "text": "El Estadio amplió su capacidad a 80 mil personas, siendo escenario de varios partidos, incluida la final entre Brasil y Checoslovaquia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'contra'"
+      ]
+    },
+    {
+      "predicate_text": "albergó",
+      "predicate": "albergar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "importantes actos políticos y culturales"
+        }
+      ],
+      "time": {
+        "value": "1967/1972",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Hacia finales de la década de los sesenta e inicios de los setenta"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1630,
+        "char_end": 1767,
+        "text": "Hacia finales de la década de los sesenta e inicios de los setenta, el centro deportivo albergó importantes actos políticos y culturales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se celebró",
+      "predicate": "celebrar el paso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1968"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto elidido es el Estadio Nacional, por el contexto del documento.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1768,
+        "char_end": 1976,
+        "text": "En 1968, se celebró el paso de la Reina Isabel de Inglaterra por Chile, y tuvo lugar una multitudinaria celebración de los partidarios de la Unidad Popular, luego del triunfo presidencial de Salvador Allende.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo lugar",
+      "predicate": "celebrar el triunfo presidencial de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1968"
+      },
+      "confidence": 0.85,
+      "notes": "Los partidarios de la Unidad Popular celebran el triunfo de Salvador Allende; regla 4.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 1768,
+        "char_end": 1976,
+        "text": "En 1968, se celebró el paso de la Reina Isabel de Inglaterra por Chile, y tuvo lugar una multitudinaria celebración de los partidarios de la Unidad Popular, luego del triunfo presidencial de Salvador Allende.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se celebró el paso de",
+      "predicate": "celebrar el paso de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1968"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es el Estadio Nacional.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 1977,
+        "char_end": 2185,
+        "text": "En 1971, el líder cubano Fidel Castro pronunció un extensísimo discurso a sus partidarios, mientras que al año siguiente hubo un masivo homenaje al recién galardonado Premio Nobel de Literatura, Pablo Neruda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'se celebró el paso de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "tuvo lugar una celebración de",
+      "predicate": "tener lugar una celebración de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1968"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo 'celebración' pasa al predicado; los partidarios de la Unidad Popular quedan como participante. Sujeto elidido: el Estadio.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 1977,
+        "char_end": 2185,
+        "text": "En 1971, el líder cubano Fidel Castro pronunció un extensísimo discurso a sus partidarios, mientras que al año siguiente hubo un masivo homenaje al recién galardonado Premio Nobel de Literatura, Pablo Neruda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'tuvo lugar una celebración de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "luego del triunfo presidencial de",
+      "predicate": "lograr el triunfo presidencial",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1968"
+      },
+      "confidence": 0.6,
+      "notes": "Mencionado como referencia temporal de la celebración; el texto lo presenta como ocurrido.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 1977,
+        "char_end": 2185,
+        "text": "En 1971, el líder cubano Fidel Castro pronunció un extensísimo discurso a sus partidarios, mientras que al año siguiente hubo un masivo homenaje al recién galardonado Premio Nobel de Literatura, Pablo Neruda.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'luego del triunfo presidencial de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "pronunció",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un extensísimo discurso"
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1971"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2186,
+        "char_end": 2338,
+        "text": "En el plano deportivo, destacado fue el segundo lugar de Colo-Colo en la Copa Libertadores de 1973, jugando sus partidos de local en el Coloso de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'un extensísimo discurso'",
+        "predicate_text_not_in_unit: 'pronunció'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "pronunció",
+      "predicate": "pronunciar un discurso a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1971"
+      },
+      "confidence": 0.8,
+      "notes": "'Sus partidarios' se resuelve como los partidarios de la Unidad Popular.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2186,
+        "char_end": 2338,
+        "text": "En el plano deportivo, destacado fue el segundo lugar de Colo-Colo en la Copa Libertadores de 1973, jugando sus partidos de local en el Coloso de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'pronunció'",
+        "marker_not_in_unit: 'a'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "hubo un masivo homenaje a",
+      "predicate": "tener un homenaje a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "al año siguiente"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: el Estadio; 'al año siguiente' respecto de 1971 da 1972.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2186,
+        "char_end": 2338,
+        "text": "En el plano deportivo, destacado fue el segundo lugar de Colo-Colo en la Copa Libertadores de 1973, jugando sus partidos de local en el Coloso de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'hubo un masivo homenaje a'",
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "recién galardonado",
+      "predicate": "ser galardonado con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Hecho de paso en un participio; la unidad no lo fecha.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2186,
+        "char_end": 2338,
+        "text": "En el plano deportivo, destacado fue el segundo lugar de Colo-Colo en la Copa Libertadores de 1973, jugando sus partidos de local en el Coloso de Ñuñoa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'recién galardonado'",
+        "marker_not_in_unit: 'con'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "destacado fue el segundo lugar de",
+      "predicate": "obtener el segundo lugar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Copa Libertadores de 1973"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'segundo lugar' pasa al predicado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2340,
+        "char_end": 2519,
+        "text": "En septiembre de 1973, y luego de 35 años de servir al deporte, el Estadio Nacional se convirtió en campo de concentración y tortura de prisioneros políticos de la Unidad Popular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'destacado fue el segundo lugar de'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "jugando sus partidos de local en",
+      "predicate": "jugar sus partidos de local en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Copa Libertadores de 1973"
+      },
+      "confidence": 0.9,
+      "notes": "'El Coloso de Ñuñoa' es el Estadio Nacional.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2340,
+        "char_end": 2519,
+        "text": "En septiembre de 1973, y luego de 35 años de servir al deporte, el Estadio Nacional se convirtió en campo de concentración y tortura de prisioneros políticos de la Unidad Popular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'jugando sus partidos de local en'"
+      ]
+    },
+    {
+      "predicate_text": "se convirtió en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "campo de concentración y tortura de prisioneros políticos"
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En septiembre de 1973"
+      },
+      "confidence": 0.95,
+      "notes": "El literal se recorta para no incluir la entidad 'Unidad Popular' del inventario.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2520,
+        "char_end": 2709,
+        "text": "Se calcula que fueron unas veinte mil personas quienes pasaron por allí, los que debieron permanecer hacinados en baños y galerías, mal alimentados, además de ser interrogados y torturados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'campo de concentración y tortura de prisioneros políticos'",
+        "predicate_text_not_in_unit: 'se convirtió en'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "de servir a",
+      "predicate": "servir a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el deporte"
+        }
+      ],
+      "time": {
+        "value": "1938/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "35 años"
+      },
+      "confidence": 0.8,
+      "notes": "Los 35 años previos a septiembre de 1973 permiten acotar el lapso desde 1938.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2520,
+        "char_end": 2709,
+        "text": "Se calcula que fueron unas veinte mil personas quienes pasaron por allí, los que debieron permanecer hacinados en baños y galerías, mal alimentados, además de ser interrogados y torturados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'el deporte'",
+        "predicate_text_not_in_unit: 'de servir a'",
+        "marker_not_in_unit: 'a'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "pronunció",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un histórico discurso"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1990"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2962,
+        "char_end": 3130,
+        "text": "En 1990, el presidente Patricio Aylwin pronunció un histórico discurso donde buscó recobrar el carácter cívico del lugar, además de recordar a los ejecutados políticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "buscó recobrar",
+      "predicate": "buscar recobrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el carácter cívico del lugar"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1990"
+      },
+      "confidence": 0.9,
+      "notes": "El hecho se conserva como buscado, no como logrado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2962,
+        "char_end": 3130,
+        "text": "En 1990, el presidente Patricio Aylwin pronunció un histórico discurso donde buscó recobrar el carácter cívico del lugar, además de recordar a los ejecutados políticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "además de recordar a",
+      "predicate": "recordar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los ejecutados políticos"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1990"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2962,
+        "char_end": 3130,
+        "text": "En 1990, el presidente Patricio Aylwin pronunció un histórico discurso donde buscó recobrar el carácter cívico del lugar, además de recordar a los ejecutados políticos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la tendencia de los usos que se le ha otorgado",
+      "predicate": "ser usado para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el deporte y los espectáculos masivos"
+        }
+      ],
+      "time": {
+        "value": "1990/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Tras la dictadura militar"
+      },
+      "confidence": 0.7,
+      "notes": "El período se acota como posterior a la dictadura militar.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3131,
+        "char_end": 3266,
+        "text": "Tras la dictadura militar, la tendencia de los usos que se le ha otorgado a este recinto ha sido el deporte y los espectáculos masivos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'para'"
+      ]
+    },
+    {
+      "predicate_text": "comenzaron a realizarse numerosos recitales de rock en",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosos recitales de rock"
+        }
+      ],
+      "time": {
+        "value": "1985/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Desde 1985"
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido: los recitales se realizan en el Estadio.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3267,
+        "char_end": 3386,
+        "text": "Desde 1985 comenzaron a realizarse numerosos recitales de rock en el Estadio, el Velódromo y el Court Central de Tenis.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzaron a realizarse numerosos recitales de rock en",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosos recitales de rock"
+        }
+      ],
+      "time": {
+        "value": "1985/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Desde 1985"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3267,
+        "char_end": 3386,
+        "text": "Desde 1985 comenzaron a realizarse numerosos recitales de rock en el Estadio, el Velódromo y el Court Central de Tenis.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzaron a realizarse numerosos recitales de rock en",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosos recitales de rock"
+        }
+      ],
+      "time": {
+        "value": "1985/..",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Desde 1985"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3267,
+        "char_end": 3386,
+        "text": "Desde 1985 comenzaron a realizarse numerosos recitales de rock en el Estadio, el Velódromo y el Court Central de Tenis.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desarrolló",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El campeonato se desarrolló en el Estadio, sujeto elidido.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 3387,
+        "char_end": 3508,
+        "text": "Paralelamente, se desarrolló un campeonato sudamericano de fútbol y varias clasificatorias a Mundiales de esa disciplina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desarrolló",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varias clasificatorias a Mundiales"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 3387,
+        "char_end": 3508,
+        "text": "Paralelamente, se desarrolló un campeonato sudamericano de fútbol y varias clasificatorias a Mundiales de esa disciplina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ha funcionado como",
+      "predicate": "funcionar como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el mayor centro de votación del país"
+        }
+      ],
+      "time": {
+        "value": "1990/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "desde el retorno a la democracia"
+      },
+      "confidence": 0.9,
+      "notes": "El retorno a la democracia se sitúa tras la dictadura militar, desde 1990.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "sentence",
+        "char_start": 3509,
+        "char_end": 3688,
+        "text": "En cuanto a su función cívica, desde el retorno a la democracia, el Estadio Nacional ha funcionado como el mayor centro de votación del país, con 185 mesas y casi 60.000 votantes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "experimentó",
+      "predicate": "experimentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios cambios"
+        }
+      ],
+      "time": {
+        "value": "2000/2009",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En la primera década del siglo XXI"
+      },
+      "confidence": 0.85,
+      "notes": "El Coloso de Ñuñoa es el Estadio Nacional.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "sentence",
+        "char_start": 3690,
+        "char_end": 3823,
+        "text": "En la primera década del siglo XXI el Coloso de Ñuñoa experimentó varios cambios, que incluso involucraron una compleja remodelación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "involucraron una compleja remodelación",
+      "predicate": "recibir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una compleja remodelación"
+        }
+      ],
+      "time": {
+        "value": "2000/2009",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En la primera década del siglo XXI"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "sentence",
+        "char_start": 3690,
+        "char_end": 3823,
+        "text": "En la primera década del siglo XXI el Coloso de Ñuñoa experimentó varios cambios, que incluso involucraron una compleja remodelación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo: 'Inauguración del Estadio Nacional', leída como pasiva.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 74,
+        "text": "1938\nInauguración del Estadio Nacional. Su capacidad es de 52 mil personas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Su capacidad es de",
+      "predicate": "tener una capacidad de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "52 mil personas"
+        }
+      ],
+      "time": {
+        "value": "1938",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1938"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 74,
+        "text": "1938\nInauguración del Estadio Nacional. Su capacidad es de 52 mil personas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el recinto acoge",
+      "predicate": "acoger",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 76,
+        "char_end": 181,
+        "text": "1941\nEn el marco del Cuarto Centenario de Santiago, el recinto acoge el Campeonato Sudamericano de Fútbol",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En el marco del Cuarto Centenario de Santiago",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1941",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1941"
+      },
+      "confidence": 0.7,
+      "notes": "El campeonato se celebra en el marco del Cuarto Centenario de Santiago.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 76,
+        "char_end": 181,
+        "text": "1941\nEn el marco del Cuarto Centenario de Santiago, el recinto acoge el Campeonato Sudamericano de Fútbol",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se inaugura",
+      "predicate": "ser inaugurado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1958",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1958"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 325,
+        "text": "1958\nSe inaugura el \"Discóbolo\", estatua donada por el gobierno de Grecia y que se conoce popularmente como \"El Pilucho\" del Estadio Nacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "donada por",
+      "predicate": "ser donado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1958",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1958"
+      },
+      "confidence": 0.9,
+      "notes": "La donante es el gobierno de Grecia.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 325,
+        "text": "1958\nSe inaugura el \"Discóbolo\", estatua donada por el gobierno de Grecia y que se conoce popularmente como \"El Pilucho\" del Estadio Nacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se conoce popularmente como",
+      "predicate": "ser conocido como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "\"El Pilucho\""
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 183,
+        "char_end": 325,
+        "text": "1958\nSe inaugura el \"Discóbolo\", estatua donada por el gobierno de Grecia y que se conoce popularmente como \"El Pilucho\" del Estadio Nacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e44"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "El Estadio alberga",
+      "predicate": "albergar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 327,
+        "char_end": 450,
+        "text": "1962\nEl Estadio alberga varios partidos del Campeonato Mundial de Fútbol, incluyendo la final entre Brasil y Checoslovaquia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluyendo la final entre",
+      "predicate": "disputar la final contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.8,
+      "notes": "La final del Campeonato Mundial de Fútbol de 1962 enfrentó a Brasil y Checoslovaquia.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 327,
+        "char_end": 450,
+        "text": "1962\nEl Estadio alberga varios partidos del Campeonato Mundial de Fútbol, incluyendo la final entre Brasil y Checoslovaquia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'contra'"
+      ]
+    },
+    {
+      "predicate_text": "asisten al",
+      "predicate": "jugarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.85,
+      "notes": "El clásico universitario se disputa en el estadio.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 452,
+        "char_end": 538,
+        "text": "1962\nRécord de público en el estadio. 85.268 personas asisten al clásico universitario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "85.268 personas asisten",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "85.268 personas"
+        }
+      ],
+      "time": {
+        "value": "1962",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1962"
+      },
+      "confidence": 0.85,
+      "notes": "Récord de público en el clásico universitario.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 452,
+        "char_end": 538,
+        "text": "1962\nRécord de público en el estadio. 85.268 personas asisten al clásico universitario",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es homenajeada en",
+      "predicate": "ser homenajeado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 540,
+        "char_end": 616,
+        "text": "1968\nLa Reina de Inglaterra, Isabel II, es homenajeada en el Coloso de Ñuñoa",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "efectúa",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un discurso de varias horas"
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1971"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 618,
+        "char_end": 713,
+        "text": "1971\nEl líder cubano Fidel Castro efectúa un discurso de varias horas ante numerosos asistentes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ante",
+      "predicate": "pronunciar ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosos asistentes"
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1971"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 618,
+        "char_end": 713,
+        "text": "1971\nEl líder cubano Fidel Castro efectúa un discurso de varias horas ante numerosos asistentes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Homenaje al",
+      "predicate": "recibir un homenaje",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo pleno: 'Homenaje al poeta Pablo Neruda'.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 715,
+        "char_end": 794,
+        "text": "1972\nHomenaje al poeta Pablo Neruda, recién nombrado Premio Nobel de Literatura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "recién nombrado",
+      "predicate": "ser nombrado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "recién nombrado"
+      },
+      "confidence": 0.85,
+      "notes": "Mencionado de paso en un participio; el texto no fecha el nombramiento.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 715,
+        "char_end": 794,
+        "text": "1972\nHomenaje al poeta Pablo Neruda, recién nombrado Premio Nobel de Literatura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "el Estadio Nacional acoge",
+      "predicate": "acoger los partidos de local de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.9,
+      "notes": "En el marco de la Copa Libertadores de América (e24).",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 796,
+        "char_end": 937,
+        "text": "1973\nPara la Copa Libertadores de América, el Estadio Nacional acoge los partidos de local de Colo-Colo. Este equipo alcanza el subcampeonato",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Este equipo alcanza",
+      "predicate": "alcanzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el subcampeonato"
+        }
+      ],
+      "time": {
+        "value": "1973",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1973"
+      },
+      "confidence": 0.9,
+      "notes": "Subcampeonato de la Copa Libertadores de América.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 796,
+        "char_end": 937,
+        "text": "1973\nPara la Copa Libertadores de América, el Estadio Nacional acoge los partidos de local de Colo-Colo. Este equipo alcanza el subcampeonato",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se convierte en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "campo de concentración de presos políticos"
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Después del Golpe de Estado del 11 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 939,
+        "char_end": 1096,
+        "text": "1973\nDespués del Golpe de Estado del 11 de septiembre, y durante varios meses, el Estadio Nacional se convierte en campo de concentración de presos políticos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Después del Golpe de Estado del 11 de septiembre",
+      "predicate": "convertirse en campo de concentración después de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Después del Golpe de Estado del 11 de septiembre"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 939,
+        "char_end": 1096,
+        "text": "1973\nDespués del Golpe de Estado del 11 de septiembre, y durante varios meses, el Estadio Nacional se convierte en campo de concentración de presos políticos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es escenario de",
+      "predicate": "ser escenario de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1976"
+      },
+      "confidence": 0.95,
+      "notes": "La final de la Copa Davis de tenis.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 1098,
+        "char_end": 1219,
+        "text": "1976\nEl Court Central del Estadio es escenario de la final de la Copa Davis de tenis, entre los equipos de Chile e Italia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entre los equipos de",
+      "predicate": "disputar la final contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1976"
+      },
+      "confidence": 0.8,
+      "notes": "La final de la Copa Davis enfrentó a los equipos de Chile e Italia.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 1098,
+        "char_end": 1219,
+        "text": "1976\nEl Court Central del Estadio es escenario de la final de la Copa Davis de tenis, entre los equipos de Chile e Italia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'contra'"
+      ]
+    },
+    {
+      "predicate_text": "en un partido entre",
+      "predicate": "jugar contra",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1986",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1986"
+      },
+      "confidence": 0.85,
+      "notes": "Partido entre Colo-Colo y Universidad de Chile.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 1221,
+        "char_end": 1335,
+        "text": "1986\nSe produce el récord de público en un partido entre Colo-Colo y Universidad de Chile, con 77.848 espectadores",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'contra'"
+      ]
+    },
+    {
+      "predicate_text": "con 77.848 espectadores",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "77.848 espectadores"
+        }
+      ],
+      "time": {
+        "value": "1986",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1986"
+      },
+      "confidence": 0.8,
+      "notes": "Récord de público en ese partido.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 1221,
+        "char_end": 1335,
+        "text": "1986\nSe produce el récord de público en un partido entre Colo-Colo y Universidad de Chile, con 77.848 espectadores",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "En su visita a Chile",
+      "predicate": "visitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1987",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1987"
+      },
+      "confidence": 0.85,
+      "notes": "Mencionado de paso en una relativa.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 1337,
+        "char_end": 1444,
+        "text": "1987\nEn su visita a Chile, el pontífice católico Juan Pablo II pronuncia un histórico mensaje a los jóvenes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pronuncia",
+      "predicate": "pronunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un histórico mensaje a los jóvenes"
+        }
+      ],
+      "time": {
+        "value": "1987",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1987"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 1337,
+        "char_end": 1444,
+        "text": "1987\nEn su visita a Chile, el pontífice católico Juan Pablo II pronuncia un histórico mensaje a los jóvenes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "protagoniza",
+      "predicate": "protagonizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el primer recital masivo en la historia del recinto"
+        }
+      ],
+      "time": {
+        "value": "1989",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1989"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 1446,
+        "char_end": 1542,
+        "text": "1989\nEl cantante pop Rod Stewart protagoniza el primer recital masivo en la historia del recinto",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "protagoniza el primer recital masivo en la historia del recinto",
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1989",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1989"
+      },
+      "confidence": 0.85,
+      "notes": "El recital tuvo lugar en el Estadio Nacional.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 1446,
+        "char_end": 1542,
+        "text": "1989\nEl cantante pop Rod Stewart protagoniza el primer recital masivo en la historia del recinto",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se desarrolla",
+      "predicate": "desarrollarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1544,
+        "char_end": 1636,
+        "text": "1990\nSe desarrolla el recital Amnistía Internacional, con músicos como Sting y Peter Gabriel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "con músicos como",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1544,
+        "char_end": 1636,
+        "text": "1990\nSe desarrolla el recital Amnistía Internacional, con músicos como Sting y Peter Gabriel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "con músicos como",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1544,
+        "char_end": 1636,
+        "text": "1990\nSe desarrolla el recital Amnistía Internacional, con músicos como Sting y Peter Gabriel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "se presenta en",
+      "predicate": "presentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.95,
+      "notes": "Después de años de prohibición.",
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 1638,
+        "char_end": 1764,
+        "text": "1990\nDespués de años de prohibición, el cantautor cubano Silvio Rodríguez se presenta en el recinto de Ñuñoa ante una multitud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se presenta en el recinto de Ñuñoa ante",
+      "predicate": "presentarse ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una multitud"
+        }
+      ],
+      "time": {
+        "value": "1990",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1990"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 1638,
+        "char_end": 1764,
+        "text": "1990\nDespués de años de prohibición, el cantautor cubano Silvio Rodríguez se presenta en el recinto de Ñuñoa ante una multitud",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es escenario de",
+      "predicate": "ser escenario de varios partidos de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1991",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1991"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'varios partidos de la Copa América de Fútbol'.",
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 1766,
+        "char_end": 1851,
+        "text": "1991\nEl Estadio Nacional es escenario de varios partidos de la Copa América de Fútbol",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realiza",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un concierto"
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 1853,
+        "char_end": 1930,
+        "text": "1995\nThe Rolling Stones realiza un concierto ante más de sesenta mil personas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ante más de",
+      "predicate": "actuar ante",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sesenta mil personas"
+        }
+      ],
+      "time": {
+        "value": "1995",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1995"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 1853,
+        "char_end": 1930,
+        "text": "1995\nThe Rolling Stones realiza un concierto ante más de sesenta mil personas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se le declara",
+      "predicate": "ser declarado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2003",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2003"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 1932,
+        "char_end": 1969,
+        "text": "2003\nSe le declara Monumento Nacional",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es rebautizado",
+      "predicate": "ser rebautizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2008",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2008"
+      },
+      "confidence": 0.95,
+      "notes": "El nuevo nombre, 'Estadio Nacional Julio Martínez Prádanos', contiene la entidad e42, por lo que no se copia como literal; el rebautizo se registra como hecho de un solo participante.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 1971,
+        "char_end": 2124,
+        "text": "2008\nEl Estadio es rebautizado con el nombre de \"Estadio Nacional Julio Martínez Prádanos\", en honor del destacado periodista deportivo fallecido ese año",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es rebautizado",
+      "predicate": "ser rebautizado en honor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2008",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2008"
+      },
+      "confidence": 0.9,
+      "notes": "'en honor del destacado periodista deportivo' se resuelve como Julio Martínez Prádanos (e42, forma del inventario).",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 1971,
+        "char_end": 2124,
+        "text": "2008\nEl Estadio es rebautizado con el nombre de \"Estadio Nacional Julio Martínez Prádanos\", en honor del destacado periodista deportivo fallecido ese año",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fallecido",
+      "predicate": "fallecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2008",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "ese año"
+      },
+      "confidence": 0.9,
+      "notes": "Hecho de paso en una aposición; 'ese año' remite al 2008 de la entrada.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 1971,
+        "char_end": 2124,
+        "text": "2008\nEl Estadio es rebautizado con el nombre de \"Estadio Nacional Julio Martínez Prádanos\", en honor del destacado periodista deportivo fallecido ese año",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cierra sus puertas",
+      "predicate": "cerrar sus puertas",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2009",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2009"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 49,
+        "unit_kind": "block",
+        "char_start": 2126,
+        "char_end": 2265,
+        "text": "2009\nEl Estadio Nacional cierra sus puertas para ser remodelado completamente. Estos trabajos disminuyen su capacidad a 49 mil espectadores",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para ser remodelado completamente",
+      "predicate": "ser remodelado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2009",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2009"
+      },
+      "confidence": 0.8,
+      "notes": "El texto lo presenta como propósito del cierre; la unidad 28 confirma que la remodelación ocurrió.",
+      "provenance": {
+        "unit_index": 49,
+        "unit_kind": "block",
+        "char_start": 2126,
+        "char_end": 2265,
+        "text": "2009\nEl Estadio Nacional cierra sus puertas para ser remodelado completamente. Estos trabajos disminuyen su capacidad a 49 mil espectadores",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disminuyen su capacidad a",
+      "predicate": "disminuir su capacidad a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "49 mil espectadores"
+        }
+      ],
+      "time": {
+        "value": "2009",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2009"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto gramatical es 'estos trabajos', que se resuelve como los trabajos de remodelación del Estadio (e1); la capacidad, '49 mil espectadores', es un literal.",
+      "provenance": {
+        "unit_index": 49,
+        "unit_kind": "block",
+        "char_start": 2126,
+        "char_end": 2265,
+        "text": "2009\nEl Estadio Nacional cierra sus puertas para ser remodelado completamente. Estos trabajos disminuyen su capacidad a 49 mil espectadores",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 50,
+    "answered": 50,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

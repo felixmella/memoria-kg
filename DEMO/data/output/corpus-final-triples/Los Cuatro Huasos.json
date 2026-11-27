@@ -1,0 +1,4394 @@
+{
+  "source": {
+    "doc_id": "Los Cuatro Huasos",
+    "article_id": "Los Cuatro Huasos",
+    "title": "Los Cuatro Huasos",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3562.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Los Cuatro Huasos",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 26,
+        "n_chars": 3374,
+        "text_sha1": "accb1ffd2ad7ed1a28b8884d91804368ab77c8f2"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Los Cuatro Huasos_Chronology",
+        "unit_kind": "block",
+        "first_unit": 26,
+        "n_units": 13,
+        "n_chars": 874,
+        "text_sha1": "faec39a67b73b84bf871ff54e117ae2f62c2f156"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:15:56+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 39,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Los Cuatro Huasos",
+      "document_digest": "dad5b7bb881d",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "177db96c44ed7dddf45dec904cfa4ccc",
+        "started_at": "2026-11-26T21:43:55+00:00",
+        "cost": 0.00135,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "9974234d3014ee378efff34a484caf82",
+    "failures": [
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'Su primera presentación se realizó en una función a beneficio de'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Su primera presentación se realizó en\", \"predicate\": \"realizar su primera presentación en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e8\", \"literal\": null}, \"time\": {\"value\": \"1927-07-12\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 12 de julio de 1927\"}, \"confidence\": 0.95, \"notes\": \"El sujeto 'Su' es Los Cuatro Huasos.\"}, {\"predicate_text\": \"Su primera presentación se realizó en una función a beneficio de\", \"predicate\": \"realizar su primera presentación a beneficio de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e9\", \"literal\": null}, \"time\": {\"value\": \"1927-07-12\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 12 de julio de 1927\"}, \"confidence\": 0.9, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          18
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'tuvieron ... a sus principales intérpretes'; predicate_text_not_in_unit: 'tuvieron ... a sus principales intérpretes'; predicate_text_not_in_unit: 'tuvieron ... a sus principales intérpretes'; predicate_text_not_in_unit: 'tuvieron ... a sus principales intérpretes'\n{\"unit\": 18, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"tuvieron ... a sus principales intérpretes\", \"predicate\": \"tener como intérprete a\", \"sujeto\": {\"entity\": \"e35\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1927/1956\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Regla 4: el sustantivo \\\"intérpretes\\\" pasa al predicado. El lapso se acota por la vida del grupo.\"}, {\"predicate_text\": \"tuvieron ... a sus principales intérpretes\", \"predicate\": \"tener como intérprete a\", \"sujeto\": {\"entity\": \"e35\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1927/1956\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"\\\"los Quincheros\\\" es Los Huasos Quincheros.\"}, {\"predicate_text\": \"tuvieron ... a sus principales intérpretes\", \"predicate\": \"tener como intérprete a\", \"sujeto\": {\"entity\": \"e36\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1927/1956\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"tuvieron ... a sus principales intérpretes\", \"predicate\": \"tener como intérprete a\", \"sujeto\": {\"entity\": \"e36\", \"literal\": null}, \"objeto\": {\"entity\": \"e2\", \"literal\": null}, \"time\": {\"value\": \"1927/1956\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          24
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'a cargo de'\n{\"unit\": 24, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"incorporaban a su música\", \"predicate\": \"incorporar a su música\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el acompañamiento en piano\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": null}, {\"predicate_text\": \"a cargo de\", \"predicate\": \"estar a cargo de\", \"sujeto\": {\"entity\": \"e7\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"el acompañamiento en piano\"}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "prompt_tokens": 6391,
+        "cached_tokens": 0,
+        "completion_tokens": 5316,
+        "cost": 0.00216999,
+        "entities": 0,
+        "statements": 31,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 6385,
+        "cached_tokens": 6144,
+        "completion_tokens": 4741,
+        "cost": 0.001554582,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "prompt_tokens": 6388,
+        "cached_tokens": 6144,
+        "completion_tokens": 2978,
+        "cost": 0.001025952,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3,
+          18,
+          24
+        ],
+        "prompt_tokens": 6358,
+        "cached_tokens": 6144,
+        "completion_tokens": 2110,
+        "cost": 0.000762852,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 176,
+      "text": "La figura del huaso, como principal representante de la música tradicional chilena, tiene dos grupos emblemáticos: Los Cuatro Huasos, como precursores, y Los Huasos Quincheros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 178,
+      "char_end": 274,
+      "text": "Los Cuatro Huasos fue uno de los conjuntos más importantes en la historia de la música en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 275,
+      "char_end": 409,
+      "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 410,
+      "char_end": 565,
+      "text": "Su primera presentación se realizó en el Teatro Victoria el 12 de julio de 1927, en una función a beneficio de la Primera Compañía de Bomberos de Santiago.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 566,
+      "char_end": 616,
+      "text": "Su nombre, entonces, fue Cuarteto Criollo Chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 617,
+      "char_end": 733,
+      "text": "Posteriormente, a sugerencia del empresario Valenzuela Basterrica, cambiaron su nombre por el que los haría famosos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 735,
+      "char_end": 941,
+      "text": "Con un repertorio constituido por obras de compositores chilenos, como Osmán Pérez Freire, esta agrupación realizó giras por todo Chile, transformándose en el principal conjunto intérprete de música típica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 942,
+      "char_end": 1056,
+      "text": "Incluso viajaron a otros países del continente, como Argentina, Uruguay y Perú, dando a conocer nuestra tradición.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1058,
+      "char_end": 1232,
+      "text": "El año 1931 grabaron para RCA Víctor la tonada \"Abran quincha, abran cancha\", tema que, con el pasar de los años, se transformaría en un clásico de la música popular chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1233,
+      "char_end": 1450,
+      "text": "El año siguiente realizaron una renombrada presentación en el Teatro Municipal de Santiago y luego, en 1933, partieron en gira por la costa del Pacífico que los condujo hasta México, donde lograron considerable éxito.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1452,
+      "char_end": 1507,
+      "text": "Ese mismo año el grupo entró en una fase de transición.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1508,
+      "char_end": 1664,
+      "text": "En 1935 aparecieron con el nombre de Los Huasos de Ahumada y en 1937 se presentaron, en radio Cooperativa, como Los Tres y sus Guitarras, y como Los Huasos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1666,
+      "char_end": 1750,
+      "text": "En 1937 se anunció su regreso como Los Cuatro Huasos, iniciando así una nueva etapa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 1751,
+      "char_end": 1862,
+      "text": "A los integrantes originales, Jorge Bernales y Fernando Donoso, se les unieron Carlos Mondaca y Aníbal Ortúzar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 1864,
+      "char_end": 2054,
+      "text": "En julio de 1939 fueron contratados por el Waldorf Astoria, en Estados Unidos, donde también actuaron en la cadena radial CBS y en el pabellón chileno de la Exposición Mundial de Nueva York.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2055,
+      "char_end": 2153,
+      "text": "Fue la primera vez que un grupo de música tradicional chilena, se presentaba en el país del norte.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2155,
+      "char_end": 2218,
+      "text": "A su vuelta a Chile, Donoso fue reemplazado por Fernando Silva.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2219,
+      "char_end": 2342,
+      "text": "Durante la década de 1940 realizaron presentaciones en radio Minería, y entre 1950 y 1952, nuevamente en radio Agricultura.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2343,
+      "char_end": 2475,
+      "text": "Compositores como Nicanor Molinare y Clara Solovera, tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 2476,
+      "char_end": 2635,
+      "text": "Lamentablemente para la música chilena, el año 1956 el grupo anunció su retiro definitivo, pasando a formar parte de los clásicos de la música popular chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 2637,
+      "char_end": 2741,
+      "text": "La estilización de la figura del huaso y de la música folclórica, en gran parte se debe a este conjunto.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 2742,
+      "char_end": 2852,
+      "text": "En el sentido estrictamente musical, marcaron una pauta al presentar arreglos a cuatro voces y tres guitarras.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 2853,
+      "char_end": 2870,
+      "text": "Pero no sólo eso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 2871,
+      "char_end": 3063,
+      "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "sentence",
+      "char_start": 3064,
+      "char_end": 3179,
+      "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "sentence",
+      "char_start": 3181,
+      "char_end": 3373,
+      "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 122,
+      "text": "1927\n12 de julio. Debut de Los Cuatro Huasos con el nombre de Cuarteto Criollo Chileno, en el Teatro Victoria, de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 124,
+      "char_end": 184,
+      "text": "1930\nGira del grupo por Argentina, Uruguay y el sur de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 186,
+      "char_end": 256,
+      "text": "1931\nGrabación del tema \"Abran quincha, abran cancha\", para RCA Victor",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 258,
+      "char_end": 307,
+      "text": "1932\nActuación en el Teatro Municipal de Santiago",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 309,
+      "char_end": 337,
+      "text": "1933\nGira por Perú y Ecuador",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 339,
+      "char_end": 375,
+      "text": "1934\nPeríodo de transición del grupo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 377,
+      "char_end": 424,
+      "text": "1937\nJunio. Reconstitución de Los Cuatro Huasos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 426,
+      "char_end": 578,
+      "text": "1939\nPresentaciones de Los Cuatro Huasos en la Exposición Mundial de Nueva York, en el Waldorf Astoria y en la cadena Columbia Broadcasting System (CBS)",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 580,
+      "char_end": 623,
+      "text": "1946\nSe retira, temporalmente, Raúl Velasco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 625,
+      "char_end": 684,
+      "text": "1950\nReincorporación al elenco estable de radio Agricultura",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 686,
+      "char_end": 722,
+      "text": "1956\nDisolución definitiva del grupo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 724,
+      "char_end": 790,
+      "text": "1959\nEdición del único LP. De Los Cuatro Huasos: Tradición chilena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 792,
+      "char_end": 873,
+      "text": "2008\nEugenio Rengifo publica Los Cuatro Huasos: alma de la tradición y del tiempo",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Los Cuatro Huasos",
+      "type": "ORG",
+      "forms": [
+        "Los Cuatro Huasos",
+        "esta agrupación",
+        "el grupo"
+      ],
+      "known_as": null,
+      "description": "Conjunto chileno de música tradicional fundado en 1927, precursor del género.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Los Huasos Quincheros",
+      "type": "ORG",
+      "forms": [
+        "Los Huasos Quincheros",
+        "los Quincheros"
+      ],
+      "known_as": null,
+      "description": "Conjunto emblemático de música tradicional chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e24"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Jorge Bernales",
+      "type": "PERSON",
+      "forms": [
+        "Jorge Bernales"
+      ],
+      "known_as": null,
+      "description": "Integrante original de Los Cuatro Huasos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Fernando Donoso",
+      "type": "PERSON",
+      "forms": [
+        "Fernando Donoso",
+        "Donoso"
+      ],
+      "known_as": null,
+      "description": "Integrante original de Los Cuatro Huasos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Raúl Velasco",
+      "type": "PERSON",
+      "forms": [
+        "Raúl Velasco"
+      ],
+      "known_as": null,
+      "description": "Integrante original de Los Cuatro Huasos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Eugenio Vidal",
+      "type": "PERSON",
+      "forms": [
+        "Eugenio Vidal",
+        "el maestro Eugenio Vidal"
+      ],
+      "known_as": null,
+      "description": "Integrante original de Los Cuatro Huasos, pianista.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Teatro Victoria",
+      "type": "PLACE",
+      "forms": [
+        "Teatro Victoria"
+      ],
+      "known_as": null,
+      "description": "Teatro donde debutó el conjunto en 1927.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Primera Compañía de Bomberos de Santiago",
+      "type": "ORG",
+      "forms": [
+        "Primera Compañía de Bomberos de Santiago"
+      ],
+      "known_as": null,
+      "description": "Compañía de bomberos beneficiaria de la función de debut del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Cuarteto Criollo Chileno",
+      "type": "ORG",
+      "forms": [
+        "Cuarteto Criollo Chileno"
+      ],
+      "known_as": null,
+      "description": "Nombre inicial de Los Cuatro Huasos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Valenzuela Basterrica",
+      "type": "PERSON",
+      "forms": [
+        "el empresario Valenzuela Basterrica"
+      ],
+      "known_as": null,
+      "description": "Empresario que sugirió el cambio de nombre del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Osmán Pérez Freire",
+      "type": "PERSON",
+      "forms": [
+        "Osmán Pérez Freire"
+      ],
+      "known_as": null,
+      "description": "Compositor chileno cuyas obras integraron el repertorio del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País de origen del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina"
+      ],
+      "known_as": null,
+      "description": "País visitado en gira por el conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Uruguay",
+      "type": "PLACE",
+      "forms": [
+        "Uruguay"
+      ],
+      "known_as": null,
+      "description": "País visitado en gira por el conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú"
+      ],
+      "known_as": null,
+      "description": "País visitado en gira por el conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "RCA Víctor",
+      "type": "ORG",
+      "forms": [
+        "RCA Víctor",
+        "RCA Victor"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico para el que grabó el conjunto en 1931.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "\"Abran quincha, abran cancha\"",
+      "type": "WORK",
+      "forms": [
+        "\"Abran quincha, abran cancha\""
+      ],
+      "known_as": null,
+      "description": "Tonada grabada por el conjunto en 1931, clásico de la música popular chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Teatro Municipal de Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Teatro Municipal de Santiago"
+      ],
+      "known_as": null,
+      "description": "Teatro donde actuó el conjunto en 1932.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "México",
+      "type": "PLACE",
+      "forms": [
+        "México"
+      ],
+      "known_as": null,
+      "description": "Destino de la gira de 1933 por la costa del Pacífico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Los Huasos de Ahumada",
+      "type": "ORG",
+      "forms": [
+        "Los Huasos de Ahumada"
+      ],
+      "known_as": null,
+      "description": "Nombre con que el conjunto se presentó en 1935.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e24"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "radio Cooperativa",
+      "type": "ORG",
+      "forms": [
+        "radio Cooperativa"
+      ],
+      "known_as": null,
+      "description": "Radio donde se presentó el conjunto en 1937.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Los Tres y sus Guitarras",
+      "type": "ORG",
+      "forms": [
+        "Los Tres y sus Guitarras"
+      ],
+      "known_as": null,
+      "description": "Nombre con que el conjunto se presentó en radio Cooperativa en 1937.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Los Huasos",
+      "type": "ORG",
+      "forms": [
+        "Los Huasos"
+      ],
+      "known_as": null,
+      "description": "Nombre con que el conjunto se presentó en radio Cooperativa en 1937.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Carlos Mondaca",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Mondaca"
+      ],
+      "known_as": null,
+      "description": "Integrante que se unió al conjunto en su reconstitución de 1937.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Aníbal Ortúzar",
+      "type": "PERSON",
+      "forms": [
+        "Aníbal Ortúzar"
+      ],
+      "known_as": null,
+      "description": "Integrante que se unió al conjunto en su reconstitución de 1937.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Estados Unidos",
+      "type": "PLACE",
+      "forms": [
+        "Estados Unidos",
+        "el país del norte"
+      ],
+      "known_as": null,
+      "description": "País donde actuó el conjunto en 1939.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Waldorf Astoria",
+      "type": "PLACE",
+      "forms": [
+        "Waldorf Astoria"
+      ],
+      "known_as": null,
+      "description": "Hotel de Estados Unidos donde actuó el conjunto en 1939.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "cadena Columbia Broadcasting System (CBS)",
+      "type": "ORG",
+      "forms": [
+        "la cadena radial CBS",
+        "la cadena Columbia Broadcasting System (CBS)"
+      ],
+      "known_as": null,
+      "description": "Cadena radial estadounidense donde actuó el conjunto en 1939.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Exposición Mundial de Nueva York",
+      "type": "EVENT",
+      "forms": [
+        "Exposición Mundial de Nueva York"
+      ],
+      "known_as": null,
+      "description": "Exposición internacional de Nueva York, en cuyo pabellón chileno actuó el conjunto en 1939.",
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "pabellón chileno de la Exposición Mundial de Nueva York",
+      "type": "PLACE",
+      "forms": [
+        "el pabellón chileno de la Exposición Mundial de Nueva York"
+      ],
+      "known_as": null,
+      "description": "Pabellón de Chile en la Exposición Mundial de Nueva York de 1939.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e30"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Fernando Silva",
+      "type": "PERSON",
+      "forms": [
+        "Fernando Silva"
+      ],
+      "known_as": null,
+      "description": "Reemplazó a Fernando Donoso a la vuelta del conjunto de Estados Unidos.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "radio Minería",
+      "type": "ORG",
+      "forms": [
+        "radio Minería"
+      ],
+      "known_as": null,
+      "description": "Radio donde el conjunto se presentó durante la década de 1940.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "radio Agricultura",
+      "type": "ORG",
+      "forms": [
+        "radio Agricultura"
+      ],
+      "known_as": null,
+      "description": "Radio en la que el conjunto actuó entre 1950 y 1952.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Nicanor Molinare",
+      "type": "PERSON",
+      "forms": [
+        "Nicanor Molinare"
+      ],
+      "known_as": null,
+      "description": "Compositor chileno cuyas obras interpretó el conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Clara Solovera",
+      "type": "PERSON",
+      "forms": [
+        "Clara Solovera"
+      ],
+      "known_as": null,
+      "description": "Compositora chilena cuyas obras interpretó el conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "\"Ay agüita de mi tierra\"",
+      "type": "WORK",
+      "forms": [
+        "\"Ay agüita de mi tierra\""
+      ],
+      "known_as": null,
+      "description": "Interpretación destacada del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "\"Así es mi suerte\"",
+      "type": "WORK",
+      "forms": [
+        "\"Así es mi suerte\""
+      ],
+      "known_as": null,
+      "description": "Interpretación destacada del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "\"El tortillero\"",
+      "type": "WORK",
+      "forms": [
+        "\"El tortillero\""
+      ],
+      "known_as": null,
+      "description": "Interpretación destacada del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "\"El martirio\"",
+      "type": "WORK",
+      "forms": [
+        "\"El martirio\""
+      ],
+      "known_as": null,
+      "description": "Interpretación destacada del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "\"Bajando pá Puerto Aysen\"",
+      "type": "WORK",
+      "forms": [
+        "\"Bajando pá Puerto Aysen\""
+      ],
+      "known_as": null,
+      "description": "Interpretación destacada del conjunto.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Ecuador",
+      "type": "PLACE",
+      "forms": [
+        "Ecuador"
+      ],
+      "known_as": null,
+      "description": "País visitado en la gira de 1933.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Los Cuatro Huasos: Tradición chilena",
+      "type": "WORK",
+      "forms": [
+        "Los Cuatro Huasos: Tradición chilena"
+      ],
+      "known_as": null,
+      "description": "Único LP del conjunto, editado en 1959.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Eugenio Rengifo",
+      "type": "PERSON",
+      "forms": [
+        "Eugenio Rengifo"
+      ],
+      "known_as": null,
+      "description": "Autor del libro sobre Los Cuatro Huasos publicado en 2008.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Los Cuatro Huasos: alma de la tradición y del tiempo",
+      "type": "WORK",
+      "forms": [
+        "Los Cuatro Huasos: alma de la tradición y del tiempo"
+      ],
+      "known_as": null,
+      "description": "Libro de Eugenio Rengifo publicado en 2008.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "tiene dos grupos emblemáticos",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "precursores"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "El sujeto de la unidad, 'la figura del huaso', no es entidad; se extrae la caracterización de Los Cuatro Huasos como precursores.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 176,
+        "text": "La figura del huaso, como principal representante de la música tradicional chilena, tiene dos grupos emblemáticos: Los Cuatro Huasos, como precursores, y Los Huasos Quincheros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue uno de los conjuntos más importantes en la historia de la música en",
+      "predicate": "ser uno de los conjuntos más importantes en la historia de la música en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el literal contendría la entidad Chile, que pasa a ser participante.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 178,
+        "char_end": 274,
+        "text": "Los Cuatro Huasos fue uno de los conjuntos más importantes en la historia de la música en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se fundó el año 1927, en",
+      "predicate": "fundarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el año 1927"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 275,
+        "char_end": 409,
+        "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sus integrantes originales fueron",
+      "predicate": "ser integrante original de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido por la enumeración de integrantes.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 275,
+        "char_end": 409,
+        "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "sus integrantes originales fueron",
+      "predicate": "ser integrante original de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 275,
+        "char_end": 409,
+        "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "sus integrantes originales fueron",
+      "predicate": "ser integrante original de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 275,
+        "char_end": 409,
+        "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "sus integrantes originales fueron",
+      "predicate": "ser integrante original de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 275,
+        "char_end": 409,
+        "text": "Se fundó el año 1927, en Santiago, y sus integrantes originales fueron: Jorge Bernales, Fernando Donoso, Raúl Velasco y Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "se realizó",
+      "predicate": "realizar su primera presentación en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927-07-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 12 de julio de 1927"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es Los Cuatro Huasos; 'su primera presentación' se resuelve con regla 4.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 410,
+        "char_end": 565,
+        "text": "Su primera presentación se realizó en el Teatro Victoria el 12 de julio de 1927, en una función a beneficio de la Primera Compañía de Bomberos de Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se realizó",
+      "predicate": "realizar su primera presentación en beneficio de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927-07-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 12 de julio de 1927"
+      },
+      "confidence": 0.85,
+      "notes": "La función fue a beneficio de la Primera Compañía de Bomberos de Santiago.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 410,
+        "char_end": 565,
+        "text": "Su primera presentación se realizó en el Teatro Victoria el 12 de julio de 1927, en una función a beneficio de la Primera Compañía de Bomberos de Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "llamarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El nombre del grupo, elidido ('Su nombre'), es el de Los Cuatro Huasos; la fecha se acota por la fundación en 1927.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 566,
+        "char_end": 616,
+        "text": "Su nombre, entonces, fue Cuarteto Criollo Chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cambiaron su nombre por",
+      "predicate": "cambiar su nombre por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el que los haría famosos"
+        }
+      ],
+      "time": {
+        "value": "1927/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Posteriormente"
+      },
+      "confidence": 0.8,
+      "notes": "El objeto contiene un relativo; se copia como literal tal como está, refiriéndose al nombre Los Cuatro Huasos.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 617,
+        "char_end": 733,
+        "text": "Posteriormente, a sugerencia del empresario Valenzuela Basterrica, cambiaron su nombre por el que los haría famosos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a sugerencia del empresario Valenzuela Basterrica, cambiaron su nombre",
+      "predicate": "sugerir el cambio de nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Posteriormente"
+      },
+      "confidence": 0.8,
+      "notes": "El grupo, elidido en 'cambiaron', es Los Cuatro Huasos.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 617,
+        "char_end": 733,
+        "text": "Posteriormente, a sugerencia del empresario Valenzuela Basterrica, cambiaron su nombre por el que los haría famosos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizó giras por",
+      "predicate": "realizar giras por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 735,
+        "char_end": 941,
+        "text": "Con un repertorio constituido por obras de compositores chilenos, como Osmán Pérez Freire, esta agrupación realizó giras por todo Chile, transformándose en el principal conjunto intérprete de música típica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Con un repertorio constituido por obras de compositores chilenos, como",
+      "predicate": "interpretar obras de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "El repertorio incluía obras de Osmán Pérez Freire.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 735,
+        "char_end": 941,
+        "text": "Con un repertorio constituido por obras de compositores chilenos, como Osmán Pérez Freire, esta agrupación realizó giras por todo Chile, transformándose en el principal conjunto intérprete de música típica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "transformándose en",
+      "predicate": "transformarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el principal conjunto intérprete de música típica"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 735,
+        "char_end": 941,
+        "text": "Con un repertorio constituido por obras de compositores chilenos, como Osmán Pérez Freire, esta agrupación realizó giras por todo Chile, transformándose en el principal conjunto intérprete de música típica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "viajaron a",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: el grupo.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 942,
+        "char_end": 1056,
+        "text": "Incluso viajaron a otros países del continente, como Argentina, Uruguay y Perú, dando a conocer nuestra tradición.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "viajaron a",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 942,
+        "char_end": 1056,
+        "text": "Incluso viajaron a otros países del continente, como Argentina, Uruguay y Perú, dando a conocer nuestra tradición.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "viajaron a",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 942,
+        "char_end": 1056,
+        "text": "Incluso viajaron a otros países del continente, como Argentina, Uruguay y Perú, dando a conocer nuestra tradición.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "grabaron",
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "El año 1931"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: el grupo.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1058,
+        "char_end": 1232,
+        "text": "El año 1931 grabaron para RCA Víctor la tonada \"Abran quincha, abran cancha\", tema que, con el pasar de los años, se transformaría en un clásico de la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "grabaron para",
+      "predicate": "grabar para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "El año 1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1058,
+        "char_end": 1232,
+        "text": "El año 1931 grabaron para RCA Víctor la tonada \"Abran quincha, abran cancha\", tema que, con el pasar de los años, se transformaría en un clásico de la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizaron una renombrada presentación en",
+      "predicate": "realizar una presentación en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1932",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "El año siguiente"
+      },
+      "confidence": 0.9,
+      "notes": "'El año siguiente' respecto de 1931 da 1932.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1233,
+        "char_end": 1450,
+        "text": "El año siguiente realizaron una renombrada presentación en el Teatro Municipal de Santiago y luego, en 1933, partieron en gira por la costa del Pacífico que los condujo hasta México, donde lograron considerable éxito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "partieron en gira por",
+      "predicate": "partir en gira por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la costa del Pacífico"
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1933"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1233,
+        "char_end": 1450,
+        "text": "El año siguiente realizaron una renombrada presentación en el Teatro Municipal de Santiago y luego, en 1933, partieron en gira por la costa del Pacífico que los condujo hasta México, donde lograron considerable éxito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "partieron en gira por la costa del Pacífico que los condujo hasta",
+      "predicate": "viajar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1933"
+      },
+      "confidence": 0.85,
+      "notes": "La gira los condujo hasta México.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1233,
+        "char_end": 1450,
+        "text": "El año siguiente realizaron una renombrada presentación en el Teatro Municipal de Santiago y luego, en 1933, partieron en gira por la costa del Pacífico que los condujo hasta México, donde lograron considerable éxito.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "entró en",
+      "predicate": "entrar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una fase de transición"
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Ese mismo año"
+      },
+      "confidence": 0.85,
+      "notes": "'Ese mismo año' se resuelve como 1933 por la unidad anterior.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1452,
+        "char_end": 1507,
+        "text": "Ese mismo año el grupo entró en una fase de transición.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecieron con el nombre de",
+      "predicate": "aparecer con el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1935",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1935"
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: el grupo.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1508,
+        "char_end": 1664,
+        "text": "En 1935 aparecieron con el nombre de Los Huasos de Ahumada y en 1937 se presentaron, en radio Cooperativa, como Los Tres y sus Guitarras, y como Los Huasos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se presentaron, en",
+      "predicate": "presentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1937"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1508,
+        "char_end": 1664,
+        "text": "En 1935 aparecieron con el nombre de Los Huasos de Ahumada y en 1937 se presentaron, en radio Cooperativa, como Los Tres y sus Guitarras, y como Los Huasos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se presentaron, en radio Cooperativa, como",
+      "predicate": "presentarse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1937"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1508,
+        "char_end": 1664,
+        "text": "En 1935 aparecieron con el nombre de Los Huasos de Ahumada y en 1937 se presentaron, en radio Cooperativa, como Los Tres y sus Guitarras, y como Los Huasos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se presentaron, en radio Cooperativa, como",
+      "predicate": "presentarse como",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1937"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1508,
+        "char_end": 1664,
+        "text": "En 1935 aparecieron con el nombre de Los Huasos de Ahumada y en 1937 se presentaron, en radio Cooperativa, como Los Tres y sus Guitarras, y como Los Huasos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se anunció su regreso como Los Cuatro Huasos",
+      "predicate": "anunciar su regreso",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1937"
+      },
+      "confidence": 0.8,
+      "notes": "El regreso es del propio grupo; el nombre al que regresa coincide con el sujeto, por lo que no se duplica.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1666,
+        "char_end": 1750,
+        "text": "En 1937 se anunció su regreso como Los Cuatro Huasos, iniciando así una nueva etapa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se les unieron",
+      "predicate": "unirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Se une a los integrantes originales Jorge Bernales y Fernando Donoso; el momento se acota tras la reconstitución de 1937.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1751,
+        "char_end": 1862,
+        "text": "A los integrantes originales, Jorge Bernales y Fernando Donoso, se les unieron Carlos Mondaca y Aníbal Ortúzar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se les unieron",
+      "predicate": "unirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1751,
+        "char_end": 1862,
+        "text": "A los integrantes originales, Jorge Bernales y Fernando Donoso, se les unieron Carlos Mondaca y Aníbal Ortúzar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se les unieron",
+      "predicate": "unirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1751,
+        "char_end": 1862,
+        "text": "A los integrantes originales, Jorge Bernales y Fernando Donoso, se les unieron Carlos Mondaca y Aníbal Ortúzar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se les unieron",
+      "predicate": "unirse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 1751,
+        "char_end": 1862,
+        "text": "A los integrantes originales, Jorge Bernales y Fernando Donoso, se les unieron Carlos Mondaca y Aníbal Ortúzar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron contratados por",
+      "predicate": "contratar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En julio de 1939"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el contratante, Waldorf Astoria, es el sujeto de la tripleta activa; el contratado, elidido, es el grupo.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1864,
+        "char_end": 2054,
+        "text": "En julio de 1939 fueron contratados por el Waldorf Astoria, en Estados Unidos, donde también actuaron en la cadena radial CBS y en el pabellón chileno de la Exposición Mundial de Nueva York.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actuaron en",
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En julio de 1939"
+      },
+      "confidence": 0.85,
+      "notes": "\"donde\" refiere al Waldorf Astoria.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1864,
+        "char_end": 2054,
+        "text": "En julio de 1939 fueron contratados por el Waldorf Astoria, en Estados Unidos, donde también actuaron en la cadena radial CBS y en el pabellón chileno de la Exposición Mundial de Nueva York.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actuaron en",
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En julio de 1939"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1864,
+        "char_end": 2054,
+        "text": "En julio de 1939 fueron contratados por el Waldorf Astoria, en Estados Unidos, donde también actuaron en la cadena radial CBS y en el pabellón chileno de la Exposición Mundial de Nueva York.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actuaron en",
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En julio de 1939"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 1864,
+        "char_end": 2054,
+        "text": "En julio de 1939 fueron contratados por el Waldorf Astoria, en Estados Unidos, donde también actuaron en la cadena radial CBS y en el pabellón chileno de la Exposición Mundial de Nueva York.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se presentaba en",
+      "predicate": "presentarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El grupo, elidido, es Los Cuatro Huasos; la fecha se acota por la unidad anterior. La novedad de ser la primera vez es una valoración y no se extrae.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2055,
+        "char_end": 2153,
+        "text": "Fue la primera vez que un grupo de música tradicional chilena, se presentaba en el país del norte.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue reemplazado por",
+      "predicate": "reemplazar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939/1940",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: el reemplazante es el sujeto de la tripleta activa. La fecha se acota tras la vuelta a Chile de 1939.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2155,
+        "char_end": 2218,
+        "text": "A su vuelta a Chile, Donoso fue reemplazado por Fernando Silva.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizaron presentaciones en",
+      "predicate": "realizar presentaciones en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1940/1949",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Durante la década de 1940"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2219,
+        "char_end": 2342,
+        "text": "Durante la década de 1940 realizaron presentaciones en radio Minería, y entre 1950 y 1952, nuevamente en radio Agricultura.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizaron presentaciones en",
+      "predicate": "realizar presentaciones en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950/1952",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "entre 1950 y 1952"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2219,
+        "char_end": 2342,
+        "text": "Durante la década de 1940 realizaron presentaciones en radio Minería, y entre 1950 y 1952, nuevamente en radio Agricultura.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes",
+      "predicate": "tener como principal intérprete a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados separados; el período se acota por la existencia del grupo.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2343,
+        "char_end": 2475,
+        "text": "Compositores como Nicanor Molinare y Clara Solovera, tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes",
+      "predicate": "tener como principal intérprete a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2343,
+        "char_end": 2475,
+        "text": "Compositores como Nicanor Molinare y Clara Solovera, tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes",
+      "predicate": "tener como principal intérprete a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2343,
+        "char_end": 2475,
+        "text": "Compositores como Nicanor Molinare y Clara Solovera, tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes",
+      "predicate": "tener como principal intérprete a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2343,
+        "char_end": 2475,
+        "text": "Compositores como Nicanor Molinare y Clara Solovera, tuvieron en esta agrupación y en los Quincheros, a sus principales intérpretes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "anunció su retiro definitivo",
+      "predicate": "anunciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su retiro definitivo"
+        }
+      ],
+      "time": {
+        "value": "1956",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "el año 1956"
+      },
+      "confidence": 0.9,
+      "notes": "El texto afirma el anuncio del retiro, no el retiro mismo, por lo que el predicado conserva \"anunciar\".",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 2476,
+        "char_end": 2635,
+        "text": "Lamentablemente para la música chilena, el año 1956 el grupo anunció su retiro definitivo, pasando a formar parte de los clásicos de la música popular chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se debe a",
+      "predicate": "deberse a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La estilización de la figura del huaso y de la música folclórica"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "\"este conjunto\" es Los Cuatro Huasos.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 2637,
+        "char_end": 2741,
+        "text": "La estilización de la figura del huaso y de la música folclórica, en gran parte se debe a este conjunto.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "marcaron una pauta",
+      "predicate": "marcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una pauta"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 2742,
+        "char_end": 2852,
+        "text": "En el sentido estrictamente musical, marcaron una pauta al presentar arreglos a cuatro voces y tres guitarras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "al presentar",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "arreglos a cuatro voces y tres guitarras"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 2742,
+        "char_end": 2852,
+        "text": "En el sentido estrictamente musical, marcaron una pauta al presentar arreglos a cuatro voces y tres guitarras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su repertorio original incluía",
+      "predicate": "incluir en su repertorio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tonadas y cuecas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo \"repertorio\" pasa al predicado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tangos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "yaravíes"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "pasillos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "canciones mexicanas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "corridos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "boleros"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "música europea y estadounidense"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 2871,
+        "char_end": 3063,
+        "text": "Si bien su repertorio original incluía básicamente tonadas y cuecas, también interpretaban tangos, yaravíes, pasillos, canciones mexicanas, corridos, boleros y música europea y estadounidense.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluía básicamente",
+      "predicate": "incluir en su repertorio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tonadas"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El repertorio es de Los Cuatro Huasos; el período se acota por la vida del grupo.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'tonadas'",
+        "predicate_text_not_in_unit: 'incluía básicamente'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "incluía básicamente",
+      "predicate": "incluir en su repertorio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "cuecas"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'cuecas'",
+        "predicate_text_not_in_unit: 'incluía básicamente'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tangos"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'tangos'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "yaravíes"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'yaravíes'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "pasillos"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'pasillos'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "canciones mexicanas"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'canciones mexicanas'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "corridos"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'corridos'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "boleros"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'boleros'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "interpretaban",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "música europea y estadounidense"
+        }
+      ],
+      "time": {
+        "value": "1927/1956",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 3064,
+        "char_end": 3179,
+        "text": "En todo esto incorporaban a su música el acompañamiento en piano, principalmente a cargo del maestro Eugenio Vidal.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'música europea y estadounidense'",
+        "predicate_text_not_in_unit: 'interpretaban'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "se pueden mencionar",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Entre las interpretaciones del grupo se mencionan estas obras.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3181,
+        "char_end": 3373,
+        "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pueden mencionar",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3181,
+        "char_end": 3373,
+        "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pueden mencionar",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3181,
+        "char_end": 3373,
+        "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pueden mencionar",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3181,
+        "char_end": 3373,
+        "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se pueden mencionar",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 3181,
+        "char_end": 3373,
+        "text": "Entre sus interpretaciones más destacadas se pueden mencionar, además de la ya citada, \"Ay agüita de mi tierra\", \"Así es mi suerte\", \"El tortillero\", \"El martirio\" y \"Bajando pá Puerto Aysen\".",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "debutar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927-07-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1927 12 de julio"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; convención de debut.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 122,
+        "text": "1927\n12 de julio. Debut de Los Cuatro Huasos con el nombre de Cuarteto Criollo Chileno, en el Teatro Victoria, de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "debutar con el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1927-07-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1927 12 de julio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 122,
+        "text": "1927\n12 de julio. Debut de Los Cuatro Huasos con el nombre de Cuarteto Criollo Chileno, en el Teatro Victoria, de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar gira por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 124,
+        "char_end": 184,
+        "text": "1930\nGira del grupo por Argentina, Uruguay y el sur de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar gira por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 124,
+        "char_end": 184,
+        "text": "1930\nGira del grupo por Argentina, Uruguay y el sur de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar gira por el sur de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1930",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1930"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'el sur de Chile' contiene la entidad Chile; el sustantivo 'sur' pasa al predicado.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 124,
+        "char_end": 184,
+        "text": "1930\nGira del grupo por Argentina, Uruguay y el sur de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "grabar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 186,
+        "char_end": 256,
+        "text": "1931\nGrabación del tema \"Abran quincha, abran cancha\", para RCA Victor",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "grabar para",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1931",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1931"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 186,
+        "char_end": 256,
+        "text": "1931\nGrabación del tema \"Abran quincha, abran cancha\", para RCA Victor",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1932",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1932"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 258,
+        "char_end": 307,
+        "text": "1932\nActuación en el Teatro Municipal de Santiago",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar gira por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1933"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 309,
+        "char_end": 337,
+        "text": "1933\nGira por Perú y Ecuador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar gira por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1933",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1933"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 309,
+        "char_end": 337,
+        "text": "1933\nGira por Perú y Ecuador",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "entrar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "período de transición"
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1934"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; 'del grupo' es el sujeto elidido (e1).",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 339,
+        "char_end": 375,
+        "text": "1934\nPeríodo de transición del grupo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser reconstituido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1937-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1937 Junio"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente en convención sin verbo.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 377,
+        "char_end": 424,
+        "text": "1937\nJunio. Reconstitución de Los Cuatro Huasos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 426,
+        "char_end": 578,
+        "text": "1939\nPresentaciones de Los Cuatro Huasos en la Exposición Mundial de Nueva York, en el Waldorf Astoria y en la cadena Columbia Broadcasting System (CBS)",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 426,
+        "char_end": 578,
+        "text": "1939\nPresentaciones de Los Cuatro Huasos en la Exposición Mundial de Nueva York, en el Waldorf Astoria y en la cadena Columbia Broadcasting System (CBS)",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 426,
+        "char_end": 578,
+        "text": "1939\nPresentaciones de Los Cuatro Huasos en la Exposición Mundial de Nueva York, en el Waldorf Astoria y en la cadena Columbia Broadcasting System (CBS)",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se retira",
+      "predicate": "retirarse de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1946",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1946"
+      },
+      "confidence": 0.85,
+      "notes": "El texto no dice de qué se retira; el grupo se resuelve por el contexto del documento.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 580,
+        "char_end": 623,
+        "text": "1946\nSe retira, temporalmente, Raúl Velasco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "reincorporarse al elenco estable de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1950",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1950"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'el elenco estable de radio Agricultura' contiene la entidad radio Agricultura.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 625,
+        "char_end": 684,
+        "text": "1950\nReincorporación al elenco estable de radio Agricultura",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser disuelto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1956",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1956"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente en convención sin verbo; 'del grupo' es el sujeto.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 686,
+        "char_end": 722,
+        "text": "1956\nDisolución definitiva del grupo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1959",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1959"
+      },
+      "confidence": 0.85,
+      "notes": "Convención sin verbo; el LP es del grupo, que se toma como su editor.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 724,
+        "char_end": 790,
+        "text": "1959\nEdición del único LP. De Los Cuatro Huasos: Tradición chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "2008",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "2008"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 792,
+        "char_end": 873,
+        "text": "2008\nEugenio Rengifo publica Los Cuatro Huasos: alma de la tradición y del tiempo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 39,
+    "answered": 39,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

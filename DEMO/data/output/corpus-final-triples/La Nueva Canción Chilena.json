@@ -1,0 +1,3320 @@
+{
+  "source": {
+    "doc_id": "La Nueva Canción Chilena",
+    "article_id": "La Nueva Canción Chilena",
+    "title": "La Nueva Canción Chilena",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-702.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Nueva Canción Chilena",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 19,
+        "n_chars": 2972,
+        "text_sha1": "4623db07abd03320f39d8584cd16fd2ff63433cc"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Nueva Canción Chilena_Chronology",
+        "unit_kind": "block",
+        "first_unit": 19,
+        "n_units": 18,
+        "n_chars": 1575,
+        "text_sha1": "d45a388796e85fc45eadbec39ea8835acfa5c258"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:06:08+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 37,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Nueva Canción Chilena",
+      "document_digest": "607d54e1a4dc",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "288a5decb87efe55ad90c2116a6399fe",
+        "started_at": "2026-11-26T21:30:53+00:00",
+        "cost": 0.001374,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "34138c2cdedd21504a199b7fec15710e",
+    "failures": [
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se desarrolló en Chile'; predicate_text_not_in_unit: 'se desarrolló ... principalmente en Santiago'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se desarrolló en Chile\", \"predicate\": \"desarrollarse en\", \"sujeto\": {\"entity\": \"e25\", \"literal\": null}, \"objeto\": {\"entity\": \"e27\", \"literal\": null}, \"time\": {\"value\": \"1973/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Desde esa fecha\"}, \"confidence\": 0.85, \"notes\": \"'Desde esa fecha' = el golpe de Estado de 1973; 'un nuevo estilo heredero conocido como Canto Nuevo' resuelto a e25.\"}, {\"predicate_text\": \"se desarrolló ... principalmente en Santiago\", \"predicate\": \"desarrollarse en\", \"sujeto\": {\"entity\": \"e25\", \"literal\": null}, \"objeto\": {\"entity\": \"e26\", \"literal\": null}, \"time\": {\"value\": \"1973/..\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"Desde esa fecha\"}, \"confidence\": 0.85, \"notes\": null}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 6561,
+        "cached_tokens": 0,
+        "completion_tokens": 2376,
+        "cost": 0.00130329,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "prompt_tokens": 6552,
+        "cached_tokens": 6400,
+        "completion_tokens": 3015,
+        "cost": 0.00103338,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "prompt_tokens": 6582,
+        "cached_tokens": 6400,
+        "completion_tokens": 5485,
+        "cost": 0.0017770800000000001,
+        "entities": 0,
+        "statements": 29,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          17
+        ],
+        "prompt_tokens": 6531,
+        "cached_tokens": 6400,
+        "completion_tokens": 506,
+        "cost": 0.00027879000000000006,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 163,
+      "text": "La Nueva Canción Chilena se desarrolló desde la década de 1960, consolidándose a fines de esos años y proyectándose hacia los primeros años de la década siguiente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 165,
+      "char_end": 350,
+      "text": "Basada en la recuperación de la música folclórica, sus cultores agregaron factores propios de la música continental, incorporando instrumentos y ritmos de toda el área hispanoamericana.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 351,
+      "char_end": 566,
+      "text": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 567,
+      "char_end": 780,
+      "text": "Se puede mencionar también la influencia de poetas como Pablo Neruda y Nicanor Parra, además de la fuerte injerencia de compositores latinoamericanos como el argentino Atahualpa Yupanqui y el cubano Carlos Puebla.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 781,
+      "char_end": 945,
+      "text": "En este sentido, fue parte de un gran fenómeno conocido como Nueva Canción Latinoamericana, dentro del que se puede reconocer, por ejemplo, a la Nueva Trova Cubana.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 946,
+      "char_end": 1114,
+      "text": "A ese aire folclórico latinoamericano, la Nueva Canción incorporó un fuerte compromiso con el proceso de cambios sociales que vivía Chile en los años sesenta y setenta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1115,
+      "char_end": 1296,
+      "text": "De hecho, muchos de sus exponentes asumieron un compromiso efectivo con el gobierno de la Unidad Popular, transformándose en un movimiento musical con una clara militancia política.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1298,
+      "char_end": 1454,
+      "text": "En sus inicios, la Nueva Canción constituyó un todo con un gran movimiento de renovación folclórica, donde la tradición se nutrió de innovaciones musicales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1455,
+      "char_end": 1631,
+      "text": "Este movimiento de carácter eminentemente masivo, conocido como Neofolclor, paulatinamente fue decantando hasta distinguirse la Nueva Canción como una manifestación particular.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1632,
+      "char_end": 1709,
+      "text": "Desde esta línea provenían intérpretes como Patricio Manns y Rolando Alarcón.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1711,
+      "char_end": 1934,
+      "text": "Habiendo tenido ya aquella música un desarrollo importante en distintas peñas, en julio de 1969 la Vicerrectoría de Comunicaciones de la Universidad Católica de Chile organizó el Primer Festival de la Nueva Canción Chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1935,
+      "char_end": 2112,
+      "text": "Fue el momento en que la tendencia fue bautizada como tal, y por ende, desde ese instante el nombre Nueva Canción Chilena empezó a formar parte de la identidad musical del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2114,
+      "char_end": 2243,
+      "text": "Su dinamismo y fuerza creativa permitió, con el paso del tiempo, la incorporación de variables de la música docta a su propuesta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2244,
+      "char_end": 2401,
+      "text": "Se generó así el concepto de cantata, la de las cuales la más importante fue la Cantata Popular Santa María de Iquique, interpretada por el grupo Quilapayún.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2402,
+      "char_end": 2522,
+      "text": "Este conjunto que fue uno de los grupos musicales paradigmáticos del proceso, junto a otros como Inti Illimani e Illapu.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2524,
+      "char_end": 2619,
+      "text": "El movimiento se vio violentamente truncado con el golpe de Estado el 11 de septiembre de 1973.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2620,
+      "char_end": 2760,
+      "text": "Desde ese momento, y producto del exilio y la represión de muchos de sus integrantes, el movimiento siguió desarrollándose en el extranjero.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2761,
+      "char_end": 2882,
+      "text": "Desde esa fecha en Chile, y principalmente en Santiago, se desarrolló un nuevo estilo heredero conocido como Canto Nuevo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2883,
+      "char_end": 2971,
+      "text": "La Nueva Canción se proyectaba así hacia el futuro y permanecía en la historia de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 92,
+      "text": "1955\nSe crea el conjunto Cuncumén, escuela de muchos integrantes de la Nueva Canción Chilena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 94,
+      "char_end": 155,
+      "text": "1965\nJulio. Nace la Peña de los Parra, en calle Carmen Nº 340",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 157,
+      "char_end": 258,
+      "text": "1965\nAgosto. Se funda la peña de la escuela de Arquitectura de la Universidad de Chile, en Valparaíso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 260,
+      "char_end": 327,
+      "text": "1966\nDiciembre. Patricio Manns presenta su disco El sueño americano",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 329,
+      "char_end": 353,
+      "text": "1967\nMuere Violeta Parra",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 355,
+      "char_end": 418,
+      "text": "1968\nNace el sello grabador Discoteca del Cantar popular, DICAP",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 420,
+      "char_end": 564,
+      "text": "1969\nAgosto. Primer Festival de la Nueva Canción Chilena, organizado por la Vicerrectoría de Comunicaciones de la Universidad Católica de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 566,
+      "char_end": 647,
+      "text": "1970\nFebrero. Rolando Alarcón gana el Festival de Viña con la canción \"El hombre\"",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 649,
+      "char_end": 922,
+      "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 924,
+      "char_end": 1007,
+      "text": "1971\nSe nacionaliza RCA Victor, pasando a ser Industria de Radio y Televisión, IRT.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1009,
+      "char_end": 1040,
+      "text": "1972\nNace la Nueva Trova Cubana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1042,
+      "char_end": 1120,
+      "text": "1972\nAgosto. Visitan Chile los principales exponentes de la nueva Trova Cubana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1122,
+      "char_end": 1166,
+      "text": "1973\nSeptiembre. Muere asesinado Víctor Jara",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1168,
+      "char_end": 1268,
+      "text": "1973\nFebrero. Gran polémica por actuación de Quilapayún en el Festival de la Canción de Viña del Mar",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1270,
+      "char_end": 1305,
+      "text": "1973\nFebrero. Muere Rolando Alarcón",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1307,
+      "char_end": 1396,
+      "text": "1973\nSeptiembre. Golpe de Estado en Chile. Represión y exilio de la Nueva Canción Chilena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1398,
+      "char_end": 1492,
+      "text": "1975\nRicardo García fundó el sello Alerce, como una forma de reeditar la Nueva Canción Chilena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1494,
+      "char_end": 1574,
+      "text": "1978\nAparece el disco de larga duración Canto Nuevo, editado por el sello Alerce",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Nueva Canción Chilena",
+      "type": "EVENT",
+      "forms": [
+        "La Nueva Canción Chilena",
+        "la Nueva Canción",
+        "Nueva Canción Chilena",
+        "la tendencia",
+        "el movimiento"
+      ],
+      "known_as": null,
+      "description": "Movimiento musical chileno surgido en los años sesenta, basado en la recuperación del folclore con compromiso político.",
+      "time": {
+        "value": "1960/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "desde la década de 1960"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Nueva Canción Latinoamericana",
+      "type": "EVENT",
+      "forms": [
+        "Nueva Canción Latinoamericana",
+        "un gran fenómeno"
+      ],
+      "known_as": null,
+      "description": "Fenómeno musical latinoamericano del que formó parte la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Nueva Trova Cubana",
+      "type": "EVENT",
+      "forms": [
+        "la Nueva Trova Cubana",
+        "nueva Trova Cubana",
+        "la nueva Trova Cubana"
+      ],
+      "known_as": null,
+      "description": "Movimiento musical cubano contemporáneo de la Nueva Canción.",
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Neofolclor",
+      "type": "EVENT",
+      "forms": [
+        "Neofolclor",
+        "un gran movimiento de renovación folclórica",
+        "Este movimiento"
+      ],
+      "known_as": null,
+      "description": "Movimiento masivo de renovación folclórica chileno del que se desprendió la Nueva Canción.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Violeta Parra",
+      "type": "PERSON",
+      "forms": [
+        "Violeta Parra"
+      ],
+      "known_as": null,
+      "description": "Folclorista, compositora e investigadora chilena, principal antecedente de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Margot Loyola",
+      "type": "PERSON",
+      "forms": [
+        "Margot Loyola"
+      ],
+      "known_as": null,
+      "description": "Folclorista e investigadora chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Gabriela Pizarro",
+      "type": "PERSON",
+      "forms": [
+        "Gabriela Pizarro"
+      ],
+      "known_as": null,
+      "description": "Folclorista chilena, antecedente de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Héctor Pavez",
+      "type": "PERSON",
+      "forms": [
+        "Héctor Pavez"
+      ],
+      "known_as": null,
+      "description": "Folclorista y compositor chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "forms": [
+        "Pablo Neruda"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, influencia de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Nicanor Parra",
+      "type": "PERSON",
+      "forms": [
+        "Nicanor Parra"
+      ],
+      "known_as": null,
+      "description": "Poeta chileno, influencia de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Atahualpa Yupanqui",
+      "type": "PERSON",
+      "forms": [
+        "el argentino Atahualpa Yupanqui",
+        "Atahualpa Yupanqui"
+      ],
+      "known_as": null,
+      "description": "Compositor y folclorista argentino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Carlos Puebla",
+      "type": "PERSON",
+      "forms": [
+        "el cubano Carlos Puebla",
+        "Carlos Puebla"
+      ],
+      "known_as": null,
+      "description": "Compositor y cantautor cubano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "gobierno de la Unidad Popular",
+      "type": "EVENT",
+      "forms": [
+        "el gobierno de la Unidad Popular"
+      ],
+      "known_as": null,
+      "description": "Gobierno chileno encabezado por Salvador Allende (1970-1973), con el que se comprometió la Nueva Canción.",
+      "time": {
+        "value": "1970/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [
+        "e14"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Unidad Popular",
+      "type": "ORG",
+      "forms": [
+        "la Unidad Popular"
+      ],
+      "known_as": null,
+      "description": "Coalición política chilena de izquierda.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e15",
+      "name": "Patricio Manns",
+      "type": "PERSON",
+      "forms": [
+        "Patricio Manns"
+      ],
+      "known_as": null,
+      "description": "Cantautor y escritor chileno, exponente de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Rolando Alarcón",
+      "type": "PERSON",
+      "forms": [
+        "Rolando Alarcón"
+      ],
+      "known_as": null,
+      "description": "Cantautor chileno, exponente de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Vicerrectoría de Comunicaciones de la Universidad Católica de Chile",
+      "type": "ORG",
+      "forms": [
+        "la Vicerrectoría de Comunicaciones de la Universidad Católica de Chile"
+      ],
+      "known_as": null,
+      "description": "Unidad de la Universidad Católica de Chile que organizó el Primer Festival de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e18",
+        "e27"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Universidad Católica de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad Católica de Chile"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e27"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Primer Festival de la Nueva Canción Chilena",
+      "type": "EVENT",
+      "forms": [
+        "el Primer Festival de la Nueva Canción Chilena",
+        "Primer Festival de la Nueva Canción Chilena"
+      ],
+      "known_as": null,
+      "description": "Festival de 1969 en el que la tendencia fue bautizada como Nueva Canción Chilena.",
+      "time": {
+        "value": "1969-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "julio de 1969"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Cantata Popular Santa María de Iquique",
+      "type": "WORK",
+      "forms": [
+        "la Cantata Popular Santa María de Iquique"
+      ],
+      "known_as": null,
+      "description": "Cantata compuesta por Luis Advis, obra emblemática de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Quilapayún",
+      "type": "ORG",
+      "forms": [
+        "el grupo Quilapayún",
+        "Quilapayún"
+      ],
+      "known_as": null,
+      "description": "Conjunto musical chileno paradigmático de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Inti Illimani",
+      "type": "ORG",
+      "forms": [
+        "Inti Illimani"
+      ],
+      "known_as": null,
+      "description": "Conjunto musical chileno de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Illapu",
+      "type": "ORG",
+      "forms": [
+        "Illapu"
+      ],
+      "known_as": null,
+      "description": "Conjunto musical chileno ligado al movimiento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "golpe de Estado del 11 de septiembre de 1973",
+      "type": "EVENT",
+      "forms": [
+        "el golpe de Estado el 11 de septiembre de 1973",
+        "Golpe de Estado en Chile"
+      ],
+      "known_as": null,
+      "description": "Golpe militar que truncó el desarrollo de la Nueva Canción Chilena en Chile.",
+      "time": {
+        "value": "1973-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de septiembre de 1973"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'golpe de Estado del 11 de septiembre de 1973'"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "Canto Nuevo",
+      "type": "EVENT",
+      "forms": [
+        "Canto Nuevo",
+        "un nuevo estilo heredero"
+      ],
+      "known_as": null,
+      "description": "Estilo musical chileno heredero de la Nueva Canción, desarrollado durante la dictadura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile"
+      ],
+      "known_as": null,
+      "description": "País donde se desarrolló la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Cuncumén",
+      "type": "ORG",
+      "forms": [
+        "el conjunto Cuncumén"
+      ],
+      "known_as": null,
+      "description": "Conjunto folclórico chileno creado en 1955, escuela de integrantes de la Nueva Canción.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Peña de los Parra",
+      "type": "ORG",
+      "forms": [
+        "la Peña de los Parra"
+      ],
+      "known_as": null,
+      "description": "Peña folclórica fundada en 1965 en Santiago, en calle Carmen Nº 340.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "peña de la escuela de Arquitectura de la Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "la peña de la escuela de Arquitectura de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Peña fundada en 1965 en Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e27",
+        "e31"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e27"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Ciudad y puerto chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "El sueño americano",
+      "type": "WORK",
+      "forms": [
+        "su disco El sueño americano"
+      ],
+      "known_as": null,
+      "description": "Disco de Patricio Manns presentado en diciembre de 1966.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Discoteca del Cantar popular",
+      "type": "ORG",
+      "forms": [
+        "el sello grabador Discoteca del Cantar popular",
+        "DICAP"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico nacido en 1968, ligado a la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Festival de Viña",
+      "type": "EVENT",
+      "forms": [
+        "el Festival de Viña",
+        "el Festival de la Canción de Viña del Mar"
+      ],
+      "known_as": null,
+      "description": "Festival internacional de la canción de Viña del Mar, Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "El hombre",
+      "type": "WORK",
+      "forms": [
+        "la canción \"El hombre\""
+      ],
+      "known_as": null,
+      "description": "Canción con la que Rolando Alarcón ganó el Festival de Viña en 1970.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Segundo Festival de la Nueva Canción Chilena",
+      "type": "EVENT",
+      "forms": [
+        "el Segundo Festival de la Nueva Canción Chilena"
+      ],
+      "known_as": null,
+      "description": "Festival realizado en agosto de 1970 en el Estadio Chile, donde se estrenó la Cantata Santa María de Iquique.",
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Estadio Chile",
+      "type": "PLACE",
+      "forms": [
+        "el Estadio Chile"
+      ],
+      "known_as": null,
+      "description": "Recinto deportivo de Santiago, sede del Segundo Festival de la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e27"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Luis Advis",
+      "type": "PERSON",
+      "forms": [
+        "Luis Advis"
+      ],
+      "known_as": null,
+      "description": "Compositor chileno, autor de la Cantata Popular Santa María de Iquique.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Marcelo Romo",
+      "type": "PERSON",
+      "forms": [
+        "Marcelo Romo"
+      ],
+      "known_as": null,
+      "description": "Actor chileno, narrador en el estreno de la Cantata Santa María de Iquique.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "RCA Victor",
+      "type": "ORG",
+      "forms": [
+        "RCA Victor"
+      ],
+      "known_as": null,
+      "description": "Compañía discográfica nacionalizada en 1971 como IRT.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Industria de Radio y Televisión",
+      "type": "ORG",
+      "forms": [
+        "Industria de Radio y Televisión",
+        "IRT"
+      ],
+      "known_as": null,
+      "description": "Nombre que adoptó RCA Victor tras su nacionalización en 1971.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Víctor Jara",
+      "type": "PERSON",
+      "forms": [
+        "Víctor Jara"
+      ],
+      "known_as": null,
+      "description": "Cantautor y director teatral chileno, asesinado tras el golpe de Estado de 1973.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Ricardo García",
+      "type": "PERSON",
+      "forms": [
+        "Ricardo García"
+      ],
+      "known_as": null,
+      "description": "Periodista y productor musical chileno, fundador del sello Alerce.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "sello Alerce",
+      "type": "ORG",
+      "forms": [
+        "el sello Alerce"
+      ],
+      "known_as": null,
+      "description": "Sello discográfico fundado en 1975 por Ricardo García para reeditar la Nueva Canción Chilena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Canto Nuevo (disco)",
+      "type": "WORK",
+      "forms": [
+        "el disco de larga duración Canto Nuevo"
+      ],
+      "known_as": null,
+      "description": "Disco de larga duración editado por el sello Alerce en 1978.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e25"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Canto Nuevo (disco)'"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se desarrolló",
+      "predicate": "desarrollarse desde",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la década de 1960"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde la década de 1960"
+      },
+      "confidence": 0.9,
+      "notes": "El tiempo es un lapso, no un participante; se registra como literal de origen.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 163,
+        "text": "La Nueva Canción Chilena se desarrolló desde la década de 1960, consolidándose a fines de esos años y proyectándose hacia los primeros años de la década siguiente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "agregaron",
+      "predicate": "agregar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "factores propios de la música continental"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: 'sus cultores' se refiere a los cultores de la Nueva Canción Chilena; se atribuye al movimiento.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 165,
+        "char_end": 350,
+        "text": "Basada en la recuperación de la música folclórica, sus cultores agregaron factores propios de la música continental, incorporando instrumentos y ritmos de toda el área hispanoamericana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destacaron",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Antecedentes de la Nueva Canción Chilena.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 351,
+        "char_end": 566,
+        "text": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "destacaron",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 351,
+        "char_end": 566,
+        "text": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "destacaron",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 351,
+        "char_end": 566,
+        "text": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "destacaron",
+      "predicate": "destacar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 351,
+        "char_end": 566,
+        "text": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "influencia",
+      "predicate": "influir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Influencia de poetas en la Nueva Canción Chilena.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 567,
+        "char_end": 780,
+        "text": "Se puede mencionar también la influencia de poetas como Pablo Neruda y Nicanor Parra, además de la fuerte injerencia de compositores latinoamericanos como el argentino Atahualpa Yupanqui y el cubano Carlos Puebla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "influencia",
+      "predicate": "influir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 567,
+        "char_end": 780,
+        "text": "Se puede mencionar también la influencia de poetas como Pablo Neruda y Nicanor Parra, además de la fuerte injerencia de compositores latinoamericanos como el argentino Atahualpa Yupanqui y el cubano Carlos Puebla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "injerencia",
+      "predicate": "influir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Compositores latinoamericanos con fuerte injerencia.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 567,
+        "char_end": 780,
+        "text": "Se puede mencionar también la influencia de poetas como Pablo Neruda y Nicanor Parra, además de la fuerte injerencia de compositores latinoamericanos como el argentino Atahualpa Yupanqui y el cubano Carlos Puebla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "injerencia",
+      "predicate": "influir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 567,
+        "char_end": 780,
+        "text": "Se puede mencionar también la influencia de poetas como Pablo Neruda y Nicanor Parra, además de la fuerte injerencia de compositores latinoamericanos como el argentino Atahualpa Yupanqui y el cubano Carlos Puebla.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "fue parte de",
+      "predicate": "ser parte de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1960/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujeto elidido: la Nueva Canción Chilena.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 781,
+        "char_end": 945,
+        "text": "En este sentido, fue parte de un gran fenómeno conocido como Nueva Canción Latinoamericana, dentro del que se puede reconocer, por ejemplo, a la Nueva Trova Cubana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se puede reconocer",
+      "predicate": "reconocer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La Nueva Trova Cubana se reconoce dentro de la Nueva Canción Latinoamericana.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 781,
+        "char_end": 945,
+        "text": "En este sentido, fue parte de un gran fenómeno conocido como Nueva Canción Latinoamericana, dentro del que se puede reconocer, por ejemplo, a la Nueva Trova Cubana.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incorporó",
+      "predicate": "incorporar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un fuerte compromiso con el proceso de cambios sociales"
+        }
+      ],
+      "time": {
+        "value": "1960/1979",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "los años sesenta y setenta"
+      },
+      "confidence": 0.85,
+      "notes": "El compromiso es un literal, no una entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 946,
+        "char_end": 1114,
+        "text": "A ese aire folclórico latinoamericano, la Nueva Canción incorporó un fuerte compromiso con el proceso de cambios sociales que vivía Chile en los años sesenta y setenta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumieron",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un compromiso efectivo"
+        }
+      ],
+      "time": {
+        "value": "1970/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto: 'muchos de sus exponentes', atribuido al movimiento; el compromiso se une al gobierno mediante la relación implícita.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1115,
+        "char_end": 1296,
+        "text": "De hecho, muchos de sus exponentes asumieron un compromiso efectivo con el gobierno de la Unidad Popular, transformándose en un movimiento musical con una clara militancia política.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asumieron",
+      "predicate": "asumir compromiso con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970/1973",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Compromiso con el gobierno de la Unidad Popular.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1115,
+        "char_end": 1296,
+        "text": "De hecho, muchos de sus exponentes asumieron un compromiso efectivo con el gobierno de la Unidad Popular, transformándose en un movimiento musical con una clara militancia política.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "constituyó un todo con",
+      "predicate": "constituir un todo con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "En sus inicios, la Nueva Canción constituyó un todo con el movimiento de renovación folclórica (Neofolclor).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1298,
+        "char_end": 1454,
+        "text": "En sus inicios, la Nueva Canción constituyó un todo con un gran movimiento de renovación folclórica, donde la tradición se nutrió de innovaciones musicales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue decantando",
+      "predicate": "decantar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "hasta distinguirse la Nueva Canción como una manifestación particular"
+        }
+      ],
+      "time": {
+        "value": "1960/1969",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El Neofolclor fue decantando hasta distinguirse la Nueva Canción.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1455,
+        "char_end": 1631,
+        "text": "Este movimiento de carácter eminentemente masivo, conocido como Neofolclor, paulatinamente fue decantando hasta distinguirse la Nueva Canción como una manifestación particular.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "provenían",
+      "predicate": "provenir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "'Desde esta línea' se refiere a la Nueva Canción distinguida del Neofolclor; intérpretes provenientes de esa línea.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1632,
+        "char_end": 1709,
+        "text": "Desde esta línea provenían intérpretes como Patricio Manns y Rolando Alarcón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "provenían",
+      "predicate": "provenir de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1632,
+        "char_end": 1709,
+        "text": "Desde esta línea provenían intérpretes como Patricio Manns y Rolando Alarcón.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'de'"
+      ]
+    },
+    {
+      "predicate_text": "organizó",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "julio de 1969"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1711,
+        "char_end": 1934,
+        "text": "Habiendo tenido ya aquella música un desarrollo importante en distintas peñas, en julio de 1969 la Vicerrectoría de Comunicaciones de la Universidad Católica de Chile organizó el Primer Festival de la Nueva Canción Chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue bautizada como tal",
+      "predicate": "ser bautizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969-07",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El bautizo ocurre en el Primer Festival (julio de 1969, unidad 10); el nombre con que fue bautizada es la propia entidad, por eso el objeto queda vacío.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1935,
+        "char_end": 2112,
+        "text": "Fue el momento en que la tendencia fue bautizada como tal, y por ende, desde ese instante el nombre Nueva Canción Chilena empezó a formar parte de la identidad musical del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "empezó a formar parte de la identidad musical del país",
+      "predicate": "empezar a formar parte de la identidad musical de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969-07",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto 'el nombre Nueva Canción Chilena' resuelto a e1 por la regla del grupo nominal; 'del país' = Chile. Fecha tomada del contexto (desde ese instante = el festival de 1969).",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1935,
+        "char_end": 2112,
+        "text": "Fue el momento en que la tendencia fue bautizada como tal, y por ende, desde ese instante el nombre Nueva Canción Chilena empezó a formar parte de la identidad musical del país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "interpretada por el grupo Quilapayún",
+      "predicate": "ser interpretado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Mención de paso en participio; la unidad no fecha la interpretación (el estreno, en la unidad 27, es de 1970).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2244,
+        "char_end": 2401,
+        "text": "Se generó así el concepto de cantata, la de las cuales la más importante fue la Cantata Popular Santa María de Iquique, interpretada por el grupo Quilapayún.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue uno de los grupos musicales paradigmáticos del proceso",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "uno de los grupos musicales paradigmáticos del proceso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'Este conjunto' resuelto a Quilapayún por el contexto (unidad 13).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2402,
+        "char_end": 2522,
+        "text": "Este conjunto que fue uno de los grupos musicales paradigmáticos del proceso, junto a otros como Inti Illimani e Illapu.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue uno de los grupos musicales paradigmáticos del proceso",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "uno de los grupos musicales paradigmáticos del proceso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "'junto a otros como Inti Illimani' los incluye en la misma caracterización.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2402,
+        "char_end": 2522,
+        "text": "Este conjunto que fue uno de los grupos musicales paradigmáticos del proceso, junto a otros como Inti Illimani e Illapu.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue uno de los grupos musicales paradigmáticos del proceso",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "uno de los grupos musicales paradigmáticos del proceso"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "'junto a otros como ... Illapu' los incluye en la misma caracterización.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2402,
+        "char_end": 2522,
+        "text": "Este conjunto que fue uno de los grupos musicales paradigmáticos del proceso, junto a otros como Inti Illimani e Illapu.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se vio violentamente truncado con el golpe de Estado",
+      "predicate": "ser truncado por",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-09-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de septiembre de 1973"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2524,
+        "char_end": 2619,
+        "text": "El movimiento se vio violentamente truncado con el golpe de Estado el 11 de septiembre de 1973.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'por'"
+      ]
+    },
+    {
+      "predicate_text": "siguió desarrollándose en el extranjero",
+      "predicate": "seguir desarrollándose en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el extranjero"
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde ese momento"
+      },
+      "confidence": 0.85,
+      "notes": "'Desde ese momento' = el golpe de Estado del 11 de septiembre de 1973 (unidad 15).",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2620,
+        "char_end": 2760,
+        "text": "Desde ese momento, y producto del exilio y la represión de muchos de sus integrantes, el movimiento siguió desarrollándose en el extranjero.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desarrolló",
+      "predicate": "desarrollarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde esa fecha"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto elidido es el nuevo estilo heredero, que el texto nombra Canto Nuevo (e25). 'Esa fecha' remite al golpe de Estado del 11 de septiembre de 1973 (unidad 15).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2761,
+        "char_end": 2882,
+        "text": "Desde esa fecha en Chile, y principalmente en Santiago, se desarrolló un nuevo estilo heredero conocido como Canto Nuevo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se desarrolló",
+      "predicate": "desarrollarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde esa fecha"
+      },
+      "confidence": 0.9,
+      "notes": "El texto dice 'principalmente en Santiago'; el sujeto elidido es el estilo Canto Nuevo (e25).",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2761,
+        "char_end": 2882,
+        "text": "Desde esa fecha en Chile, y principalmente en Santiago, se desarrolló un nuevo estilo heredero conocido como Canto Nuevo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se proyectaba así hacia el futuro",
+      "predicate": "proyectarse hacia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el futuro"
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Enunciado retrospectivo tras el golpe de 1973.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2883,
+        "char_end": 2971,
+        "text": "La Nueva Canción se proyectaba así hacia el futuro y permanecía en la historia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "permanecía en la historia de Chile",
+      "predicate": "permanecer en la historia de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla del grupo nominal: 'la historia de Chile' deja a Chile como participante.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 2883,
+        "char_end": 2971,
+        "text": "La Nueva Canción se proyectaba así hacia el futuro y permanecía en la historia de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se crea",
+      "predicate": "ser creado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1955"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 92,
+        "text": "1955\nSe crea el conjunto Cuncumén, escuela de muchos integrantes de la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escuela de muchos integrantes de la Nueva Canción Chilena",
+      "predicate": "ser escuela de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1955/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "escuela de muchos integrantes de la Nueva Canción Chilena"
+      },
+      "confidence": 0.6,
+      "notes": "Relación metafórica pero afirmada por el texto: el Cuncumén formó a integrantes del movimiento.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 92,
+        "text": "1955\nSe crea el conjunto Cuncumén, escuela de muchos integrantes de la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nace",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "calle Carmen Nº 340"
+        }
+      ],
+      "time": {
+        "value": "1965-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1965 Julio"
+      },
+      "confidence": 0.9,
+      "notes": "Convención sin verbo para el lugar; el lugar no está en el inventario y va como literal.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 94,
+        "char_end": 155,
+        "text": "1965\nJulio. Nace la Peña de los Parra, en calle Carmen Nº 340",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se funda",
+      "predicate": "ser fundado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1965 Agosto"
+      },
+      "confidence": 0.95,
+      "notes": "La ubicación va en una convención ('en Valparaíso'); se lee con la preposición 'en'.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 157,
+        "char_end": 258,
+        "text": "1965\nAgosto. Se funda la peña de la escuela de Arquitectura de la Universidad de Chile, en Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presenta",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1966-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1966 Diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 260,
+        "char_end": 327,
+        "text": "1966\nDiciembre. Patricio Manns presenta su disco El sueño americano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1967",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1967"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 329,
+        "char_end": 353,
+        "text": "1967\nMuere Violeta Parra",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Nace",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1968",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1968"
+      },
+      "confidence": 0.9,
+      "notes": "Hecho de un solo participante; 'DICAP' es forma del inventario, no participante separado.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 355,
+        "char_end": 418,
+        "text": "1968\nNace el sello grabador Discoteca del Cantar popular, DICAP",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "organizado por",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1969 Agosto"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente escrita en activa con el agente como sujeto.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 420,
+        "char_end": 564,
+        "text": "1969\nAgosto. Primer Festival de la Nueva Canción Chilena, organizado por la Vicerrectoría de Comunicaciones de la Universidad Católica de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gana",
+      "predicate": "ganar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 566,
+        "char_end": 647,
+        "text": "1970\nFebrero. Rolando Alarcón gana el Festival de Viña con la canción \"El hombre\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "gana",
+      "predicate": "ganar con",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Febrero"
+      },
+      "confidence": 0.9,
+      "notes": "El hecho tiene tres participantes: se escribe una tripleta por cada par.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 566,
+        "char_end": 647,
+        "text": "1970\nFebrero. Rolando Alarcón gana el Festival de Viña con la canción \"El hombre\"",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se estrena",
+      "predicate": "ser estrenado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compuesta por",
+      "predicate": "componer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "compuesta por Luis Advis"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente escrita en activa; la fecha de la entrada fecha el estreno, no la composición, pero la acota.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con la interpretación de",
+      "predicate": "interpretar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la participación de",
+      "predicate": "participar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e40",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "confidence": 0.85,
+      "notes": "Participa en la narración del estreno de la cantata; se une al estreno como hecho.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizado en",
+      "predicate": "realizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se estrena",
+      "predicate": "ser estrenado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1970-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1970 Agosto"
+      },
+      "confidence": 0.85,
+      "notes": "'En el marco del Segundo Festival' ubica el estreno en ese evento.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 649,
+        "char_end": 922,
+        "text": "1970\nAgosto. En el marco del Segundo Festival de la Nueva Canción Chilena, realizado en el Estadio Chile, se estrena la Cantata Popular Santa María de Iquique, compuesta por Luis Advis, con la interpretación de Quilapayún y la participación de Marcelo Romo en la narración.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se nacionaliza",
+      "predicate": "ser nacionalizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1971"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 924,
+        "char_end": 1007,
+        "text": "1971\nSe nacionaliza RCA Victor, pasando a ser Industria de Radio y Televisión, IRT.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasando a ser",
+      "predicate": "pasar a ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1971",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1971"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 924,
+        "char_end": 1007,
+        "text": "1971\nSe nacionaliza RCA Victor, pasando a ser Industria de Radio y Televisión, IRT.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Nace",
+      "predicate": "nacer en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1972"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1009,
+        "char_end": 1040,
+        "text": "1972\nNace la Nueva Trova Cubana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Visitan",
+      "predicate": "visitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los principales exponentes de la nueva Trova Cubana"
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1972-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1972 Agosto"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto ('los exponentes') no es entidad; el literal incluye la forma de e3 porque la expresión no se puede separar sin perder el sentido.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1042,
+        "char_end": 1120,
+        "text": "1972\nAgosto. Visitan Chile los principales exponentes de la nueva Trova Cubana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere asesinado",
+      "predicate": "morir asesinado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973 Septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1122,
+        "char_end": 1166,
+        "text": "1973\nSeptiembre. Muere asesinado Víctor Jara",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actuación de",
+      "predicate": "actuar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973 Febrero"
+      },
+      "confidence": 0.9,
+      "notes": "La polémica es una valoración y no se extrae; la actuación sí es un hecho afirmado.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1168,
+        "char_end": 1268,
+        "text": "1973\nFebrero. Gran polémica por actuación de Quilapayún en el Festival de la Canción de Viña del Mar",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Muere",
+      "predicate": "morir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973 Febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1270,
+        "char_end": 1305,
+        "text": "1973\nFebrero. Muere Rolando Alarcón",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "Golpe de Estado en Chile.",
+      "predicate": "ocurrir en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973 Septiembre"
+      },
+      "confidence": 0.95,
+      "notes": "Convención sin verbo; el lugar se lee con la preposición 'en'.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1307,
+        "char_end": 1396,
+        "text": "1973\nSeptiembre. Golpe de Estado en Chile. Represión y exilio de la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Represión y exilio de",
+      "predicate": "sufrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Represión y exilio"
+        }
+      ],
+      "time": {
+        "value": "1973-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1973 Septiembre"
+      },
+      "confidence": 0.7,
+      "notes": "Entrada sin verbo: el sustantivo ('represión y exilio') pasa al objeto como literal y el sujeto afectado es el movimiento.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1307,
+        "char_end": 1396,
+        "text": "1973\nSeptiembre. Golpe de Estado en Chile. Represión y exilio de la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundó",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1975",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1975"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1398,
+        "char_end": 1492,
+        "text": "1975\nRicardo García fundó el sello Alerce, como una forma de reeditar la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "como una forma de reeditar",
+      "predicate": "reeditar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1975/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "como una forma de reeditar la Nueva Canción Chilena"
+      },
+      "confidence": 0.7,
+      "notes": "Finalidad declarada de la fundación del sello; el tiempo se acota desde 1975.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1398,
+        "char_end": 1492,
+        "text": "1975\nRicardo García fundó el sello Alerce, como una forma de reeditar la Nueva Canción Chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1978",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1978"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1494,
+        "char_end": 1574,
+        "text": "1978\nAparece el disco de larga duración Canto Nuevo, editado por el sello Alerce",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editado por",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1978",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1978"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente escrita en activa con el agente como sujeto.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1494,
+        "char_end": 1574,
+        "text": "1978\nAparece el disco de larga duración Canto Nuevo, editado por el sello Alerce",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 37,
+    "answered": 37,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

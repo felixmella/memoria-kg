@@ -1,0 +1,3154 @@
+{
+  "source": {
+    "doc_id": "Osorno (1558-1950)",
+    "article_id": "Osorno (1558-1950)",
+    "title": "Osorno (1558-1950)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3635.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Osorno (1558-1950)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 20,
+        "n_chars": 3149,
+        "text_sha1": "8c902fdd7b472f2d1d868aebc1082fed94e5d01d"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Osorno (1558-1950)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 20,
+        "n_units": 11,
+        "n_chars": 1284,
+        "text_sha1": "9fc394f7cb3e8f553af5cbe27563287d064e0d8d"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-triples",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:48:25+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "triples-final",
+      "n_units": 31,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Osorno (1558-1950)",
+      "document_digest": "aa61f10f8242",
+      "inventory_from": {
+        "method": "document-graph",
+        "model": "zai-org/GLM-5.3-Flash",
+        "prompt_version": "final",
+        "trace_id": "6be4659d888fec6fb43d0c891c69afd1",
+        "started_at": "2026-11-26T22:12:08+00:00",
+        "cost": 0.002156,
+        "run": "corpus-final"
+      },
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "4ebb30fa1f88cc6467199f3ca1b33bb0",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'reconstruida ... con el nombre de San Mateo de Osorno'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"Fue fundada\", \"predicate\": \"fundar\", \"sujeto\": {\"entity\": \"e5\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1553\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1553\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"Fue fundada en la región indígena de \\\"Chauracaví\\\"\", \"predicate\": \"ser fundado en\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": \"e4\", \"literal\": null}, \"time\": {\"value\": \"1553\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1553\"}, \"confidence\": 0.9, \"notes\": \"Regla 4: el sustantivo 'fundada' pasa al predicado.\"}, {\"predicate_text\": \"reconstruida\", \"predicate\": \"reconstruir\", \"sujeto\": {\"entity\": \"e6\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"1558-03-27\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 27 de marzo de 1558\"}, \"confidence\": 0.95, \"notes\": null}, {\"predicate_text\": \"reconstruida ... con el nombre de San Mateo de Osorno\", \"predicate\": \"ser reconstruido con el nombre de\", \"sujeto\": {\"entity\": \"e1\", \"literal\": null}, \"objeto\": {\"entity\": null, \"literal\": \"San Mateo de Osorno\"}, \"time\": {\"value\": \"1558-03-27\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"el 27 de marzo de 1558\"}, \"confidence\": 0.7, \"notes\": \"El nombre es una forma de Osorno en el inventario; se conserva como literal.\"}]}"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'su línea férrea recorría'\n{\"unit\": 6, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se construyó\", \"predicate\": \"ser construido\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": null, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"a fines del siglo XIX\"}, \"confidence\": 0.85, \"notes\": \"El primer ferrocarril no está en el inventario; se declara como nueva entidad.\"}, {\"predicate_text\": \"el primer ferrocarril entre Pichirropulli y Osorno\", \"predicate\": \"unir\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e9\", \"literal\": null}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"a fines del siglo XIX\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"el primer ferrocarril entre Pichirropulli y Osorno\", \"predicate\": \"unir\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"a fines del siglo XIX\"}, \"confidence\": 0.8, \"notes\": null}, {\"predicate_text\": \"su línea férrea recorría\", \"predicate\": \"recorrer\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e1\", \"literal\": null}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"'su línea férrea' se refiere al ferrocarril; 'la ciudad' es Osorno.\"}, {\"predicate_text\": \"recorría la ciudad por\", \"predicate\": \"recorrer\", \"sujeto\": {\"entity\": \"n1\", \"literal\": null}, \"objeto\": {\"entity\": \"e10\", \"literal\": null}, \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"La línea férrea recorría la ciudad por calle Portales.\"}]}"
+      },
+      {
+        "units": [
+          15
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'se localizó junto a'\n{\"unit\": 15, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se localizó junto a\", \"predicate\": \"localizarse junto a\", \"sujeto\": {\"entity\": null, \"literal\": \"La nueva orientación económica\"}, \"objeto\": {\"entity\": \"e31\", \"literal\": null}, \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"El sujeto no es entidad; la tripleta se sostiene por el ferrocarril (e31).\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 6149,
+        "cached_tokens": 0,
+        "completion_tokens": 4748,
+        "cost": 0.00197781,
+        "entities": 1,
+        "statements": 18,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "prompt_tokens": 6211,
+        "cached_tokens": 0,
+        "completion_tokens": 2957,
+        "cost": 0.00144609,
+        "entities": 1,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "prompt_tokens": 6247,
+        "cached_tokens": 6016,
+        "completion_tokens": 3992,
+        "cost": 0.001326678,
+        "entities": 0,
+        "statements": 24,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1,
+          6,
+          15
+        ],
+        "prompt_tokens": 6223,
+        "cached_tokens": 6016,
+        "completion_tokens": 2370,
+        "cost": 0.000837918,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 311,
+      "text": "En el siglo XVI, la ciudad de Osorno se transformó en un importante polo de desarrollo al disponer de suelos despejados de bosques, capaces de proveer de alimentos a las ciudades de Valdivia y Villarrica, y a la inmensa población indígena sometida a los rigores del trabajo en los lavaderos de oro de la región.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 312,
+      "char_end": 521,
+      "text": "Fue fundada en la región indígena de \"Chauracaví\", por Pedro de Valdivia en 1553 y reconstruida por García Hurtado de Mendoza el 27 de marzo de 1558, con el nombre de San Mateo de Osorno, en honor a su abuelo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 522,
+      "char_end": 680,
+      "text": "Con la rebelión indígena de 1598 y la destrucción de la ciudad en 1604, dominó por casi dos siglos en los llanos de Osorno el poder de los caciques indígenas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 681,
+      "char_end": 885,
+      "text": "A fines del siglo XVIII, bajo la iniciativa de Ambrosio O'Higgins, se inició el reconocimiento de las ruinas de la antigua ciudad y con su refundación se originó un lento pero sostenido desarrollo urbano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 887,
+      "char_end": 984,
+      "text": "A fines del siglo XIX, Osorno conservaba la extensión que tuvo la primitiva ciudad del siglo XVI.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 985,
+      "char_end": 1148,
+      "text": "No obstante, el damero original estaba completamente ocupado por viviendas y edificios producto del crecimiento económico e industrial experimentado por la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1149,
+      "char_end": 1408,
+      "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1409,
+      "char_end": 1477,
+      "text": "La dinámica económica alcanzada por Osorno estimuló las migraciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1478,
+      "char_end": 1514,
+      "text": "La ciudad debió ampliar sus límites.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1515,
+      "char_end": 1710,
+      "text": "Una zona de crecimiento fue hacia el sur, junto a la línea férrea, con la llamada población Amthauer y con las instalaciones industriales y de bodegaje relacionadas con el transporte ferroviario.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1711,
+      "char_end": 1852,
+      "text": "También se formó el barrio Rahue, que se localizó al poniente de la línea férrea, constituyéndose en una extensa zona de artesanos y obreros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1853,
+      "char_end": 1954,
+      "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1955,
+      "char_end": 2093,
+      "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2095,
+      "char_end": 2402,
+      "text": "Las favorables condiciones para el transporte de la producción ganadera hacia el centro del país impuestas por el ferrocarril, más algunas disposiciones legales como la Ley de Alcoholes y la desprotección a la industria de la curtiembre, implicaron la transformación de las actividades económicas de Osorno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2403,
+      "char_end": 2496,
+      "text": "El sector industrial desarrollado por los alemanes tendió a desaparecer en la década de 1920.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2497,
+      "char_end": 2636,
+      "text": "La nueva orientación económica, fundada principalmente en base a la explotación de trigo y ganado vacuno, se localizó junto al ferrocarril.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2637,
+      "char_end": 2746,
+      "text": "Ferias ganaderas, lecherías y molinos se trasladaron hacia el sur-poniente donde fue trazada la línea férrea.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2748,
+      "char_end": 2961,
+      "text": "La construcción de la carretera panamericana a mediados del siglo XX implicó que el crecimiento urbano de Osorno se reorientase con mayor fuerza hacia la zona oriente, donde fue trazada la nueva vía de transporte.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 2962,
+      "char_end": 3056,
+      "text": "Así, algunas actividades productivas y de servicio se localizaron en este sector de la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3057,
+      "char_end": 3148,
+      "text": "En todo caso, la nueva vía reafirmó la vocación ganadera de Osorno en el contexto nacional.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 96,
+      "text": "1558\n27 de marzo. El gobernador García Hurtado de Mendoza funda la ciudad de San Mateo de Osorno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 98,
+      "char_end": 194,
+      "text": "1604\nLa próspera ciudad de Osorno es destruida en el contexto de la sublevación indígena de 1598",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 196,
+      "char_end": 333,
+      "text": "1792\nUna expedición española al mando de Tomás de Figueroa consigue que los caciques le revelen la ubicación exacta de la ruina de Osorno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 335,
+      "char_end": 458,
+      "text": "1796\n13 de enero. Ambrosio O'Higgins inicia oficialmente la repoblación de Osorno en el primitivo asentamiento de la ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 460,
+      "char_end": 530,
+      "text": "1851\nSe radican en Osorno las primeras familias colonizadoras alemanas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 532,
+      "char_end": 699,
+      "text": "1880\nComenzaron a circular los periódicos; El ají y El Micete de corte humorístico. Posteriormente aparecieron diarios de mayor relevancia, como El Progreso y El Damas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 701,
+      "char_end": 745,
+      "text": "1895\nLlega a la ciudad el primer ferrocarril",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 747,
+      "char_end": 902,
+      "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 904,
+      "char_end": 994,
+      "text": "1917\nSe inicia la primera exposición ganadera de la Sociedad Agrícola y Ganadera de Osorno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 996,
+      "char_end": 1133,
+      "text": "1940\nCon una población cercana a los 30.000 habitantes, Osorno pasa a convertirse en Provincia, con capital en la ciudad del mismo nombre",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1135,
+      "char_end": 1283,
+      "text": "1976\nCambia la división político-administrativa del país y se suprime la división por departamentos, la ciudad pasa a ser la capital de la provincia",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Osorno",
+      "type": "PLACE",
+      "forms": [
+        "la ciudad de Osorno",
+        "Osorno",
+        "San Mateo de Osorno",
+        "la primitiva ciudad del siglo XVI",
+        "la antigua ciudad",
+        "la ciudad",
+        "la ciudad del mismo nombre"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile, fundada en el siglo XVI, destruida en 1604 y repoblada a fines del XVIII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Valdivia",
+      "type": "PLACE",
+      "forms": [
+        "Valdivia"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile abastecida por Osorno en el siglo XVI.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Villarrica",
+      "type": "PLACE",
+      "forms": [
+        "Villarrica"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile abastecida por Osorno en el siglo XVI.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Chauracaví",
+      "type": "PLACE",
+      "forms": [
+        "la región indígena de \"Chauracaví\""
+      ],
+      "known_as": null,
+      "description": "Región indígena donde fue fundada Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Pedro de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, fundador de Osorno en 1553.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "García Hurtado de Mendoza",
+      "type": "PERSON",
+      "forms": [
+        "García Hurtado de Mendoza",
+        "El gobernador García Hurtado de Mendoza"
+      ],
+      "known_as": null,
+      "description": "Gobernador de Chile, reconstruyó Osorno en 1558 con el nombre de San Mateo de Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "rebelión indígena de 1598",
+      "type": "EVENT",
+      "forms": [
+        "la rebelión indígena de 1598",
+        "la sublevación indígena de 1598"
+      ],
+      "known_as": null,
+      "description": "Sublevación indígena que llevó a la destrucción de Osorno en 1604.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Ambrosio O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Ambrosio O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Gobernador que impulsó el reconocimiento de las ruinas y la repoblación de Osorno a fines del siglo XVIII.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Pichirropulli",
+      "type": "PLACE",
+      "forms": [
+        "Pichirropulli"
+      ],
+      "known_as": null,
+      "description": "Localidad desde donde partía el primer ferrocarril hacia Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "calle Portales",
+      "type": "PLACE",
+      "forms": [
+        "calle Portales"
+      ],
+      "known_as": null,
+      "description": "Calle de Osorno por donde recorría la ciudad la línea férrea.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Plaza de Armas",
+      "type": "PLACE",
+      "forms": [
+        "la Plaza de Armas"
+      ],
+      "known_as": null,
+      "description": "Plaza central de Osorno, a dos cuadras de la línea férrea.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "población Amthauer",
+      "type": "PLACE",
+      "forms": [
+        "la llamada población Amthauer",
+        "Amthauer"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno formada al sur, junto a la línea férrea.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "barrio Rahue",
+      "type": "PLACE",
+      "forms": [
+        "el barrio Rahue",
+        "Rahue"
+      ],
+      "known_as": null,
+      "description": "Barrio de Osorno al poniente de la línea férrea, zona de artesanos y obreros.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "población Vicuña Mackenna",
+      "type": "PLACE",
+      "forms": [
+        "población Vicuña Mackenna",
+        "Vicuña Mackenna",
+        "Mackenna"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno surgida a comienzos del siglo XX, actual Angulo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "población Angulo",
+      "type": "PLACE",
+      "forms": [
+        "Angulo",
+        "las poblaciones de ... Angulo",
+        "actual Angulo",
+        "las calles Angulo"
+      ],
+      "known_as": null,
+      "description": "Población y calle de Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'las poblaciones de ... Angulo'",
+        "name_not_in_document: 'población Angulo'"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "población O'Higgins",
+      "type": "PLACE",
+      "forms": [
+        "O'Higgins",
+        "población O´Higgins"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno ubicada en el barrio Matthei.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: \"población O'Higgins\""
+      ]
+    },
+    {
+      "id": "e17",
+      "name": "población Damas",
+      "type": "PLACE",
+      "forms": [
+        "Damas",
+        "población Damas"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno formada a comienzos del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'población Damas'",
+        "name_not_in_document: 'población Damas'"
+      ]
+    },
+    {
+      "id": "e18",
+      "name": "población Ovejería",
+      "type": "PLACE",
+      "forms": [
+        "Ovejería",
+        "población Ovejería"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno formada a comienzos del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'población Ovejería'",
+        "name_not_in_document: 'población Ovejería'"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "población Pilauco",
+      "type": "PLACE",
+      "forms": [
+        "Pilauco"
+      ],
+      "known_as": null,
+      "description": "Población de Osorno formada a comienzos del siglo XX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'población Pilauco'"
+      ]
+    },
+    {
+      "id": "e20",
+      "name": "calle Matthei",
+      "type": "PLACE",
+      "forms": [
+        "Matthei",
+        "el barrio Matthei"
+      ],
+      "known_as": null,
+      "description": "Calle y barrio de Osorno creados en la redefinición de límites de 1917.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'calle Matthei'"
+      ]
+    },
+    {
+      "id": "e21",
+      "name": "Ley de Alcoholes",
+      "type": "WORK",
+      "forms": [
+        "la Ley de Alcoholes"
+      ],
+      "known_as": null,
+      "description": "Disposición legal que influyó en la transformación económica de Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "carretera panamericana",
+      "type": "PLACE",
+      "forms": [
+        "la carretera panamericana",
+        "la nueva vía"
+      ],
+      "known_as": null,
+      "description": "Via construida a mediados del siglo XX que reorientó el crecimiento de Osorno hacia el oriente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Tomás de Figueroa",
+      "type": "PERSON",
+      "forms": [
+        "Tomás de Figueroa"
+      ],
+      "known_as": null,
+      "description": "Comandante de la expedición española de 1792 que ubicó la ruina de Osorno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "periódico El ají",
+      "type": "WORK",
+      "forms": [
+        "El ají"
+      ],
+      "known_as": null,
+      "description": "Periódico humorístico que circuló en Osorno desde 1880.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'periódico El ají'"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "periódico El Micete",
+      "type": "WORK",
+      "forms": [
+        "El Micete"
+      ],
+      "known_as": null,
+      "description": "Periódico humorístico que circuló en Osorno desde 1880.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'periódico El Micete'"
+      ]
+    },
+    {
+      "id": "e26",
+      "name": "diario El Progreso",
+      "type": "WORK",
+      "forms": [
+        "El Progreso"
+      ],
+      "known_as": null,
+      "description": "Diario de relevancia aparecido en Osorno a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'diario El Progreso'"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "diario El Damas",
+      "type": "WORK",
+      "forms": [
+        "El Damas"
+      ],
+      "known_as": null,
+      "description": "Diario de relevancia aparecido en Osorno a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'diario El Damas'"
+      ]
+    },
+    {
+      "id": "e28",
+      "name": "Sociedad Agrícola y Ganadera de Osorno",
+      "type": "ORG",
+      "forms": [
+        "la Sociedad Agrícola y Ganadera de Osorno"
+      ],
+      "known_as": null,
+      "description": "Sociedad osornina que inició la primera exposición ganadera en 1917.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "primera exposición ganadera de la Sociedad Agrícola y Ganadera de Osorno",
+      "type": "EVENT",
+      "forms": [
+        "la primera exposición ganadera de la Sociedad Agrícola y Ganadera de Osorno"
+      ],
+      "known_as": null,
+      "description": "Exposición ganadera iniciada en Osorno en 1917.",
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1917"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1",
+        "e28"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Provincia de Osorno",
+      "type": "PLACE",
+      "forms": [
+        "Provincia",
+        "la provincia"
+      ],
+      "known_as": null,
+      "description": "Provincia creada en 1940 con capital en la ciudad de Osorno.",
+      "time": {
+        "value": "1940",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'Provincia de Osorno'"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "primer ferrocarril entre Pichirropulli y Osorno",
+      "type": "OTHER",
+      "forms": [
+        "el primer ferrocarril",
+        "su línea férrea",
+        "el ferrocarril",
+        "la línea férrea"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [
+        "e1",
+        "e9"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'su línea férrea'"
+      ]
+    },
+    {
+      "id": "e32",
+      "name": "municipio de Osorno",
+      "type": "ORG",
+      "forms": [
+        "el municipio de Osorno",
+        "municipio de Osorno"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "se transformó en",
+      "predicate": "transformarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un importante polo de desarrollo"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "En el siglo XVI"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 311,
+        "text": "En el siglo XVI, la ciudad de Osorno se transformó en un importante polo de desarrollo al disponer de suelos despejados de bosques, capaces de proveer de alimentos a las ciudades de Valdivia y Villarrica, y a la inmensa población indígena sometida a los rigores del trabajo en los lavaderos de oro de la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disponer de suelos despejados de bosques, capaces de proveer de alimentos",
+      "predicate": "proveer de alimentos a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "En el siglo XVI"
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido: la ciudad de Osorno.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 311,
+        "text": "En el siglo XVI, la ciudad de Osorno se transformó en un importante polo de desarrollo al disponer de suelos despejados de bosques, capaces de proveer de alimentos a las ciudades de Valdivia y Villarrica, y a la inmensa población indígena sometida a los rigores del trabajo en los lavaderos de oro de la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disponer de suelos despejados de bosques, capaces de proveer de alimentos",
+      "predicate": "proveer de alimentos a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "En el siglo XVI"
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido: la ciudad de Osorno.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 311,
+        "text": "En el siglo XVI, la ciudad de Osorno se transformó en un importante polo de desarrollo al disponer de suelos despejados de bosques, capaces de proveer de alimentos a las ciudades de Valdivia y Villarrica, y a la inmensa población indígena sometida a los rigores del trabajo en los lavaderos de oro de la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Fue fundada ... por Pedro de Valdivia",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1553",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1553"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el fundador es el sujeto de la tripleta activa; la fundada es Osorno, elidida en la unidad.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 521,
+        "text": "Fue fundada en la región indígena de \"Chauracaví\", por Pedro de Valdivia en 1553 y reconstruida por García Hurtado de Mendoza el 27 de marzo de 1558, con el nombre de San Mateo de Osorno, en honor a su abuelo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Fue fundada ... por Pedro de Valdivia'"
+      ]
+    },
+    {
+      "predicate_text": "fundada en la región indígena de \"Chauracaví\"",
+      "predicate": "fundar en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1553",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1553"
+      },
+      "confidence": 0.85,
+      "notes": "El lugar de la fundación se une al fundador.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 521,
+        "text": "Fue fundada en la región indígena de \"Chauracaví\", por Pedro de Valdivia en 1553 y reconstruida por García Hurtado de Mendoza el 27 de marzo de 1558, con el nombre de San Mateo de Osorno, en honor a su abuelo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reconstruida por García Hurtado de Mendoza",
+      "predicate": "reconstruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1558-03-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 27 de marzo de 1558"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente; la reconstruida es Osorno, elidida.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 521,
+        "text": "Fue fundada en la región indígena de \"Chauracaví\", por Pedro de Valdivia en 1553 y reconstruida por García Hurtado de Mendoza el 27 de marzo de 1558, con el nombre de San Mateo de Osorno, en honor a su abuelo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reconstruida ... con el nombre de San Mateo de Osorno",
+      "predicate": "reconstruir con el nombre de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1558-03-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 27 de marzo de 1558"
+      },
+      "confidence": 0.7,
+      "notes": "El nombre \"San Mateo de Osorno\" es una forma del inventario de e1, por lo que no va como literal; se conserva la relación de reconstrucción con denominación.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 312,
+        "char_end": 521,
+        "text": "Fue fundada en la región indígena de \"Chauracaví\", por Pedro de Valdivia en 1553 y reconstruida por García Hurtado de Mendoza el 27 de marzo de 1558, con el nombre de San Mateo de Osorno, en honor a su abuelo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'reconstruida ... con el nombre de San Mateo de Osorno'"
+      ]
+    },
+    {
+      "predicate_text": "la destrucción de la ciudad",
+      "predicate": "ser destruido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1604"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la destrucción de la ciudad' se lee como pasiva sobre Osorno.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 680,
+        "text": "Con la rebelión indígena de 1598 y la destrucción de la ciudad en 1604, dominó por casi dos siglos en los llanos de Osorno el poder de los caciques indígenas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Con la rebelión indígena de 1598 y la destrucción de la ciudad en 1604, dominó",
+      "predicate": "dominar en el contexto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el poder de los caciques indígenas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1604"
+      },
+      "confidence": 0.5,
+      "notes": "Los caciques indígenas no son entidad del inventario; se conserva como literal.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 522,
+        "char_end": 680,
+        "text": "Con la rebelión indígena de 1598 y la destrucción de la ciudad en 1604, dominó por casi dos siglos en los llanos de Osorno el poder de los caciques indígenas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bajo la iniciativa de Ambrosio O'Higgins, se inició",
+      "predicate": "iniciar el reconocimiento de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "A fines del siglo XVIII"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'se inició el reconocimiento de las ruinas de la antigua ciudad' con O'Higgins como iniciador.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 681,
+        "char_end": 885,
+        "text": "A fines del siglo XVIII, bajo la iniciativa de Ambrosio O'Higgins, se inició el reconocimiento de las ruinas de la antigua ciudad y con su refundación se originó un lento pero sostenido desarrollo urbano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su refundación",
+      "predicate": "refundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "A fines del siglo XVIII"
+      },
+      "confidence": 0.7,
+      "notes": "'su refundación' se resuelve por la cronología ([23], 1796) como la refundación de Osorno por O'Higgins.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 681,
+        "char_end": 885,
+        "text": "A fines del siglo XVIII, bajo la iniciativa de Ambrosio O'Higgins, se inició el reconocimiento de las ruinas de la antigua ciudad y con su refundación se originó un lento pero sostenido desarrollo urbano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se construyó a fines del siglo XIX el primer ferrocarril",
+      "predicate": "construirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XIX"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se construyó ... el primer ferrocarril entre Pichirropulli y Osorno",
+      "predicate": "construirse entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "Un hecho con dos lugares unidos al ferrocarril: una tripleta por participante.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'se construyó ... el primer ferrocarril entre Pichirropulli y Osorno'"
+      ]
+    },
+    {
+      "predicate_text": "se construyó ... el primer ferrocarril entre Pichirropulli y Osorno",
+      "predicate": "construirse entre",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'se construyó ... el primer ferrocarril entre Pichirropulli y Osorno'"
+      ]
+    },
+    {
+      "predicate_text": "su línea férrea recorría la ciudad por calle Portales",
+      "predicate": "recorrer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"su línea férrea\" es forma declarada de e31; recorría la ciudad por calle Portales, de modo que el participante es la calle.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'su línea férrea recorría la ciudad por calle Portales'"
+      ]
+    },
+    {
+      "predicate_text": "a dos cuadras de la Plaza de Armas",
+      "predicate": "estar a dos cuadras de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "La línea recorría por calle Portales a dos cuadras de la Plaza de Armas; se une la calle con la plaza.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "su estación estaba localizada en",
+      "predicate": "tener su estación localizada en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Bulnes con Manuel Rodríguez"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La estación no es entidad del inventario; se une al ferrocarril mediante el predicado y la ubicación va como literal.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1149,
+        "char_end": 1408,
+        "text": "En este contexto, se construyó a fines del siglo XIX el primer ferrocarril entre Pichirropulli y Osorno, cuya línea férrea recorría la ciudad por calle Portales a dos cuadras de la Plaza de Armas y su estación estaba localizada en Bulnes con Manuel Rodríguez.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estimuló",
+      "predicate": "estimular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las migraciones"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto: 'La dinámica económica alcanzada por Osorno'; se une a Osorno con las migraciones como literal.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1409,
+        "char_end": 1477,
+        "text": "La dinámica económica alcanzada por Osorno estimuló las migraciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "debió ampliar",
+      "predicate": "ampliar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus límites"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El auxiliar 'debió' se omite; 'la ciudad' es Osorno.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1478,
+        "char_end": 1514,
+        "text": "La ciudad debió ampliar sus límites.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'la llamada población Amthauer' como zona de crecimiento de la ciudad.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1515,
+        "char_end": 1710,
+        "text": "Una zona de crecimiento fue hacia el sur, junto a la línea férrea, con la llamada población Amthauer y con las instalaciones industriales y de bodegaje relacionadas con el transporte ferroviario.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formó",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1711,
+        "char_end": 1852,
+        "text": "También se formó el barrio Rahue, que se localizó al poniente de la línea férrea, constituyéndose en una extensa zona de artesanos y obreros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se localizó al poniente de la línea férrea",
+      "predicate": "localizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "poniente de la línea férrea"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1711,
+        "char_end": 1852,
+        "text": "También se formó el barrio Rahue, que se localizó al poniente de la línea férrea, constituyéndose en una extensa zona de artesanos y obreros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e31"
+      ],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "se formaron las poblaciones de",
+      "predicate": "formarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1853,
+        "char_end": 1954,
+        "text": "Además, se formaron las poblaciones de Vicuña Mackenna, Angulo, O'Higgins, Damas, Ovejería y Pilauco.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "time: kind=unknown requires a null value; dropped 'unknown'"
+      ]
+    },
+    {
+      "predicate_text": "redefinió",
+      "predicate": "redefinir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "nuevos límites urbanos"
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1917"
+      },
+      "confidence": 0.9,
+      "notes": "El municipio de Osorno no estaba en el inventario; se declara como n1.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1955,
+        "char_end": 2093,
+        "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creando",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1917"
+      },
+      "confidence": 0.85,
+      "notes": "\"las calles Angulo\" corresponde a la población Angulo del inventario.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1955,
+        "char_end": 2093,
+        "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creando",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1917"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1955,
+        "char_end": 2093,
+        "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "creando",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1917"
+      },
+      "confidence": 0.7,
+      "notes": "El texto dice \"las calles ... Amthauer\"; el inventario solo tiene la población Amthauer (e12), cuya forma \"Amthauer\" calza.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1955,
+        "char_end": 2093,
+        "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "prolongando",
+      "predicate": "prolongar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1917"
+      },
+      "confidence": 0.8,
+      "notes": "\"Mackenna\" es forma listada de la población Vicuña Mackenna.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1955,
+        "char_end": 2093,
+        "text": "Así, en 1917, el municipio de Osorno redefinió nuevos límites urbanos creando las calles Angulo, Matthei, Amthauer y prolongando Mackenna.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "implicaron la transformación de las actividades económicas de",
+      "predicate": "implicar la transformación de las actividades económicas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto: \"las favorables condiciones para el transporte ... impuestas por el ferrocarril\"; el ferrocarril es el participante con entidad (e31). Regla 4 para \"la transformación de las actividades económicas de Osorno\".",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2095,
+        "char_end": 2402,
+        "text": "Las favorables condiciones para el transporte de la producción ganadera hacia el centro del país impuestas por el ferrocarril, más algunas disposiciones legales como la Ley de Alcoholes y la desprotección a la industria de la curtiembre, implicaron la transformación de las actividades económicas de Osorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "implicaron la transformación de las actividades económicas de",
+      "predicate": "implicar la transformación de las actividades económicas de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "\"algunas disposiciones legales como la Ley de Alcoholes\" es uno de los sujetos coordinados del hecho.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2095,
+        "char_end": 2402,
+        "text": "Las favorables condiciones para el transporte de la producción ganadera hacia el centro del país impuestas por el ferrocarril, más algunas disposiciones legales como la Ley de Alcoholes y la desprotección a la industria de la curtiembre, implicaron la transformación de las actividades económicas de Osorno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se localizó junto al ferrocarril",
+      "predicate": "localizarse junto a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "La nueva orientación económica"
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1950",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto no es entidad, pero la unidad une ese sujeto con el ferrocarril (e31), que sí lo es; el tiempo se acota por el contexto de las unidades vecinas (década de 1920, mediados del siglo XX).",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2497,
+        "char_end": 2636,
+        "text": "La nueva orientación económica, fundada principalmente en base a la explotación de trigo y ganado vacuno, se localizó junto al ferrocarril.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue trazada",
+      "predicate": "ser trazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el sur-poniente"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "El traslado de \"Ferias ganaderas, lecherías y molinos\" no tiene participantes con entidad y no se extrae; se conserva el hecho de paso sobre la línea férrea.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2637,
+        "char_end": 2746,
+        "text": "Ferias ganaderas, lecherías y molinos se trasladaron hacia el sur-poniente donde fue trazada la línea férrea.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "implicó",
+      "predicate": "implicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el crecimiento urbano de Osorno se reorientase con mayor fuerza hacia la zona oriente"
+        }
+      ],
+      "time": {
+        "value": "1940/1960",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a mediados del siglo XX"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 3: la subordinada se copia como literal. \"La construcción de la carretera panamericana\" se reduce a su entidad (e22) por la regla 4.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2748,
+        "char_end": 2961,
+        "text": "La construcción de la carretera panamericana a mediados del siglo XX implicó que el crecimiento urbano de Osorno se reorientase con mayor fuerza hacia la zona oriente, donde fue trazada la nueva vía de transporte.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue trazada",
+      "predicate": "ser trazado en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la zona oriente"
+        }
+      ],
+      "time": {
+        "value": "1940/1960",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a mediados del siglo XX"
+      },
+      "confidence": 0.7,
+      "notes": "\"la nueva vía\" es forma listada de e22.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2748,
+        "char_end": 2961,
+        "text": "La construcción de la carretera panamericana a mediados del siglo XX implicó que el crecimiento urbano de Osorno se reorientase con mayor fuerza hacia la zona oriente, donde fue trazada la nueva vía de transporte.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "reafirmó la vocación ganadera de",
+      "predicate": "reafirmar la vocación ganadera de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1940/1960",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El tiempo se acota por cercanía con la construcción de la carretera panamericana (unidad 17).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3057,
+        "char_end": 3148,
+        "text": "En todo caso, la nueva vía reafirmó la vocación ganadera de Osorno en el contexto nacional.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda la ciudad de San Mateo de Osorno",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1558-03-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1558 27 de marzo"
+      },
+      "confidence": 0.95,
+      "notes": "San Mateo de Osorno es una forma de e1.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 96,
+        "text": "1558\n27 de marzo. El gobernador García Hurtado de Mendoza funda la ciudad de San Mateo de Osorno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es destruida",
+      "predicate": "ser destruido",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1604"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 98,
+        "char_end": 194,
+        "text": "1604\nLa próspera ciudad de Osorno es destruida en el contexto de la sublevación indígena de 1598",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es destruida en el contexto de",
+      "predicate": "ser destruido en el contexto de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1604"
+      },
+      "confidence": 0.8,
+      "notes": "La destrucción se sitúa en el contexto de la sublevación indígena de 1598 (e7).",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 98,
+        "char_end": 194,
+        "text": "1604\nLa próspera ciudad de Osorno es destruida en el contexto de la sublevación indígena de 1598",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "al mando de",
+      "predicate": "ir al mando de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una expedición española"
+        }
+      ],
+      "time": {
+        "value": "1792",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1792"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 196,
+        "char_end": 333,
+        "text": "1792\nUna expedición española al mando de Tomás de Figueroa consigue que los caciques le revelen la ubicación exacta de la ruina de Osorno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consigue que",
+      "predicate": "conseguir la revelación de la ubicación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1792",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1792"
+      },
+      "confidence": 0.7,
+      "notes": "La subordinada ('los caciques le revelen la ubicación exacta de la ruina de Osorno') se descompone por la regla 4: la ruina de Osorno es e1.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 196,
+        "char_end": 333,
+        "text": "1792\nUna expedición española al mando de Tomás de Figueroa consigue que los caciques le revelen la ubicación exacta de la ruina de Osorno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inicia oficialmente la repoblación de Osorno",
+      "predicate": "iniciar la repoblación de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1796-01-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1796 13 de enero"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'la repoblación de Osorno' pasa al predicado con e1 como objeto.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 335,
+        "char_end": 458,
+        "text": "1796\n13 de enero. Ambrosio O'Higgins inicia oficialmente la repoblación de Osorno en el primitivo asentamiento de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se radican en",
+      "predicate": "radicarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las primeras familias colonizadoras alemanas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1851",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1851"
+      },
+      "confidence": 0.9,
+      "notes": "El sujeto no es entidad, pero la tripleta tiene a e1 como participante.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 460,
+        "char_end": 530,
+        "text": "1851\nSe radican en Osorno las primeras familias colonizadoras alemanas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comenzaron a circular",
+      "predicate": "circular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.9,
+      "notes": "El auxiliar 'comenzaron a' se omite.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 532,
+        "char_end": 699,
+        "text": "1880\nComenzaron a circular los periódicos; El ají y El Micete de corte humorístico. Posteriormente aparecieron diarios de mayor relevancia, como El Progreso y El Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comenzaron a circular",
+      "predicate": "circular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 532,
+        "char_end": 699,
+        "text": "1880\nComenzaron a circular los periódicos; El ají y El Micete de corte humorístico. Posteriormente aparecieron diarios de mayor relevancia, como El Progreso y El Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecieron",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Posteriormente"
+      },
+      "confidence": 0.8,
+      "notes": "'Posteriormente' solo indica después de 1880.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 532,
+        "char_end": 699,
+        "text": "1880\nComenzaron a circular los periódicos; El ají y El Micete de corte humorístico. Posteriormente aparecieron diarios de mayor relevancia, como El Progreso y El Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aparecieron",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Posteriormente"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 532,
+        "char_end": 699,
+        "text": "1880\nComenzaron a circular los periódicos; El ají y El Micete de corte humorístico. Posteriormente aparecieron diarios de mayor relevancia, como El Progreso y El Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llega a la ciudad",
+      "predicate": "llegar a",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1895",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1895"
+      },
+      "confidence": 0.95,
+      "notes": "'la ciudad' es Osorno (e1); el primer ferrocarril es e31.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 701,
+        "char_end": 745,
+        "text": "1895\nLlega a la ciudad el primer ferrocarril",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienzan a surgir",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.9,
+      "notes": "El auxiliar 'comienzan a' se omite.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienzan a surgir",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienzan a surgir",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienzan a surgir",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienzan a surgir",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "actual",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.7,
+      "notes": "Aposición 'actual Angulo': la población Vicuña Mackenna es la actual Angulo.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en",
+      "predicate": "localizarse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1903"
+      },
+      "confidence": 0.8,
+      "notes": "'población O´Higgins, en el barrio Matthei': el barrio Matthei es e20.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 747,
+        "char_end": 902,
+        "text": "1903\nComienzan a surgir nuevas poblaciones como población Vicuña Mackenna, actual Angulo, población O´Higgins, en el barrio Matthei, Ovejería, Rahue, Damas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se inicia",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1917",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1917"
+      },
+      "confidence": 0.85,
+      "notes": "La exposición ganadera es de la Sociedad Agrícola y Ganadera de Osorno; se lee como iniciada por ella.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 904,
+        "char_end": 994,
+        "text": "1917\nSe inicia la primera exposición ganadera de la Sociedad Agrícola y Ganadera de Osorno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a convertirse en",
+      "predicate": "convertirse en",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1940",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.9,
+      "notes": "'Provincia' con capital en la ciudad del mismo nombre es la Provincia de Osorno (e30).",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 996,
+        "char_end": 1133,
+        "text": "1940\nCon una población cercana a los 30.000 habitantes, Osorno pasa a convertirse en Provincia, con capital en la ciudad del mismo nombre",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "con capital en",
+      "predicate": "ser capital de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1940",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.9,
+      "notes": "'la ciudad del mismo nombre' es Osorno (e1).",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 996,
+        "char_end": 1133,
+        "text": "1940\nCon una población cercana a los 30.000 habitantes, Osorno pasa a convertirse en Provincia, con capital en la ciudad del mismo nombre",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Con una población cercana a",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una población cercana a los 30.000 habitantes"
+        }
+      ],
+      "time": {
+        "value": "1940",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1940"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 996,
+        "char_end": 1133,
+        "text": "1940\nCon una población cercana a los 30.000 habitantes, Osorno pasa a convertirse en Provincia, con capital en la ciudad del mismo nombre",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a ser la capital de",
+      "predicate": "pasar a ser la capital de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1976",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1976"
+      },
+      "confidence": 0.9,
+      "notes": "'la ciudad' es e1 y 'la provincia' es e30; el cambio de la división político-administrativa no genera tripleta por falta de entidad.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1135,
+        "char_end": 1283,
+        "text": "1976\nCambia la división político-administrativa del país y se suprime la división por departamentos, la ciudad pasa a ser la capital de la provincia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 31,
+    "answered": 31,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}
