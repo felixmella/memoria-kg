@@ -1,7 +1,8 @@
 # DEMO — the pipeline
 
-Memoria Chilena text → provenance-anchored triples (JSON) → reified knowledge graph (Neo4j).
-The design is described in the repository README; this file is how to run it.
+Memoria Chilena text → provenance-anchored statements (JSON) → knowledge graph (Neo4j), in
+two structures: the document graph and, for comparison, triples. The design is described in
+the repository README; this file is how to run it.
 
 ## Setup
 
@@ -23,8 +24,9 @@ works the same).
 The pipeline runs on open-weight models only. Every model call (extraction, alignment judges,
 embeddings) goes to one endpoint (`extraction/models.py`):
 
-- **DeepInfra**, the default: set `DEEPINFRA_API_KEY`. Model names are DeepInfra's
-  (`Qwen/Qwen3.6-35B-A3B`, `BAAI/bge-m3`).
+- **DeepInfra**, the default: set `DEEPINFRA_API_KEY`. Model names are DeepInfra's. The final
+  graphs were extracted by `zai-org/GLM-5.3-Flash`, aligned by
+  `deepseek-ai/DeepSeek-V4.1-Flash-1017` as the judge, and embedded with `BAAI/bge-m3`.
 - **A local server** such as Ollama: set `LLM_BASE_URL=http://localhost:11434/v1`. Model names
   are its tags (`qwen3.5:9b`, `bge-m3`). build-local-01 was made this way.
 
@@ -36,7 +38,9 @@ What the pipeline needs from a model: chat completions with a JSON-schema `respo
 `graph/embeddings.py:EMBED_DIMS`. `models.json` holds the request parameters sent with each
 chat call: `defaults` for every model (`max_tokens`), plus per-model entries
 (`reasoning_effort: none` turns off a reasoning model's thinking). Give a new model an entry
-there; the parameters used are recorded on each run (`run.params.request_params`). The
+there; the parameters used are recorded on each run (`run.params.request_params`). A name may
+carry a variant after `@` (`org/name@thinking`): the same model under other parameters, called
+by its own name and recorded with the variant, so two runs of one model stay apart. The
 alignment judges cap their own short answers at 1,024 output tokens, whatever the model's
 entry says.
 
@@ -90,7 +94,8 @@ statements with any number of arguments. An argument has a role (`sujeto`, `obje
 `atributo`, or the preposition the text introduces it with) and a value, which is an
 inventory entity or a literal copied from the text. `IMPLEMENTATION_PLAN.md` has the design.
 
-It takes two steps (prompt `v3`, `extraction/prompts_v3.py`): the inventory, in one call per
+It takes two steps (`extraction/prompts_v3.py`, recorded as prompt `final` since the freeze;
+earlier runs record `v3` and `v4`): the inventory, in one call per
 `--inventory-chars` source characters (one call for most minisites), then one call per range
 of `--range-chars` for the statements. Every call gets the whole document, so the calls of a
 minisite share a cached prefix. Units the model leaves unanswered are asked again
@@ -136,17 +141,23 @@ to a digitized object (`od`). They are a reference for alignment (`eval_links.py
 ## Extract many minisites: `batch.py`
 
 ```bash
-python batch.py --run corpus-v3-01 --sample 50 --seed 1 --dry-run         # selection and cost
-python batch.py --run corpus-v3-01 --sample 50 --seed 1 --budget 0.50     # paid
-python batch.py --run corpus-v3-01 --status                               # spent, projection
+python batch.py --run my-run --sample 50 --seed 1 --dry-run              # selection and cost
+python batch.py --run my-run --sample 50 --seed 1 --budget 0.50          # paid
+python batch.py --run my-run --status                                    # spent, projection
+# The final run: every minisite, the chosen model.
+python batch.py --run corpus-final --model zai-org/GLM-5.3-Flash --budget 7.5 --workers 8
+python batch.py --run corpus-final-triples --triples-from corpus-final \
+    --model zai-org/GLM-5.3-Flash --budget 6.5 --workers 8
 ```
 
 The document-graph extraction of `run.py` over minisites of the manifest, into
 `data/output/<run>/<stem>.json`. It resumes (a minisite with an output is skipped), runs
 `--workers` minisites at once, and needs `--budget`: a minisite starts only if what the run
-has spent plus a reservation for those in progress stays within it. Three minisites in a row
-whose every call failed (a key, quota or balance problem) stop it. `batch.jsonl` in the run
-folder has one line per minisite.
+has spent plus a reservation for those in progress stays within it. Without `--sample`,
+`--around` or `--ids` it takes every minisite. Three minisites in a row whose every call
+failed (a key, quota or balance problem) stop it. `batch.jsonl` in the run folder has one
+line per minisite. `--triples-from RUN` writes the triple method instead, from the step-1
+inventories of RUN (below).
 
 ## Compare runs: `metrics.py`
 
@@ -161,6 +172,19 @@ anomalies by kind), and for document graphs the inventory and argument counts an
 and cost of the run. Given graph snapshots (`data/snapshots/*.json.gz`) it prints the graph
 indicators instead: entities, merges, alignment routes, predicates, for either graph model.
 Its docstring defines each indicator.
+
+```bash
+python compare_runs.py data/output/eval100-* --markdown           # the evaluation's tables
+python compare_runs.py data/output/eval100-* --only data/output/eval100-hy4-flash-thinking
+python billing.py --from 2026-11-26T23:00 --to 2026-11-27T08:00    # what DeepInfra billed
+python langfuse_report.py reasoning eval100-glm-5.3-flash         # reasoning tokens of a run
+```
+
+`compare_runs.py` puts the extraction indicators of several runs side by side, with
+`--only` restricting them to the minisites some runs share. `billing.py` reads what the
+account was billed, per model, and `langfuse_report.py` reads the traces (a run's reasoning
+tokens, the calls of a window); both are read-only and free. `EXPERIMENTS.md`, "How the
+evaluation's numbers are made", lists which tool makes each table.
 
 ## Load: `load.py`
 
@@ -426,7 +450,7 @@ component, about 15 and 40 s for the whole corpus.
 ## Tests
 
 ```bash
-python -m pytest                                  # offline, a few seconds, no API calls
+python -m pytest                                  # offline, no API calls; it also reads every saved run
 docker compose --profile test up -d neo4j-test    # optional: enables the Neo4j tests
 ```
 
@@ -441,8 +465,15 @@ when it is down and refuse any other.
   pilot and development sets, collected by hand.
 - `data/corpus/` — the whole site as collected by `corpus.py`: `text/` in the same format,
   `manifest.json` (URL and sizes per minisite), `links.json` (the editors' links).
+- `data/samples/` — the evaluation sample, `eval-100.json`: how it was drawn (seed, what was
+  excluded) and its article ids.
 - `data/output/<run>/` — named runs, committed; `EXPERIMENTS.md` indexes them. Files written
   directly into `data/output/` are ad hoc and stay local. `legacy-v1/` is the first stage.
-- `data/snapshots/` — graph snapshots, one per build (`EXPERIMENTS.md` describes each).
-- `data/audit/` — alignment labelling sheets, one per build.
+  The final runs are `corpus-final` and `corpus-final-triples`.
+- `data/snapshots/` — graph snapshots, one per build (`EXPERIMENTS.md` describes each); the
+  final graphs are `corpus-final-991.json.gz` and `corpus-final-triples-991.json.gz`. The
+  `*-full.json.gz` ones, with vectors, are gitignored.
+- `data/audit/` — labelling sheets per build, the entity judge's bench (`judge-same-name/`,
+  506 pairs and the answers of every judge screened) and the informal check of the
+  extraction models (`step1-accuracy/`).
 - `data/figures/` — pictures of graphs for the report, made by `overview_figure.py`.
