@@ -1,8 +1,12 @@
-// Showcase queries for the whole-corpus graph (build corpus-v3-01: 991 minisites).
+// Showcase queries for the whole-corpus graphs: corpus-final (991 minisites) and
+// corpus-v3-01, the first full run, which the Aura copy holds.
 //
-// Written for the Aura copy (Query or Browser); all but #15 and #25-#27 also run on the local Neo4j,
-// which has no APOC. Every query is anchored on an entity, a predicate or a year, or
-// aggregates: none renders the whole graph. Times measured on Aura Free: 0.1-3 s.
+// Written on corpus-v3-01's Aura copy (Query or Browser) and checked on corpus-final on
+// 2026-11-27: all but #15 and #25-#27, which need APOC, also run on a local Neo4j. The
+// numbers in the comments are corpus-v3-01's; corpus-final's are close (Pedro Aguirre Cerda:
+// 125 statements in the same 43 minisites). Every query is anchored on an entity, a
+// predicate or a year, or aggregates: none renders the whole graph. Times measured on Aura
+// Free: 0.1-3 s; on a local corpus-final, under 1 s.
 //
 // Before a demo:
 // - Resume the Aura instance a day early: a paused instance does not resolve in DNS.
@@ -41,8 +45,10 @@ ORDER BY nodes DESC
 // «El Presidente Salvador Allende nombra al general Augusto Pinochet como nuevo comandante
 // en jefe del Ejército»: two minisites state it (two Statement nodes, one per sentence),
 // both on the same entities. Click a Statement to read its sentence.
+// Pinochet is found by an alias, since the graphs name him differently.
+MATCH (pinochet:Entity {type: 'PERSON'}) WHERE 'Augusto Pinochet' IN pinochet.aliases
 MATCH (:Entity {canonical_name: 'Salvador Allende Gossens'})<-[:ARG {role: 'sujeto'}]-(st:Statement)
-      -[:ARG {role: 'objeto'}]->(:Entity {canonical_name: 'Augusto José Ramón Pinochet Ugarte'})
+      -[:ARG {role: 'objeto'}]->(pinochet)
 MATCH p = (st)-[:ARG|HAS_PREDICATE|FROM]->()
 RETURN p
 
