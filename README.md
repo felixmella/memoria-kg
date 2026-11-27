@@ -233,9 +233,13 @@ was frozen (git tag `process-final`, 2026-11-25). The evaluation then chose the 
 sample of 100 other minisites, and the final runs built the whole corpus in both structures
 (git tag `corpus-final`, 2026-11-27).
 
-## Sources and licensing
+## Licence
 
-Source texts belong to Memoria Chilena / Biblioteca Nacional de Chile and are used under
-Creative Commons Attribution-ShareAlike 3.0 Unported; every statement in the graph keeps the
-URL of its minisite for attribution, and the graph, which reproduces sentences of the source,
-is shared under the same license.
+- **The code** is under the MIT licence ([`LICENSE`](LICENSE)): anyone may use, change and
+  share it, keeping the copyright and licence notice.
+- **The data** in `DEMO/data/` (the texts, the extractions, the graph snapshots) is derived
+  from Memoria Chilena / Biblioteca Nacional de Chile, whose texts are published under
+  Creative Commons Attribution-ShareAlike 3.0 Unported. It is shared under the same licence
+  ([`DEMO/data/LICENSE.md`](DEMO/data/LICENSE.md)): reuse needs attribution, and what is made
+  from it must be shared under the same terms. Every statement in the graph keeps the URL of
+  its minisite for attribution.
