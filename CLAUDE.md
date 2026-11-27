@@ -99,8 +99,9 @@ Resources a session may need that are not in the repository:
   - `-pilot-v3`, `-pilot-v2` and `-pilot-v2-first` (7691 to 7693) hold the pilot graphs, and
     `-local01` (7689) and `-deepinfra01` (7690) early builds.
 - **The full snapshots**, with vectors (`DEMO/data/snapshots/*-full.json.gz`, gitignored, up
-  to 409 MB): the only files an aligned load can continue from. Back them up outside this
-  machine, for example as assets of a GitHub release.
+  to 409 MB): the only files an aligned load can continue from. The two final ones are also
+  attached to the GitHub release `corpus-final` (published 2026-11-27); the others exist only
+  on this machine.
 - **Neo4j Aura** holds a showcase copy of `corpus-v3-01`. It pauses when unused and then does
   not resolve in DNS until it is resumed from the Aura console.
 - **Langfuse** (keys in `DEMO/.env`) is free to read: alignment routes, judge reasons and

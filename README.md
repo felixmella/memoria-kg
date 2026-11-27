@@ -149,8 +149,10 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
   "Running it"). These vector-free files are the ones to read and query. The vectors only
   serve to align more documents onto a graph, and they make results that return whole nodes,
   as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
-  snapshots with vectors (326 and 409 MB) are over GitHub's file limit and are kept out of
-  git.
+  snapshots with vectors (326 and 409 MB) are over GitHub's file limit for git, so they are
+  attached to the release
+  [`corpus-final`](https://github.com/felixmella/memoria-chilena-kg/releases/tag/corpus-final)
+  instead.
 - `DEMO/queries/showcase.cypher`: 27 queries that tour a graph: one statement and its
   participants, a life assembled from 43 minisites, who appointed whom to what, where the
   sources disagree, the alignment judge's reasons, and drawable views of the whole graph.
