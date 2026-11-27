@@ -1,0 +1,4322 @@
+{
+  "source": {
+    "doc_id": "Ramón Briseño (1814-1910)",
+    "article_id": "Ramón Briseño (1814-1910)",
+    "title": "Ramón Briseño (1814-1910)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-671773.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Ramón Briseño (1814-1910)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 30,
+        "n_chars": 5292,
+        "text_sha1": "222374ef8348e0494d89b3546f13176557e18659"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Ramón Briseño (1814-1910)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 30,
+        "n_units": 21,
+        "n_chars": 2595,
+        "text_sha1": "5d35af5292ce860299014eda7fcf41ed7430c292"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:29:00+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 51,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Ramón Briseño (1814-1910)",
+      "document_digest": "9670d212c501",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 5,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "80b25ed989a59fcc94fd1b71e8fbb7b1",
+    "failures": [
+      {
+        "units": [
+          13
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'continuarlo'\n{\"unit\": 13, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"su trabajo fue, en general, bien valorado por la Universidad de Chile\", \"predicate\": \"valorar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e7\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"su trabajo\"}], \"time\": {\"value\": \"1876\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Pasiva con agente: el agente es el sujeto. 'Su trabajo' se resuelve por el contexto como su trabajo bibliográfico; el hecho se sitúa antes del encargo de 1876.\"}, {\"predicate_text\": \"el Consejo Universitario le encargó que lo continuara\", \"predicate\": \"encargar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e15\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"continuarlo\"}], \"time\": {\"value\": \"1876\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1876\"}, \"confidence\": 0.85, \"notes\": \"Subordinada 'que lo continuara' sin la conjunción; el pronombre 'lo' se resuelve como el libro e14.\"}, {\"predicate_text\": \"publicó la segunda parte del libro\", \"predicate\": \"publicar la segunda parte\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"de\", \"entity\": \"e14\", \"literal\": null}], \"time\": {\"value\": \"1879\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1879\"}, \"confidence\": 0.95, \"notes\": \"'El libro' se resuelve como la Estadística bibliográfica de la literatura chilena (e14).\"}]}"
+      },
+      {
+        "units": [
+          19
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'está en... su folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile (1875)'\n{\"unit\": 19, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"El registro de parte del periodo de Briseño en la Biblioteca Nacional está en los Anales de la Universidad de Chile\", \"predicate\": \"estar el registro\", \"args\": [{\"role\": \"de\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e8\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e12\", \"literal\": null}], \"time\": {\"value\": \"1864/1886\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.75, \"notes\": \"Regla 4: el sustantivo 'registro' pasa al predicado con sus complementos; el periodo se acota por el cargo de Briseño en la Biblioteca Nacional.\"}, {\"predicate_text\": \"está en los Anales de la Universidad de Chile, en los que anotaba el movimiento mensual y anual de la institución\", \"predicate\": \"anotar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"el movimiento mensual y anual\"}, {\"role\": \"de\", \"entity\": \"e8\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e12\", \"literal\": null}], \"time\": {\"value\": \"1864/1886\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"'La institución' es forma de e8 y se separa del literal; el periodo se acota por el cargo de Briseño.\"}, {\"predicate_text\": \"está en... su folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile (1875)\", \"predicate\": \"estar el registro\", \"args\": [{\"role\": \"de\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e8\", \"literal\": null}, {\"role\": \"en\", \"entity\": \"e23\", \"literal\": null}], \"time\": {\"value\": \"1875\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"(1875)\"}, \"confidence\": 0.75, \"notes\": \"Regla 4; el registro del periodo de Briseño está también en su folleto e23.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "prompt_tokens": 4285,
+        "cached_tokens": 0,
+        "completion_tokens": 4774,
+        "cost": 0.00181785,
+        "entities": 47,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 8393,
+        "cached_tokens": 0,
+        "completion_tokens": 3908,
+        "cost": 0.00192777,
+        "entities": 0,
+        "statements": 19,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "prompt_tokens": 8387,
+        "cached_tokens": 8192,
+        "completion_tokens": 5113,
+        "cost": 0.0016989059999999998,
+        "entities": 1,
+        "statements": 12,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 8431,
+        "cached_tokens": 8192,
+        "completion_tokens": 3114,
+        "cost": 0.001103166,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "prompt_tokens": 8446,
+        "cached_tokens": 8192,
+        "completion_tokens": 4369,
+        "cost": 0.001481016,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "prompt_tokens": 8419,
+        "cached_tokens": 8192,
+        "completion_tokens": 1762,
+        "cost": 0.0006964860000000001,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          13,
+          19
+        ],
+        "prompt_tokens": 8407,
+        "cached_tokens": 8192,
+        "completion_tokens": 2063,
+        "cost": 0.0007857060000000001,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 178,
+      "text": "Ramón Briseño y Ruiz Calderón nació el 11 de febrero de 1814 en Santiago, hijo de Cayetano Briseño y de la Torre (1758-1832) y Francisca Borja Ruiz-Calderón y Castro (1871-1834).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 180,
+      "char_end": 529,
+      "text": "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 531,
+      "char_end": 717,
+      "text": "A lo largo de su trayectoria laboral, Briseño fue juez, diputado, censor de libros y teatros, profesor y funcionario público de la Universidad de Chile y la Biblioteca Nacional de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 719,
+      "char_end": 912,
+      "text": "En 1837, comenzó a dar clases de Filosofía y Derecho Natural en el colegio del presbítero Juan de Dios Romo (1858-1854) y, luego, en el Instituto Nacional, entre otras instituciones educativas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 914,
+      "char_end": 1013,
+      "text": "En paralelo a su trabajo como profesor, escribió obras sobre filosofía para el uso en las escuelas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1014,
+      "char_end": 1331,
+      "text": "Entre ellas, su Curso de filosofía moderna tuvo varias ediciones en las que fue haciendo correcciones y mejoras (Vaïsse, Emilio. \"Bibliografía de D. Ramón Briseño\". En Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. LXIX).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1333,
+      "char_end": 1482,
+      "text": "Ramón Briseño fue nombrado miembro académico de la Universidad de Chile en sesión de agosto de 1846, liderada por el rector Andrés Bello (1781-1865).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1483,
+      "char_end": 1560,
+      "text": "En noviembre de ese mismo año, se incorporó como docente (Feliú Cruz, p. 32).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1562,
+      "char_end": 1680,
+      "text": "En 1854, Andrés Bello encargó a Briseño la elaboración de un registro de la revista Anales de la Universidad de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1681,
+      "char_end": 1868,
+      "text": "Fruto de este trabajo, en 1856, Briseño publicó el folleto Índice general de los Anales de la Universidad de Chile, que integró el contenido publicado en la revista desde 1843 hasta 1855.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1869,
+      "char_end": 2014,
+      "text": "En 1858, el rector lo nombró director de los Anales, rol que desempeñó hasta 1886, con un total de cincuenta y seis tomos (Feliú Cruz, p. 32-36).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2016,
+      "char_end": 2180,
+      "text": "En diciembre de 1859, Andrés Bello encargó a Briseño un catálogo de todas las publicaciones hechas en Chile, desde la introducción de la imprenta hasta ese momento.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2181,
+      "char_end": 2319,
+      "text": "A raíz de esta investigación bibliográfica, el autor publicó en 1862 el primer tomo de Estadística bibliográfica de la literatura chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2320,
+      "char_end": 2505,
+      "text": "Como su trabajo fue, en general, bien valorado por la Universidad de Chile, en 1876 el Consejo Universitario le encargó que lo continuara y, en 1879, publicó la segunda parte del libro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2506,
+      "char_end": 2575,
+      "text": "Esta vez, los datos consideraron las publicaciones entre 1860 y 1876.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2577,
+      "char_end": 2871,
+      "text": "Casi un siglo después, en 1965, la Biblioteca Nacional publicó una edición facsimilar de los dos tomos de la Estadística bibliográfica de la literatura chilena y dio a conocer un tercer volumen, a cargo de Raúl Silva Castro (1903-1970), con adiciones y ampliaciones al trabajo de Ramón Briseño.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2873,
+      "char_end": 3044,
+      "text": "En 1861, Briseño publicó Efemérides o fastos chilenos, que reunió \"los más notables acontecimientos de la vida civil, política, religiosa, literaria, científica\" de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3045,
+      "char_end": 3361,
+      "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3363,
+      "char_end": 3627,
+      "text": "En 1864, Ramón Briseño fue nombrado conservador de la Biblioteca Nacional, entre otras razones, por el conocimiento sobre las bibliotecas y la producción bibliográfica en el país, que acumuló con su trabajo en la Estadística bibliográfica de la literatura chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3629,
+      "char_end": 3918,
+      "text": "El registro de parte del periodo de Briseño en la Biblioteca Nacional está en los Anales de la Universidad de Chile, en los que anotaba el movimiento mensual y anual de la institución, y en su folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile (1875).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3920,
+      "char_end": 4097,
+      "text": "En 1881, en el Congreso Nacional se discutió la necesidad de una nueva sede para la Biblioteca Nacional, ya que su espacio se había hecho estrecho para albergar las colecciones.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 4098,
+      "char_end": 4193,
+      "text": "Ramón Briseño apoyó la idea de que la institución se trasladara al Tribunal del Real Consulado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "sentence",
+      "char_start": 4194,
+      "char_end": 4278,
+      "text": "Esta propuesta inicialmente no tuvo buena acogida, pero terminó siendo seleccionada.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "sentence",
+      "char_start": 4280,
+      "char_end": 4401,
+      "text": "En 1886, la biblioteca se trasladó al Tribunal del Real Consulado, durante el último año de la administración de Briseño.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "sentence",
+      "char_start": 4402,
+      "char_end": 4571,
+      "text": "En agosto, Briseño fue forzado a acogerse a la jubilación, mediante un decreto que fue promovido por diputados que se autodefinieron como discípulos y amigos de Briseño.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "sentence",
+      "char_start": 4572,
+      "char_end": 4782,
+      "text": "La dirección de la institución fue asumida por Luis Montt Montt (1848-1909) (Briseño, Ramón. \"Efemérides personales de Ramón Briseño y Ruiz Calderón, o sea, fechas notables en su vida\". En Feliú Cruz, p. XXIX).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "sentence",
+      "char_start": 4784,
+      "char_end": 4993,
+      "text": "Luego de terminado su periodo como conservador, Briseño vendió su biblioteca personal a la Biblioteca Nacional y continuó su labor de investigación bibliográfica, especialmente, en obras de consulta histórica.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "sentence",
+      "char_start": 4994,
+      "char_end": 5112,
+      "text": "También, en 1905, escribió el manuscrito Autobiografía de Ramón Briseño, en el que presentó información sobre su vida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "sentence",
+      "char_start": 5113,
+      "char_end": 5202,
+      "text": "Briseño ya había escrito con anterioridad otros manuscritos y documentos autobiográficos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "sentence",
+      "char_start": 5204,
+      "char_end": 5291,
+      "text": "En junio de 1910, Ramón Briseño falleció en la ciudad de Santiago (Feliú Cruz, p. 124).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 121,
+      "text": "1814\n11 de febrero. Ramón Briseño nace en Santiago, hijo de Cayetano Briseño y Francisca de Borja Ruiz-Calderón y Castro.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 123,
+      "char_end": 190,
+      "text": "1825\nJunio. Ramón Briseño ingresa a estudiar al Instituto Nacional.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 192,
+      "char_end": 312,
+      "text": "1837\n13 de febrero. Ramón Briseño inicia su trabajo como profesor en el colegio particular a cargo de Juan de Dios Romo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 314,
+      "char_end": 457,
+      "text": "1846\n7 de agosto. Ramón Briseño es nombrado miembro Académico de la Universidad de Chile, como parte de la Facultad de Filosofía y Humanidades.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 459,
+      "char_end": 689,
+      "text": "1852\n19 de diciembre. Se promulga el decreto que deja a la Biblioteca Nacional bajo la supervisión de la Universidad de Chile. Los directores son electos por ser decanos de la Facultad de Filosofía y Humanidades de la Universidad.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 691,
+      "char_end": 843,
+      "text": "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 845,
+      "char_end": 976,
+      "text": "1858\nRamón Briseño inicia su trabajo como director de la revista Anales de la Universidad de Chile, labor que desempeña hasta 1886.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 978,
+      "char_end": 1034,
+      "text": "1861\nRamón Briseño publica Efemérides o fastos chilenos.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 1036,
+      "char_end": 1138,
+      "text": "1862\nAparece el primer tomo de la Estadística bibliográfica de la literatura chilena de Ramón Briseño.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 1140,
+      "char_end": 1222,
+      "text": "1864\n27 de junio. Ramón Briseño es nombrado conservador de la Biblioteca Nacional.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 1224,
+      "char_end": 1338,
+      "text": "1866\nRamón Briseño escribe Apuntes biográficos de don Ramón Briseño y Etimología u origen de mi nombre y apellido.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 1340,
+      "char_end": 1466,
+      "text": "1869\nRamón Briseño traduce el libro Nociones de Filosofía de Carlos Jourdain, por encargo del ministro de Instrucción Pública.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 1468,
+      "char_end": 1612,
+      "text": "1871\nRamón Briseño crea Oficina de canjes de publicaciones nacionales, para el intercambio bibliográfico y de imprenta nacional e internacional.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 1614,
+      "char_end": 1722,
+      "text": "1875\nRamón Briseño publica Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 44,
+      "unit_kind": "block",
+      "char_start": 1724,
+      "char_end": 1887,
+      "text": "1883\nRamón Briseño publica Proyecto de Reglamento de la Biblioteca Nacional de Chile para cuando haya sido trasladada al local que está preparándosele actualmente.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 45,
+      "unit_kind": "block",
+      "char_start": 1889,
+      "char_end": 2150,
+      "text": "1886\n28 de agosto. La Cámara de Diputados acepta la moción que otorgó la jubilación al director de la Biblioteca Nacional de Chile, Ramón Briseño Calderón. Luis Montt es nombrado director de la Biblioteca Nacional de Chile por el Consejo de Instrucción Pública.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 46,
+      "unit_kind": "block",
+      "char_start": 2152,
+      "char_end": 2215,
+      "text": "1889\nRamón Briseño publica Repertorio de antigüedades chilenas.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 47,
+      "unit_kind": "block",
+      "char_start": 2217,
+      "char_end": 2315,
+      "text": "1893\nRamón Briseño publica Efemérides concernientes al descubridor de la América, Cristóbal Colón.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 48,
+      "unit_kind": "block",
+      "char_start": 2317,
+      "char_end": 2447,
+      "text": "1897\nBaltasar Alemany, Luis Montt y Ramón C. Briseño publican Breve reseña biográfica y bibliográfica del Señor don Ramón Briseño.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 49,
+      "unit_kind": "block",
+      "char_start": 2449,
+      "char_end": 2533,
+      "text": "1900\nRamón Briseño publica Fastos de la América en general y de Chile en particular.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 50,
+      "unit_kind": "block",
+      "char_start": 2535,
+      "char_end": 2594,
+      "text": "1910\nJunio. Ramón Briseño fallece en la ciudad de Santiago.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Ramón Briseño y Ruiz Calderón",
+      "type": "PERSON",
+      "forms": [
+        "Ramón Briseño y Ruiz Calderón",
+        "Ramón Briseño",
+        "Briseño",
+        "el autor",
+        "Ramón Briseño Calderón",
+        "Ramón Briseño y Ruiz Calderón, o sea, fechas notables en su vida"
+      ],
+      "known_as": null,
+      "description": "Bibliógrafo, abogado y funcionario público chileno (1814-1910), conservador de la Biblioteca Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "Santiago de Chile",
+        "la ciudad de Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Cayetano Briseño y de la Torre",
+      "type": "PERSON",
+      "forms": [
+        "Cayetano Briseño y de la Torre",
+        "Cayetano Briseño"
+      ],
+      "known_as": null,
+      "description": "Padre de Ramón Briseño (1758-1832).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Francisca Borja Ruiz-Calderón y Castro",
+      "type": "PERSON",
+      "forms": [
+        "Francisca Borja Ruiz-Calderón y Castro",
+        "Francisca de Borja Ruiz-Calderón y Castro"
+      ],
+      "known_as": null,
+      "description": "Madre de Ramón Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Instituto Nacional",
+      "type": "ORG",
+      "forms": [
+        "Instituto Nacional",
+        "el establecimiento"
+      ],
+      "known_as": null,
+      "description": "Institución educativa chilena, a la que Briseño ingresó en 1825.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Academia de Práctica Forense",
+      "type": "ORG",
+      "forms": [
+        "Academia de Práctica Forense"
+      ],
+      "known_as": null,
+      "description": "Sección universitaria del Instituto Nacional donde Briseño inició estudios de derecho.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "forms": [
+        "Universidad de Chile",
+        "la Universidad"
+      ],
+      "known_as": null,
+      "description": "Universidad chilena de la que Briseño fue miembro académico y funcionario.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Biblioteca Nacional de Chile",
+      "type": "ORG",
+      "forms": [
+        "Biblioteca Nacional de Chile",
+        "Biblioteca Nacional",
+        "la biblioteca",
+        "la institución"
+      ],
+      "known_as": null,
+      "description": "Biblioteca nacional de Chile, de la que Briseño fue conservador entre 1864 y 1886.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Juan de Dios Romo",
+      "type": "PERSON",
+      "forms": [
+        "presbítero Juan de Dios Romo",
+        "Juan de Dios Romo"
+      ],
+      "known_as": null,
+      "description": "Presbítero a cargo de un colegio donde Briseño dio clases.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Curso de filosofía moderna",
+      "type": "WORK",
+      "forms": [
+        "Curso de filosofía moderna"
+      ],
+      "known_as": null,
+      "description": "Obra de Ramón Briseño sobre filosofía con varias ediciones.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Andrés Bello",
+      "type": "PERSON",
+      "forms": [
+        "rector Andrés Bello",
+        "Andrés Bello",
+        "el rector"
+      ],
+      "known_as": null,
+      "description": "Rector de la Universidad de Chile (1781-1865).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Anales de la Universidad de Chile",
+      "type": "WORK",
+      "forms": [
+        "revista Anales de la Universidad de Chile",
+        "los Anales",
+        "Anales de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Revista de la Universidad de Chile, dirigida por Briseño entre 1858 y 1886.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e7",
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Índice general de los Anales de la Universidad de Chile",
+      "type": "WORK",
+      "forms": [
+        "folleto Índice general de los Anales de la Universidad de Chile"
+      ],
+      "known_as": null,
+      "description": "Folleto publicado por Briseño en 1856.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e7",
+        "e12",
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Estadística bibliográfica de la literatura chilena",
+      "type": "WORK",
+      "forms": [
+        "Estadística bibliográfica de la literatura chilena"
+      ],
+      "known_as": null,
+      "description": "Catálogo bibliográfico de publicaciones chilenas, obra mayor de Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Consejo Universitario",
+      "type": "ORG",
+      "forms": [
+        "Consejo Universitario"
+      ],
+      "known_as": null,
+      "description": "Órgano de la Universidad de Chile que encargó a Briseño continuar su obra bibliográfica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Raúl Silva Castro",
+      "type": "PERSON",
+      "forms": [
+        "Raúl Silva Castro"
+      ],
+      "known_as": null,
+      "description": "Escritor chileno (1903-1970) a cargo del tercer volumen de la Estadística bibliográfica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Efemérides o fastos chilenos",
+      "type": "WORK",
+      "forms": [
+        "Efemérides o fastos chilenos"
+      ],
+      "known_as": null,
+      "description": "Obra de consulta histórica de Briseño, publicada en 1861.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Estudios cronológico-históricos sobre Chile",
+      "type": "WORK",
+      "forms": [
+        "Estudios cronológico-históricos sobre Chile"
+      ],
+      "known_as": null,
+      "description": "Obra de consulta histórica de Briseño, publicada en 1884.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Repertorio de antigüedades chilenas",
+      "type": "WORK",
+      "forms": [
+        "Repertorio de antigüedades chilenas"
+      ],
+      "known_as": null,
+      "description": "Obra de consulta histórica de Briseño, publicada en 1889.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Efemérides concernientes al descubridor de la América, Cristóbal Colón",
+      "type": "WORK",
+      "forms": [
+        "Efemérides concernientes al descubridor de la América, Cristóbal Colón"
+      ],
+      "known_as": null,
+      "description": "Obra de Briseño publicada en 1893.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e22"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Fastos de la América en general",
+      "type": "WORK",
+      "forms": [
+        "Fastos de la América en general",
+        "Fastos de la América en general y de Chile en particular"
+      ],
+      "known_as": null,
+      "description": "Obra de Briseño publicada en 1900.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Cristóbal Colón",
+      "type": "PERSON",
+      "forms": [
+        "Cristóbal Colón",
+        "el descubridor de la América"
+      ],
+      "known_as": null,
+      "description": "Descubridor de América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e23",
+      "name": "Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile",
+      "type": "WORK",
+      "forms": [
+        "folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile"
+      ],
+      "known_as": null,
+      "description": "Folleto de Briseño publicado en 1875.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e8",
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Congreso Nacional",
+      "type": "ORG",
+      "forms": [
+        "Congreso Nacional"
+      ],
+      "known_as": null,
+      "description": "Poder legislativo de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Tribunal del Real Consulado",
+      "type": "PLACE",
+      "forms": [
+        "Tribunal del Real Consulado"
+      ],
+      "known_as": null,
+      "description": "Edificio al que se trasladó la Biblioteca Nacional en 1886.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Luis Montt Montt",
+      "type": "PERSON",
+      "forms": [
+        "Luis Montt Montt",
+        "Luis Montt"
+      ],
+      "known_as": null,
+      "description": "Sucesor de Briseño como director de la Biblioteca Nacional (1848-1909).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Autobiografía de Ramón Briseño",
+      "type": "WORK",
+      "forms": [
+        "manuscrito Autobiografía de Ramón Briseño"
+      ],
+      "known_as": null,
+      "description": "Manuscrito autobiográfico escrito por Briseño en 1905.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "José Joaquín Pérez",
+      "type": "PERSON",
+      "forms": [
+        "José Joaquín Pérez"
+      ],
+      "known_as": null,
+      "description": "Presidente de Chile durante cuyo gobierno se menciona el cargo de Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e29",
+      "name": "Ministro del Interior",
+      "type": "ROLE",
+      "forms": [
+        "Ministro del Interior"
+      ],
+      "known_as": null,
+      "description": "Cargo ministerial del gobierno chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Apuntes biográficos de don Ramón Briseño",
+      "type": "WORK",
+      "forms": [
+        "Apuntes biográficos de don Ramón Briseño"
+      ],
+      "known_as": null,
+      "description": "Manuscrito autobiográfico de Briseño, escrito en 1866.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Etimología u origen de mi nombre y apellido",
+      "type": "WORK",
+      "forms": [
+        "Etimología u origen de mi nombre y apellido"
+      ],
+      "known_as": null,
+      "description": "Texto de Briseño escrito en 1866.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Nociones de Filosofía",
+      "type": "WORK",
+      "forms": [
+        "libro Nociones de Filosofía"
+      ],
+      "known_as": null,
+      "description": "Libro de Carlos Jourdain traducido por Briseño en 1869.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Carlos Jourdain",
+      "type": "PERSON",
+      "forms": [
+        "Carlos Jourdain"
+      ],
+      "known_as": null,
+      "description": "Autor de Nociones de Filosofía.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Oficina de canjes de publicaciones nacionales",
+      "type": "ORG",
+      "forms": [
+        "Oficina de canjes de publicaciones nacionales"
+      ],
+      "known_as": null,
+      "description": "Oficina creada por Briseño en 1871 para el intercambio bibliográfico.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Proyecto de Reglamento de la Biblioteca Nacional de Chile",
+      "type": "WORK",
+      "forms": [
+        "Proyecto de Reglamento de la Biblioteca Nacional de Chile para cuando haya sido trasladada al local que está preparándosele actualmente"
+      ],
+      "known_as": null,
+      "description": "Obra de Briseño publicada en 1883.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e8",
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Cámara de Diputados",
+      "type": "ORG",
+      "forms": [
+        "Cámara de Diputados"
+      ],
+      "known_as": null,
+      "description": "Cámara legislativa que aceptó la moción de jubilación de Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Consejo de Instrucción Pública",
+      "type": "ORG",
+      "forms": [
+        "Consejo de Instrucción Pública"
+      ],
+      "known_as": null,
+      "description": "Órgano que nombró a Luis Montt director de la Biblioteca Nacional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Baltasar Alemany",
+      "type": "PERSON",
+      "forms": [
+        "Baltasar Alemany"
+      ],
+      "known_as": null,
+      "description": "Coautor de la Breve reseña biográfica y bibliográfica de Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Ramón C. Briseño",
+      "type": "PERSON",
+      "forms": [
+        "Ramón C. Briseño"
+      ],
+      "known_as": null,
+      "description": "Coautor de la Breve reseña biográfica y bibliográfica de Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Breve reseña biográfica y bibliográfica del Señor don Ramón Briseño",
+      "type": "WORK",
+      "forms": [
+        "Breve reseña biográfica y bibliográfica del Señor don Ramón Briseño"
+      ],
+      "known_as": null,
+      "description": "Obra publicada en 1897 por Alemany, Montt y Briseño (hijo).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Facultad de Filosofía y Humanidades",
+      "type": "ORG",
+      "forms": [
+        "Facultad de Filosofía y Humanidades"
+      ],
+      "known_as": null,
+      "description": "Facultad de la Universidad de Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "gobierno de José Joaquín Pérez",
+      "type": "EVENT",
+      "forms": [
+        "gobierno de José Joaquín Pérez"
+      ],
+      "known_as": null,
+      "description": "Presidencia de José Joaquín Pérez en Chile.",
+      "time": {
+        "value": "1861/1871",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "gobierno de José Joaquín Pérez"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e28"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Guillermo Feliú Cruz",
+      "type": "PERSON",
+      "forms": [
+        "Feliú Cruz, Guillermo",
+        "Guillermo Feliú Cruz",
+        "Feliú Cruz"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno, autor de la biografía de Ramón Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Guillermo Feliú Cruz'",
+        "name_not_in_document: 'Guillermo Feliú Cruz'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e44",
+      "name": "Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910",
+      "type": "WORK",
+      "forms": [
+        "Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910"
+      ],
+      "known_as": null,
+      "description": "Biografía de Briseño por Guillermo Feliú Cruz (1966).",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e45",
+      "name": "Universidad Católica",
+      "type": "ORG",
+      "forms": [
+        "Universidad Católica"
+      ],
+      "known_as": null,
+      "description": "Editorial de la biografía de Briseño por Feliú Cruz.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e46",
+      "name": "Emilio Vaïsse",
+      "type": "PERSON",
+      "forms": [
+        "Vaïsse, Emilio",
+        "Emilio Vaïsse"
+      ],
+      "known_as": null,
+      "description": "Autor de una bibliografía de Ramón Briseño.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "form_not_in_document: 'Emilio Vaïsse'",
+        "name_not_in_document: 'Emilio Vaïsse'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e47",
+      "name": "Bibliografía de D. Ramón Briseño",
+      "type": "WORK",
+      "forms": [
+        "Bibliografía de D. Ramón Briseño"
+      ],
+      "known_as": null,
+      "description": "Bibliografía de Briseño por Emilio Vaïsse.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e48",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "de Chile"
+      ],
+      "known_as": null,
+      "description": "País mencionado en el documento",
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "nació",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-02-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de febrero de 1814"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 178,
+        "text": "Ramón Briseño y Ruiz Calderón nació el 11 de febrero de 1814 en Santiago, hijo de Cayetano Briseño y de la Torre (1758-1832) y Francisca Borja Ruiz-Calderón y Castro (1871-1834).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser hijo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-02-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "el 11 de febrero de 1814"
+      },
+      "confidence": 0.9,
+      "notes": "Filiación expresada en aposición sin verbo.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 178,
+        "text": "Ramón Briseño y Ruiz Calderón nació el 11 de febrero de 1814 en Santiago, hijo de Cayetano Briseño y de la Torre (1758-1832) y Francisca Borja Ruiz-Calderón y Castro (1871-1834).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresó",
+      "predicate": "ingresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1825-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En junio de 1825"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 180,
+        "char_end": 529,
+        "text": "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasó",
+      "predicate": "pasar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1837",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1837"
+      },
+      "confidence": 0.9,
+      "notes": "Pasó a la sección universitaria del establecimiento, en la Academia de Práctica Forense.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 180,
+        "char_end": 529,
+        "text": "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "iniciando sus estudios como abogado",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus estudios"
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "abogado"
+        }
+      ],
+      "time": {
+        "value": "1837",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1837"
+      },
+      "confidence": 0.85,
+      "notes": "Gerundio de paso, fechado por la unidad.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 180,
+        "char_end": 529,
+        "text": "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "juez"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "diputado"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "censor de libros y teatros"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "profesor"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "funcionario público"
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Los cargos son literales (ocupaciones genéricas); 'de la Universidad de Chile y la Biblioteca Nacional de Chile' se reparte como complemento de 'funcionario público'.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 531,
+        "char_end": 717,
+        "text": "A lo largo de su trayectoria laboral, Briseño fue juez, diputado, censor de libros y teatros, profesor y funcionario público de la Universidad de Chile y la Biblioteca Nacional de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó a dar clases",
+      "predicate": "dar clases en el colegio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1837",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1837"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'el colegio del presbítero Juan de Dios Romo' no es entidad pero contiene una; el sustantivo 'colegio' pasa al predicado. Clases de Filosofía y Derecho Natural quedan implícitas en el predicado.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 719,
+        "char_end": 912,
+        "text": "En 1837, comenzó a dar clases de Filosofía y Derecho Natural en el colegio del presbítero Juan de Dios Romo (1858-1854) y, luego, en el Instituto Nacional, entre otras instituciones educativas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comenzó a dar clases",
+      "predicate": "dar clases",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1837/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En 1837"
+      },
+      "confidence": 0.8,
+      "notes": "'luego, en el Instituto Nacional, entre otras instituciones educativas'; el momento exacto no está fechado.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 719,
+        "char_end": 912,
+        "text": "En 1837, comenzó a dar clases de Filosofía y Derecho Natural en el colegio del presbítero Juan de Dios Romo (1858-1854) y, luego, en el Instituto Nacional, entre otras instituciones educativas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "obras sobre filosofía"
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "el uso en las escuelas"
+        }
+      ],
+      "time": {
+        "value": "1814/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 914,
+        "char_end": 1013,
+        "text": "En paralelo a su trabajo como profesor, escribió obras sobre filosofía para el uso en las escuelas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo",
+      "predicate": "tener varias ediciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1014,
+        "char_end": 1331,
+        "text": "Entre ellas, su Curso de filosofía moderna tuvo varias ediciones en las que fue haciendo correcciones y mejoras (Vaïsse, Emilio. \"Bibliografía de D. Ramón Briseño\". En Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. LXIX).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue haciendo",
+      "predicate": "hacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "correcciones y mejoras"
+        },
+        {
+          "role": "en",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "'en las que' remite a las ediciones del Curso de filosofía moderna.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1014,
+        "char_end": 1331,
+        "text": "Entre ellas, su Curso de filosofía moderna tuvo varias ediciones en las que fue haciendo correcciones y mejoras (Vaïsse, Emilio. \"Bibliografía de D. Ramón Briseño\". En Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. LXIX).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue nombrado",
+      "predicate": "ser nombrado miembro académico",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1846-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "agosto de 1846"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; regla 4 para 'miembro académico de la Universidad de Chile'.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1333,
+        "char_end": 1482,
+        "text": "Ramón Briseño fue nombrado miembro académico de la Universidad de Chile en sesión de agosto de 1846, liderada por el rector Andrés Bello (1781-1865).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "liderada",
+      "predicate": "liderar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la sesión de agosto de 1846"
+        }
+      ],
+      "time": {
+        "value": "1846-08",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "agosto de 1846"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1333,
+        "char_end": 1482,
+        "text": "Ramón Briseño fue nombrado miembro académico de la Universidad de Chile en sesión de agosto de 1846, liderada por el rector Andrés Bello (1781-1865).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se incorporó",
+      "predicate": "incorporarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": null,
+          "literal": "docente"
+        },
+        {
+          "role": "en",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1846-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En noviembre de ese mismo año"
+      },
+      "confidence": 0.8,
+      "notes": "La institución (Universidad de Chile) está elidida; se resuelve con la unidad anterior.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1483,
+        "char_end": 1560,
+        "text": "En noviembre de ese mismo año, se incorporó como docente (Feliú Cruz, p. 32).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "encargó",
+      "predicate": "encargar la elaboración de un registro",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1854",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1854"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'la elaboración de un registro de la revista Anales de la Universidad de Chile'.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1562,
+        "char_end": 1680,
+        "text": "En 1854, Andrés Bello encargó a Briseño la elaboración de un registro de la revista Anales de la Universidad de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1856",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1856"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1681,
+        "char_end": 1868,
+        "text": "Fruto de este trabajo, en 1856, Briseño publicó el folleto Índice general de los Anales de la Universidad de Chile, que integró el contenido publicado en la revista desde 1843 hasta 1855.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "integró",
+      "predicate": "integrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el contenido publicado en la revista"
+        }
+      ],
+      "time": {
+        "value": "1856",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1856"
+      },
+      "confidence": 0.85,
+      "notes": "Relativa sobre el Índice; 'la revista' es e12, pero el literal 'el contenido publicado en la revista' se mantiene como objeto; el lapso 1843-1855 acota el contenido, no el hecho.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1681,
+        "char_end": 1868,
+        "text": "Fruto de este trabajo, en 1856, Briseño publicó el folleto Índice general de los Anales de la Universidad de Chile, que integró el contenido publicado en la revista desde 1843 hasta 1855.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombró",
+      "predicate": "nombrar director",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1858"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'director de los Anales'; 'el rector' es e11 (Andrés Bello).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1869,
+        "char_end": 2014,
+        "text": "En 1858, el rector lo nombró director de los Anales, rol que desempeñó hasta 1886, con un total de cincuenta y seis tomos (Feliú Cruz, p. 32-36).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desempeñó",
+      "predicate": "desempeñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "rol"
+        },
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858/1886",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "hasta 1886"
+      },
+      "confidence": 0.9,
+      "notes": "'rol que desempeñó hasta 1886'; el inicio se toma del nombramiento de 1858.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1869,
+        "char_end": 2014,
+        "text": "En 1858, el rector lo nombró director de los Anales, rol que desempeñó hasta 1886, con un total de cincuenta y seis tomos (Feliú Cruz, p. 32-36).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "encargó a Briseño un catálogo de todas las publicaciones hechas en Chile",
+      "predicate": "encargar un catálogo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "todas las publicaciones hechas en Chile"
+        }
+      ],
+      "time": {
+        "value": "1859-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre de 1859"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: el sustantivo 'catálogo' pasa al predicado; 'Chile' no es entidad del inventario y la expresión no lo nombra como entidad separada.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2016,
+        "char_end": 2180,
+        "text": "En diciembre de 1859, Andrés Bello encargó a Briseño un catálogo de todas las publicaciones hechas en Chile, desde la introducción de la imprenta hasta ese momento.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e48"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicó en 1862 el primer tomo de Estadística bibliográfica de la literatura chilena",
+      "predicate": "publicar el primer tomo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1862"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'el primer tomo de la Estadística bibliográfica' contiene la entidad e14.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2181,
+        "char_end": 2319,
+        "text": "A raíz de esta investigación bibliográfica, el autor publicó en 1862 el primer tomo de Estadística bibliográfica de la literatura chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue, en general, bien valorado",
+      "predicate": "valorar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su trabajo"
+        }
+      ],
+      "time": {
+        "value": "1862/1876",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Pasiva con agente: el agente (la Universidad de Chile) es el sujeto. 'Su trabajo' se resuelve por contexto como su labor en la Estadística bibliográfica (desde 1862); el rango se acota hasta el encargo de 1876.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2320,
+        "char_end": 2505,
+        "text": "Como su trabajo fue, en general, bien valorado por la Universidad de Chile, en 1876 el Consejo Universitario le encargó que lo continuara y, en 1879, publicó la segunda parte del libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "le encargó que lo continuara",
+      "predicate": "encargar continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1876",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1876"
+      },
+      "confidence": 0.9,
+      "notes": "'Lo' se resuelve como la Estadística bibliográfica de la literatura chilena (e14); el encargado, elidido, es Briseño ('le').",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2320,
+        "char_end": 2505,
+        "text": "Como su trabajo fue, en general, bien valorado por la Universidad de Chile, en 1876 el Consejo Universitario le encargó que lo continuara y, en 1879, publicó la segunda parte del libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "publicó la segunda parte del libro",
+      "predicate": "publicar la segunda parte",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1879",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1879"
+      },
+      "confidence": 0.95,
+      "notes": "El sujeto, elidido, es Briseño; 'del libro' es la Estadística bibliográfica de la literatura chilena (e14).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2320,
+        "char_end": 2505,
+        "text": "Como su trabajo fue, en general, bien valorado por la Universidad de Chile, en 1876 el Consejo Universitario le encargó que lo continuara y, en 1879, publicó la segunda parte del libro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la Biblioteca Nacional publicó una edición facsimilar de los dos tomos de la Estadística bibliográfica de la literatura chilena",
+      "predicate": "publicar una edición facsimilar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1965"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2577,
+        "char_end": 2871,
+        "text": "Casi un siglo después, en 1965, la Biblioteca Nacional publicó una edición facsimilar de los dos tomos de la Estadística bibliográfica de la literatura chilena y dio a conocer un tercer volumen, a cargo de Raúl Silva Castro (1903-1970), con adiciones y ampliaciones al trabajo de Ramón Briseño.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dio a conocer un tercer volumen, a cargo de Raúl Silva Castro",
+      "predicate": "dar a conocer un tercer volumen",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "a cargo de",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1965",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1965"
+      },
+      "confidence": 0.9,
+      "notes": "El volumen es adiciones y ampliaciones al trabajo de Ramón Briseño (e14), según la misma unidad.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2577,
+        "char_end": 2871,
+        "text": "Casi un siglo después, en 1965, la Biblioteca Nacional publicó una edición facsimilar de los dos tomos de la Estadística bibliográfica de la literatura chilena y dio a conocer un tercer volumen, a cargo de Raúl Silva Castro (1903-1970), con adiciones y ampliaciones al trabajo de Ramón Briseño.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Briseño publicó Efemérides o fastos chilenos",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1861",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1861"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2873,
+        "char_end": 3044,
+        "text": "En 1861, Briseño publicó Efemérides o fastos chilenos, que reunió \"los más notables acontecimientos de la vida civil, política, religiosa, literaria, científica\" de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reunió \"los más notables acontecimientos de la vida civil, política, religiosa, literaria, científica\" de Chile",
+      "predicate": "reunir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los más notables acontecimientos de la vida civil, política, religiosa, literaria, científica"
+        },
+        {
+          "role": "de",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1861",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido es el libro e17; 'Chile' falta en el inventario y se declara como n1.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2873,
+        "char_end": 3044,
+        "text": "En 1861, Briseño publicó Efemérides o fastos chilenos, que reunió \"los más notables acontecimientos de la vida civil, política, religiosa, literaria, científica\" de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor",
+      "predicate": "ser el primero",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "un conjunto de trabajos de consulta histórica"
+        }
+      ],
+      "time": {
+        "value": "1861/1900",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4; el rango lo acotan las fechas de los trabajos del conjunto que la propia unidad lista.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3361,
+        "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicados por el autor",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e18",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1884)"
+      },
+      "confidence": 0.85,
+      "notes": "La unidad lista los trabajos del conjunto con sus fechas; 'el autor' es forma de e1.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3361,
+        "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicados por el autor",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1889)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3361,
+        "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicados por el autor",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1893",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1893)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3361,
+        "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicados por el autor",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1900)"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 3045,
+        "char_end": 3361,
+        "text": "Este libro fue el primero de un conjunto de trabajos de consulta histórica publicados por el autor: Estudios cronológico-históricos sobre Chile (1884); Repertorio de antigüedades chilenas (1889); Efemérides concernientes al descubridor de la América, Cristóbal Colón (1893); y Fastos de la América en general (1900).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Ramón Briseño fue nombrado conservador de la Biblioteca Nacional",
+      "predicate": "nombrar conservador",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1864"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente: el nombrado es el objeto; regla 4 ('conservador de la Biblioteca Nacional' contiene e8).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3363,
+        "char_end": 3627,
+        "text": "En 1864, Ramón Briseño fue nombrado conservador de la Biblioteca Nacional, entre otras razones, por el conocimiento sobre las bibliotecas y la producción bibliográfica en el país, que acumuló con su trabajo en la Estadística bibliográfica de la literatura chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "está",
+      "predicate": "estar el registro",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864/1886",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: el sustantivo principal 'registro' pasa al predicado. 'De parte del periodo de Briseño' se simplifica a de: e1; 'la Biblioteca Nacional' es e8; el registro está en los Anales (e12) y en su folleto (e23). El rango se acota por el periodo de Briseño como conservador.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3629,
+        "char_end": 3918,
+        "text": "El registro de parte del periodo de Briseño en la Biblioteca Nacional está en los Anales de la Universidad de Chile, en los que anotaba el movimiento mensual y anual de la institución, y en su folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile (1875).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "anotaba",
+      "predicate": "anotar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el movimiento mensual y anual"
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864/1886",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'En los que' remite a los Anales de la Universidad de Chile (e12); 'la institución' es la Biblioteca Nacional (e8). El rango se acota por su periodo como conservador.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3629,
+        "char_end": 3918,
+        "text": "El registro de parte del periodo de Briseño en la Biblioteca Nacional está en los Anales de la Universidad de Chile, en los que anotaba el movimiento mensual y anual de la institución, y en su folleto Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile (1875).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se discutió la necesidad",
+      "predicate": "discutir la necesidad",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una nueva sede"
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1881"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la necesidad de una nueva sede para la Biblioteca Nacional' se descompone; e8 va con 'de'.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "sentence",
+        "char_start": 3920,
+        "char_end": 4097,
+        "text": "En 1881, en el Congreso Nacional se discutió la necesidad de una nueva sede para la Biblioteca Nacional, ya que su espacio se había hecho estrecho para albergar las colecciones.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apoyó la idea",
+      "predicate": "apoyar la idea",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "que la institución se trasladara al Tribunal del Real Consulado"
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Subordinada de contenido como literal (regla 3); la fecha se toma de la unidad 20.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4098,
+        "char_end": 4193,
+        "text": "Ramón Briseño apoyó la idea de que la institución se trasladara al Tribunal del Real Consulado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e8",
+        "e25"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no tuvo buena acogida",
+      "predicate": "no tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Esta propuesta"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "buena acogida"
+        }
+      ],
+      "time": {
+        "value": "1881/1886",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'Esta propuesta' no es entidad; el tiempo se acota entre la discusión de 1881 y el traslado de 1886.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4194,
+        "char_end": 4278,
+        "text": "Esta propuesta inicialmente no tuvo buena acogida, pero terminó siendo seleccionada.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "terminó siendo seleccionada",
+      "predicate": "seleccionar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Esta propuesta"
+        }
+      ],
+      "time": {
+        "value": "1881/1886",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Pasiva sin agente; el tiempo se acota igual que el hecho anterior.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "sentence",
+        "char_start": 4194,
+        "char_end": 4278,
+        "text": "Esta propuesta inicialmente no tuvo buena acogida, pero terminó siendo seleccionada.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se trasladó",
+      "predicate": "trasladarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1886"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "sentence",
+        "char_start": 4280,
+        "char_end": 4401,
+        "text": "En 1886, la biblioteca se trasladó al Tribunal del Real Consulado, durante el último año de la administración de Briseño.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue forzado a acogerse a la jubilación",
+      "predicate": "forzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "diputados"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "acogerse a la jubilación"
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "En agosto"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente; el agente son 'diputados que se autodefinieron como discípulos y amigos de Briseño', reducido a 'diputados' para no incluir la entidad e1 en el literal. El año viene de la unidad 23.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 4402,
+        "char_end": 4571,
+        "text": "En agosto, Briseño fue forzado a acogerse a la jubilación, mediante un decreto que fue promovido por diputados que se autodefinieron como discípulos y amigos de Briseño.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue promovido",
+      "predicate": "promover",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "diputados"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un decreto"
+        }
+      ],
+      "time": {
+        "value": "1886-08",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": "En agosto"
+      },
+      "confidence": 0.8,
+      "notes": "Hecho de paso en una relativa; misma fecha que la unidad.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "sentence",
+        "char_start": 4402,
+        "char_end": 4571,
+        "text": "En agosto, Briseño fue forzado a acogerse a la jubilación, mediante un decreto que fue promovido por diputados que se autodefinieron como discípulos y amigos de Briseño.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "fue asumida",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "La dirección"
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la dirección de la institución' se descompone; 'la institución' es forma de e8. La fecha se deduce del contexto (jubilación de Briseño en 1886).",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "sentence",
+        "char_start": 4572,
+        "char_end": 4782,
+        "text": "La dirección de la institución fue asumida por Luis Montt Montt (1848-1909) (Briseño, Ramón. \"Efemérides personales de Ramón Briseño y Ruiz Calderón, o sea, fechas notables en su vida\". En Feliú Cruz, p. XXIX).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vendió",
+      "predicate": "vender",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su biblioteca personal"
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Tras el fin de su periodo como conservador; rango acotado por su vida.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4784,
+        "char_end": 4993,
+        "text": "Luego de terminado su periodo como conservador, Briseño vendió su biblioteca personal a la Biblioteca Nacional y continuó su labor de investigación bibliográfica, especialmente, en obras de consulta histórica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuó",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su labor de investigación bibliográfica"
+        }
+      ],
+      "time": {
+        "value": "1886/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "sentence",
+        "char_start": 4784,
+        "char_end": 4993,
+        "text": "Luego de terminado su periodo como conservador, Briseño vendió su biblioteca personal a la Biblioteca Nacional y continuó su labor de investigación bibliográfica, especialmente, en obras de consulta histórica.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribió",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1905",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1905"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "sentence",
+        "char_start": 4994,
+        "char_end": 5112,
+        "text": "También, en 1905, escribió el manuscrito Autobiografía de Ramón Briseño, en el que presentó información sobre su vida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había escrito",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "otros manuscritos y documentos autobiográficos"
+        }
+      ],
+      "time": {
+        "value": "1814/1905",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Hecho anterior a la Autobiografía de 1905; rango acotado por su vida.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "sentence",
+        "char_start": 5113,
+        "char_end": 5202,
+        "text": "Briseño ya había escrito con anterioridad otros manuscritos y documentos autobiográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "falleció",
+      "predicate": "fallecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En junio de 1910"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "sentence",
+        "char_start": 5204,
+        "char_end": 5291,
+        "text": "En junio de 1910, Ramón Briseño falleció en la ciudad de Santiago (Feliú Cruz, p. 124).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nace",
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814-02-11",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1814 11 de febrero"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 121,
+        "text": "1814\n11 de febrero. Ramón Briseño nace en Santiago, hijo de Cayetano Briseño y Francisca de Borja Ruiz-Calderón y Castro.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser hijo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.9,
+      "notes": "Parentesco sin verbo, en aposición; fechado por el nacimiento.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 121,
+        "text": "1814\n11 de febrero. Ramón Briseño nace en Santiago, hijo de Cayetano Briseño y Francisca de Borja Ruiz-Calderón y Castro.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ingresa a estudiar",
+      "predicate": "ingresar a estudiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1825-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1825 Junio"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 123,
+        "char_end": 190,
+        "text": "1825\nJunio. Ramón Briseño ingresa a estudiar al Instituto Nacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inicia su trabajo como profesor",
+      "predicate": "iniciar su trabajo como profesor",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a cargo de",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1837-02-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1837 13 de febrero"
+      },
+      "confidence": 0.9,
+      "notes": "El colegio particular no es entidad; se registra por su responsable, Juan de Dios Romo.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 192,
+        "char_end": 312,
+        "text": "1837\n13 de febrero. Ramón Briseño inicia su trabajo como profesor en el colegio particular a cargo de Juan de Dios Romo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado miembro Académico",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1846-08-07",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1846 7 de agosto"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente. 'miembro Académico de la Universidad de Chile' se descompone por la regla 4; 'como parte de la Facultad de Filosofía y Humanidades' se registra como atributo.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 314,
+        "char_end": 457,
+        "text": "1846\n7 de agosto. Ramón Briseño es nombrado miembro Académico de la Universidad de Chile, como parte de la Facultad de Filosofía y Humanidades.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se promulga",
+      "predicate": "promulgar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el decreto"
+        }
+      ],
+      "time": {
+        "value": "1852-12-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1852 19 de diciembre"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se', sin agente.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 689,
+        "text": "1852\n19 de diciembre. Se promulga el decreto que deja a la Biblioteca Nacional bajo la supervisión de la Universidad de Chile. Los directores son electos por ser decanos de la Facultad de Filosofía y Humanidades de la Universidad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "deja a la Biblioteca Nacional bajo la supervisión de la Universidad de Chile",
+      "predicate": "dejar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el decreto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "bajo la supervisión de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1852-12-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1852 19 de diciembre"
+      },
+      "confidence": 0.85,
+      "notes": "Contenido del decreto, en relativa; el sujeto es el decreto.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 689,
+        "text": "1852\n19 de diciembre. Se promulga el decreto que deja a la Biblioteca Nacional bajo la supervisión de la Universidad de Chile. Los directores son electos por ser decanos de la Facultad de Filosofía y Humanidades de la Universidad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "son electos",
+      "predicate": "elegir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los directores"
+        },
+        {
+          "role": "por ser",
+          "entity": null,
+          "literal": "decanos"
+        },
+        {
+          "role": "de",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1852-12-19",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1852 19 de diciembre"
+      },
+      "confidence": 0.7,
+      "notes": "Pasiva sin agente; 'decanos de la Facultad de Filosofía y Humanidades de la Universidad' se descompone por la regla 4.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 459,
+        "char_end": 689,
+        "text": "1852\n19 de diciembre. Se promulga el decreto que deja a la Biblioteca Nacional bajo la supervisión de la Universidad de Chile. Los directores son electos por ser decanos de la Facultad de Filosofía y Humanidades de la Universidad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado Ministro del Interior",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e42",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1854-08-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1854 2 de agosto"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente; 'del gobierno de José Joaquín Pérez' se registra con el marcador 'de' sobre el período nombrado.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 691,
+        "char_end": 843,
+        "text": "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desempeña",
+      "predicate": "desempeñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1854-08-02/1854-08-18",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "hasta el 18 de agosto de 1854"
+      },
+      "confidence": 0.85,
+      "notes": "El inicio se toma de la fecha del nombramiento en la misma entrada.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 691,
+        "char_end": 843,
+        "text": "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "inicia su trabajo como director",
+      "predicate": "iniciar su trabajo como director",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1858"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 845,
+        "char_end": 976,
+        "text": "1858\nRamón Briseño inicia su trabajo como director de la revista Anales de la Universidad de Chile, labor que desempeña hasta 1886.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desempeña",
+      "predicate": "desempeñar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1858/1886",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "hasta 1886"
+      },
+      "confidence": 0.85,
+      "notes": "El inicio se toma de la misma entrada.",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 845,
+        "char_end": 976,
+        "text": "1858\nRamón Briseño inicia su trabajo como director de la revista Anales de la Universidad de Chile, labor que desempeña hasta 1886.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1861",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1861"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 978,
+        "char_end": 1034,
+        "text": "1861\nRamón Briseño publica Efemérides o fastos chilenos.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el primer tomo"
+        },
+        {
+          "role": "de",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1862",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1862"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'el primer tomo de la Estadística bibliográfica de la literatura chilena'.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 1036,
+        "char_end": 1138,
+        "text": "1862\nAparece el primer tomo de la Estadística bibliográfica de la literatura chilena de Ramón Briseño.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado conservador",
+      "predicate": "nombrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "conservador"
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1864-06-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1864 27 de junio"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva sin agente; 'conservador' es ocupación genérica, literal.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 1140,
+        "char_end": 1222,
+        "text": "1864\n27 de junio. Ramón Briseño es nombrado conservador de la Biblioteca Nacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escribe",
+      "predicate": "escribir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1866"
+      },
+      "confidence": 0.95,
+      "notes": "Obras coordinadas en una afirmación.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 1224,
+        "char_end": 1338,
+        "text": "1866\nRamón Briseño escribe Apuntes biográficos de don Ramón Briseño y Etimología u origen de mi nombre y apellido.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "traduce",
+      "predicate": "traducir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "por encargo de",
+          "entity": null,
+          "literal": "el ministro de Instrucción Pública"
+        }
+      ],
+      "time": {
+        "value": "1869",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1869"
+      },
+      "confidence": 0.9,
+      "notes": "'el ministro de Instrucción Pública' es ocupación genérica sin denominación propia, literal.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 1340,
+        "char_end": 1466,
+        "text": "1869\nRamón Briseño traduce el libro Nociones de Filosofía de Carlos Jourdain, por encargo del ministro de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "crea",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1871",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1871"
+      },
+      "confidence": 0.95,
+      "notes": "La finalidad ('para el intercambio bibliográfico...') no se extrae como participante.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 1468,
+        "char_end": 1612,
+        "text": "1871\nRamón Briseño crea Oficina de canjes de publicaciones nacionales, para el intercambio bibliográfico y de imprenta nacional e internacional.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1875",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1875"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 1614,
+        "char_end": 1722,
+        "text": "1875\nRamón Briseño publica Noticias históricas, estadísticas y orgánicas de la Biblioteca Nacional de Chile.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1883",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1883"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 1724,
+        "char_end": 1887,
+        "text": "1883\nRamón Briseño publica Proyecto de Reglamento de la Biblioteca Nacional de Chile para cuando haya sido trasladada al local que está preparándosele actualmente.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acepta la moción",
+      "predicate": "aceptar la moción",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08-28",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 28 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 1889,
+        "char_end": 2150,
+        "text": "1886\n28 de agosto. La Cámara de Diputados acepta la moción que otorgó la jubilación al director de la Biblioteca Nacional de Chile, Ramón Briseño Calderón. Luis Montt es nombrado director de la Biblioteca Nacional de Chile por el Consejo de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "otorgó la jubilación",
+      "predicate": "otorgar la jubilación",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08-28",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 28 de agosto"
+      },
+      "confidence": 0.9,
+      "notes": "La moción otorgó la jubilación al director de la Biblioteca Nacional, Ramón Briseño; regla 4.",
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 1889,
+        "char_end": 2150,
+        "text": "1886\n28 de agosto. La Cámara de Diputados acepta la moción que otorgó la jubilación al director de la Biblioteca Nacional de Chile, Ramón Briseño Calderón. Luis Montt es nombrado director de la Biblioteca Nacional de Chile por el Consejo de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es nombrado director",
+      "predicate": "nombrar director",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1886-08-28",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1886 28 de agosto"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con agente: el Consejo de Instrucción Pública es el sujeto; 'director' es ocupación genérica, pasa al predicado por la regla 4.",
+      "provenance": {
+        "unit_index": 45,
+        "unit_kind": "block",
+        "char_start": 1889,
+        "char_end": 2150,
+        "text": "1886\n28 de agosto. La Cámara de Diputados acepta la moción que otorgó la jubilación al director de la Biblioteca Nacional de Chile, Ramón Briseño Calderón. Luis Montt es nombrado director de la Biblioteca Nacional de Chile por el Consejo de Instrucción Pública.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1889"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 46,
+        "unit_kind": "block",
+        "char_start": 2152,
+        "char_end": 2215,
+        "text": "1889\nRamón Briseño publica Repertorio de antigüedades chilenas.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1893",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1893"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 47,
+        "unit_kind": "block",
+        "char_start": 2217,
+        "char_end": 2315,
+        "text": "1893\nRamón Briseño publica Efemérides concernientes al descubridor de la América, Cristóbal Colón.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publican",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1897",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1897"
+      },
+      "confidence": 0.98,
+      "notes": "Tres autores coordinados que comparten todo lo demás: una sola afirmación con el rol repetido.",
+      "provenance": {
+        "unit_index": 48,
+        "unit_kind": "block",
+        "char_start": 2317,
+        "char_end": 2447,
+        "text": "1897\nBaltasar Alemany, Luis Montt y Ramón C. Briseño publican Breve reseña biográfica y bibliográfica del Señor don Ramón Briseño.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1900"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 49,
+        "unit_kind": "block",
+        "char_start": 2449,
+        "char_end": 2533,
+        "text": "1900\nRamón Briseño publica Fastos de la América en general y de Chile en particular.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fallece",
+      "predicate": "fallecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910-06",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1910 Junio"
+      },
+      "confidence": 0.98,
+      "notes": null,
+      "provenance": {
+        "unit_index": 50,
+        "unit_kind": "block",
+        "char_start": 2535,
+        "char_end": 2594,
+        "text": "1910\nJunio. Ramón Briseño fallece en la ciudad de Santiago.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 51,
+    "answered": 51,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

@@ -1,0 +1,2432 @@
+{
+  "source": {
+    "doc_id": "La Serena colonial",
+    "article_id": "La Serena colonial",
+    "title": "La Serena colonial",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-709.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La Serena colonial",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 10,
+        "n_chars": 2121,
+        "text_sha1": "a42b152950f5078b85f22fc79d6d058cc2354d94"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La Serena colonial_Chronology",
+        "unit_kind": "block",
+        "first_unit": 10,
+        "n_units": 17,
+        "n_chars": 2147,
+        "text_sha1": "0ee2fe2703dd686c932bff70789a3bd7050e3d1f"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:35:43+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 27,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La Serena colonial",
+      "document_digest": "92ecddf3bc4c",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "0bec47a01fcfc2c40a247c476b9ed7fb",
+    "failures": [
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "impedir {sujeto: \"Esta anormalidad en la estructura económica local\", objeto: \"que en la ciudad se conformara un sector mercantil y financiero formal\"}"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'refundar'\n{\"unit\": 11, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"refundar\", \"predicate\": \"refundar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e7\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1549-08-26\", \"kind\": \"date\", \"explicit\": true, \"raw_mention\": \"1549 26 de agosto\"}, \"confidence\": 0.95, \"notes\": \"La ciudad refundada, ahora San Bartolomé de La Serena, es e1.\"}]}"
+      },
+      {
+        "units": [
+          23
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "levantar {objeto: \"las primeras fortificaciones de la ciudad\"}, 1730; cubrir {sujeto: \"las primeras fortificaciones de la ciudad\", objeto: \"su flanco sur\"}, 1730"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "prompt_tokens": 3136,
+        "cached_tokens": 0,
+        "completion_tokens": 2409,
+        "cost": 0.00100494,
+        "entities": 20,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "prompt_tokens": 6219,
+        "cached_tokens": 0,
+        "completion_tokens": 2993,
+        "cost": 0.00145761,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          8,
+          9
+        ],
+        "prompt_tokens": 6201,
+        "cached_tokens": 6016,
+        "completion_tokens": 888,
+        "cost": 0.000391338,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "prompt_tokens": 6240,
+        "cached_tokens": 6016,
+        "completion_tokens": 5912,
+        "cost": 0.0019020480000000002,
+        "entities": 1,
+        "statements": 26,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          25,
+          26
+        ],
+        "prompt_tokens": 6255,
+        "cached_tokens": 6016,
+        "completion_tokens": 293,
+        "cost": 0.00021769800000000003,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          7
+        ],
+        "prompt_tokens": 6493,
+        "cached_tokens": 6016,
+        "completion_tokens": 1074,
+        "cost": 0.00047341799999999997,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          11,
+          23
+        ],
+        "prompt_tokens": 6518,
+        "cached_tokens": 6016,
+        "completion_tokens": 1201,
+        "cost": 0.0005137680000000001,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 129,
+      "text": "La Serena, una de las ciudades más antiguas de Chile, fue fundada por Juan Bohón en 1544, junto a la desembocadura del río Elqui.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 130,
+      "char_end": 345,
+      "text": "Entonces parecía esperarla un auspicioso futuro de prosperidad y desarrollo, puesto que por sus atributos de localización era un paso obligado para los viajeros que recorrían la ruta terrestre entre Perú y Santiago.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 346,
+      "char_end": 595,
+      "text": "Sin embargo, la vida urbana de La Serena colonial enfrentó permanentes problemas que impidieron su desenvolvimiento, tal como lo constató el gobernador Ambrosio O'Higgins en 1788, al comprobar el precario estado del equipamiento urbano de la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 597,
+      "char_end": 775,
+      "text": "El primero de estos factores fue la permanente hostilidad de los indígenas de la región, que destruyeron la ciudad a los pocos meses de su nacimiento, dando muerte a su fundador.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 776,
+      "char_end": 981,
+      "text": "Luego surgió la amenaza de los piratas ingleses que amagaban las posiciones españolas en el Nuevo Mundo, quienes en 1680 y 1686 se apoderaron de La Serena, sometiéndola al pillaje, la violencia y el fuego.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 983,
+      "char_end": 1251,
+      "text": "Aunque el territorio que contaba con excelentes condiciones era apto para el desarrollo de la minería y la agricultura, haciendo próspera y grata la vida de los serenenses, el temor a nuevas invasiones conspiró en contra del crecimiento urbano y material de la ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1252,
+      "char_end": 1499,
+      "text": "De hecho muchos vecinos se mostraron reacios a permanecer en La Serena y gran parte de los excedentes de las actividades económicas más rentables de la región fueron invertidos fuera de ella, como en la capital del reino o directamente en el Perú.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1501,
+      "char_end": 1712,
+      "text": "Esta anormalidad en la estructura económica local, impidió que en la ciudad se conformara un sector mercantil y financiero formal, por lo que las funciones crediticias fueron asumidas por las órdenes religiosas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1713,
+      "char_end": 2038,
+      "text": "Como consecuencia de aquello, resultó que La Serena colonial era una ciudad que mostraba profundos contrastes entre las edificaciones religiosas y las civiles, ya que mientras las primeras lograron alcanzar un aspecto de solidez y prosperidad, el resto de las construcciones permaneció en un estado de precariedad y abandono.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2039,
+      "char_end": 2120,
+      "text": "Tal vez por eso, La Serena sea conocida hasta hoy como la ciudad de las iglesias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 176,
+      "text": "1544\nJuan Bohón funda Villanueva de la Serena, nombre en honor de la ciudad natal de Pedro de Valdivia en Extremadura. Meses después es destruida por los indígenas de la región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "block",
+      "char_start": 178,
+      "char_end": 300,
+      "text": "1549\n26 de agosto. Francisco de Aguirre refunda la ciudad de La Serena, ahora bajo el nombre de San Bartolomé de La Serena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "block",
+      "char_start": 302,
+      "char_end": 430,
+      "text": "1579\nEl pirata Francis Drake ataca la ciudad, pero es rechazado por trescientos hombres de caballería y doscientos de infantería",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "block",
+      "char_start": 432,
+      "char_end": 496,
+      "text": "1639\nEn diciembre un terremoto destruye buena parte de la ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 498,
+      "char_end": 540,
+      "text": "1678\nSe construye la capilla de Santa Inés",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 542,
+      "char_end": 607,
+      "text": "1679\n18 de abril. Comienza la construcción de la sede del cabildo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 609,
+      "char_end": 732,
+      "text": "1680\n13 de diciembre. El pirata Bartolomé Sharp ocupa la ciudad de La Serena durante tres días y luego la saquea e incendia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 734,
+      "char_end": 920,
+      "text": "1683\n30 de diciembre. Comienza la construcción de la iglesia de Santo Domingo, orden que probablemente no disponía de iglesia antes de destrucción de la ciudad por parte del pirata Sharp",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 922,
+      "char_end": 1038,
+      "text": "1683\n9 de noviembre. Comienza la reconstrucción de la catedral, después de su destrucción por parte del pirata Sharp",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 1040,
+      "char_end": 1186,
+      "text": "1686\n29 de mayo. Un piquete de doce hombres al mando de Pedro Cortés y Mendoza vence a un grupo de veinte piratas que había desembarcado en Tongoy",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 1188,
+      "char_end": 1447,
+      "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 1449,
+      "char_end": 1516,
+      "text": "1686\nDestrucción de la iglesia de Santo Domingo por el pirata Davis",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 1518,
+      "char_end": 1667,
+      "text": "1721\n20 de mayo. El buque francés San Luis ancla en el puerto, pero la invasión de los corsarios fue evitada mediante fuego de artillería y fusilería",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 1669,
+      "char_end": 1753,
+      "text": "1730\nSe levantan las primeras fortificaciones de la ciudad, que cubren su flanco sur",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1755,
+      "char_end": 1971,
+      "text": "1741\nOctubre. El pirata inglés George Anson llega a la bahía de Coquimbo al mando de una flota de cinco barcos, pero no intenta ningún ataque, pues se piensa que su tripulación había sido diezmada por alguna epidemia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1973,
+      "char_end": 2073,
+      "text": "1795\n21 de abril. El gobernador Ambrosio O'Higgins manda a construir el mercado conocido como Recova",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 2075,
+      "char_end": 2146,
+      "text": "1801\n1° de enero. Se registra un terremoto que provoca grandes estragos",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "La Serena",
+      "type": "PLACE",
+      "forms": [
+        "La Serena",
+        "La Serena colonial",
+        "la ciudad",
+        "Villanueva de la Serena",
+        "San Bartolomé de La Serena",
+        "la ciudad de las iglesias"
+      ],
+      "known_as": null,
+      "description": "Ciudad del norte de Chile, fundada en 1544 por Juan Bohón junto al río Elqui.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Juan Bohón",
+      "type": "PERSON",
+      "forms": [
+        "Juan Bohón"
+      ],
+      "known_as": null,
+      "description": "Fundador de La Serena en 1544; murió a manos de los indígenas poco después.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "río Elqui",
+      "type": "PLACE",
+      "forms": [
+        "río Elqui"
+      ],
+      "known_as": null,
+      "description": "Río del norte de Chile, en cuya desembocadura se fundó La Serena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú",
+        "el Perú"
+      ],
+      "known_as": null,
+      "description": "Virreinato español con el que La Serena se conectaba por la ruta terrestre.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago",
+        "la capital del reino"
+      ],
+      "known_as": null,
+      "description": "Capital del reino de Chile, extremo de la ruta terrestre que pasaba por La Serena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Ambrosio O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "el gobernador Ambrosio O'Higgins",
+        "Ambrosio O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Gobernador que en 1788 constató el precario estado del equipamiento urbano de La Serena y mandó a construir la Recova en 1795.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Francisco de Aguirre",
+      "type": "PERSON",
+      "forms": [
+        "Francisco de Aguirre"
+      ],
+      "known_as": null,
+      "description": "Conquistador español que refundó La Serena en 1549 con el nombre de San Bartolomé de La Serena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "Pedro de Valdivia",
+      "type": "PERSON",
+      "forms": [
+        "Pedro de Valdivia"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, nacido en Extremadura, en cuya ciudad natal se inspiró el nombre Villanueva de la Serena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Extremadura",
+      "type": "PLACE",
+      "forms": [
+        "Extremadura"
+      ],
+      "known_as": null,
+      "description": "Región española, tierra natal de Pedro de Valdivia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e10",
+      "name": "Francis Drake",
+      "type": "PERSON",
+      "forms": [
+        "El pirata Francis Drake",
+        "Francis Drake"
+      ],
+      "known_as": null,
+      "description": "Pirata inglés que atacó La Serena en 1579 y fue rechazado.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "capilla de Santa Inés",
+      "type": "ORG",
+      "forms": [
+        "la capilla de Santa Inés"
+      ],
+      "known_as": null,
+      "description": "Capilla de La Serena construida en 1678.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Bartolomé Sharp",
+      "type": "PERSON",
+      "forms": [
+        "El pirata Bartolomé Sharp",
+        "el pirata Sharp"
+      ],
+      "known_as": null,
+      "description": "Pirata que ocupó, saqueó e incendió La Serena en 1680.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "iglesia de Santo Domingo",
+      "type": "ORG",
+      "forms": [
+        "la iglesia de Santo Domingo"
+      ],
+      "known_as": null,
+      "description": "Iglesia de La Serena cuya construcción comenzó en 1683 y fue destruida por el pirata Davis en 1686.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Pedro Cortés y Mendoza",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Cortés y Mendoza"
+      ],
+      "known_as": null,
+      "description": "Oficial que en 1686 venció con doce hombres a un grupo de piratas desembarcados en Tongoy.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Tongoy",
+      "type": "PLACE",
+      "forms": [
+        "Tongoy"
+      ],
+      "known_as": null,
+      "description": "Lugar de la costa donde desembarcaron piratas en 1686.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Edward Davis",
+      "type": "PERSON",
+      "forms": [
+        "El pirata inglés Edward Davis",
+        "el pirata Davis"
+      ],
+      "known_as": null,
+      "description": "Pirata inglés que en 1686 se apoderó de La Serena y destruyó la iglesia de Santo Domingo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "San Luis",
+      "type": "OTHER",
+      "forms": [
+        "El buque francés San Luis"
+      ],
+      "known_as": null,
+      "description": "Buque francés que ancló en el puerto de La Serena en 1721.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "George Anson",
+      "type": "PERSON",
+      "forms": [
+        "El pirata inglés George Anson",
+        "George Anson"
+      ],
+      "known_as": null,
+      "description": "Pirata inglés que en 1741 llegó a la bahía de Coquimbo sin atacar.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "bahía de Coquimbo",
+      "type": "PLACE",
+      "forms": [
+        "la bahía de Coquimbo"
+      ],
+      "known_as": null,
+      "description": "Bahía frente a La Serena, a la que llegó George Anson en 1741.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Recova",
+      "type": "ORG",
+      "forms": [
+        "Recova",
+        "el mercado conocido como Recova"
+      ],
+      "known_as": null,
+      "description": "Mercado de La Serena mandado a construir por Ambrosio O'Higgins en 1795.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "catedral de La Serena",
+      "type": "ORG",
+      "forms": [
+        "la catedral",
+        "la catedral de La Serena"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "form_not_in_document: 'la catedral de La Serena'",
+        "name_not_in_document: 'catedral de La Serena'"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "fue fundada",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "junto a la desembocadura",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1544"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'junto a la desembocadura del río Elqui' contiene la entidad e3; el sustantivo 'desembocadura' pasa al predicado.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 129,
+        "text": "La Serena, una de las ciudades más antiguas de Chile, fue fundada por Juan Bohón en 1544, junto a la desembocadura del río Elqui.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "enfrentó",
+      "predicate": "enfrentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "permanentes problemas"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto 'la vida urbana de La Serena colonial' resuelto como e1 por regla 4.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 346,
+        "char_end": 595,
+        "text": "Sin embargo, la vida urbana de La Serena colonial enfrentó permanentes problemas que impidieron su desenvolvimiento, tal como lo constató el gobernador Ambrosio O'Higgins en 1788, al comprobar el precario estado del equipamiento urbano de la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "constató",
+      "predicate": "comprobar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el precario estado del equipamiento urbano de la ciudad"
+        }
+      ],
+      "time": {
+        "value": "1788",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1788"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 346,
+        "char_end": 595,
+        "text": "Sin embargo, la vida urbana de La Serena colonial enfrentó permanentes problemas que impidieron su desenvolvimiento, tal como lo constató el gobernador Ambrosio O'Higgins en 1788, al comprobar el precario estado del equipamiento urbano de la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruyeron",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los indígenas de la región"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544/1545",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a los pocos meses de su nacimiento"
+      },
+      "confidence": 0.9,
+      "notes": "Fecha acotada: pocos meses después de la fundación de 1544.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 597,
+        "char_end": 775,
+        "text": "El primero de estos factores fue la permanente hostilidad de los indígenas de la región, que destruyeron la ciudad a los pocos meses de su nacimiento, dando muerte a su fundador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dando muerte",
+      "predicate": "matar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los indígenas de la región"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544/1545",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a los pocos meses de su nacimiento"
+      },
+      "confidence": 0.85,
+      "notes": "'su fundador' resuelto como Juan Bohón por el contexto.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 597,
+        "char_end": 775,
+        "text": "El primero de estos factores fue la permanente hostilidad de los indígenas de la región, que destruyeron la ciudad a los pocos meses de su nacimiento, dando muerte a su fundador.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "amagaban",
+      "predicate": "amagar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los piratas ingleses"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las posiciones españolas en el Nuevo Mundo"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 776,
+        "char_end": 981,
+        "text": "Luego surgió la amenaza de los piratas ingleses que amagaban las posiciones españolas en el Nuevo Mundo, quienes en 1680 y 1686 se apoderaron de La Serena, sometiéndola al pillaje, la violencia y el fuego.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se apoderaron",
+      "predicate": "apoderarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los piratas ingleses"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680/1686",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "en 1680 y 1686"
+      },
+      "confidence": 0.9,
+      "notes": "Los dos años van en un rango; 'sometiéndola al pillaje, la violencia y el fuego' queda implícito en el apoderamiento.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 776,
+        "char_end": 981,
+        "text": "Luego surgió la amenaza de los piratas ingleses que amagaban las posiciones españolas en el Nuevo Mundo, quienes en 1680 y 1686 se apoderaron de La Serena, sometiéndola al pillaje, la violencia y el fuego.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "conspiró en contra",
+      "predicate": "conspirar en contra del crecimiento urbano y material",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el temor a nuevas invasiones"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Regla 4: 'del crecimiento urbano y material de la ciudad' contiene e1.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 983,
+        "char_end": 1251,
+        "text": "Aunque el territorio que contaba con excelentes condiciones era apto para el desarrollo de la minería y la agricultura, haciendo próspera y grata la vida de los serenenses, el temor a nuevas invasiones conspiró en contra del crecimiento urbano y material de la ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se mostraron reacios a permanecer",
+      "predicate": "mostrarse reacios a permanecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "muchos vecinos"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": null,
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1252,
+        "char_end": 1499,
+        "text": "De hecho muchos vecinos se mostraron reacios a permanecer en La Serena y gran parte de los excedentes de las actividades económicas más rentables de la región fueron invertidos fuera de ella, como en la capital del reino o directamente en el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron invertidos",
+      "predicate": "invertir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "gran parte de los excedentes de las actividades económicas más rentables de la región"
+        },
+        {
+          "role": "en",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Pasiva sin agente; 'la capital del reino' es forma de e5; 'fuera de ella' resuelto como fuera de La Serena.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1252,
+        "char_end": 1499,
+        "text": "De hecho muchos vecinos se mostraron reacios a permanecer en La Serena y gran parte de los excedentes de las actividades económicas más rentables de la región fueron invertidos fuera de ella, como en la capital del reino o directamente en el Perú.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "impidió que en la ciudad se conformara",
+      "predicate": "impedir la conformación",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Esta anormalidad en la estructura económica local"
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "un sector mercantil y financiero formal"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: la subordinada contenía a e1 ('la ciudad'), por lo que el sustantivo 'conformación' pasa al predicado y la ciudad queda como argumento con su marcador 'en'. El sujeto es un literal sin entidades.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1501,
+        "char_end": 1712,
+        "text": "Esta anormalidad en la estructura económica local, impidió que en la ciudad se conformara un sector mercantil y financiero formal, por lo que las funciones crediticias fueron asumidas por las órdenes religiosas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron asumidas",
+      "predicate": "asumir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las órdenes religiosas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las funciones crediticias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Ningún participante es una entidad del inventario: 'las órdenes religiosas' es una denominación genérica, no una organización con nombre propio, y 'las funciones crediticias' no es entidad. Se declara la afirmación con literales solo para documentar el hecho; si la política exige al menos una entidad, debe omitirse.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1501,
+        "char_end": 1712,
+        "text": "Esta anormalidad en la estructura económica local, impidió que en la ciudad se conformara un sector mercantil y financiero formal, por lo que las funciones crediticias fueron asumidas por las órdenes religiosas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "mostraba",
+      "predicate": "mostrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "profundos contrastes entre las edificaciones religiosas y las civiles"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Se toma a La Serena colonial (e1) como sujeto elidido; las edificaciones religiosas y civiles no son entidades del inventario y quedan en el literal.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1713,
+        "char_end": 2038,
+        "text": "Como consecuencia de aquello, resultó que La Serena colonial era una ciudad que mostraba profundos contrastes entre las edificaciones religiosas y las civiles, ya que mientras las primeras lograron alcanzar un aspecto de solidez y prosperidad, el resto de las construcciones permaneció en un estado de precariedad y abandono.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sea conocida",
+      "predicate": "ser conocida",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "la ciudad de las iglesias"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "hasta hoy"
+      },
+      "confidence": 0.85,
+      "notes": "El atributo 'la ciudad de las iglesias' es una forma de la propia e1, por eso no se cita como entidad y va como literal.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2039,
+        "char_end": 2120,
+        "text": "Tal vez por eso, La Serena sea conocida hasta hoy como la ciudad de las iglesias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e1"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1544"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 176,
+        "text": "1544\nJuan Bohón funda Villanueva de la Serena, nombre en honor de la ciudad natal de Pedro de Valdivia en Extremadura. Meses después es destruida por los indígenas de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nombre en honor de la ciudad natal de Pedro de Valdivia en Extremadura",
+      "predicate": "nombrar en honor de",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en honor de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1544"
+      },
+      "confidence": 0.7,
+      "notes": "El nombre Villanueva de la Serena es una forma de e1; el homenajeado es Pedro de Valdivia, cuya ciudad natal está en Extremadura.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 176,
+        "text": "1544\nJuan Bohón funda Villanueva de la Serena, nombre en honor de la ciudad natal de Pedro de Valdivia en Extremadura. Meses después es destruida por los indígenas de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_ends_with_marker: 'nombrar en honor de'"
+      ]
+    },
+    {
+      "predicate_text": "es destruida",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los indígenas de la región"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1544/1545",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Meses después"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se'; los indígenas no son entidad del inventario. 'Meses después' de 1544 da el rango 1544/1545.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 176,
+        "text": "1544\nJuan Bohón funda Villanueva de la Serena, nombre en honor de la ciudad natal de Pedro de Valdivia en Extremadura. Meses después es destruida por los indígenas de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza la construcción de la iglesia de Santo Domingo",
+      "predicate": "comenzar la construcción",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1683-12-30",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1683 30 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 300,
+        "text": "1549\n26 de agosto. Francisco de Aguirre refunda la ciudad de La Serena, ahora bajo el nombre de San Bartolomé de La Serena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'Comienza la construcción de la iglesia de Santo Domingo'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "no disponía de iglesia",
+      "predicate": "no disponer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "../1683",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "antes de destrucción de la ciudad por parte del pirata Sharp"
+      },
+      "confidence": 0.5,
+      "notes": "La orden es la iglesia de Santo Domingo; el texto lo presenta como probable, por eso la confianza es baja. El rango se acota por la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 300,
+        "text": "1549\n26 de agosto. Francisco de Aguirre refunda la ciudad de La Serena, ahora bajo el nombre de San Bartolomé de La Serena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'no disponía de iglesia'",
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": "destrucción de la ciudad por parte del pirata Sharp",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Mencionada de paso en una aposición; la unidad no la fecha, por eso el time es unknown.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "block",
+        "char_start": 178,
+        "char_end": 300,
+        "text": "1549\n26 de agosto. Francisco de Aguirre refunda la ciudad de La Serena, ahora bajo el nombre de San Bartolomé de La Serena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'destrucción de la ciudad por parte del pirata Sharp'"
+      ]
+    },
+    {
+      "predicate_text": "ataca",
+      "predicate": "atacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1579",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1579"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 302,
+        "char_end": 430,
+        "text": "1579\nEl pirata Francis Drake ataca la ciudad, pero es rechazado por trescientos hombres de caballería y doscientos de infantería",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es rechazado",
+      "predicate": "rechazar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "trescientos hombres de caballería y doscientos de infantería"
+        },
+        {
+          "role": "objeto",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1579",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1579"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva: el agente ('por trescientos hombres...') pasa a sujeto.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "block",
+        "char_start": 302,
+        "char_end": 430,
+        "text": "1579\nEl pirata Francis Drake ataca la ciudad, pero es rechazado por trescientos hombres de caballería y doscientos de infantería",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruye",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un terremoto"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1639-12",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "En diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "El terremoto no es entidad (no tiene nombre propio).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "block",
+        "char_start": 432,
+        "char_end": 496,
+        "text": "1639\nEn diciembre un terremoto destruye buena parte de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se construye",
+      "predicate": "construir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1678",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1678"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se', sin agente.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 498,
+        "char_end": 540,
+        "text": "1678\nSe construye la capilla de Santa Inés",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza la construcción",
+      "predicate": "comenzar la construcción",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la sede del cabildo"
+        }
+      ],
+      "time": {
+        "value": "1679-04-18",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1679 18 de abril"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la sede del cabildo' no es entidad.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 542,
+        "char_end": 607,
+        "text": "1679\n18 de abril. Comienza la construcción de la sede del cabildo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ocupa",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "durante",
+          "entity": null,
+          "literal": "tres días"
+        }
+      ],
+      "time": {
+        "value": "1680-12-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1680 13 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 609,
+        "char_end": 732,
+        "text": "1680\n13 de diciembre. El pirata Bartolomé Sharp ocupa la ciudad de La Serena durante tres días y luego la saquea e incendia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "saquea",
+      "predicate": "saquear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680-12-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1680 13 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "El objeto 'la' se resuelve como la ciudad por el contexto.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 609,
+        "char_end": 732,
+        "text": "1680\n13 de diciembre. El pirata Bartolomé Sharp ocupa la ciudad de La Serena durante tres días y luego la saquea e incendia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incendia",
+      "predicate": "incendiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680-12-13",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1680 13 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 609,
+        "char_end": 732,
+        "text": "1680\n13 de diciembre. El pirata Bartolomé Sharp ocupa la ciudad de La Serena durante tres días y luego la saquea e incendia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza la construcción",
+      "predicate": "comenzar la construcción",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1683-12-30",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1683 30 de diciembre"
+      },
+      "confidence": 0.95,
+      "notes": "La hipótesis sobre la falta previa de iglesia ('probablemente') no se extrae.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 734,
+        "char_end": 920,
+        "text": "1683\n30 de diciembre. Comienza la construcción de la iglesia de Santo Domingo, orden que probablemente no disponía de iglesia antes de destrucción de la ciudad por parte del pirata Sharp",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza la reconstrucción",
+      "predicate": "comenzar la reconstrucción",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1683-11-09",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1683 9 de noviembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 922,
+        "char_end": 1038,
+        "text": "1683\n9 de noviembre. Comienza la reconstrucción de la catedral, después de su destrucción por parte del pirata Sharp",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destrucción por parte del pirata Sharp",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1680/1683",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Mencionado de paso en una relativa; la destrucción por Sharp ocurrió en su ataque de 1680, acotado antes de 1683.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 922,
+        "char_end": 1038,
+        "text": "1683\n9 de noviembre. Comienza la reconstrucción de la catedral, después de su destrucción por parte del pirata Sharp",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vence",
+      "predicate": "vencer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un piquete de doce hombres"
+        },
+        {
+          "role": "al mando de",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un grupo de veinte piratas"
+        },
+        {
+          "role": "en",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686-05-29",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 29 de mayo"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1040,
+        "char_end": 1186,
+        "text": "1686\n29 de mayo. Un piquete de doce hombres al mando de Pedro Cortés y Mendoza vence a un grupo de veinte piratas que había desembarcado en Tongoy",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había desembarcado",
+      "predicate": "desembarcar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un grupo de veinte piratas"
+        },
+        {
+          "role": "en",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "De paso en una relativa; acotado por la fecha del combate.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 1040,
+        "char_end": 1186,
+        "text": "1686\n29 de mayo. Un piquete de doce hombres al mando de Pedro Cortés y Mendoza vence a un grupo de veinte piratas que había desembarcado en Tongoy",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "penetra en",
+      "predicate": "penetrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686-09-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 15 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1447,
+        "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se apodera",
+      "predicate": "apoderarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686-09-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 15 de septiembre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1447,
+        "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "secundado",
+      "predicate": "secundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "doscientos hombres"
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686-09-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 15 de septiembre"
+      },
+      "confidence": 0.7,
+      "notes": "De paso en un participio.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1447,
+        "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron enfrentados",
+      "predicate": "enfrentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "soldados y milicianos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Los invasores"
+        }
+      ],
+      "time": {
+        "value": "1686-09-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 15 de septiembre"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente; 'los invasores' son los hombres de Davis.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1447,
+        "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ser expulsados",
+      "predicate": "expulsar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "soldados y milicianos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los invasores"
+        }
+      ],
+      "time": {
+        "value": "1686-09-15",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1686 15 de septiembre"
+      },
+      "confidence": 0.85,
+      "notes": "El agente de la pasiva anterior se mantiene como sujeto de la expulsión.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 1188,
+        "char_end": 1447,
+        "text": "1686\n15 de septiembre. El pirata inglés Edward Davis, secundado por doscientos hombres, penetra en La Serena y se apodera de la iglesia de Santo Domingo. Los invasores fueron enfrentados por soldados y milicianos, hasta ser expulsados en horas de la madrugada",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1686",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1686"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; 'el pirata Davis' es forma de e16.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 1449,
+        "char_end": 1516,
+        "text": "1686\nDestrucción de la iglesia de Santo Domingo por el pirata Davis",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ancla",
+      "predicate": "anclar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "el puerto"
+        }
+      ],
+      "time": {
+        "value": "1721-05-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1721 20 de mayo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1518,
+        "char_end": 1667,
+        "text": "1721\n20 de mayo. El buque francés San Luis ancla en el puerto, pero la invasión de los corsarios fue evitada mediante fuego de artillería y fusilería",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue evitada",
+      "predicate": "evitar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la invasión de los corsarios"
+        },
+        {
+          "role": "mediante",
+          "entity": null,
+          "literal": "fuego de artillería y fusilería"
+        }
+      ],
+      "time": {
+        "value": "1721-05-20",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1721 20 de mayo"
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva sin agente explícito.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 1518,
+        "char_end": 1667,
+        "text": "1721\n20 de mayo. El buque francés San Luis ancla en el puerto, pero la invasión de los corsarios fue evitada mediante fuego de artillería y fusilería",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "Se levantan las primeras fortificaciones de la ciudad",
+      "predicate": "levantar las primeras fortificaciones",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1730",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1730"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con se: nadie es sujeto y las fortificaciones son el objeto; regla 4, la entidad e1 va como argumento y el sustantivo pasa al predicado.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1669,
+        "char_end": 1753,
+        "text": "1730\nSe levantan las primeras fortificaciones de la ciudad, que cubren su flanco sur",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cubren su flanco sur",
+      "predicate": "cubrir el flanco sur",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las primeras fortificaciones"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1730",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1730"
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto es el grupo nominal 'las primeras fortificaciones', que no es entidad; la entidad e1 ('la ciudad') que contiene va como argumento con su marcador, aplicando la regla 4.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 1669,
+        "char_end": 1753,
+        "text": "1730\nSe levantan las primeras fortificaciones de la ciudad, que cubren su flanco sur",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "al mando de",
+          "entity": null,
+          "literal": "una flota de cinco barcos"
+        }
+      ],
+      "time": {
+        "value": "1741-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1741 Octubre"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1755,
+        "char_end": 1971,
+        "text": "1741\nOctubre. El pirata inglés George Anson llega a la bahía de Coquimbo al mando de una flota de cinco barcos, pero no intenta ningún ataque, pues se piensa que su tripulación había sido diezmada por alguna epidemia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no intenta ningún ataque",
+      "predicate": "no intentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "ningún ataque"
+        }
+      ],
+      "time": {
+        "value": "1741-10",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1741 Octubre"
+      },
+      "confidence": 0.9,
+      "notes": "La negación se conserva en el predicado. La especulación sobre la epidemia no se extrae.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1755,
+        "char_end": 1971,
+        "text": "1741\nOctubre. El pirata inglés George Anson llega a la bahía de Coquimbo al mando de una flota de cinco barcos, pero no intenta ningún ataque, pues se piensa que su tripulación había sido diezmada por alguna epidemia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "manda a construir",
+      "predicate": "mandar a construir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1795-04-21",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1795 21 de abril"
+      },
+      "confidence": 0.95,
+      "notes": "El mercado conocido como Recova es la entidad e20; la fecha viene de la entrada de cronología.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1973,
+        "char_end": 2073,
+        "text": "1795\n21 de abril. El gobernador Ambrosio O'Higgins manda a construir el mercado conocido como Recova",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 27,
+    "answered": 27,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      7,
+      23
+    ]
+  }
+}

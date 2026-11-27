@@ -1,0 +1,3472 @@
+{
+  "source": {
+    "doc_id": "El pueblo Mapuche",
+    "article_id": "El pueblo Mapuche",
+    "title": "El pueblo Mapuche",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-781.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "El pueblo Mapuche",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 15,
+        "n_chars": 3971,
+        "text_sha1": "ec68220bf9df99707af65fbb7575980b0c5bf45a"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "El pueblo Mapuche_Chronology",
+        "unit_kind": "block",
+        "first_unit": 15,
+        "n_units": 20,
+        "n_chars": 1481,
+        "text_sha1": "195329909fa07ab3566d5e70e4a21174cc82ed4c"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T20:33:09+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 35,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "El pueblo Mapuche",
+      "document_digest": "9967138aaa47",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "b54342f5f6d6ba4fc9a2e3474bc296bf",
+    "failures": [
+      {
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "pass_index": 0,
+        "step": "inventory",
+        "error": "miscopied",
+        "detail": "9 of 45 names are not written in the document: río Itata; río Toltén; gran rebelión de 1598-1602; remate de tierras baldías; alzamiento general mapuche de 1598; río Bío-Bío; gramática moderna del mapudungun; autobiografía de Pascual Coña; trabajo de campo de Louis Faron"
+      },
+      {
+        "units": [
+          3
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'debió resistir'\n{\"unit\": 3, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"debió resistir\", \"predicate\": \"resistir\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la intensa presión\"}, {\"role\": \"de\", \"entity\": \"e9\", \"literal\": null}, {\"role\": \"de\", \"entity\": \"e10\", \"literal\": null}], \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"durante todo el siglo XIX\"}, \"confidence\": 0.95, \"notes\": \"'debió' es auxiliar y se omite. Regla 4 sobre 'la intensa presión de las nuevas repúblicas de Chile y Argentina'.\"}, {\"predicate_text\": \"ocuparon\", \"predicate\": \"ocupar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e9\", \"literal\": null}, {\"role\": \"sujeto\", \"entity\": \"e10\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e11\", \"literal\": null}, {\"role\": \"a través de\", \"entity\": null, \"literal\": \"respectivas campañas militares\"}], \"time\": {\"value\": \"XIX\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"'la región' es la Araucanía (e11); los sujetos coordinados comparten todo lo demás. Fecha acotada al siglo XIX por el contexto de la unidad.\"}]}"
+      },
+      {
+        "units": [
+          11
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'su autobiografía'\n{\"unit\": 11, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"se sitúan\", \"predicate\": \"situar los trabajos\", \"args\": [{\"role\": \"de\", \"entity\": \"e18\", \"literal\": null}, {\"role\": \"desde\", \"entity\": null, \"literal\": \"una perspectiva mapuche\"}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Regla 4: 'trabajos de Manuel Manquilef' se reparte entre predicado y complemento; pasiva con 'se' sin agente.\"}, {\"predicate_text\": \"relató oralmente\", \"predicate\": \"relatar oralmente\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e19\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"su autobiografía\"}, {\"role\": \"a\", \"entity\": \"e20\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"'un anciano cacique mapuche' es forma de e19 (Pascual Coña), resuelto por la aposición de la unidad.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "prompt_tokens": 3474,
+        "cached_tokens": 0,
+        "completion_tokens": 3777,
+        "cost": 0.0014457600000000001,
+        "entities": 0,
+        "statements": 0,
+        "error": "miscopied"
+      },
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "prompt_tokens": 3474,
+        "cached_tokens": 3328,
+        "completion_tokens": 4126,
+        "cost": 0.0013108439999999998,
+        "entities": 41,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prompt_tokens": 7277,
+        "cached_tokens": 0,
+        "completion_tokens": 5183,
+        "cost": 0.00220983,
+        "entities": 0,
+        "statements": 16,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "prompt_tokens": 7280,
+        "cached_tokens": 7040,
+        "completion_tokens": 6481,
+        "cost": 0.00209262,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          13,
+          14
+        ],
+        "prompt_tokens": 7265,
+        "cached_tokens": 7040,
+        "completion_tokens": 1202,
+        "cost": 0.00050757,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "prompt_tokens": 7319,
+        "cached_tokens": 7040,
+        "completion_tokens": 5101,
+        "cost": 0.00168213,
+        "entities": 0,
+        "statements": 22,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          3,
+          11
+        ],
+        "prompt_tokens": 7265,
+        "cached_tokens": 7040,
+        "completion_tokens": 1969,
+        "cost": 0.00073767,
+        "entities": 0,
+        "statements": 5,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 298,
+      "text": "El pueblo mapuche es uno de los pueblos originarios más notorios del país, tanto por su peso social y demográfico como por su fuerte sentido de identidad cultural, que ha encontrado históricamente formas de resistencia y de adaptación a la dinámica del contacto fronterizo con españoles y chilenos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 300,
+      "char_end": 697,
+      "text": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 698,
+      "char_end": 1075,
+      "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 1076,
+      "char_end": 1265,
+      "text": "Los mapuches debieron resistir durante todo el siglo XIX la intensa presión de las nuevas repúblicas de Chile y Argentina, que a través de respectivas campañas militares ocuparon la región.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 1266,
+      "char_end": 1453,
+      "text": "La integración de la Araucanía al territorio chileno en 1882, provocó el derrumbe de toda una sociedad que había encontrado la manera de adaptarse a siglos de lucha y contacto fronterizo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1454,
+      "char_end": 1737,
+      "text": "Los mapuches fueron confinados en territorios delimitados por el Estado, cerrándose el tránsito entre Chile y las pampas argentinas y obligándolos de esta manera a convertirse en un pueblo campesino y a habitar tierras de mala calidad entre la zona costera y la precordillera andina.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1738,
+      "char_end": 2083,
+      "text": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación, creando una estructura agraria fuertemente desigual, a la vez que se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches, que vieron mermadas gran parte de sus tierras.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 2084,
+      "char_end": 2307,
+      "text": "El crecimiento demográfico y la contracción de las tierras comunales, dio inicio a una intensa corriente de migración campo-ciudad, lo que ha llevado a que hoy más de la mitad de los mapuches chilenos vivan en las ciudades.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 2309,
+      "char_end": 2516,
+      "text": "Esta etnia fue descrita por cronistas laicos y eclesiásticos en el período colonial, sin embargo, fue a fines del siglo XIX cuando se realizaron los primeros estudios de carácter científico sobre esta etnia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 2517,
+      "char_end": 2699,
+      "text": "El lingüista alemán Rodolfo Lenz y el sacerdote capuchino Félix José de Augusta estudiaron su idioma, el mapudungun, del cual De Augusta redactó su primera gramática moderna en 1903.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 2700,
+      "char_end": 2986,
+      "text": "Tomás Guevara (1865-1935) y Ricardo Eduardo Latcham, por su parte, redactaron los primeros trabajos etnográficos sobre la etnia, utilizando informantes indígenas y observaciones de campo, así como algunos descubrimientos arqueológicos y los datos proporcionados por cronistas españoles.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2987,
+      "char_end": 3201,
+      "text": "Desde una perspectiva mapuche se sitúan los trabajos de Manuel Manquilef y la autobiografía del lonko Pascual Coña, que relató oralmente un anciano cacique mapuche al misionero capuchino Ernesto Wilhem de Moesbach.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 3203,
+      "char_end": 3529,
+      "text": "Los estudios descriptivos de Latcham, Guevara, Augusta y Lenz fueron hechos sobre la base de la realidad mapuche anterior al confinamiento en reducciones, por lo que proporcionan un valioso material histórico y etnográfico sobre la transición entre una sociedad ganadera a una campesina, sometida y clausurada geográficamente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 3531,
+      "char_end": 3751,
+      "text": "A mediados del siglo XX, se iniciaron los primeros estudios de campo entre las comunidades mapuches que aplicaron metodologías etnográficas modernas: de esta modalidad destacan los trabajos de Misha Titiev y Louis Faron.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 3752,
+      "char_end": 3970,
+      "text": "En la actualidad, los estudios fronterizos y etnohistóricos han entregado nuevas interpretaciones de la realidad mapuche, sobre la base de una lectura más profunda de las fuentes históricas y nuevos datos etnográficos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 94,
+      "text": "1562\nPrimer levantamiento general del pueblo Mapuche en contra de los conquistadores españoles",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 96,
+      "char_end": 186,
+      "text": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 188,
+      "char_end": 213,
+      "text": "1619\nParlamento de Quilín",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 215,
+      "char_end": 325,
+      "text": "1818\nLa Independencia chilena, despertó el interés nacional por una colonización más amplia de la zona mapuche",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 327,
+      "char_end": 366,
+      "text": "1820\nGuerra a muerte en el sur de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 368,
+      "char_end": 400,
+      "text": "1865\nNacimiento de Tomás Guevara",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 402,
+      "char_end": 452,
+      "text": "1881\nÚltima revuelta importante del pueblo Mapuche",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 454,
+      "char_end": 515,
+      "text": "1884\nRemates de tierras y reducción de indígenas (hasta 1910)",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 517,
+      "char_end": 573,
+      "text": "1891\nConcluye el proceso de pacificación de la Araucanía",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 575,
+      "char_end": 617,
+      "text": "1891\nLlega el ferrocarril Central a Temuco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 619,
+      "char_end": 689,
+      "text": "1898\nTomás Guevara publica Historia de la civilización de la Araucanía",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 691,
+      "char_end": 748,
+      "text": "1908\nTomás Guevara publica Psicología del pueblo araucano",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 750,
+      "char_end": 813,
+      "text": "1910\nSe funda la sociedad Caupolicán, defensora de la Araucanía",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 815,
+      "char_end": 934,
+      "text": "1910\nRodolfo Lenz publica el Diccionario etimológico de la voces chilenas derivadas de las lenguas indígenas americanas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 936,
+      "char_end": 965,
+      "text": "1919\nPrimer congreso araucano",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 967,
+      "char_end": 1071,
+      "text": "1924\nRicardo Latcham publica La organización social y las creencias religiosas de los antiguos araucanos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1073,
+      "char_end": 1124,
+      "text": "1936\nRicardo Latcham publica La prehistoria chilena",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1126,
+      "char_end": 1256,
+      "text": "1943\nMuerte de Ricardo Latcham, se destacó por ser uno de los más profundos antropólogos en los estudios dedicados a los araucanos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1258,
+      "char_end": 1323,
+      "text": "1953\nSe funda la Asociación Nacional Indígena de Chile, en Temuco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1325,
+      "char_end": 1480,
+      "text": "1969\nSe publica la edición chilena del trabajo de campo realizado por el antropólogo norteamericano Louis Faron en las comunidades mapuches de la Araucanía",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "pueblo mapuche",
+      "type": "OTHER",
+      "forms": [
+        "El pueblo mapuche",
+        "los mapuches",
+        "mapuches",
+        "esta etnia",
+        "los mapuches chilenos",
+        "pueblo Mapuche",
+        "los araucanos",
+        "araucanos"
+      ],
+      "known_as": null,
+      "description": "Pueblo originario del centro-sur de Chile y Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "río Itata",
+      "type": "PLACE",
+      "forms": [
+        "los ríos Itata",
+        "Itata"
+      ],
+      "known_as": null,
+      "description": "Río de la zona centro-sur de Chile, límite norte del asentamiento histórico mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Itata'"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "río Toltén",
+      "type": "PLACE",
+      "forms": [
+        "Toltén"
+      ],
+      "known_as": null,
+      "description": "Río del sur de Chile, límite sur del asentamiento histórico mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'río Toltén'"
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "picunches",
+      "type": "OTHER",
+      "forms": [
+        "picunches"
+      ],
+      "known_as": null,
+      "description": "Pueblo originario emparentado lingüísticamente con los mapuches.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "huilliches",
+      "type": "OTHER",
+      "forms": [
+        "huilliches"
+      ],
+      "known_as": null,
+      "description": "Pueblo originario emparentado lingüísticamente con los mapuches.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "gran rebelión de 1598 a 1602",
+      "type": "EVENT",
+      "forms": [
+        "la gran rebelión que duró desde 1598 a 1602"
+      ],
+      "known_as": null,
+      "description": "Rebelión mapuche que expulsó definitivamente a los españoles de su territorio.",
+      "time": {
+        "value": "1598/1602",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde 1598 a 1602"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'gran rebelión de 1598 a 1602'"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "Guerra de Arauco",
+      "type": "EVENT",
+      "forms": [
+        "La Guerra de Arauco"
+      ],
+      "known_as": null,
+      "description": "Conflicto entre mapuches y españoles durante la primera mitad del siglo XVII.",
+      "time": {
+        "value": "1600/1650",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "toda la primera mitad del siglo XVII"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "última gran rebelión mapuche de 1656",
+      "type": "EVENT",
+      "forms": [
+        "la última gran rebelión mapuche de 1656"
+      ],
+      "known_as": null,
+      "description": "Rebelión mapuche tras la cual las relaciones fronterizas se distendieron.",
+      "time": {
+        "value": "1656",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1656"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país",
+        "el territorio chileno",
+        "chilenos"
+      ],
+      "known_as": null,
+      "description": "País del cono sur americano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina",
+        "las pampas argentinas",
+        "pampas argentinas",
+        "argentinas"
+      ],
+      "known_as": null,
+      "description": "País vecino de Chile, hacia donde se expandieron los mapuches.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Araucanía",
+      "type": "PLACE",
+      "forms": [
+        "la Araucanía",
+        "Araucanía"
+      ],
+      "known_as": null,
+      "description": "Región del sur de Chile integrada al territorio chileno en 1882.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Estado",
+      "type": "ORG",
+      "forms": [
+        "el Estado",
+        "por parte del Estado"
+      ],
+      "known_as": null,
+      "description": "El Estado chileno, que delimitó territorios mapuches y remató tierras baldías.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Rodolfo Lenz",
+      "type": "PERSON",
+      "forms": [
+        "Rodolfo Lenz",
+        "el lingüista alemán Rodolfo Lenz",
+        "Lenz"
+      ],
+      "known_as": null,
+      "description": "Lingüista alemán que estudió el mapudungun a fines del siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Félix José de Augusta",
+      "type": "PERSON",
+      "forms": [
+        "Félix José de Augusta",
+        "el sacerdote capuchino Félix José de Augusta",
+        "De Augusta",
+        "Augusta"
+      ],
+      "known_as": null,
+      "description": "Sacerdote capuchino que redactó la primera gramática moderna del mapudungun en 1903.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "mapudungun",
+      "type": "OTHER",
+      "forms": [
+        "el mapudungun",
+        "su idioma"
+      ],
+      "known_as": null,
+      "description": "Idioma del pueblo mapuche.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Tomás Guevara",
+      "type": "PERSON",
+      "forms": [
+        "Tomás Guevara",
+        "Guevara"
+      ],
+      "known_as": null,
+      "description": "Etnógrafo chileno (1865-1935), autor de los primeros trabajos etnográficos sobre los mapuches.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Ricardo Eduardo Latcham",
+      "type": "PERSON",
+      "forms": [
+        "Ricardo Eduardo Latcham",
+        "Latcham",
+        "Ricardo Latcham"
+      ],
+      "known_as": null,
+      "description": "Antropólogo que redactó los primeros trabajos etnográficos sobre los mapuches; murió en 1943.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Manuel Manquilef",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Manquilef"
+      ],
+      "known_as": null,
+      "description": "Autor mapuche de trabajos desde una perspectiva indígena.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Pascual Coña",
+      "type": "PERSON",
+      "forms": [
+        "Pascual Coña",
+        "el lonko Pascual Coña",
+        "un anciano cacique mapuche"
+      ],
+      "known_as": null,
+      "description": "Lonko mapuche cuya autobiografía fue relatada oralmente al misionero de Moesbach.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Ernesto Wilhem de Moesbach",
+      "type": "PERSON",
+      "forms": [
+        "Ernesto Wilhem de Moesbach",
+        "el misionero capuchino Ernesto Wilhem de Moesbach"
+      ],
+      "known_as": null,
+      "description": "Misionero capuchino que recopiló la autobiografía de Pascual Coña.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Misha Titiev",
+      "type": "PERSON",
+      "forms": [
+        "Misha Titiev",
+        "Titiev"
+      ],
+      "known_as": null,
+      "description": "Antropólogo que realizó estudios de campo con metodologías etnográficas modernas entre los mapuches.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Louis Faron",
+      "type": "PERSON",
+      "forms": [
+        "Louis Faron",
+        "el antropólogo norteamericano Louis Faron",
+        "Faron"
+      ],
+      "known_as": null,
+      "description": "Antropólogo norteamericano que trabajó en comunidades mapuches de la Araucanía.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Primer levantamiento general del pueblo Mapuche",
+      "type": "EVENT",
+      "forms": [
+        "Primer levantamiento general del pueblo Mapuche"
+      ],
+      "known_as": null,
+      "description": "Primer levantamiento general mapuche contra los conquistadores españoles.",
+      "time": {
+        "value": "1562",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1562"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Alzamiento general mapuche de 1598",
+      "type": "EVENT",
+      "forms": [
+        "Alzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío"
+      ],
+      "known_as": null,
+      "description": "Alzamiento mapuche que destruyó las ciudades españolas al sur del Bío-Bío.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Alzamiento general mapuche de 1598'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e25",
+      "name": "Bío-Bío",
+      "type": "PLACE",
+      "forms": [
+        "Bío-Bío"
+      ],
+      "known_as": null,
+      "description": "Río del sur de Chile, frontera histórica entre mapuches y españoles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Parlamento de Quilín",
+      "type": "EVENT",
+      "forms": [
+        "Parlamento de Quilín"
+      ],
+      "known_as": null,
+      "description": "Parlamento entre mapuches y españoles celebrado en 1619.",
+      "time": {
+        "value": "1619",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1619"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Independencia chilena",
+      "type": "EVENT",
+      "forms": [
+        "La Independencia chilena"
+      ],
+      "known_as": null,
+      "description": "Proceso de independencia de Chile, que despertó el interés por colonizar la zona mapuche.",
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Guerra a muerte",
+      "type": "EVENT",
+      "forms": [
+        "Guerra a muerte"
+      ],
+      "known_as": null,
+      "description": "Conflicto ocurrido en el sur de Chile hacia 1820.",
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Última revuelta importante del pueblo Mapuche",
+      "type": "EVENT",
+      "forms": [
+        "Última revuelta importante del pueblo Mapuche"
+      ],
+      "known_as": null,
+      "description": "Última revuelta importante mapuche, en 1881.",
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1881"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e1"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e30",
+      "name": "Remates de tierras y reducción de indígenas",
+      "type": "EVENT",
+      "forms": [
+        "Remates de tierras y reducción de indígenas",
+        "el remate de llamadas \"tierras baldías\""
+      ],
+      "known_as": null,
+      "description": "Proceso de remate de tierras baldías y reducción de indígenas entre 1884 y 1910.",
+      "time": {
+        "value": "1884/1910",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1884 ... (hasta 1910)"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "pacificación de la Araucanía",
+      "type": "EVENT",
+      "forms": [
+        "el proceso de pacificación de la Araucanía"
+      ],
+      "known_as": null,
+      "description": "Proceso de ocupación militar chilena de la Araucanía, concluido en 1891.",
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "ferrocarril Central",
+      "type": "OTHER",
+      "forms": [
+        "el ferrocarril Central"
+      ],
+      "known_as": null,
+      "description": "Línea ferroviaria que llegó a Temuco en 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Temuco",
+      "type": "PLACE",
+      "forms": [
+        "Temuco"
+      ],
+      "known_as": null,
+      "description": "Ciudad del sur de Chile, a la que llegó el ferrocarril Central en 1891.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Historia de la civilización de la Araucanía",
+      "type": "WORK",
+      "forms": [
+        "Historia de la civilización de la Araucanía"
+      ],
+      "known_as": null,
+      "description": "Obra de Tomás Guevara publicada en 1898.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Psicología del pueblo araucano",
+      "type": "WORK",
+      "forms": [
+        "Psicología del pueblo araucano"
+      ],
+      "known_as": null,
+      "description": "Obra de Tomás Guevara publicada en 1908.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "sociedad Caupolicán",
+      "type": "ORG",
+      "forms": [
+        "la sociedad Caupolicán"
+      ],
+      "known_as": null,
+      "description": "Sociedad fundada en 1910, defensora de la Araucanía.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Diccionario etimológico de la voces chilenas derivadas de las lenguas indígenas americanas",
+      "type": "WORK",
+      "forms": [
+        "Diccionario etimológico de la voces chilenas derivadas de las lenguas indígenas americanas"
+      ],
+      "known_as": null,
+      "description": "Obra de Rodolfo Lenz publicada en 1910.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Primer congreso araucano",
+      "type": "EVENT",
+      "forms": [
+        "Primer congreso araucano"
+      ],
+      "known_as": null,
+      "description": "Primer congreso araucano, realizado en 1919.",
+      "time": {
+        "value": "1919",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1919"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "La organización social y las creencias religiosas de los antiguos araucanos",
+      "type": "WORK",
+      "forms": [
+        "La organización social y las creencias religiosas de los antiguos araucanos"
+      ],
+      "known_as": null,
+      "description": "Obra de Ricardo Latcham publicada en 1924.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "La prehistoria chilena",
+      "type": "WORK",
+      "forms": [
+        "La prehistoria chilena"
+      ],
+      "known_as": null,
+      "description": "Obra de Ricardo Latcham publicada en 1936.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Asociación Nacional Indígena de Chile",
+      "type": "ORG",
+      "forms": [
+        "Asociación Nacional Indígena de Chile"
+      ],
+      "known_as": null,
+      "description": "Organización fundada en Temuco en 1953.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e9"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "Asentados históricamente",
+      "predicate": "asentarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": "históricamente"
+      },
+      "confidence": 0.85,
+      "notes": "Participio de paso al inicio de la unidad; no lleva fecha propia.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 300,
+        "char_end": 697,
+        "text": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presentaron una encarnizada resistencia",
+      "predicate": "presentar una resistencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una encarnizada resistencia"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "la dominación española"
+        }
+      ],
+      "time": {
+        "value": "XVI",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "durante todo el siglo XVI"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 300,
+        "char_end": 697,
+        "text": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "expulsar definitivamente",
+      "predicate": "expulsar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los castellanos"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "su territorio"
+        }
+      ],
+      "time": {
+        "value": "1598/1602",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "luego de la gran rebelión que duró desde 1598 a 1602"
+      },
+      "confidence": 0.9,
+      "notes": "El hecho se fecha por la gran rebelión (e6) que la unidad sitúa entre 1598 y 1602.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 300,
+        "char_end": 697,
+        "text": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "duró",
+      "predicate": "durar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1602",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "desde 1598 a 1602"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 300,
+        "char_end": 697,
+        "text": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se prolongó",
+      "predicate": "prolongarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600/1650",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "toda la primera mitad del siglo XVII"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "decayendo",
+      "predicate": "decaer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1656",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "luego de la última gran rebelión mapuche de 1656"
+      },
+      "confidence": 0.85,
+      "notes": "La fecha se toma de la mención a la última gran rebelión mapuche de 1656 (e8).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se distendieron",
+      "predicate": "distenderse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las relaciones fronterizas"
+        }
+      ],
+      "time": {
+        "value": "1656/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "fecha desde la cual"
+      },
+      "confidence": 0.85,
+      "notes": "El punto de partida es la rebelión de 1656; el proceso sigue abierto.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se produjeron",
+      "predicate": "producir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "importantes transformaciones sociales"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la familia mapuche"
+        }
+      ],
+      "time": {
+        "value": "1656/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "fecha desde la cual"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con 'se': nadie es sujeto y las transformaciones son el objeto. Fecha de inicio: 1656.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "su expansión",
+      "predicate": "expandirse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Mencionada de paso como causa de las transformaciones; sin fecha propia.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la intensificación",
+      "predicate": "intensificar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el comercio"
+        },
+        {
+          "role": "entre",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": null,
+          "literal": "los criollos"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4 sobre 'la intensificación del comercio entre éstos y los criollos'; 'éstos' remite a los mapuches. Sin fecha propia.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 698,
+        "char_end": 1075,
+        "text": "La Guerra de Arauco se prolongó toda la primera mitad del siglo XVII, decayendo luego de la última gran rebelión mapuche de 1656, fecha desde la cual las relaciones fronterizas se distendieron y se produjeron importantes transformaciones sociales en la familia mapuche, fruto de su expansión a las pampas argentinas y la intensificación del comercio entre éstos y los criollos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debiéron resistir",
+      "predicate": "resistir la presión",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "durante todo el siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la intensa presión de las nuevas repúblicas de Chile y Argentina' contiene entidades, por lo que 'presión' pasa al predicado y Chile y Argentina quedan como argumentos con el marcador 'de'.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 1076,
+        "char_end": 1265,
+        "text": "Los mapuches debieron resistir durante todo el siglo XIX la intensa presión de las nuevas repúblicas de Chile y Argentina, que a través de respectivas campañas militares ocuparon la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'debiéron resistir'"
+      ]
+    },
+    {
+      "predicate_text": "ocuparon",
+      "predicate": "ocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La relativa 'que a través de respectivas campañas militares ocuparon la región' se refiere a Chile y Argentina; 'la región' es la Araucanía. Sujetos coordinados que comparten todo lo demás van en una afirmación. El tiempo se acota por el contexto (siglo XIX).",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 1076,
+        "char_end": 1265,
+        "text": "Los mapuches debieron resistir durante todo el siglo XIX la intensa presión de las nuevas repúblicas de Chile y Argentina, que a través de respectivas campañas militares ocuparon la región.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La integración de la Araucanía al territorio chileno",
+      "predicate": "integrar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1882",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1882"
+      },
+      "confidence": 0.9,
+      "notes": "Nominalización sin verbo: la integración de la Araucanía al territorio chileno.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1266,
+        "char_end": 1453,
+        "text": "La integración de la Araucanía al territorio chileno en 1882, provocó el derrumbe de toda una sociedad que había encontrado la manera de adaptarse a siglos de lucha y contacto fronterizo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "provocó el derrumbe",
+      "predicate": "provocar el derrumbe",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "toda una sociedad"
+        }
+      ],
+      "time": {
+        "value": "1882",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto es la integración de la Araucanía al territorio chileno, mencionada en la misma unidad; se representa por e11. La fecha se toma de 'en 1882'.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1266,
+        "char_end": 1453,
+        "text": "La integración de la Araucanía al territorio chileno en 1882, provocó el derrumbe de toda una sociedad que había encontrado la manera de adaptarse a siglos de lucha y contacto fronterizo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "había encontrado la manera de adaptarse",
+      "predicate": "encontrar la manera de adaptarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "toda una sociedad"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Hecho anterior al derrumbe, mencionado en una relativa; sin fecha propia.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 1266,
+        "char_end": 1453,
+        "text": "La integración de la Araucanía al territorio chileno en 1882, provocó el derrumbe de toda una sociedad que había encontrado la manera de adaptarse a siglos de lucha y contacto fronterizo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "fueron confinados",
+      "predicate": "confinar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "territorios delimitados"
+        }
+      ],
+      "time": {
+        "value": "1882/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: el Estado (e12) es el sujeto. Fecha acotada a partir de la integración de la Araucanía de 1882 (unidad anterior).",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1454,
+        "char_end": 1737,
+        "text": "Los mapuches fueron confinados en territorios delimitados por el Estado, cerrándose el tránsito entre Chile y las pampas argentinas y obligándolos de esta manera a convertirse en un pueblo campesino y a habitar tierras de mala calidad entre la zona costera y la precordillera andina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cerrándose",
+      "predicate": "cerrarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el tránsito"
+        },
+        {
+          "role": "entre",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1882/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Verbo pronominal; fecha acotada por el contexto de confinamiento posterior a 1882.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1454,
+        "char_end": 1737,
+        "text": "Los mapuches fueron confinados en territorios delimitados por el Estado, cerrándose el tránsito entre Chile y las pampas argentinas y obligándolos de esta manera a convertirse en un pueblo campesino y a habitar tierras de mala calidad entre la zona costera y la precordillera andina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obligándolos",
+      "predicate": "obligar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "convertirse en un pueblo campesino"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "habitar tierras de mala calidad"
+        }
+      ],
+      "time": {
+        "value": "1882/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'los' remite a los mapuches; el agente implícito es el confinamiento ordenado por el Estado. Fecha acotada por el contexto.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1454,
+        "char_end": 1737,
+        "text": "Los mapuches fueron confinados en territorios delimitados por el Estado, cerrándose el tránsito entre Chile y las pampas argentinas y obligándolos de esta manera a convertirse en un pueblo campesino y a habitar tierras de mala calidad entre la zona costera y la precordillera andina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación",
+      "predicate": "conformar grandes latifundios",
+      "args": [
+        {
+          "role": "a partir de",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "por parte de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo 'conformación' pasa al predicado. El remate de tierras baldías es e30; lo acoto por la cronología (remates 1884-1910).",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1738,
+        "char_end": 2083,
+        "text": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación, creando una estructura agraria fuertemente desigual, a la vez que se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches, que vieron mermadas gran parte de sus tierras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches",
+      "predicate": "estafar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1900/1950",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "durante la primera mitad del siglo XX"
+      },
+      "confidence": 0.6,
+      "notes": "La unidad no tiene verbo para el hecho ('las exacciones y estafas a comunidades mapuches'); uso un infinitivo breve. 'comunidades mapuches' es forma de e1.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1738,
+        "char_end": 2083,
+        "text": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación, creando una estructura agraria fuertemente desigual, a la vez que se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches, que vieron mermadas gran parte de sus tierras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "vieron mermadas gran parte de sus tierras",
+      "predicate": "mermar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "gran parte de sus tierras"
+        }
+      ],
+      "time": {
+        "value": "1900/1950",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Pasiva: las tierras, pertenecientes a las comunidades mapuches (e1), son el objeto; nadie es sujeto. El tiempo se toma del período de las exacciones.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1738,
+        "char_end": 2083,
+        "text": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación, creando una estructura agraria fuertemente desigual, a la vez que se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches, que vieron mermadas gran parte de sus tierras.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "dio inicio a una intensa corriente de migración campo-ciudad",
+      "predicate": "dar inicio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "El crecimiento demográfico"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la contracción de las tierras comunales"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una intensa corriente de migración campo-ciudad"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Sujetos coordinados con el rol repetido; ninguno es entidad del inventario.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2084,
+        "char_end": 2307,
+        "text": "El crecimiento demográfico y la contracción de las tierras comunales, dio inicio a una intensa corriente de migración campo-ciudad, lo que ha llevado a que hoy más de la mitad de los mapuches chilenos vivan en las ciudades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "ha llevado a que hoy más de la mitad de los mapuches chilenos vivan en las ciudades",
+      "predicate": "vivir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "las ciudades"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "hoy"
+      },
+      "confidence": 0.85,
+      "notes": "'los mapuches chilenos' es forma de e1; 'las ciudades' no es entidad.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 2084,
+        "char_end": 2307,
+        "text": "El crecimiento demográfico y la contracción de las tierras comunales, dio inicio a una intensa corriente de migración campo-ciudad, lo que ha llevado a que hoy más de la mitad de los mapuches chilenos vivan en las ciudades.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue descrita",
+      "predicate": "describir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "cronistas laicos y eclesiásticos"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XVI/XIX",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "en el período colonial"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente: los cronistas son el sujeto y su 'por' no se copia. 'Esta etnia' es forma de e1.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2309,
+        "char_end": 2516,
+        "text": "Esta etnia fue descrita por cronistas laicos y eclesiásticos en el período colonial, sin embargo, fue a fines del siglo XIX cuando se realizaron los primeros estudios de carácter científico sobre esta etnia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se realizaron los primeros estudios de carácter científico sobre esta etnia",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los primeros estudios de carácter científico"
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a fines del siglo XIX"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con 'se' sin agente: los estudios son el objeto.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 2309,
+        "char_end": 2516,
+        "text": "Esta etnia fue descrita por cronistas laicos y eclesiásticos en el período colonial, sin embargo, fue a fines del siglo XIX cuando se realizaron los primeros estudios de carácter científico sobre esta etnia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "estudiaron",
+      "predicate": "estudiar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujetos coordinados; 'su idioma' resuelto como el mapudungun (e15).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2517,
+        "char_end": 2699,
+        "text": "El lingüista alemán Rodolfo Lenz y el sacerdote capuchino Félix José de Augusta estudiaron su idioma, el mapudungun, del cual De Augusta redactó su primera gramática moderna en 1903.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "redactó",
+      "predicate": "redactar su primera gramática",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1903",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1903"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'gramática' pasa al predicado y 'del cual' (el mapudungun) queda como complemento con de.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 2517,
+        "char_end": 2699,
+        "text": "El lingüista alemán Rodolfo Lenz y el sacerdote capuchino Félix José de Augusta estudiaron su idioma, el mapudungun, del cual De Augusta redactó su primera gramática moderna en 1903.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "redactaron",
+      "predicate": "redactar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los primeros trabajos etnográficos"
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Sujetos coordinados; 'la etnia' es forma de e1. Acoto por las fechas vitales de Guevara (1865-1935) dadas en la unidad.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2700,
+        "char_end": 2986,
+        "text": "Tomás Guevara (1865-1935) y Ricardo Eduardo Latcham, por su parte, redactaron los primeros trabajos etnográficos sobre la etnia, utilizando informantes indígenas y observaciones de campo, así como algunos descubrimientos arqueológicos y los datos proporcionados por cronistas españoles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "utilizando",
+      "predicate": "utilizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "informantes indígenas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "observaciones de campo"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "algunos descubrimientos arqueológicos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los datos proporcionados por cronistas españoles"
+        }
+      ],
+      "time": {
+        "value": "1865/1935",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Gerundio de paso; mismos sujetos que la redacción, acotados igual.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 2700,
+        "char_end": 2986,
+        "text": "Tomás Guevara (1865-1935) y Ricardo Eduardo Latcham, por su parte, redactaron los primeros trabajos etnográficos sobre la etnia, utilizando informantes indígenas y observaciones de campo, así como algunos descubrimientos arqueológicos y los datos proporcionados por cronistas españoles.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se sitúan",
+      "predicate": "situarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "desde",
+          "entity": null,
+          "literal": "una perspectiva mapuche"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'Los trabajos de Manuel Manquilef': se toma a Manquilef como sujeto de los trabajos, resuelto con el contexto.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2987,
+        "char_end": 3201,
+        "text": "Desde una perspectiva mapuche se sitúan los trabajos de Manuel Manquilef y la autobiografía del lonko Pascual Coña, que relató oralmente un anciano cacique mapuche al misionero capuchino Ernesto Wilhem de Moesbach.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se sitúan",
+      "predicate": "situarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "desde",
+          "entity": null,
+          "literal": "una perspectiva mapuche"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "La autobiografía del lonko Pascual Coña se sitúa desde una perspectiva mapuche; se toma a Pascual Coña como sujeto, resuelto con el contexto.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2987,
+        "char_end": 3201,
+        "text": "Desde una perspectiva mapuche se sitúan los trabajos de Manuel Manquilef y la autobiografía del lonko Pascual Coña, que relató oralmente un anciano cacique mapuche al misionero capuchino Ernesto Wilhem de Moesbach.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "relató oralmente",
+      "predicate": "relatar la autobiografía",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: 'la autobiografía del lonko Pascual Coña' contiene una entidad, por lo que 'autobiografía' pasa al predicado con el marcador 'de'. 'Un anciano cacique mapuche' es una forma de e19; el relato va del cacique al misionero capuchino. La unidad no fecha el hecho.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 2987,
+        "char_end": 3201,
+        "text": "Desde una perspectiva mapuche se sitúan los trabajos de Manuel Manquilef y la autobiografía del lonko Pascual Coña, que relató oralmente un anciano cacique mapuche al misionero capuchino Ernesto Wilhem de Moesbach.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron hechos",
+      "predicate": "hacer",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "Los estudios descriptivos"
+        },
+        {
+          "role": "de",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva sin agente: los estudios son el objeto; los autores quedan como complementos con de.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3203,
+        "char_end": 3529,
+        "text": "Los estudios descriptivos de Latcham, Guevara, Augusta y Lenz fueron hechos sobre la base de la realidad mapuche anterior al confinamiento en reducciones, por lo que proporcionan un valioso material histórico y etnográfico sobre la transición entre una sociedad ganadera a una campesina, sometida y clausurada geográficamente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "proporcionan",
+      "predicate": "proporcionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los estudios descriptivos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un valioso material histórico y etnográfico"
+        },
+        {
+          "role": "sobre",
+          "entity": null,
+          "literal": "la transición entre una sociedad ganadera a una campesina"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto completo incluye los autores, ya anotados en la afirmación anterior; el literal evita repetir los nombres.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 3203,
+        "char_end": 3529,
+        "text": "Los estudios descriptivos de Latcham, Guevara, Augusta y Lenz fueron hechos sobre la base de la realidad mapuche anterior al confinamiento en reducciones, por lo que proporcionan un valioso material histórico y etnográfico sobre la transición entre una sociedad ganadera a una campesina, sometida y clausurada geográficamente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "se iniciaron",
+      "predicate": "iniciarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros estudios de campo"
+        },
+        {
+          "role": "entre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "A mediados del siglo XX"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto 'los primeros estudios de campo' no es entidad, queda como literal.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3531,
+        "char_end": 3751,
+        "text": "A mediados del siglo XX, se iniciaron los primeros estudios de campo entre las comunidades mapuches que aplicaron metodologías etnográficas modernas: de esta modalidad destacan los trabajos de Misha Titiev y Louis Faron.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aplicaron",
+      "predicate": "aplicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los primeros estudios de campo"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "metodologías etnográficas modernas"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "A mediados del siglo XX"
+      },
+      "confidence": 0.75,
+      "notes": "El sujeto de 'aplicaron' es el relativo 'que', que remite a los estudios de campo.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3531,
+        "char_end": 3751,
+        "text": "A mediados del siglo XX, se iniciaron los primeros estudios de campo entre las comunidades mapuches que aplicaron metodologías etnográficas modernas: de esta modalidad destacan los trabajos de Misha Titiev y Louis Faron.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "destacan",
+      "predicate": "destacar los trabajos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "A mediados del siglo XX"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'los trabajos de Misha Titiev y Louis Faron' => destacar los trabajos {de: e21, de: e22}; los autores coordinados comparten el rol.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 3531,
+        "char_end": 3751,
+        "text": "A mediados del siglo XX, se iniciaron los primeros estudios de campo entre las comunidades mapuches que aplicaron metodologías etnográficas modernas: de esta modalidad destacan los trabajos de Misha Titiev y Louis Faron.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "han entregado",
+      "predicate": "entregar nuevas interpretaciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los estudios fronterizos y etnohistóricos"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": true,
+        "raw_mention": "En la actualidad"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'nuevas interpretaciones de la realidad mapuche' => el sustantivo pasa al predicado y 'la realidad mapuche' se resuelve como e1. El sujeto no es entidad y queda como literal.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 3752,
+        "char_end": 3970,
+        "text": "En la actualidad, los estudios fronterizos y etnohistóricos han entregado nuevas interpretaciones de la realidad mapuche, sobre la base de una lectura más profunda de las fuentes históricas y nuevos datos etnográficos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "levantarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "contra",
+          "entity": null,
+          "literal": "los conquistadores españoles"
+        }
+      ],
+      "time": {
+        "value": "1562",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1562"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; el levantamiento es e23, aquí anotado como hecho del pueblo mapuche.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 94,
+        "text": "1562\nPrimer levantamiento general del pueblo Mapuche en contra de los conquistadores españoles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "alzarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.9,
+      "notes": "El alzamiento es e24; entrada sin verbo.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 96,
+        "char_end": 186,
+        "text": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_anchor_in_unit: the unit has no form of the cited entities, nor the predicate, nor a literal"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las ciudades españolas"
+        },
+        {
+          "role": "al sur de",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.85,
+      "notes": "Sujeto elidido: los mapuches, del alzamiento general.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 96,
+        "char_end": 186,
+        "text": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1619",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1619"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo: se registra la realización del Parlamento de Quilín.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 188,
+        "char_end": 213,
+        "text": "1619\nParlamento de Quilín",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "despertó",
+      "predicate": "despertar el interés",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "una colonización más amplia de la zona mapuche"
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: el sustantivo 'interés' pasa al predicado.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 215,
+        "char_end": 325,
+        "text": "1818\nLa Independencia chilena, despertó el interés nacional por una colonización más amplia de la zona mapuche",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ocurrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1820",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1820"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; 'en el sur de Chile' se resuelve como Chile (e9).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 327,
+        "char_end": 366,
+        "text": "1820\nGuerra a muerte en el sur de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "nacer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 368,
+        "char_end": 400,
+        "text": "1865\nNacimiento de Tomás Guevara",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "alzarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1881",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1881"
+      },
+      "confidence": 0.85,
+      "notes": "La revuelta es e29; entrada sin verbo, anotada como hecho del pueblo mapuche.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 402,
+        "char_end": 452,
+        "text": "1881\nÚltima revuelta importante del pueblo Mapuche",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1884/1910",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1884 (hasta 1910)"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; el paréntesis indica que el proceso se extendió hasta 1910.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 454,
+        "char_end": 515,
+        "text": "1884\nRemates de tierras y reducción de indígenas (hasta 1910)",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Concluye",
+      "predicate": "concluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 517,
+        "char_end": 573,
+        "text": "1891\nConcluye el proceso de pacificación de la Araucanía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Llega",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1891",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1891"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 575,
+        "char_end": 617,
+        "text": "1891\nLlega el ferrocarril Central a Temuco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1898"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 619,
+        "char_end": 689,
+        "text": "1898\nTomás Guevara publica Historia de la civilización de la Araucanía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1908",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1908"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 691,
+        "char_end": 748,
+        "text": "1908\nTomás Guevara publica Psicología del pueblo araucano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se', sin agente. La aposición 'defensora de la Araucanía' es descriptiva y no se extrae como hecho fechado.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 750,
+        "char_end": 813,
+        "text": "1910\nSe funda la sociedad Caupolicán, defensora de la Araucanía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 815,
+        "char_end": 934,
+        "text": "1910\nRodolfo Lenz publica el Diccionario etimológico de la voces chilenas derivadas de las lenguas indígenas americanas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1919",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1919"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo: se registra la realización del congreso.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 936,
+        "char_end": 965,
+        "text": "1919\nPrimer congreso araucano",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1924",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1924"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 967,
+        "char_end": 1071,
+        "text": "1924\nRicardo Latcham publica La organización social y las creencias religiosas de los antiguos araucanos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1936",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1936"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1073,
+        "char_end": 1124,
+        "text": "1936\nRicardo Latcham publica La prehistoria chilena",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1943",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1943"
+      },
+      "confidence": 0.95,
+      "notes": "La segunda parte ('se destacó por ser uno de los más profundos antropólogos') es una valoración y no se extrae.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1126,
+        "char_end": 1256,
+        "text": "1943\nMuerte de Ricardo Latcham, se destacó por ser uno de los más profundos antropólogos en los estudios dedicados a los araucanos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1953",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1953"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se', sin agente.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1258,
+        "char_end": 1323,
+        "text": "1953\nSe funda la Asociación Nacional Indígena de Chile, en Temuco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar la edición",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la edición chilena del trabajo de campo"
+        },
+        {
+          "role": "de",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1969",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1969"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'edición' pasa al predicado; el autor del trabajo se anota con 'de'.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1325,
+        "char_end": 1480,
+        "text": "1969\nSe publica la edición chilena del trabajo de campo realizado por el antropólogo norteamericano Louis Faron en las comunidades mapuches de la Araucanía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizado",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el trabajo de campo"
+        },
+        {
+          "role": "en",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho de paso en una relativa; el trabajo de campo no está fechado en la unidad.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1325,
+        "char_end": 1480,
+        "text": "1969\nSe publica la edición chilena del trabajo de campo realizado por el antropólogo norteamericano Louis Faron en las comunidades mapuches de la Araucanía",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 35,
+    "answered": 35,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

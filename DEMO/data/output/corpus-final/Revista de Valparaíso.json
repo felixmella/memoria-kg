@@ -1,0 +1,2111 @@
+{
+  "source": {
+    "doc_id": "Revista de Valparaíso",
+    "article_id": "Revista de Valparaíso",
+    "title": "Revista de Valparaíso",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-100794.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Revista de Valparaíso",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 16,
+        "n_chars": 3010,
+        "text_sha1": "c72a4ebbf83da11f96a0b278073357bbea0648ed"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Revista de Valparaíso_Chronology",
+        "unit_kind": "block",
+        "first_unit": 16,
+        "n_units": 11,
+        "n_chars": 1283,
+        "text_sha1": "ae7d6968daa501aae9ef10195ac9aa18424eaa36"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:33:23+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 27,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Revista de Valparaíso",
+      "document_digest": "88f058ba7683",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "30f58d340aa082e2aa297bf93657737b",
+    "failures": [
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "aportar {sujeto: \"la gran cantidad de extranjeros residentes\", a: \"el progreso y desarrollo de Valparaíso\"}"
+      },
+      {
+        "units": [
+          10
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'apareció'; literal_not_in_unit: 'ser la primera revista en el país'; predicate_text_not_in_unit: 'radicó'\n{\"unit\": 10, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"apareció\", \"predicate\": \"aparecer\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1842\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en el año 1842\"}, \"confidence\": 0.95, \"notes\": \"La primera Revista de Valparaíso.\"}, {\"predicate_text\": \"radicó\", \"predicate\": \"radicar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e1\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"ser la primera revista en el país\"}], \"time\": {\"value\": \"1842\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"La importancia de la primera Revista de Valparaíso radicó en ser la primera revista en el país.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "prompt_tokens": 3177,
+        "cached_tokens": 0,
+        "completion_tokens": 5146,
+        "cost": 0.0018297300000000003,
+        "entities": 29,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 6566,
+        "cached_tokens": 0,
+        "completion_tokens": 1706,
+        "cost": 0.00110274,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "prompt_tokens": 6548,
+        "cached_tokens": 6400,
+        "completion_tokens": 895,
+        "cost": 0.00039702,
+        "entities": 0,
+        "statements": 6,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "prompt_tokens": 6566,
+        "cached_tokens": 6400,
+        "completion_tokens": 3283,
+        "cost": 0.00111504,
+        "entities": 0,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          7,
+          10
+        ],
+        "prompt_tokens": 6777,
+        "cached_tokens": 0,
+        "completion_tokens": 763,
+        "cost": 0.00083883,
+        "entities": 0,
+        "statements": 2,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 110,
+      "text": "Revista de Valparaíso tuvo tres apariciones durante el siglo XIX, en tres fechas distintas: 1842, 1873 y 1898.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 111,
+      "char_end": 292,
+      "text": "En los tres casos se trató de revistas diferentes que no tuvieron como objetivo homenajear a su predecesora, sino ser punto central de debate, difusión de ideas y textos literarios.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 294,
+      "char_end": 445,
+      "text": "La utilización de este nombre en tres ocasiones se explica por el significativo rol que cumplió Valparaíso durante el siglo XIX en la sociedad chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 446,
+      "char_end": 667,
+      "text": "Este puerto fue el principal punto de entrada de mercadería y tecnología, y también el principal acceso de ideas progresistas que se renovaban con más rapidez que el que podía ser procesado por los medios de comunicación.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 668,
+      "char_end": 814,
+      "text": "Por tal motivo, Valparaíso fue una ciudad fundamental para el desarrollo del pensamiento ilustrado, de la discusión política y del campo cultural.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 815,
+      "char_end": 928,
+      "text": "Esto queda de manifiesto en la presencia de importantes periódicos, librerías, imprentas, bibliotecas y revistas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 930,
+      "char_end": 1206,
+      "text": "El historiador Armando de Ramón sostiene que hacia fines del siglo XIX y comienzos del XX, en plena época de esplendor, Valparaíso era más cosmopolita y tolerante en sus tradiciones que Santiago, ciudad \"esencialmente chilena\" y con una tradición católica más arraigada (133).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1207,
+      "char_end": 1357,
+      "text": "El rasgo cosmopolita se ve reflejado y potenciado por la gran cantidad de extranjeros residentes que aportaban al progreso y desarrollo de Valparaíso.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1358,
+      "char_end": 1466,
+      "text": "Tanto así que, en el año 1885, en una ciudad que contaba con 115.147 habitantes, los extranjeros suman 7664.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1468,
+      "char_end": 1715,
+      "text": "En Valparaíso la publicación de periódicos, diarios y revistas se cuenta \"por decenas y centenares; grandes y pequeños, de duración más bien efímera la mayoría\" (Castagneto, Piero. \"Bosquejo histórico de la prensa en Valparaíso (1826-1973)\". 239).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1716,
+      "char_end": 1946,
+      "text": "Ninguno con la relevancia de El Mercurio, pero son muchos los medios escritos y de diferente naturaleza que dan \"cuenta del devenir de Valparaíso, desde hace casi dos siglos\" (Ibíd.), muchos de ellos con clara intención literaria.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1948,
+      "char_end": 2072,
+      "text": "Así, en el año 1842 apareció la primera Revista de Valparaíso, cuya importancia radicó en ser la primera revista en el país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2073,
+      "char_end": 2252,
+      "text": "En sus páginas, una elite intelectual proyectó una mirada conservadora y pendiente de lo que sucedía en el comercio en Europa y en los cambios que experimenta la sociedad chilena.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2253,
+      "char_end": 2419,
+      "text": "Por su parte, la segunda Revista de Valparaíso, publicada en el año 1873, tuvo como figura central a la escritora y primera novelista chilena Rosario Orrego de Uribe.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2420,
+      "char_end": 2570,
+      "text": "Finalmente, la tercera Revista de Valparaíso apareció hacia 1898, con un espíritu más magazinesco y con un impacto social, político y literario menor.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2572,
+      "char_end": 3009,
+      "text": "Entre los colaboradores que publicaron en las tres versiones de Revista Valparaíso destacan escritores ligados a las sociedades ilustradas y a la intelectualidad liberal, tales como Domingo Faustino Sarmiento, Juan Bautista Alberdi, Diego Barros Arana, Miguel Luis Amunátegui, así como a otros intelectuales que experimentaban con variedad de géneros como la crónica sobre temas económicos, de relevancia urbana y la escritura de poesía.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 88,
+      "text": "1826\nPublicación en Valparaíso del primer ejemplar de El Telégrafo Mercantil y Político.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 90,
+      "char_end": 196,
+      "text": "1827\nComienza a circular El Mercurio de Valparaíso, fundado por Pedro Félix Vicuña e Ignacio Silva Medina.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 198,
+      "char_end": 304,
+      "text": "1840\nSe instala la primera librería de Chile, Librería Española de Valparaíso, fundada por Santos Tornero.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 306,
+      "char_end": 407,
+      "text": "1842\nFebrero. Aparece el primer número de la Revista de Valparaíso, dirigida por Vicente Fidel López.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 409,
+      "char_end": 601,
+      "text": "1842\nMayo. Vicente Fidel López publica en la Revista de Valparaíso el artículo \"Clasicismo y Romanticismo\", con el que se inicia el debate en prensa conocido como la polémica del romanticismo.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 603,
+      "char_end": 728,
+      "text": "1842\n27 de octubre: Se crea la provincia de Valparaíso, compuesta por los departamentos de Valparaíso, Quillota y Casablanca.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 730,
+      "char_end": 923,
+      "text": "1865\nEn el censo nacional de este año se comienza a informar la cifra de extranjeros. Alemanes, ingleses y franceses representan más de la mitad de los 4961 extranjeros residentes en la ciudad.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 925,
+      "char_end": 1028,
+      "text": "1873\nRosario Orrego de Uribe comienza a publicar su novela por entregas, Teresa, en Revista Valparaíso.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1030,
+      "char_end": 1100,
+      "text": "1873\nAparece Revista Valparaíso, dirigida por Rosario Orrego de Uribe.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1102,
+      "char_end": 1227,
+      "text": "1873\n27 de febrero. Se funda la Biblioteca Santiago Severín, primera biblioteca pública del país, en la ciudad de Valparaíso.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1229,
+      "char_end": 1282,
+      "text": "1898\nAparece la última versión de Revista Valparaíso.",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Revista de Valparaíso",
+      "type": "WORK",
+      "forms": [
+        "Revista de Valparaíso",
+        "la primera Revista de Valparaíso",
+        "la segunda Revista de Valparaíso",
+        "la tercera Revista de Valparaíso",
+        "Revista Valparaíso",
+        "la última versión de Revista Valparaíso",
+        "la Revista de Valparaíso",
+        "la primera revista en el país"
+      ],
+      "known_as": null,
+      "description": "Título reutilizado por tres revistas porteñas distintas publicadas en 1842, 1873 y 1898; la primera fue la primera revista del país.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "siglo XIX",
+      "type": "EVENT",
+      "forms": [
+        "el siglo XIX"
+      ],
+      "known_as": null,
+      "description": "Siglo en que Valparaíso cumplió un rol central en la sociedad chilena.",
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "siglo XIX"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso",
+        "Este puerto",
+        "la ciudad",
+        "la ciudad de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno, principal punto de entrada de mercadería, tecnología e ideas progresistas durante el siglo XIX.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Armando de Ramón",
+      "type": "PERSON",
+      "forms": [
+        "El historiador Armando de Ramón"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno que comparó el carácter cosmopolita de Valparaíso con el de Santiago.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile, descrita como ciudad \"esencialmente chilena\" y de tradición católica arraigada.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "siglo XX",
+      "type": "EVENT",
+      "forms": [
+        "el XX"
+      ],
+      "known_as": null,
+      "description": "Siglo cuyo comienzo coincide con el esplendor de Valparaíso según Armando de Ramón.",
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "comienzos del XX"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'siglo XX'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "Piero Castagneto",
+      "type": "PERSON",
+      "forms": [
+        "Castagneto, Piero"
+      ],
+      "known_as": null,
+      "description": "Autor de un bosquejo histórico sobre la prensa en Valparaíso, citado en el documento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "name_not_in_document: 'Piero Castagneto'",
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "Bosquejo histórico de la prensa en Valparaíso (1826-1973)",
+      "type": "WORK",
+      "forms": [
+        "\"Bosquejo histórico de la prensa en Valparaíso (1826-1973)\""
+      ],
+      "known_as": null,
+      "description": "Estudio de Piero Castagneto sobre la prensa porteña, citado como fuente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "El Mercurio de Valparaíso",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio de Valparaíso",
+        "El Mercurio"
+      ],
+      "known_as": null,
+      "description": "Periódico porteño fundado en 1827, el de mayor relevancia entre los medios de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el país"
+      ],
+      "known_as": null,
+      "description": "País cuyo desarrollo del pensamiento ilustrado y campo cultural tuvo en Valparaíso un centro fundamental.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Europa",
+      "type": "PLACE",
+      "forms": [
+        "Europa"
+      ],
+      "known_as": null,
+      "description": "Continente cuyo comercio y novedades seguía la elite intelectual de la primera Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Rosario Orrego de Uribe",
+      "type": "PERSON",
+      "forms": [
+        "Rosario Orrego de Uribe",
+        "la escritora y primera novelista chilena Rosario Orrego de Uribe"
+      ],
+      "known_as": null,
+      "description": "Escritora chilena, considerada la primera novelista del país; dirigió la segunda Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Domingo Faustino Sarmiento",
+      "type": "PERSON",
+      "forms": [
+        "Domingo Faustino Sarmiento"
+      ],
+      "known_as": null,
+      "description": "Intelectual argentino, colaborador de las versiones de Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Juan Bautista Alberdi",
+      "type": "PERSON",
+      "forms": [
+        "Juan Bautista Alberdi"
+      ],
+      "known_as": null,
+      "description": "Intelectual argentino, colaborador de las versiones de Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Diego Barros Arana",
+      "type": "PERSON",
+      "forms": [
+        "Diego Barros Arana"
+      ],
+      "known_as": null,
+      "description": "Historiador chileno ligado a la intelectualidad liberal, colaborador de Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Miguel Luis Amunátegui",
+      "type": "PERSON",
+      "forms": [
+        "Miguel Luis Amunátegui"
+      ],
+      "known_as": null,
+      "description": "Intelectual chileno ligado a las sociedades ilustradas, colaborador de Revista de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "El Telégrafo Mercantil y Político",
+      "type": "WORK",
+      "forms": [
+        "El Telégrafo Mercantil y Político"
+      ],
+      "known_as": null,
+      "description": "Primer periódico publicado en Valparaíso, cuyo primer ejemplar apareció en 1826.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Pedro Félix Vicuña",
+      "type": "PERSON",
+      "forms": [
+        "Pedro Félix Vicuña"
+      ],
+      "known_as": null,
+      "description": "Fundador, junto a Ignacio Silva Medina, de El Mercurio de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Ignacio Silva Medina",
+      "type": "PERSON",
+      "forms": [
+        "Ignacio Silva Medina"
+      ],
+      "known_as": null,
+      "description": "Cofundador de El Mercurio de Valparaíso en 1827.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Librería Española de Valparaíso",
+      "type": "ORG",
+      "forms": [
+        "Librería Española de Valparaíso",
+        "la primera librería de Chile"
+      ],
+      "known_as": null,
+      "description": "Primera librería de Chile, fundada en 1840 por Santos Tornero.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Santos Tornero",
+      "type": "PERSON",
+      "forms": [
+        "Santos Tornero"
+      ],
+      "known_as": null,
+      "description": "Fundador de la Librería Española de Valparaíso.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Vicente Fidel López",
+      "type": "PERSON",
+      "forms": [
+        "Vicente Fidel López"
+      ],
+      "known_as": null,
+      "description": "Intelectual argentino, director de la primera Revista de Valparaíso e iniciador de la polémica del romanticismo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Clasicismo y Romanticismo",
+      "type": "WORK",
+      "forms": [
+        "\"Clasicismo y Romanticismo\""
+      ],
+      "known_as": null,
+      "description": "Artículo publicado por Vicente Fidel López en la Revista de Valparaíso en mayo de 1842, que inició la polémica del romanticismo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "polémica del romanticismo",
+      "type": "EVENT",
+      "forms": [
+        "la polémica del romanticismo"
+      ],
+      "known_as": null,
+      "description": "Debate en prensa iniciado en 1842 a partir del artículo \"Clasicismo y Romanticismo\".",
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1842"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "provincia de Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "la provincia de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "División administrativa creada en 1842, compuesta por los departamentos de Valparaíso, Quillota y Casablanca.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Quillota",
+      "type": "PLACE",
+      "forms": [
+        "Quillota"
+      ],
+      "known_as": null,
+      "description": "Departamento integrado a la provincia de Valparaíso en 1842.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Casablanca",
+      "type": "PLACE",
+      "forms": [
+        "Casablanca"
+      ],
+      "known_as": null,
+      "description": "Departamento integrado a la provincia de Valparaíso en 1842.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Teresa",
+      "type": "WORK",
+      "forms": [
+        "Teresa"
+      ],
+      "known_as": null,
+      "description": "Novela por entregas de Rosario Orrego de Uribe, publicada en Revista Valparaíso desde 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Biblioteca Santiago Severín",
+      "type": "ORG",
+      "forms": [
+        "Biblioteca Santiago Severín",
+        "primera biblioteca pública del país"
+      ],
+      "known_as": null,
+      "description": "Primera biblioteca pública de Chile, fundada en Valparaíso el 27 de febrero de 1873.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e5"
+      ],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "tuvo tres apariciones",
+      "predicate": "tener apariciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "tres apariciones"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "durante el siglo XIX"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 110,
+        "text": "Revista de Valparaíso tuvo tres apariciones durante el siglo XIX, en tres fechas distintas: 1842, 1873 y 1898.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1842"
+      },
+      "confidence": 0.85,
+      "notes": "Primera de las tres fechas mencionadas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 110,
+        "text": "Revista de Valparaíso tuvo tres apariciones durante el siglo XIX, en tres fechas distintas: 1842, 1873 y 1898.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.85,
+      "notes": "Segunda de las tres fechas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 110,
+        "text": "Revista de Valparaíso tuvo tres apariciones durante el siglo XIX, en tres fechas distintas: 1842, 1873 y 1898.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1898"
+      },
+      "confidence": 0.85,
+      "notes": "Tercera de las tres fechas.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 110,
+        "text": "Revista de Valparaíso tuvo tres apariciones durante el siglo XIX, en tres fechas distintas: 1842, 1873 y 1898.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cumplió",
+      "predicate": "cumplir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el significativo rol"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "durante el siglo XIX"
+      },
+      "confidence": 0.7,
+      "notes": "El rol de Valparaíso en la sociedad chilena; valoración general, se extrae con baja confianza.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 294,
+        "char_end": 445,
+        "text": "La utilización de este nombre en tres ocasiones se explica por el significativo rol que cumplió Valparaíso durante el siglo XIX en la sociedad chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el principal punto de entrada de mercadería y tecnología"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El período se acota por el contexto del siglo XIX.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 446,
+        "char_end": 667,
+        "text": "Este puerto fue el principal punto de entrada de mercadería y tecnología, y también el principal acceso de ideas progresistas que se renovaban con más rapidez que el que podía ser procesado por los medios de comunicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "el principal acceso de ideas progresistas"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 446,
+        "char_end": 667,
+        "text": "Este puerto fue el principal punto de entrada de mercadería y tecnología, y también el principal acceso de ideas progresistas que se renovaban con más rapidez que el que podía ser procesado por los medios de comunicación.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue",
+      "predicate": "ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una ciudad fundamental para el desarrollo del pensamiento ilustrado"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Valoración, se extrae con moderada confianza.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 668,
+        "char_end": 814,
+        "text": "Por tal motivo, Valparaíso fue una ciudad fundamental para el desarrollo del pensamiento ilustrado, de la discusión política y del campo cultural.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sostiene",
+      "predicate": "sostener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "hacia fines del siglo XIX y comienzos del XX, en plena época de esplendor, Valparaíso era más cosmopolita y tolerante en sus tradiciones que Santiago"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Subordinada de lo dicho como objeto, sin la conjunción.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 930,
+        "char_end": 1206,
+        "text": "El historiador Armando de Ramón sostiene que hacia fines del siglo XIX y comienzos del XX, en plena época de esplendor, Valparaíso era más cosmopolita y tolerante en sus tradiciones que Santiago, ciudad \"esencialmente chilena\" y con una tradición católica más arraigada (133).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aportaban al progreso y desarrollo de Valparaíso",
+      "predicate": "aportar el progreso y desarrollo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la gran cantidad de extranjeros residentes"
+        },
+        {
+          "role": "a",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'el progreso y desarrollo de Valparaíso' contiene la entidad e3, por eso el sustantivo pasa al predicado y Valparaíso queda como argumento con su marcador. El sujeto es un literal porque no es entidad. El tiempo se acota por el contexto del siglo XIX. La parte 'se ve reflejado y potenciado' es una valoración y no se extrae.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1207,
+        "char_end": 1357,
+        "text": "El rasgo cosmopolita se ve reflejado y potenciado por la gran cantidad de extranjeros residentes que aportaban al progreso y desarrollo de Valparaíso.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "suman",
+      "predicate": "sumar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los extranjeros"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "7664"
+        }
+      ],
+      "time": {
+        "value": "1885",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1885"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1358,
+        "char_end": 1466,
+        "text": "Tanto así que, en el año 1885, en una ciudad que contaba con 115.147 habitantes, los extranjeros suman 7664.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "dan \"cuenta del devenir de Valparaíso, desde hace casi dos siglos\"",
+      "predicate": "dar cuenta del devenir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los medios escritos y de diferente naturaleza"
+        },
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'el devenir de Valparaíso' contiene la entidad e3; el sustantivo pasa al predicado y Valparaíso queda como argumento con su marcador. El sujeto es un literal. La comparación con El Mercurio ('Ninguno con la relevancia de El Mercurio') es una valoración sin hecho extraíble; la cita es de Castagneto (referencia bibliográfica).",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1716,
+        "char_end": 1946,
+        "text": "Ninguno con la relevancia de El Mercurio, pero son muchos los medios escritos y de diferente naturaleza que dan \"cuenta del devenir de Valparaíso, desde hace casi dos siglos\" (Ibíd.), muchos de ellos con clara intención literaria.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apareció",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1842"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1948,
+        "char_end": 2072,
+        "text": "Así, en el año 1842 apareció la primera Revista de Valparaíso, cuya importancia radicó en ser la primera revista en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "radicó en ser",
+      "predicate": "radicar en ser",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1842"
+      },
+      "confidence": 0.7,
+      "notes": "Su importancia radicó en ser la primera revista en el país; 'el país' es forma de Chile.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1948,
+        "char_end": 2072,
+        "text": "Así, en el año 1842 apareció la primera Revista de Valparaíso, cuya importancia radicó en ser la primera revista en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "proyectó",
+      "predicate": "proyectar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una elite intelectual"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una mirada conservadora y pendiente de lo que sucedía en el comercio"
+        },
+        {
+          "role": "en",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto es elidido; 'En sus páginas' remite a la primera Revista de Valparaíso (unidad 11), de ahí la fecha. 'una elite intelectual' no es entidad (descripción genérica).",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2073,
+        "char_end": 2252,
+        "text": "En sus páginas, una elite intelectual proyectó una mirada conservadora y pendiente de lo que sucedía en el comercio en Europa y en los cambios que experimenta la sociedad chilena.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo como figura central a",
+      "predicate": "tener como figura central",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en el año 1873"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2253,
+        "char_end": 2419,
+        "text": "Por su parte, la segunda Revista de Valparaíso, publicada en el año 1873, tuvo como figura central a la escritora y primera novelista chilena Rosario Orrego de Uribe.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apareció",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hacia 1898"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2420,
+        "char_end": 2570,
+        "text": "Finalmente, la tercera Revista de Valparaíso apareció hacia 1898, con un espíritu más magazinesco y con un impacto social, político y literario menor.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publicaron",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842/1898",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Colaboradores coordinados que comparten todo lo demás: una sola afirmación. El rango se acota por las tres apariciones de la revista.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2572,
+        "char_end": 3009,
+        "text": "Entre los colaboradores que publicaron en las tres versiones de Revista Valparaíso destacan escritores ligados a las sociedades ilustradas y a la intelectualidad liberal, tales como Domingo Faustino Sarmiento, Juan Bautista Alberdi, Diego Barros Arana, Miguel Luis Amunátegui, así como a otros intelectuales que experimentaban con variedad de géneros como la crónica sobre temas económicos, de relevancia urbana y la escritura de poesía.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1826",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1826"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; pasiva sin agente, la obra publicada es el objeto.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 88,
+        "text": "1826\nPublicación en Valparaíso del primer ejemplar de El Telégrafo Mercantil y Político.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza a circular",
+      "predicate": "circular",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1827",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1827"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 90,
+        "char_end": 196,
+        "text": "1827\nComienza a circular El Mercurio de Valparaíso, fundado por Pedro Félix Vicuña e Ignacio Silva Medina.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundado",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mención de paso en una relativa; la entrada no fecha la fundación.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 90,
+        "char_end": 196,
+        "text": "1827\nComienza a circular El Mercurio de Valparaíso, fundado por Pedro Félix Vicuña e Ignacio Silva Medina.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se instala",
+      "predicate": "instalar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1840"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se' sin agente.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 198,
+        "char_end": 304,
+        "text": "1840\nSe instala la primera librería de Chile, Librería Española de Valparaíso, fundada por Santos Tornero.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundada",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mención de paso en una aposición.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 198,
+        "char_end": 304,
+        "text": "1840\nSe instala la primera librería de Chile, Librería Española de Valparaíso, fundada por Santos Tornero.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-02",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 Febrero"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 306,
+        "char_end": 407,
+        "text": "1842\nFebrero. Aparece el primer número de la Revista de Valparaíso, dirigida por Vicente Fidel López.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dirigida",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mención de paso en una relativa; acotado por la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 306,
+        "char_end": 407,
+        "text": "1842\nFebrero. Aparece el primer número de la Revista de Valparaíso, dirigida por Vicente Fidel López.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-05",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 Mayo"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 601,
+        "text": "1842\nMayo. Vicente Fidel López publica en la Revista de Valparaíso el artículo \"Clasicismo y Romanticismo\", con el que se inicia el debate en prensa conocido como la polémica del romanticismo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se inicia",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-05",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con 'se' sin agente; el debate se inicia con el artículo, en la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 409,
+        "char_end": 601,
+        "text": "1842\nMayo. Vicente Fidel López publica en la Revista de Valparaíso el artículo \"Clasicismo y Romanticismo\", con el que se inicia el debate en prensa conocido como la polémica del romanticismo.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se crea",
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-10-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1842 27 de octubre"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se' sin agente.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 603,
+        "char_end": 728,
+        "text": "1842\n27 de octubre: Se crea la provincia de Valparaíso, compuesta por los departamentos de Valparaíso, Quillota y Casablanca.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "compuesta",
+      "predicate": "estar compuesta",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1842-10-27",
+        "kind": "date",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Aposición de paso; 'los departamentos de' se resuelve con los tres lugares.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 603,
+        "char_end": 728,
+        "text": "1842\n27 de octubre: Se crea la provincia de Valparaíso, compuesta por los departamentos de Valparaíso, Quillota y Casablanca.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "representan",
+      "predicate": "residir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Alemanes, ingleses y franceses"
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1865",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1865"
+      },
+      "confidence": 0.6,
+      "notes": "La primera oración no tiene participante que sea entidad y no se extrae; de la segunda se extrae la residencia de los extranjeros en la ciudad.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 730,
+        "char_end": 923,
+        "text": "1865\nEn el censo nacional de este año se comienza a informar la cifra de extranjeros. Alemanes, ingleses y franceses representan más de la mitad de los 4961 extranjeros residentes en la ciudad.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comienza a publicar",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.95,
+      "notes": "'comienza a' se omite; 'su novela' se resuelve como Teresa.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 925,
+        "char_end": 1028,
+        "text": "1873\nRosario Orrego de Uribe comienza a publicar su novela por entregas, Teresa, en Revista Valparaíso.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1873"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1030,
+        "char_end": 1100,
+        "text": "1873\nAparece Revista Valparaíso, dirigida por Rosario Orrego de Uribe.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "dirigida",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Mención de paso en una relativa; acotado por la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1030,
+        "char_end": 1100,
+        "text": "1873\nAparece Revista Valparaíso, dirigida por Rosario Orrego de Uribe.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1873-02-27",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "1873 27 de febrero"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se' sin agente.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1102,
+        "char_end": 1227,
+        "text": "1873\n27 de febrero. Se funda la Biblioteca Santiago Severín, primera biblioteca pública del país, en la ciudad de Valparaíso.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparece",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1898",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1898"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1229,
+        "char_end": 1282,
+        "text": "1898\nAparece la última versión de Revista Valparaíso.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 27,
+    "answered": 27,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      7
+    ]
+  }
+}

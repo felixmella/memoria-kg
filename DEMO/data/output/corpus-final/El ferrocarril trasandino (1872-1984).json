@@ -1,0 +1,2554 @@
+{
+  "source": {
+    "doc_id": "El ferrocarril trasandino (1872-1984)",
+    "article_id": "El ferrocarril trasandino (1872-1984)",
+    "title": "El ferrocarril trasandino (1872-1984)",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-100607.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "El ferrocarril trasandino (1872-1984)",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 21,
+        "n_chars": 3350,
+        "text_sha1": "02edef58b8b9ae0e9f5bd70232fc1249d186759a"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "El ferrocarril trasandino (1872-1984)_Chronology",
+        "unit_kind": "block",
+        "first_unit": 21,
+        "n_units": 15,
+        "n_chars": 1402,
+        "text_sha1": "3dcc843e43d6c81c5bd5563117e0fd1c9e406ab9"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T20:24:17+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 36,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "El ferrocarril trasandino (1872-1984)",
+      "document_digest": "dd65ef3f7e3b",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "2f4b7c4bdbaf96219eb5f3b70864a8cf",
+    "failures": [
+      {
+        "units": [
+          15
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'llevo a los gobiernos de ambos países a estatizar'\n{\"unit\": 15, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"llevo a los gobiernos de ambos países a estatizar\", \"predicate\": \"llevar a estatizar\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"los gobiernos de ambos países\"}, {\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1934/1944\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"La situación que llevó a la estatización es la descrita en la unidad anterior; el rango se acota por el contexto.\"}, {\"predicate_text\": \"realizar\", \"predicate\": \"realizar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los gobiernos de ambos países\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las inversiones necesarias\"}], \"time\": {\"value\": \"1934/1944\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Sujeto elidido en la coordinación con 'estatizar'.\"}, {\"predicate_text\": \"volver a ponerlo en operación\", \"predicate\": \"poner en operación\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1944\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1944\"}, \"confidence\": 0.85, \"notes\": \"'lo' es el ferrocarril trasandino.\"}]}"
+      },
+      {
+        "units": [
+          17
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'el servicio de carga'\n{\"unit\": 17, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"tensó\", \"predicate\": \"tensar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e13\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las relaciones diplomáticas entre las naciones vecinas\"}], \"time\": {\"value\": \"1978\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"a partir de 1978\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"afectando\", \"predicate\": \"afectar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e13\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las operaciones\"}], \"time\": {\"value\": \"1978/1979\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4: 'las operaciones del ferrocarril' se descompone; el afectado es el ferrocarril trasandino.\"}, {\"predicate_text\": \"se clausuró\", \"predicate\": \"clausurar\", \"args\": [{\"role\": \"objeto\", \"entity\": null, \"literal\": \"el servicio de pasajeros\"}], \"time\": {\"value\": \"1979\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1979\"}, \"confidence\": 0.9, \"notes\": \"Pasiva con 'se' sin agente; el servicio es el del ferrocarril trasandino.\"}, {\"predicate_text\": \"sobreviviendo\", \"predicate\": \"sobrevivir\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"el servicio de carga\"}], \"time\": {\"value\": \"1979/1984\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": \"hasta 1984\"}, \"confidence\": 0.7, \"notes\": \"'el de carga' se resuelve como el servicio de carga del ferrocarril.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "prompt_tokens": 3316,
+        "cached_tokens": 0,
+        "completion_tokens": 1435,
+        "cost": 0.00072894,
+        "entities": 17,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 6387,
+        "cached_tokens": 0,
+        "completion_tokens": 4872,
+        "cost": 0.00203643,
+        "entities": 0,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 6378,
+        "cached_tokens": 6144,
+        "completion_tokens": 4297,
+        "cost": 0.0014207520000000002,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "prompt_tokens": 6396,
+        "cached_tokens": 6144,
+        "completion_tokens": 2275,
+        "cost": 0.000815772,
+        "entities": 0,
+        "statements": 17,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          15,
+          17
+        ],
+        "prompt_tokens": 6357,
+        "cached_tokens": 6144,
+        "completion_tokens": 2505,
+        "cost": 0.0008812620000000001,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 67,
+      "text": "En el siglo XIX el ferrocarril fue símbolo de progreso en el mundo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 68,
+      "char_end": 293,
+      "text": "Los países sudamericanos, conscientes de este adelanto tecnológico, procedieron a construir líneas férreas para comunicar sus ciudades, los centros productivos y los puertos, facilitando el transporte de pasajeros y de carga.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 294,
+      "char_end": 453,
+      "text": "En la medida que avanzaron las redes ferroviarias, resultó evidente la posibilidad que ofrecía el ferrocarril para comunicar e integrar a las naciones vecinas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 455,
+      "char_end": 727,
+      "text": "El proyecto más emblemático de este periodo fue el del ferrocarril trasandino, proyectado para conectar las redes ferroviarias de Chile con las argentinas a través de una línea férrea que atravesaría la Cordillera de los Andes, uniendo el Océano Pacífico con el Atlántico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 728,
+      "char_end": 832,
+      "text": "La idea de construir un ferrocarril trasandino sedujo a líderes políticos y empresarios de ambos países.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 833,
+      "char_end": 952,
+      "text": "Así, se impuso el proyecto presentado por los hermanos Clark a los gobiernos de Argentina y Chile a principios de 1870.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 953,
+      "char_end": 1076,
+      "text": "Se trataba de la construcción de una línea que uniría la ciudad chilena de Los Andes con la ciudad de Mendoza en Argentina.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1078,
+      "char_end": 1344,
+      "text": "Una vez obtenida la concesión para la construcción y explotación del ferrocarril trasandino, los hermanos Clark tuvieron que enfrentar numerosos inconvenientes, los que retardaron los inicios de las obras hasta 1887 por el lado argentino, y 1889 por el lado chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1345,
+      "char_end": 1532,
+      "text": "Su construcción fue una verdadera epopeya, tanto por las dificultades que ofrecía la cordillera, como por los problemas de financiamiento y trastornos políticos ocurridos en ambos países.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1533,
+      "char_end": 1649,
+      "text": "Sin embargo, la obra continuó su marcha, siendo inaugurada para el centenario de ambas repúblicas, en abril de 1910.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1651,
+      "char_end": 1788,
+      "text": "Las operaciones del ferrocarril trasandino fueron realizadas por dos empresas privadas distintas: una del lado argentino, denominada F.C.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1789,
+      "char_end": 1919,
+      "text": "Pacífico, y otra del chileno, The Chilean Trasandine Railway Company, lo cual hizo muy engorrosa su administración y rentabilidad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1920,
+      "char_end": 2187,
+      "text": "A pesar de ello, desde el punto de vista del transporte de carga y el tránsito de pasajeros, fue un éxito, pues se estimó que en sus primeras dos décadas de operaciones tuvo un promedio anual de 100.000 pasajeros y una carga total de aproximadamente 25.000 toneladas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2189,
+      "char_end": 2264,
+      "text": "Tan auspicioso desarrollo se vería frustrado al comenzar la década de 1930.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2265,
+      "char_end": 2581,
+      "text": "Además de las dificultades financieras derivadas de las Gran Depresión, que disminuyó el transporte de carga y pasajeros, un aluvión en el lado argentino destruyó la infraestructura del ferrocarril en 1934, volviéndolo intransitable por más de diez años, ante la falta de inversiones de los administradores privados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2582,
+      "char_end": 2743,
+      "text": "Esta situación llevó a los gobiernos de ambos países a estatizar el ferrocarril y realizar las inversiones necesarias para volver a ponerlo en operación en 1944.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2745,
+      "char_end": 2878,
+      "text": "Bajo la administración estatal el ferrocarril trasandino modernizó su infraestructura y reanudó sus operaciones de carga y pasajeros.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2879,
+      "char_end": 3145,
+      "text": "Sin embargo, a partir de 1978 el conflicto del Beagle tensó las relaciones diplomáticas entre las naciones vecinas, afectando las operaciones del ferrocarril hasta tal punto que en 1979 se clausuró el servicio de pasajeros, sobreviviendo solo el de carga hasta 1984.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3146,
+      "char_end": 3232,
+      "text": "Durante este año, un alud ocurrido en el lado chileno destruyó parte de la vía férrea.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3233,
+      "char_end": 3330,
+      "text": "Desde entonces el ferrocarril trasandino no ha reanudado su funcionamiento y continúa paralizado.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3332,
+      "char_end": 3349,
+      "text": "tren, transportes",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 80,
+      "text": "1872\nEl Congreso argentino aprueba la construcción de un ferrocarril trasandino.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 82,
+      "char_end": 195,
+      "text": "1874\nEl Estado de Chile entrega a los hermanos Clark la concesión para la construcción del ferrocarril trasandino",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 197,
+      "char_end": 289,
+      "text": "1887\nSe inician las obras de construcción de la sección argentina del ferrocarril trasandino",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 291,
+      "char_end": 382,
+      "text": "1889\nSe inician las obras de construcción de la sección chilena del ferrocarril trasandino.",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 384,
+      "char_end": 501,
+      "text": "1910\nSe completa la construcción del ferrocarril trasandino, quedando unidos los puertos de Buenos Aires y Valparaíso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 503,
+      "char_end": 627,
+      "text": "1910\nSe inaugura el túnel de Las Cuevas-Caracoles del Ferrocarril Trasandino a 3.200 metros de altura sobre el nivel del mar",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 629,
+      "char_end": 724,
+      "text": "1923\nComienza la administración unificada del Ferrocarril Trasandino que se prolonga hasta 1932",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 726,
+      "char_end": 867,
+      "text": "1934\nUn aluvión cordillerano del lado argentino destruye varios kilómetros de vías férreas y paraliza el Ferrocarril Trasandino por diez años",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 869,
+      "char_end": 958,
+      "text": "1939\nLa sección argentina del Ferrocarril Trasandino pasa a manos del Estado de Argentina",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 960,
+      "char_end": 1055,
+      "text": "1942\nLa sección chilena del Ferrocarril Trasandino comienza a operar con locomotoras eléctricas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1057,
+      "char_end": 1114,
+      "text": "1944\nSe reinaugura el servicio del Ferrocarril Trasandino",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1116,
+      "char_end": 1199,
+      "text": "1944\nla sección chilena del Ferrocarril Trasandino pasa a manos del Estado de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1201,
+      "char_end": 1292,
+      "text": "1964\nLa sección chilena del Ferrocarril Trasandino comienza a operar con locomotoras diesel",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1294,
+      "char_end": 1362,
+      "text": "1979\nSe clausura el servicio de pasajeros del Ferrocarril Trasandino",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1364,
+      "char_end": 1401,
+      "text": "1984\nSe clausura el servicio de carga",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "ferrocarril trasandino",
+      "type": "EVENT",
+      "forms": [
+        "el ferrocarril trasandino",
+        "un ferrocarril trasandino",
+        "el Ferrocarril Trasandino",
+        "el ferrocarril"
+      ],
+      "known_as": null,
+      "description": "Línea férrea que conectó Chile y Argentina a través de la Cordillera de los Andes, construida entre 1887 y 1910 y operativa hasta 1984.",
+      "time": {
+        "value": "1872/1984",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Cordillera de los Andes",
+      "type": "PLACE",
+      "forms": [
+        "la Cordillera de los Andes",
+        "la cordillera",
+        "la cordillera"
+      ],
+      "known_as": null,
+      "description": "Cordillera que atraviesa el ferrocarril trasandino entre Chile y Argentina.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Océano Pacífico",
+      "type": "PLACE",
+      "forms": [
+        "el Océano Pacífico"
+      ],
+      "known_as": null,
+      "description": "Océano que el ferrocarril unía por el lado chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Atlántico",
+      "type": "PLACE",
+      "forms": [
+        "el Atlántico"
+      ],
+      "known_as": null,
+      "description": "Océano que el ferrocarril unía por el lado argentino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "hermanos Clark",
+      "type": "PERSON",
+      "forms": [
+        "los hermanos Clark",
+        "los hermanos Clark"
+      ],
+      "known_as": null,
+      "description": "Empresarios que presentaron el proyecto del ferrocarril trasandino y obtuvieron su concesión.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el chileno",
+        "el Estado de Chile",
+        "el lado chileno"
+      ],
+      "known_as": null,
+      "description": "País sudamericano, uno de los dos que construyeron el ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Argentina",
+      "type": "PLACE",
+      "forms": [
+        "Argentina",
+        "las argentinas",
+        "el argentino",
+        "el Estado de Argentina",
+        "el lado argentino"
+      ],
+      "known_as": null,
+      "description": "País sudamericano, uno de los dos que construyeron el ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Los Andes",
+      "type": "PLACE",
+      "forms": [
+        "la ciudad chilena de Los Andes"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena, punto de partida chileno de la línea del ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "Mendoza",
+      "type": "PLACE",
+      "forms": [
+        "la ciudad de Mendoza"
+      ],
+      "known_as": null,
+      "description": "Ciudad argentina unida a Los Andes por el ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "F.C. Pacífico",
+      "type": "ORG",
+      "forms": [
+        "F.C. Pacífico",
+        "una del lado argentino"
+      ],
+      "known_as": null,
+      "description": "Empresa privada argentina que operó el ferrocarril trasandino en el lado argentino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "The Chilean Trasandine Railway Company",
+      "type": "ORG",
+      "forms": [
+        "The Chilean Trasandine Railway Company",
+        "otra del chileno"
+      ],
+      "known_as": null,
+      "description": "Empresa privada chilena que operó el ferrocarril trasandino en el lado chileno.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Gran Depresión",
+      "type": "EVENT",
+      "forms": [
+        "la Gran Depresión"
+      ],
+      "known_as": null,
+      "description": "Crisis económica mundial iniciada en 1929 que afectó el transporte del ferrocarril trasandino.",
+      "time": {
+        "value": "1929/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "conflicto del Beagle",
+      "type": "EVENT",
+      "forms": [
+        "el conflicto del Beagle"
+      ],
+      "known_as": null,
+      "description": "Conflicto diplomático entre Chile y Argentina a partir de 1978 que afectó las operaciones del ferrocarril.",
+      "time": {
+        "value": "1978/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Congreso argentino",
+      "type": "ORG",
+      "forms": [
+        "El Congreso argentino"
+      ],
+      "known_as": null,
+      "description": "Poder legislativo de Argentina que en 1872 aprobó la construcción del ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "túnel de Las Cuevas-Caracoles",
+      "type": "PLACE",
+      "forms": [
+        "el túnel de Las Cuevas-Caracoles"
+      ],
+      "known_as": null,
+      "description": "Túnel del Ferrocarril Trasandino inaugurado en 1910 a 3.200 metros de altura.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Puerto argentino unido a Valparaíso por el ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno unido a Buenos Aires por el ferrocarril trasandino.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "proyectado para conectar",
+      "predicate": "proyectar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "conectar las redes ferroviarias"
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva sin agente; 'de este periodo' remite al siglo XIX de la unidad 0.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 455,
+        "char_end": 727,
+        "text": "El proyecto más emblemático de este periodo fue el del ferrocarril trasandino, proyectado para conectar las redes ferroviarias de Chile con las argentinas a través de una línea férrea que atravesaría la Cordillera de los Andes, uniendo el Océano Pacífico con el Atlántico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "uniendo",
+      "predicate": "unir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El sujeto elidido del gerundio es el ferrocarril trasandino.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 455,
+        "char_end": 727,
+        "text": "El proyecto más emblemático de este periodo fue el del ferrocarril trasandino, proyectado para conectar las redes ferroviarias de Chile con las argentinas a través de una línea férrea que atravesaría la Cordillera de los Andes, uniendo el Océano Pacífico con el Atlántico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sedujo",
+      "predicate": "seducir con la idea de construir",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "líderes políticos"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "empresarios"
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4: el sustantivo 'la idea de construir' pasa al predicado; 'ambos países' son Chile y Argentina.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 728,
+        "char_end": 832,
+        "text": "La idea de construir un ferrocarril trasandino sedujo a líderes políticos y empresarios de ambos países.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se impuso el proyecto",
+      "predicate": "imponerse el proyecto",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "a principios de 1870"
+      },
+      "confidence": 0.8,
+      "notes": "'El proyecto' es el del ferrocarril trasandino.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 833,
+        "char_end": 952,
+        "text": "Así, se impuso el proyecto presentado por los hermanos Clark a los gobiernos de Argentina y Chile a principios de 1870.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presentado",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "a principios de 1870"
+      },
+      "confidence": 0.85,
+      "notes": "'Los gobiernos de Argentina y Chile' resuelto a los países.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 833,
+        "char_end": 952,
+        "text": "Así, se impuso el proyecto presentado por los hermanos Clark a los gobiernos de Argentina y Chile a principios de 1870.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se trataba de",
+      "predicate": "tratarse de la construcción de una línea",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Se refiere al proyecto impuesto en la unidad anterior.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 953,
+        "char_end": 1076,
+        "text": "Se trataba de la construcción de una línea que uniría la ciudad chilena de Los Andes con la ciudad de Mendoza en Argentina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "uniría",
+      "predicate": "unir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una línea"
+        },
+        {
+          "role": "objeto",
+          "entity": "e8",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho proyectado, no ocurrido; el tiempo se acota entre el proyecto y la inauguración.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 953,
+        "char_end": 1076,
+        "text": "Se trataba de la construcción de una línea que uniría la ciudad chilena de Los Andes con la ciudad de Mendoza en Argentina.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obtenida",
+      "predicate": "obtener la concesión",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4; la concesión fue entregada en 1874 según la cronología [22].",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1078,
+        "char_end": 1344,
+        "text": "Una vez obtenida la concesión para la construcción y explotación del ferrocarril trasandino, los hermanos Clark tuvieron que enfrentar numerosos inconvenientes, los que retardaron los inicios de las obras hasta 1887 por el lado argentino, y 1889 por el lado chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvieron que enfrentar",
+      "predicate": "enfrentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "numerosos inconvenientes"
+        }
+      ],
+      "time": {
+        "value": "1874/1889",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "'tuvieron que' se omite; el lapso se acota entre la concesión y el inicio de las obras.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1078,
+        "char_end": 1344,
+        "text": "Una vez obtenida la concesión para la construcción y explotación del ferrocarril trasandino, los hermanos Clark tuvieron que enfrentar numerosos inconvenientes, los que retardaron los inicios de las obras hasta 1887 por el lado argentino, y 1889 por el lado chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "retardaron",
+      "predicate": "retardar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "numerosos inconvenientes"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los inicios de las obras"
+        },
+        {
+          "role": "hasta",
+          "entity": null,
+          "literal": "1887"
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hasta 1887"
+      },
+      "confidence": 0.85,
+      "notes": "'el lado argentino' es forma de e7.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1078,
+        "char_end": 1344,
+        "text": "Una vez obtenida la concesión para la construcción y explotación del ferrocarril trasandino, los hermanos Clark tuvieron que enfrentar numerosos inconvenientes, los que retardaron los inicios de las obras hasta 1887 por el lado argentino, y 1889 por el lado chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "retardaron",
+      "predicate": "retardar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "numerosos inconvenientes"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los inicios de las obras"
+        },
+        {
+          "role": "hasta",
+          "entity": null,
+          "literal": "1889"
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1889"
+      },
+      "confidence": 0.85,
+      "notes": "Fechas y lados distintos: afirmación separada; 'el lado chileno' es forma de e6.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1078,
+        "char_end": 1344,
+        "text": "Una vez obtenida la concesión para la construcción y explotación del ferrocarril trasandino, los hermanos Clark tuvieron que enfrentar numerosos inconvenientes, los que retardaron los inicios de las obras hasta 1887 por el lado argentino, y 1889 por el lado chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuó",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su marcha"
+        }
+      ],
+      "time": {
+        "value": "1887/1910",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "'La obra' es el ferrocarril trasandino; lapso de construcción.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1533,
+        "char_end": 1649,
+        "text": "Sin embargo, la obra continuó su marcha, siendo inaugurada para el centenario de ambas repúblicas, en abril de 1910.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "siendo inaugurada",
+      "predicate": "inaugurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "el centenario de ambas repúblicas"
+        }
+      ],
+      "time": {
+        "value": "1910-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "en abril de 1910"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente.",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1533,
+        "char_end": 1649,
+        "text": "Sin embargo, la obra continuó su marcha, siendo inaugurada para el centenario de ambas repúblicas, en abril de 1910.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fueron realizadas",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e10",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las operaciones"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Las dos empresas coordinadas comparten el hecho; la segunda ('otra del chileno, The Chilean Trasandine Railway Company') se nombra en la unidad 11 pero el predicado está aquí.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1651,
+        "char_end": 1788,
+        "text": "Las operaciones del ferrocarril trasandino fueron realizadas por dos empresas privadas distintas: una del lado argentino, denominada F.C.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tuvo",
+      "predicate": "tener",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "un promedio anual de 100.000 pasajeros"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "una carga total de aproximadamente 25.000 toneladas"
+        }
+      ],
+      "time": {
+        "value": "1910/1930",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "en sus primeras dos décadas de operaciones"
+      },
+      "confidence": 0.8,
+      "notes": "El sujeto elidido es el ferrocarril trasandino; el rango se calcula desde su inauguración en 1910.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1920,
+        "char_end": 2187,
+        "text": "A pesar de ello, desde el punto de vista del transporte de carga y el tránsito de pasajeros, fue un éxito, pues se estimó que en sus primeras dos décadas de operaciones tuvo un promedio anual de 100.000 pasajeros y una carga total de aproximadamente 25.000 toneladas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disminuyó",
+      "predicate": "disminuir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el transporte de carga y pasajeros"
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La Gran Depresión es la que disminuyó el transporte, en una relativa explicativa.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2265,
+        "char_end": 2581,
+        "text": "Además de las dificultades financieras derivadas de las Gran Depresión, que disminuyó el transporte de carga y pasajeros, un aluvión en el lado argentino destruyó la infraestructura del ferrocarril en 1934, volviéndolo intransitable por más de diez años, ante la falta de inversiones de los administradores privados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruyó",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un aluvión"
+        },
+        {
+          "role": "en",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la infraestructura"
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1934"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: 'la infraestructura del ferrocarril' se descompone; el aluvión ocurrió en el lado argentino (e7).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2265,
+        "char_end": 2581,
+        "text": "Además de las dificultades financieras derivadas de las Gran Depresión, que disminuyó el transporte de carga y pasajeros, un aluvión en el lado argentino destruyó la infraestructura del ferrocarril en 1934, volviéndolo intransitable por más de diez años, ante la falta de inversiones de los administradores privados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "volviéndolo intransitable",
+      "predicate": "volver intransitable",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "intransitable"
+        }
+      ],
+      "time": {
+        "value": "1934/1944",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "por más de diez años"
+      },
+      "confidence": 0.75,
+      "notes": "'lo' es el ferrocarril trasandino; el rango se acota por la destrucción de 1934 y la reposición en operación en 1944.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2265,
+        "char_end": 2581,
+        "text": "Además de las dificultades financieras derivadas de las Gran Depresión, que disminuyó el transporte de carga y pasajeros, un aluvión en el lado argentino destruyó la infraestructura del ferrocarril en 1934, volviéndolo intransitable por más de diez años, ante la falta de inversiones de los administradores privados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a estatizar el ferrocarril",
+      "predicate": "estatizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934/1944",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La unidad dice que la situación llevó a los gobiernos de ambos países a estatizar el ferrocarril; se extrae la estatización como hecho realizado, separado por país. El rango se acota entre el aluvión de 1934 y la reposición en operación de 1944.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2582,
+        "char_end": 2743,
+        "text": "Esta situación llevó a los gobiernos de ambos países a estatizar el ferrocarril y realizar las inversiones necesarias para volver a ponerlo en operación en 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a estatizar el ferrocarril",
+      "predicate": "estatizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934/1944",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Igual que la anterior, para el lado chileno; la cronología [32] confirma la estatización chilena en 1944.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2582,
+        "char_end": 2743,
+        "text": "Esta situación llevó a los gobiernos de ambos países a estatizar el ferrocarril y realizar las inversiones necesarias para volver a ponerlo en operación en 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "volver a ponerlo en operación",
+      "predicate": "poner en operación",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1944"
+      },
+      "confidence": 0.85,
+      "notes": "Los gobiernos de ambos países, elididos como sujetos, se resuelven con las entidades de Chile y Argentina.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2582,
+        "char_end": 2743,
+        "text": "Esta situación llevó a los gobiernos de ambos países a estatizar el ferrocarril y realizar las inversiones necesarias para volver a ponerlo en operación en 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "volver a ponerlo en operación",
+      "predicate": "poner en operación",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1944"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2582,
+        "char_end": 2743,
+        "text": "Esta situación llevó a los gobiernos de ambos países a estatizar el ferrocarril y realizar las inversiones necesarias para volver a ponerlo en operación en 1944.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "modernizó",
+      "predicate": "modernizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su infraestructura"
+        }
+      ],
+      "time": {
+        "value": "1944/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Bajo la administración estatal"
+      },
+      "confidence": 0.8,
+      "notes": "La administración estatal comienza en 1944 según la cronología.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2745,
+        "char_end": 2878,
+        "text": "Bajo la administración estatal el ferrocarril trasandino modernizó su infraestructura y reanudó sus operaciones de carga y pasajeros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "reanudó",
+      "predicate": "reanudar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "sus operaciones de carga y pasajeros"
+        }
+      ],
+      "time": {
+        "value": "1944/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Bajo la administración estatal"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 2745,
+        "char_end": 2878,
+        "text": "Bajo la administración estatal el ferrocarril trasandino modernizó su infraestructura y reanudó sus operaciones de carga y pasajeros.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tensó",
+      "predicate": "tensar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1978",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "a partir de 1978"
+      },
+      "confidence": 0.9,
+      "notes": "\"las naciones vecinas\" se resuelve como Chile y Argentina; el objeto directo \"las relaciones diplomáticas\" no contiene entidades y queda implícito en el predicado.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2879,
+        "char_end": 3145,
+        "text": "Sin embargo, a partir de 1978 el conflicto del Beagle tensó las relaciones diplomáticas entre las naciones vecinas, afectando las operaciones del ferrocarril hasta tal punto que en 1979 se clausuró el servicio de pasajeros, sobreviviendo solo el de carga hasta 1984.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "afectando",
+      "predicate": "afectar las operaciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1978/1979",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Gerundio del conflicto del Beagle; por la regla 4 el sustantivo \"operaciones\" pasa al predicado y el ferrocarril lleva de. El rango se acota entre 1978 y la clausura de 1979.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2879,
+        "char_end": 3145,
+        "text": "Sin embargo, a partir de 1978 el conflicto del Beagle tensó las relaciones diplomáticas entre las naciones vecinas, afectando las operaciones del ferrocarril hasta tal punto que en 1979 se clausuró el servicio de pasajeros, sobreviviendo solo el de carga hasta 1984.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se clausuró",
+      "predicate": "clausurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el servicio de pasajeros"
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1979"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con \"se\" sin agente: nadie es sujeto y el servicio clausurado es el objeto.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2879,
+        "char_end": 3145,
+        "text": "Sin embargo, a partir de 1978 el conflicto del Beagle tensó las relaciones diplomáticas entre las naciones vecinas, afectando las operaciones del ferrocarril hasta tal punto que en 1979 se clausuró el servicio de pasajeros, sobreviviendo solo el de carga hasta 1984.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "sobreviviendo",
+      "predicate": "sobrevivir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el de carga"
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "hasta 1984"
+      },
+      "confidence": 0.7,
+      "notes": "\"el de carga\" se refiere al servicio de carga del ferrocarril; sobrevive hasta 1984, cuando la cronología [35] registra su clausura.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2879,
+        "char_end": 3145,
+        "text": "Sin embargo, a partir de 1978 el conflicto del Beagle tensó las relaciones diplomáticas entre las naciones vecinas, afectando las operaciones del ferrocarril hasta tal punto que en 1979 se clausuró el servicio de pasajeros, sobreviviendo solo el de carga hasta 1984.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "destruyó",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un alud"
+        },
+        {
+          "role": "en",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "parte de la vía férrea"
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Durante este año"
+      },
+      "confidence": 0.85,
+      "notes": "'Este año' es 1984, según la unidad anterior y la cronología; el alud ocurrió en el lado chileno (e6).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "sentence",
+        "char_start": 3146,
+        "char_end": 3232,
+        "text": "Durante este año, un alud ocurrido en el lado chileno destruyó parte de la vía férrea.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no ha reanudado",
+      "predicate": "no reanudar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "su funcionamiento"
+        }
+      ],
+      "time": {
+        "value": "1984/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.9,
+      "notes": "'Desde entonces' remite a 1984.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3233,
+        "char_end": 3330,
+        "text": "Desde entonces el ferrocarril trasandino no ha reanudado su funcionamiento y continúa paralizado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continúa paralizado",
+      "predicate": "continuar paralizado",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "paralizado"
+        }
+      ],
+      "time": {
+        "value": "1984/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.7,
+      "notes": null,
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3233,
+        "char_end": 3330,
+        "text": "Desde entonces el ferrocarril trasandino no ha reanudado su funcionamiento y continúa paralizado.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "aprueba la construcción",
+      "predicate": "aprobar la construcción",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e14",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1872",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1872"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 80,
+        "text": "1872\nEl Congreso argentino aprueba la construcción de un ferrocarril trasandino.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "entrega a los hermanos Clark la concesión",
+      "predicate": "entregar la concesión",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1874",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1874"
+      },
+      "confidence": 0.95,
+      "notes": "Regla 4: 'la concesión para la construcción del ferrocarril trasandino' => entregar la concesión {de: e1}.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 82,
+        "char_end": 195,
+        "text": "1874\nEl Estado de Chile entrega a los hermanos Clark la concesión para la construcción del ferrocarril trasandino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se inician las obras de construcción",
+      "predicate": "iniciar las obras de construcción",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1887",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1887"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se': la sección argentina es el objeto de la construcción.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 197,
+        "char_end": 289,
+        "text": "1887\nSe inician las obras de construcción de la sección argentina del ferrocarril trasandino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se inician las obras de construcción",
+      "predicate": "iniciar las obras de construcción",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1889",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1889"
+      },
+      "confidence": 0.9,
+      "notes": "Sección chilena.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 291,
+        "char_end": 382,
+        "text": "1889\nSe inician las obras de construcción de la sección chilena del ferrocarril trasandino.",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se completa la construcción",
+      "predicate": "completar la construcción",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 384,
+        "char_end": 501,
+        "text": "1910\nSe completa la construcción del ferrocarril trasandino, quedando unidos los puertos de Buenos Aires y Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "quedando unidos",
+      "predicate": "unir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.85,
+      "notes": "Los puertos de Buenos Aires y Valparaíso quedan unidos por el ferrocarril.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 384,
+        "char_end": 501,
+        "text": "1910\nSe completa la construcción del ferrocarril trasandino, quedando unidos los puertos de Buenos Aires y Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se inaugura",
+      "predicate": "inaugurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "3.200 metros de altura sobre el nivel del mar"
+        }
+      ],
+      "time": {
+        "value": "1910",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1910"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se': el túnel es el objeto.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 503,
+        "char_end": 627,
+        "text": "1910\nSe inaugura el túnel de Las Cuevas-Caracoles del Ferrocarril Trasandino a 3.200 metros de altura sobre el nivel del mar",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Comienza la administración unificada",
+      "predicate": "comenzar la administración unificada",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1923",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1923"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 629,
+        "char_end": 724,
+        "text": "1923\nComienza la administración unificada del Ferrocarril Trasandino que se prolonga hasta 1932",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "destruye",
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Un aluvión cordillerano del lado argentino"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varios kilómetros de vías férreas"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1934"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 726,
+        "char_end": 867,
+        "text": "1934\nUn aluvión cordillerano del lado argentino destruye varios kilómetros de vías férreas y paraliza el Ferrocarril Trasandino por diez años",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e7",
+        "e10"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "paraliza",
+      "predicate": "paralizar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1934/1944",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "por diez años"
+      },
+      "confidence": 0.9,
+      "notes": "El aluvión paraliza el ferrocarril por diez años.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 726,
+        "char_end": 867,
+        "text": "1934\nUn aluvión cordillerano del lado argentino destruye varios kilómetros de vías férreas y paraliza el Ferrocarril Trasandino por diez años",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a manos",
+      "predicate": "pasar a manos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1939",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1939"
+      },
+      "confidence": 0.9,
+      "notes": "La sección argentina pasa al Estado de Argentina.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 869,
+        "char_end": 958,
+        "text": "1939\nLa sección argentina del Ferrocarril Trasandino pasa a manos del Estado de Argentina",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comienza a operar",
+      "predicate": "comenzar a operar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "locomotoras eléctricas"
+        }
+      ],
+      "time": {
+        "value": "1942",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1942"
+      },
+      "confidence": 0.9,
+      "notes": "La sección chilena del ferrocarril.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 960,
+        "char_end": 1055,
+        "text": "1942\nLa sección chilena del Ferrocarril Trasandino comienza a operar con locomotoras eléctricas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se reinaugura",
+      "predicate": "reinaugurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el servicio"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1944"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se'.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1057,
+        "char_end": 1114,
+        "text": "1944\nSe reinaugura el servicio del Ferrocarril Trasandino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a manos",
+      "predicate": "pasar a manos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1944",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1944"
+      },
+      "confidence": 0.9,
+      "notes": "La sección chilena pasa al Estado de Chile.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1116,
+        "char_end": 1199,
+        "text": "1944\nla sección chilena del Ferrocarril Trasandino pasa a manos del Estado de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "comienza a operar",
+      "predicate": "comenzar a operar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "locomotoras diesel"
+        }
+      ],
+      "time": {
+        "value": "1964",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1964"
+      },
+      "confidence": 0.9,
+      "notes": "La sección chilena del ferrocarril.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1201,
+        "char_end": 1292,
+        "text": "1964\nLa sección chilena del Ferrocarril Trasandino comienza a operar con locomotoras diesel",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se clausura",
+      "predicate": "clausurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el servicio de pasajeros"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1979",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1979"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se'.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1294,
+        "char_end": 1362,
+        "text": "1979\nSe clausura el servicio de pasajeros del Ferrocarril Trasandino",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se clausura",
+      "predicate": "clausurar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el servicio de carga"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1984",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1984"
+      },
+      "confidence": 0.95,
+      "notes": "Pasiva con 'se'.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1364,
+        "char_end": 1401,
+        "text": "1984\nSe clausura el servicio de carga",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 36,
+    "answered": 36,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}

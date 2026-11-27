@@ -1,0 +1,4698 @@
+{
+  "source": {
+    "doc_id": "La búsqueda de la Ciudad de los Césares",
+    "article_id": "La búsqueda de la Ciudad de los Césares",
+    "title": "La búsqueda de la Ciudad de los Césares",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3501.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La búsqueda de la Ciudad de los Césares",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 18,
+        "n_chars": 3600,
+        "text_sha1": "9d5a507df3bd37cd49c719148666c611488edf78"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La búsqueda de la Ciudad de los Césares_Chronology",
+        "unit_kind": "block",
+        "first_unit": 18,
+        "n_units": 27,
+        "n_chars": 4006,
+        "text_sha1": "b0b8d582005c289c726d487b953b88d3f8b29fda"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:15:40+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 45,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La búsqueda de la Ciudad de los Césares",
+      "document_digest": "cba0c0cf9429",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 5,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "44533dad8cba583a659af32cf3bd90fb",
+    "failures": [
+      {
+        "units": [
+          1
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'los conquistadores españoles'\n{\"unit\": 1, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"esperaron encontrar\", \"predicate\": \"esperar encontrar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los conquistadores españoles\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"las maravillas\"}, {\"role\": \"en\", \"entity\": \"e2\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.5, \"notes\": \"Sujeto resuelto con la unidad 0 (los conquistadores españoles). El resto de la unidad es retórico y no se extrae.\"}]}"
+      },
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'los conquistadores españoles'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"la búsqueda del \\\"paraíso terrenal\\\", el \\\"Dorado\\\", la \\\"fuente de la eterna juventud\\\" y otros lugares fabulosos se transformó\", \"predicate\": \"buscar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"los conquistadores españoles\"}, {\"role\": \"objeto\", \"entity\": \"e3\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e4\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": \"XVI\", \"kind\": \"century\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.6, \"notes\": \"Sujeto resuelto con la unidad 0. La metáfora 'motor para explorar' no se extrae.\"}]}"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "confirmar la idea {para: \"muchos españoles\", objeto: \"los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia\"}, 1560/1580"
+      },
+      {
+        "units": [
+          25
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'para averiguar'\n{\"unit\": 25, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"envía\", \"predicate\": \"enviar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e36\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una expedición de reconocimiento\"}], \"time\": {\"value\": \"1619\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1619\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"para averiguar\", \"predicate\": \"averiguar la existencia\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"una expedición de reconocimiento\"}, {\"role\": \"de\", \"entity\": \"e1\", \"literal\": null}], \"time\": {\"value\": \"1619\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1619\"}, \"confidence\": 0.85, \"notes\": \"Regla 4: \\\"la existencia de los Césares\\\".\"}, {\"predicate_text\": \"gobernador\", \"predicate\": \"ser gobernador\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e36\", \"literal\": null}, {\"role\": \"de\", \"entity\": \"e37\", \"literal\": null}], \"time\": {\"value\": null, \"kind\": \"unknown\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"Aposición de paso; no toma la fecha de la entrada.\"}]}"
+      },
+      {
+        "units": [
+          30
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'refundar la misión de Nahuelhuapi'\n{\"unit\": 30, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"refundar la misión de Nahuelhuapi\", \"predicate\": \"refundar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e44\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": \"e15\", \"literal\": null}], \"time\": {\"value\": \"1703\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1703\"}, \"confidence\": 0.95, \"notes\": null}]}"
+      },
+      {
+        "units": [
+          43
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'plasman'\n{\"unit\": 43, \"has_statements\": true, \"statements\": [{\"predicate_text\": null, \"predicate\": \"realizar una expedición\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e22\", \"literal\": null}, {\"role\": \"a\", \"entity\": null, \"literal\": \"los archipiélagos australes\"}, {\"role\": \"a\", \"entity\": \"e52\", \"literal\": null}], \"time\": {\"value\": \"1786\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"1786\"}, \"confidence\": 0.85, \"notes\": \"Entrada sin verbo; \\\"los archipiélagos australes\\\" es genérico, no entidad.\"}, {\"predicate_text\": \"realiza\", \"predicate\": \"realizar exploraciones\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e22\", \"literal\": null}], \"time\": {\"value\": \"1792/1793\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"En 1792-1793\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"plasman\", \"predicate\": \"plasmar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e22\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"un mapa de la región\"}], \"time\": {\"value\": \"1792/1793\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"En 1792-1793\"}, \"confidence\": 0.85, \"notes\": \"El relativo \\\"que\\\" se resuelve como las nuevas exploraciones de Moraleda.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "prompt_tokens": 4085,
+        "cached_tokens": 0,
+        "completion_tokens": 3930,
+        "cost": 0.0015466500000000003,
+        "entities": 62,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 8230,
+        "cached_tokens": 0,
+        "completion_tokens": 6078,
+        "cost": 0.0025640999999999997,
+        "entities": 0,
+        "statements": 13,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "prompt_tokens": 8218,
+        "cached_tokens": 8064,
+        "completion_tokens": 6490,
+        "cost": 0.002106012,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "prompt_tokens": 8233,
+        "cached_tokens": 8064,
+        "completion_tokens": 6915,
+        "cost": 0.002234862,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "prompt_tokens": 8239,
+        "cached_tokens": 8064,
+        "completion_tokens": 5259,
+        "cost": 0.001738602,
+        "entities": 0,
+        "statements": 20,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          44
+        ],
+        "prompt_tokens": 8200,
+        "cached_tokens": 8064,
+        "completion_tokens": 219,
+        "cost": 0.00022309199999999998,
+        "entities": 0,
+        "statements": 1,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          1,
+          2,
+          6
+        ],
+        "prompt_tokens": 8454,
+        "cached_tokens": 0,
+        "completion_tokens": 2214,
+        "cost": 0.00142506,
+        "entities": 0,
+        "statements": 4,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          25,
+          30,
+          43
+        ],
+        "prompt_tokens": 8206,
+        "cached_tokens": 8064,
+        "completion_tokens": 1700,
+        "cost": 0.0006679320000000001,
+        "entities": 0,
+        "statements": 6,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 229,
+      "text": "Las primeras exploraciones del vasto territorio americano constituyeron un estímulo a la fértil imaginación de los conquistadores españoles, que convirtieron a las nuevas tierras descubiertas en un inagotable depósito de utopías.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 230,
+      "char_end": 366,
+      "text": "El oro, la gloria y la fe se aunaron con el ansia de aventuras, estimulada por las maravillas que esperaron encontrar en el Nuevo Mundo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 367,
+      "char_end": 581,
+      "text": "De esta manera, la búsqueda del \"paraíso terrenal\", el \"Dorado\", la \"fuente de la eterna juventud\" y otros lugares fabulosos se transformó en un poderoso motor para explorar las regiones más remotas del continente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 583,
+      "char_end": 761,
+      "text": "En los territorios australes del continente, surgió a principios del siglo XVI la creencia en una ciudad perdida, poblada por hombres blancos y poseedora de fantásticas riquezas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 762,
+      "char_end": 1058,
+      "text": "En 1526 se tienen las primeras referencias de ella, a través de noticias proporcionadas por soldados españoles que llegaron al río de la Plata con la expedición de Sebastián Caboto, a las que se sumaron los rumores sobre una ciudad inca fundada por fugitivos de la expedición de Diego de Almagro.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 1059,
+      "char_end": 1211,
+      "text": "El naufragio de la expedición del obispo de Plasensia en 1540 a la altura del estrecho de Magallanes terminó por gestar el mito de la misteriosa ciudad.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1212,
+      "char_end": 1411,
+      "text": "La llegada de algunos de los sobrevivientes a Chile, décadas después, confirmó para muchos españoles la idea de que los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1412,
+      "char_end": 1581,
+      "text": "Desde entonces, las expediciones en busca de la Ciudad de los Césares se multiplicaron, y el vano resultado obtenido no hizo más que rodear de leyenda al fabuloso lugar.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1583,
+      "char_end": 1714,
+      "text": "A mediados del siglo XVII las expediciones comenzaron a orientarse de preferencia hacia las regiones más australes de la Patagonia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1715,
+      "char_end": 1857,
+      "text": "Entre 1669 y 1673, el jesuita Nicolás Mascardi realizó un largo periplo por las tierras patagónicas, llegando hasta el estrecho de Magallanes.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1858,
+      "char_end": 1955,
+      "text": "Fundador de una misión a orillas del lago Nahuelhuapi, murió en 1673 asesinado por los indígenas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1956,
+      "char_end": 2231,
+      "text": "Por otro lado, la preocupación de las autoridades coloniales por la presencia de ingleses y holandeses en las costas de la Patagonia los llevó a organizar en esos mismos años varias expediciones a los canales australes, las que continuaron durante gran parte del siglo XVIII.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2233,
+      "char_end": 2338,
+      "text": "Durante la última centuria colonial las expediciones hacia la Ciudad de los Césares siguieron dos cauces.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2339,
+      "char_end": 2553,
+      "text": "Por un lado, la continuación de la labor apostólica del padre Mascardi, que se concretó en varios intentos por refundar la misión de Nahuelhuapi y habilitar las sendas cordilleranas entre ésta y el océano Pacífico.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2554,
+      "char_end": 2754,
+      "text": "Por el otro, motivos estratégicos de la corona española, preocupada por el establecimiento de colonias extranjeras en las costas patagónicas, las que se asociaban con la creencia en la ciudad perdida.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2756,
+      "char_end": 3133,
+      "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 3134,
+      "char_end": 3350,
+      "text": "El fracaso de la expedición, que nunca pudo llevarse a cabo, y las posteriores exploraciones de fray Francisco Menéndez y José de Moraleda terminaron por derrumbar las bases geográficas de la creencia en los Césares.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 3352,
+      "char_end": 3599,
+      "text": "Según la creencia popular, la ciudad permanece aún rodeada de una niebla impenetrable que la oculta a los ojos de los viajeros, y seguirá escondida hasta el final de los tiempos, momento en el que aparecerá revelando a los incrédulos su presencia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 233,
+      "text": "1526\nPrimera referencia a la existencia de la Ciudad de los Césares. El capitán Francisco César, llegado al Río de la Plata en la expedición de Sebastián Caboto, informa sobre una misteriosa y rica ciudad al suroriente del río Paraná",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 235,
+      "char_end": 464,
+      "text": "1535\nMitimaes incas del norte chico huyen al sur del país tras un intento frustrado de liberar al príncipe Pablo, que acompaña la expedición de Diego de Almagro. Surge con ello el rumor de una nación inca en las tierras australes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 466,
+      "char_end": 735,
+      "text": "1540\nNaufraga en el estrecho de Magallanes un buque de la expedición organizada por el obispo de Plasensia a las Malucas. Más de dos décadas después dos de los náufragos llegan a Concepción, informando de la existencia de una ciudad fundada por los otros sobrevivientes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 737,
+      "char_end": 807,
+      "text": "1543\nExpedición de Diego de Rojas en busca de la Ciudad de los Césares",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 809,
+      "char_end": 957,
+      "text": "1563\nJuan Jufré, teniente del gobernador Francisco Villagra, envía una expedición desde Cuyo para reconocer la provincia de Trapananda o los Césares",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 959,
+      "char_end": 1065,
+      "text": "1583\nExpedición de Lorenzo Bernal del Mercado, con el auspicio del gobernador de Chile Alonso de Sotomayor",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 1067,
+      "char_end": 1167,
+      "text": "1604\nExpedición de Hernando Arias de Saavedra, que saliendo de Buenos Aires llega hasta el río Negro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 1169,
+      "char_end": 1309,
+      "text": "1619\nCosme de Cisterna, gobernador de Chiloé, envía una expedición de reconocimiento con el objeto de averiguar la existencia de los Césares",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 1311,
+      "char_end": 1382,
+      "text": "1621\nExpedición de Diego Flores de León llega hasta el lago Nahuelhuapi",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 1384,
+      "char_end": 1517,
+      "text": "1622\nExpedición de Jerónimo Luis de Cabrera desde Córdoba. Un levantamiento indígena lo obliga a regresar a las alturas del río Negro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 1519,
+      "char_end": 1841,
+      "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1843,
+      "char_end": 1971,
+      "text": "1674\nExpediciones de Manuel Gallardo y Antonio de Vea a los archipiélagos australes, en busca de asentamientos o barcos enemigos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1973,
+      "char_end": 2113,
+      "text": "1703\nEl jesuita Felipe de la Laguna refunda la misión de Nahuelhuapi, punto estratégico para las comunicaciones entre Chiloé y Chile central",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 2115,
+      "char_end": 2410,
+      "text": "1707\nSilvestre Antonio Díaz de Rojas presenta a la corte en Madrid un Derrotero camino cierto y verdadero desde la ciudad de Trinidad, puerto de Buenos Aires, hasta la ciudad de los españoles que vulgarmente llaman la Ciudad Encantada, acompañado de una Descripción de la Ciudad de los Españoles",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 2412,
+      "char_end": 2487,
+      "text": "1716\nSe abre el camino de Vuriloche entre Chiloé y la misión de Nahuelhuapi",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 2489,
+      "char_end": 2552,
+      "text": "1718\nNueva y definitiva destrucción de la misión de Nahuelhuapi",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 2554,
+      "char_end": 2633,
+      "text": "1763\nExpedición de los jesuitas José García y Juan Vicuña a las costas de Aysén",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 2635,
+      "char_end": 2723,
+      "text": "1765\nLos ingleses fundan el establecimiento militar de Port Egmont en las islas Malvinas",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 2725,
+      "char_end": 2794,
+      "text": "1766\nExpedición del jesuita José García al archipiélago del Guayaneco",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 2796,
+      "char_end": 2924,
+      "text": "1767\nNuevas expediciones a los archipiélagos australes, esta vez dirigidas por Cosme Ugarte y Francisco Machado, respectivamente",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 2926,
+      "char_end": 3091,
+      "text": "1774\nSe publica la obra del jesuita Thomas Falkner, A description of Patagonia and the adjoining parts of South America..., la que causa alarma en la corona española",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 39,
+      "unit_kind": "block",
+      "char_start": 3093,
+      "char_end": 3316,
+      "text": "1774\nEl capitán Ignacio Pinuer informa de la existencia de la Ciudad de los Césares, esta vez en la creencia que está habitada por los descendientes de los habitantes de Osorno que escaparon tras la destrucción de la ciudad",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 40,
+      "unit_kind": "block",
+      "char_start": 3318,
+      "char_end": 3446,
+      "text": "1778\nLos franciscanos Norberto Fernández y Felipe Sánchez se internan en los estuarios de Palena y Aysén en busca de los Césares",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 41,
+      "unit_kind": "block",
+      "char_start": 3448,
+      "char_end": 3665,
+      "text": "1779\nLa corona española ordena una nueva expedición en busca de la Ciudad de los Césares, la que debía ser dirigida por Manuel José de Orejuela. Tras varios años de disputas con el gobernador, la expedición se cancela",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 42,
+      "unit_kind": "block",
+      "char_start": 3667,
+      "char_end": 3769,
+      "text": "1779\nExpediciones de fray Francisco Menéndez a Chiloé continental en busca de la Ciudad de los Césares",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 43,
+      "unit_kind": "block",
+      "char_start": 3771,
+      "char_end": 3945,
+      "text": "1786\nExpediciones del piloto José de Moraleda a los archipiélagos australes y la costa de Aysén. En 1792-1793 realiza nuevas exploraciones, que plasma en un mapa de la región",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 44,
+      "unit_kind": "block",
+      "char_start": 3947,
+      "char_end": 4005,
+      "text": "1791\nExpediciones de fray Francisco Menéndez a Nahuelhuapi",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Ciudad de los Césares",
+      "type": "PLACE",
+      "forms": [
+        "Ciudad de los Césares",
+        "ciudad perdida",
+        "los Césares",
+        "Ciudad Encantada",
+        "ciudad de los españoles",
+        "provincia de Trapananda o los Césares",
+        "fabuloso lugar",
+        "misteriosa ciudad"
+      ],
+      "known_as": null,
+      "description": "Ciudad legendaria que, según la creencia colonial, existía en la Patagonia, poblada por hombres blancos y poseedora de grandes riquezas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "Nuevo Mundo",
+      "type": "PLACE",
+      "forms": [
+        "Nuevo Mundo",
+        "nuevas tierras descubiertas"
+      ],
+      "known_as": null,
+      "description": "Denominación europea de América tras su descubrimiento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "paraíso terrenal",
+      "type": "PLACE",
+      "forms": [
+        "paraíso terrenal"
+      ],
+      "known_as": null,
+      "description": "Lugar fabuloso buscado por los conquistadores españoles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Dorado",
+      "type": "PLACE",
+      "forms": [
+        "Dorado"
+      ],
+      "known_as": null,
+      "description": "Lugar legendario de riquezas buscado durante la conquista de América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "fuente de la eterna juventud",
+      "type": "PLACE",
+      "forms": [
+        "fuente de la eterna juventud"
+      ],
+      "known_as": null,
+      "description": "Lugar fabuloso cuya búsqueda estimuló la exploración del continente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Sebastián Caboto",
+      "type": "PERSON",
+      "forms": [
+        "Sebastián Caboto"
+      ],
+      "known_as": null,
+      "description": "Explorador veneciano al servicio de España, jefe de una expedición al río de la Plata en 1526.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "río de la Plata",
+      "type": "PLACE",
+      "forms": [
+        "río de la Plata",
+        "Río de la Plata"
+      ],
+      "known_as": null,
+      "description": "Gran estuario de Sudamérica austral.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Diego de Almagro",
+      "type": "PERSON",
+      "forms": [
+        "Diego de Almagro"
+      ],
+      "known_as": null,
+      "description": "Conquistador español, jefe de la expedición a Chile en 1535-1536.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "obispo de Plasensia",
+      "type": "PERSON",
+      "forms": [
+        "obispo de Plasensia"
+      ],
+      "known_as": null,
+      "description": "Eclesiástico español que organizó una expedición a las Malucas; su buque naufragó en 1540 en el estrecho de Magallanes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "estrecho de Magallanes",
+      "type": "PLACE",
+      "forms": [
+        "estrecho de Magallanes"
+      ],
+      "known_as": null,
+      "description": "Canal que conecta los océanos Atlántico y Pacífico en el extremo austral del continente.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "Chile central"
+      ],
+      "known_as": null,
+      "description": "Territorio del extremo sur occidental de Sudamérica.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Patagonia",
+      "type": "PLACE",
+      "forms": [
+        "Patagonia",
+        "tierras patagónicas",
+        "costas patagónicas",
+        "Patagonia austral",
+        "interior de la Patagonia"
+      ],
+      "known_as": null,
+      "description": "Región austral del continente sudamericano.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Nicolás Mascardi",
+      "type": "PERSON",
+      "forms": [
+        "Nicolás Mascardi",
+        "padre Mascardi",
+        "Nicolás de Mascardi"
+      ],
+      "known_as": null,
+      "description": "Jesuita que exploró la Patagonia entre 1669 y 1673 y fundó una misión en el lago Nahuelhuapi; murió asesinado en 1673.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "lago Nahuelhuapi",
+      "type": "PLACE",
+      "forms": [
+        "lago Nahuelhuapi",
+        "Nahuelhuapi"
+      ],
+      "known_as": null,
+      "description": "Lago de la Patagonia andina donde se fundó una misión jesuita.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "misión de Nahuelhuapi",
+      "type": "ORG",
+      "forms": [
+        "misión de Nahuelhuapi",
+        "misión a orillas del lago Nahuelhuapi"
+      ],
+      "known_as": null,
+      "description": "Misión jesuita fundada por Nicolás Mascardi en el lago Nahuelhuapi, destruida definitivamente en 1718.",
+      "time": {
+        "value": "1670/1718",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "océano Pacífico",
+      "type": "PLACE",
+      "forms": [
+        "océano Pacífico"
+      ],
+      "known_as": null,
+      "description": "Océano que baña la costa occidental de América.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "corona española",
+      "type": "ORG",
+      "forms": [
+        "corona española",
+        "la corona"
+      ],
+      "known_as": null,
+      "description": "Monarquía española y sus autoridades coloniales.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Thomas Falkner",
+      "type": "PERSON",
+      "forms": [
+        "Thomas Falkner"
+      ],
+      "known_as": null,
+      "description": "Jesuita autor de una descripción del territorio austral publicada en 1774.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "A description of Patagonia and the adjoining parts of South America...",
+      "type": "WORK",
+      "forms": [
+        "A description of Patagonia and the adjoining parts of South America...",
+        "obra del jesuita Thomas Falkner"
+      ],
+      "known_as": null,
+      "description": "Obra de Thomas Falkner publicada en 1774, con una descripción del territorio austral.",
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e12"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Manuel José de Orejuela",
+      "type": "PERSON",
+      "forms": [
+        "Manuel José de Orejuela"
+      ],
+      "known_as": null,
+      "description": "Comerciante limeño designado para dirigir la expedición de 1779 en busca de la Ciudad de los Césares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "fray Francisco Menéndez",
+      "type": "PERSON",
+      "forms": [
+        "fray Francisco Menéndez"
+      ],
+      "known_as": null,
+      "description": "Fray franciscano que exploró Chiloé continental y Nahuelhuapi en busca de los Césares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "José de Moraleda",
+      "type": "PERSON",
+      "forms": [
+        "José de Moraleda"
+      ],
+      "known_as": null,
+      "description": "Piloto que exploró los archipiélagos australes y la costa de Aysén entre 1786 y 1793.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Francisco César",
+      "type": "PERSON",
+      "forms": [
+        "Francisco César",
+        "capitán Francisco César"
+      ],
+      "known_as": null,
+      "description": "Capitán llegado al Río de la Plata con la expedición de Sebastián Caboto; su nombre se asoció a la ciudad legendaria.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "río Paraná",
+      "type": "PLACE",
+      "forms": [
+        "río Paraná"
+      ],
+      "known_as": null,
+      "description": "Gran río de Sudamérica, al suroriente del cual César situó la ciudad misteriosa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Pablo",
+      "type": "PERSON",
+      "forms": [
+        "príncipe Pablo"
+      ],
+      "known_as": null,
+      "description": "Príncipe inca que acompañó la expedición de Diego de Almagro.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Concepción",
+      "type": "PLACE",
+      "forms": [
+        "Concepción"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Chile a la que llegaron dos náufragos de la expedición del obispo de Plasensia.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Diego de Rojas",
+      "type": "PERSON",
+      "forms": [
+        "Diego de Rojas"
+      ],
+      "known_as": null,
+      "description": "Conquistador que encabezó en 1543 una expedición en busca de la Ciudad de los Césares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Juan Jufré",
+      "type": "PERSON",
+      "forms": [
+        "Juan Jufré"
+      ],
+      "known_as": null,
+      "description": "Teniente del gobernador Francisco Villagra; envió en 1563 una expedición desde Cuyo.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Francisco Villagra",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Villagra"
+      ],
+      "known_as": null,
+      "description": "Gobernador de Chile a mediados del siglo XVI.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Cuyo",
+      "type": "PLACE",
+      "forms": [
+        "Cuyo"
+      ],
+      "known_as": null,
+      "description": "Región desde la cual partió la expedición de Juan Jufré en 1563.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Lorenzo Bernal del Mercado",
+      "type": "PERSON",
+      "forms": [
+        "Lorenzo Bernal del Mercado"
+      ],
+      "known_as": null,
+      "description": "Conquistador que dirigió una expedición en 1583.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Alonso de Sotomayor",
+      "type": "PERSON",
+      "forms": [
+        "Alonso de Sotomayor",
+        "gobernador de Chile Alonso de Sotomayor"
+      ],
+      "known_as": null,
+      "description": "Gobernador de Chile que auspició la expedición de 1583.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Hernando Arias de Saavedra",
+      "type": "PERSON",
+      "forms": [
+        "Hernando Arias de Saavedra"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1604 una expedición desde Buenos Aires hasta el río Negro.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Buenos Aires",
+      "type": "PLACE",
+      "forms": [
+        "Buenos Aires",
+        "puerto de Buenos Aires"
+      ],
+      "known_as": null,
+      "description": "Ciudad portuaria del Río de la Plata.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "río Negro",
+      "type": "PLACE",
+      "forms": [
+        "río Negro",
+        "alturas del río Negro"
+      ],
+      "known_as": null,
+      "description": "Río de la Patagonia septentrional.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "Cosme de Cisterna",
+      "type": "PERSON",
+      "forms": [
+        "Cosme de Cisterna"
+      ],
+      "known_as": null,
+      "description": "Gobernador de Chiloé que en 1619 envió una expedición de reconocimiento.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "Chiloé"
+      ],
+      "known_as": null,
+      "description": "Archipiélago y gobernación austral del imperio colonial español.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "Diego Flores de León",
+      "type": "PERSON",
+      "forms": [
+        "Diego Flores de León"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1621 una expedición que llegó hasta el lago Nahuelhuapi.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Jerónimo Luis de Cabrera",
+      "type": "PERSON",
+      "forms": [
+        "Jerónimo Luis de Cabrera"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1622 una expedición desde Córdoba.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "Córdoba",
+      "type": "PLACE",
+      "forms": [
+        "Córdoba"
+      ],
+      "known_as": null,
+      "description": "Ciudad desde la cual partió la expedición de Jerónimo Luis de Cabrera en 1622.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "cordillera de los Andes",
+      "type": "PLACE",
+      "forms": [
+        "cordillera de los Andes",
+        "sendas cordilleranas"
+      ],
+      "known_as": null,
+      "description": "Cordillera que atraviesa Sudamérica de norte a sur.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Manuel Gallardo",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Gallardo"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1674 una expedición a los archipiélagos australes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Antonio de Vea",
+      "type": "PERSON",
+      "forms": [
+        "Antonio de Vea"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1674 una expedición a los archipiélagos australes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Felipe de la Laguna",
+      "type": "PERSON",
+      "forms": [
+        "Felipe de la Laguna"
+      ],
+      "known_as": null,
+      "description": "Jesuita que refundó en 1703 la misión de Nahuelhuapi.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "Silvestre Antonio Díaz de Rojas",
+      "type": "PERSON",
+      "forms": [
+        "Silvestre Antonio Díaz de Rojas"
+      ],
+      "known_as": null,
+      "description": "Presentó en 1707 a la corte de Madrid un derrotero hacia la ciudad de los españoles.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Madrid",
+      "type": "PLACE",
+      "forms": [
+        "Madrid",
+        "corte en Madrid"
+      ],
+      "known_as": null,
+      "description": "Capital de la monarquía española.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "Derrotero camino cierto y verdadero desde la ciudad de Trinidad, puerto de Buenos Aires, hasta la ciudad de los españoles que vulgarmente llaman la Ciudad Encantada",
+      "type": "WORK",
+      "forms": [
+        "Derrotero camino cierto y verdadero desde la ciudad de Trinidad, puerto de Buenos Aires, hasta la ciudad de los españoles que vulgarmente llaman la Ciudad Encantada"
+      ],
+      "known_as": null,
+      "description": "Informe presentado en 1707 por Silvestre Antonio Díaz de Rojas.",
+      "time": {
+        "value": "1707",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1707"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e34"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Descripción de la Ciudad de los Españoles",
+      "type": "WORK",
+      "forms": [
+        "Descripción de la Ciudad de los Españoles"
+      ],
+      "known_as": null,
+      "description": "Documento acompañante del derrotero de 1707.",
+      "time": {
+        "value": "1707",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1707"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "camino de Vuriloche",
+      "type": "PLACE",
+      "forms": [
+        "camino de Vuriloche"
+      ],
+      "known_as": null,
+      "description": "Paso cordillerano entre Chiloé y la misión de Nahuelhuapi, abierto en 1716.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "José García",
+      "type": "PERSON",
+      "forms": [
+        "José García"
+      ],
+      "known_as": null,
+      "description": "Jesuita que exploró las costas de Aysén en 1763 y el archipiélago del Guayaneco en 1766.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "Juan Vicuña",
+      "type": "PERSON",
+      "forms": [
+        "Juan Vicuña"
+      ],
+      "known_as": null,
+      "description": "Jesuita que acompañó a José García en la expedición de 1763 a Aysén.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e52",
+      "name": "Aysén",
+      "type": "PLACE",
+      "forms": [
+        "Aysén",
+        "costas de Aysén",
+        "costa de Aysén"
+      ],
+      "known_as": null,
+      "description": "Región de la Patagonia occidental explorada por varias expediciones.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e53",
+      "name": "Port Egmont",
+      "type": "PLACE",
+      "forms": [
+        "Port Egmont",
+        "establecimiento militar de Port Egmont"
+      ],
+      "known_as": null,
+      "description": "Establecimiento militar inglés fundado en 1765 en las islas Malvinas.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "islas Malvinas",
+      "type": "PLACE",
+      "forms": [
+        "islas Malvinas"
+      ],
+      "known_as": null,
+      "description": "Archipiélago austral donde los ingleses fundaron Port Egmont en 1765.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e55",
+      "name": "archipiélago del Guayaneco",
+      "type": "PLACE",
+      "forms": [
+        "archipiélago del Guayaneco"
+      ],
+      "known_as": null,
+      "description": "Archipiélago austral explorado por José García en 1766.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e56",
+      "name": "Cosme Ugarte",
+      "type": "PERSON",
+      "forms": [
+        "Cosme Ugarte"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1767 una expedición a los archipiélagos australes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e57",
+      "name": "Francisco Machado",
+      "type": "PERSON",
+      "forms": [
+        "Francisco Machado"
+      ],
+      "known_as": null,
+      "description": "Dirigió en 1767 una expedición a los archipiélagos australes.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e58",
+      "name": "Ignacio Pinuer",
+      "type": "PERSON",
+      "forms": [
+        "Ignacio Pinuer",
+        "capitán Ignacio Pinuer"
+      ],
+      "known_as": null,
+      "description": "Capitán que en 1774 informó de la existencia de la Ciudad de los Césares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e59",
+      "name": "Osorno",
+      "type": "PLACE",
+      "forms": [
+        "Osorno"
+      ],
+      "known_as": null,
+      "description": "Ciudad destruida cuyos habitantes, según la leyenda, habitarían la ciudad de los Césares.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e60",
+      "name": "Norberto Fernández",
+      "type": "PERSON",
+      "forms": [
+        "Norberto Fernández"
+      ],
+      "known_as": null,
+      "description": "Franciscano que en 1778 se internó en los estuarios de Palena y Aysén.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e61",
+      "name": "Felipe Sánchez",
+      "type": "PERSON",
+      "forms": [
+        "Felipe Sánchez"
+      ],
+      "known_as": null,
+      "description": "Franciscano que en 1778 se internó en los estuarios de Palena y Aysén.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e62",
+      "name": "Palena",
+      "type": "PLACE",
+      "forms": [
+        "Palena",
+        "estuarios de Palena"
+      ],
+      "known_as": null,
+      "description": "Estuario de la Patagonia occidental explorado en 1778.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "la búsqueda del \"paraíso terrenal\", el \"Dorado\", la \"fuente de la eterna juventud\"",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: el sustantivo 'búsqueda' pasa al predicado y los lugares buscados quedan como objeto. Los buscadores (los conquistadores) no son una entidad del inventario.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 367,
+        "char_end": 581,
+        "text": "De esta manera, la búsqueda del \"paraíso terrenal\", el \"Dorado\", la \"fuente de la eterna juventud\" y otros lugares fabulosos se transformó en un poderoso motor para explorar las regiones más remotas del continente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgió",
+      "predicate": "surgir la creencia",
+      "args": [
+        {
+          "role": "en",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1500/1520",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "a principios del siglo XVI"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: 'la creencia en una ciudad perdida' => surgir la creencia {en: e1}.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 583,
+        "char_end": 761,
+        "text": "En los territorios australes del continente, surgió a principios del siglo XVI la creencia en una ciudad perdida, poblada por hombres blancos y poseedora de fantásticas riquezas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se tienen las primeras referencias de ella",
+      "predicate": "tener las primeras referencias",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1526",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1526"
+      },
+      "confidence": 0.8,
+      "notes": "'ella' remite a la ciudad perdida (e1).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 762,
+        "char_end": 1058,
+        "text": "En 1526 se tienen las primeras referencias de ella, a través de noticias proporcionadas por soldados españoles que llegaron al río de la Plata con la expedición de Sebastián Caboto, a las que se sumaron los rumores sobre una ciudad inca fundada por fugitivos de la expedición de Diego de Almagro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegaron al río de la Plata",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "soldados españoles"
+        },
+        {
+          "role": "a",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1526",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1526"
+      },
+      "confidence": 0.85,
+      "notes": "'con la expedición de Sebastián Caboto': el marcador 'con' introduce la expedición; se asocia a Caboto (e6) por la regla 4.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 762,
+        "char_end": 1058,
+        "text": "En 1526 se tienen las primeras referencias de ella, a través de noticias proporcionadas por soldados españoles que llegaron al río de la Plata con la expedición de Sebastián Caboto, a las que se sumaron los rumores sobre una ciudad inca fundada por fugitivos de la expedición de Diego de Almagro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundada por fugitivos de la expedición de Diego de Almagro",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "fugitivos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una ciudad inca"
+        },
+        {
+          "role": "de",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1535",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Hecho mencionado de paso. La cronología [19] fecha la huida de los fugitivos en 1535.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 762,
+        "char_end": 1058,
+        "text": "En 1526 se tienen las primeras referencias de ella, a través de noticias proporcionadas por soldados españoles que llegaron al río de la Plata con la expedición de Sebastián Caboto, a las que se sumaron los rumores sobre una ciudad inca fundada por fugitivos de la expedición de Diego de Almagro.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "El naufragio de la expedición del obispo de Plasensia",
+      "predicate": "naufragar la expedición",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "a la altura de",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1540"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'el naufragio de la expedición del obispo de Plasensia' => naufragar la expedición {de: e9}.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1059,
+        "char_end": 1211,
+        "text": "El naufragio de la expedición del obispo de Plasensia en 1540 a la altura del estrecho de Magallanes terminó por gestar el mito de la misteriosa ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "terminó por gestar el mito",
+      "predicate": "gestar el mito",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1540"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto (el naufragio) queda implícito en el predicado; 'la misteriosa ciudad' es forma de e1.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 1059,
+        "char_end": 1211,
+        "text": "El naufragio de la expedición del obispo de Plasensia en 1540 a la altura del estrecho de Magallanes terminó por gestar el mito de la misteriosa ciudad.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "La llegada de algunos de los sobrevivientes a Chile",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "algunos de los sobrevivientes"
+        },
+        {
+          "role": "a",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1560/1580",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "décadas después"
+      },
+      "confidence": 0.9,
+      "notes": "'Décadas después' se calcula desde el naufragio de 1540.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1212,
+        "char_end": 1411,
+        "text": "La llegada de algunos de los sobrevivientes a Chile, décadas después, confirmó para muchos españoles la idea de que los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia",
+      "predicate": "fundar una ciudad",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los náufragos"
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "retirada"
+        },
+        {
+          "role": "hacia el interior de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540/1580",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: el sustantivo 'ciudad' pasa al predicado y Patagonia (e12) queda como argumento, no dentro del literal. Hecho narrado dentro de la idea confirmada; los náufragos son los sobrevivientes de 1540.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1212,
+        "char_end": 1411,
+        "text": "La llegada de algunos de los sobrevivientes a Chile, décadas después, confirmó para muchos españoles la idea de que los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "confirmó para muchos españoles la idea",
+      "predicate": "confirmar la idea",
+      "args": [
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "muchos españoles"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los náufragos habían fundado una ciudad retirada"
+        }
+      ],
+      "time": {
+        "value": "1560/1580",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "décadas después"
+      },
+      "confidence": 0.8,
+      "notes": "El contenido de la idea se extrae aparte en 'fundar una ciudad' para no dejar e12 dentro de un literal.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1212,
+        "char_end": 1411,
+        "text": "La llegada de algunos de los sobrevivientes a Chile, décadas después, confirmó para muchos españoles la idea de que los náufragos habían fundado una ciudad retirada hacia el interior de la Patagonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "las expediciones en busca de la Ciudad de los Césares se multiplicaron",
+      "predicate": "multiplicarse las expediciones",
+      "args": [
+        {
+          "role": "en busca de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1540/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Desde entonces"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4. 'Desde entonces' remite al gestarse el mito en 1540 (unidad 5).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1412,
+        "char_end": 1581,
+        "text": "Desde entonces, las expediciones en busca de la Ciudad de los Césares se multiplicaron, y el vano resultado obtenido no hizo más que rodear de leyenda al fabuloso lugar.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "las expediciones comenzaron a orientarse",
+      "predicate": "orientarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las expediciones"
+        },
+        {
+          "role": "hacia",
+          "entity": null,
+          "literal": "las regiones más australes"
+        },
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1650",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "A mediados del siglo XVII"
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: 'las regiones más australes de la Patagonia' se separa en predicado y complemento {de: e12}.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1583,
+        "char_end": 1714,
+        "text": "A mediados del siglo XVII las expediciones comenzaron a orientarse de preferencia hacia las regiones más australes de la Patagonia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realizó un largo periplo",
+      "predicate": "realizar un largo periplo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Entre 1669 y 1673"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1715,
+        "char_end": 1857,
+        "text": "Entre 1669 y 1673, el jesuita Nicolás Mascardi realizó un largo periplo por las tierras patagónicas, llegando hasta el estrecho de Magallanes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegando hasta el estrecho de Magallanes",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Entre 1669 y 1673"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1715,
+        "char_end": 1857,
+        "text": "Entre 1669 y 1673, el jesuita Nicolás Mascardi realizó un largo periplo por las tierras patagónicas, llegando hasta el estrecho de Magallanes.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "Fundador de una misión a orillas del lago Nahuelhuapi",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Mencionado en aposición, sin fecha propia; acotado por el periplo de Mascardi y su muerte en 1673.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1858,
+        "char_end": 1955,
+        "text": "Fundador de una misión a orillas del lago Nahuelhuapi, murió en 1673 asesinado por los indígenas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "murió",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1673",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1673"
+      },
+      "confidence": 0.95,
+      "notes": "Sujeto elidido: Mascardi.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1858,
+        "char_end": 1955,
+        "text": "Fundador de una misión a orillas del lago Nahuelhuapi, murió en 1673 asesinado por los indígenas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "asesinado por los indígenas",
+      "predicate": "asesinar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los indígenas"
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1673",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1673"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente: el agente es el sujeto.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1858,
+        "char_end": 1955,
+        "text": "Fundador de una misión a orillas del lago Nahuelhuapi, murió en 1673 asesinado por los indígenas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "a organizar",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las autoridades coloniales"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "varias expediciones"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "los canales australes"
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "en esos mismos años"
+      },
+      "confidence": 0.85,
+      "notes": "\"Los llevó a organizar\" se normaliza a organizar; \"en esos mismos años\" se resuelve con el periplo de Mascardi (1669-1673).",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1956,
+        "char_end": 2231,
+        "text": "Por otro lado, la preocupación de las autoridades coloniales por la presencia de ingleses y holandeses en las costas de la Patagonia los llevó a organizar en esos mismos años varias expediciones a los canales australes, las que continuaron durante gran parte del siglo XVIII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "continuaron",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las expediciones"
+        },
+        {
+          "role": "durante",
+          "entity": null,
+          "literal": "gran parte del siglo XVIII"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "gran parte del siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": "Las expediciones son las organizadas por las autoridades coloniales.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1956,
+        "char_end": 2231,
+        "text": "Por otro lado, la preocupación de las autoridades coloniales por la presencia de ingleses y holandeses en las costas de la Patagonia los llevó a organizar en esos mismos años varias expediciones a los canales australes, las que continuaron durante gran parte del siglo XVIII.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "siguieron",
+      "predicate": "seguir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las expediciones"
+        },
+        {
+          "role": "hacia",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "dos cauces"
+        }
+      ],
+      "time": {
+        "value": "1700/1810",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Durante la última centuria colonial"
+      },
+      "confidence": 0.7,
+      "notes": "El sujeto completo es \"las expediciones hacia la Ciudad de los Césares\"; la entidad va como marcador \"hacia\" para no incluirla en el literal.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2233,
+        "char_end": 2338,
+        "text": "Durante la última centuria colonial las expediciones hacia la Ciudad de los Césares siguieron dos cauces.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "intentos por refundar",
+      "predicate": "intentar refundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1673/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "La continuación de la labor apostólica del padre Mascardi se atribuye a Mascardi; el verbo \"intentar\" se conserva porque son intentos. Rango acotado tras su muerte (1673) y dentro de la última centuria colonial.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2339,
+        "char_end": 2553,
+        "text": "Por un lado, la continuación de la labor apostólica del padre Mascardi, que se concretó en varios intentos por refundar la misión de Nahuelhuapi y habilitar las sendas cordilleranas entre ésta y el océano Pacífico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "habilitar",
+      "predicate": "intentar habilitar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las sendas cordilleranas"
+        },
+        {
+          "role": "entre",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "y",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1673/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Coordinado con refundar; \"ésta\" se resuelve como la misión de Nahuelhuapi (e15).",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2339,
+        "char_end": 2553,
+        "text": "Por un lado, la continuación de la labor apostólica del padre Mascardi, que se concretó en varios intentos por refundar la misión de Nahuelhuapi y habilitar las sendas cordilleranas entre ésta y el océano Pacífico.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e41"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "preocupada",
+      "predicate": "preocupar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el establecimiento de colonias extranjeras"
+        },
+        {
+          "role": "en",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "\"Costas patagónicas\" es forma de e12 y se separa del literal; leído en voz activa: el establecimiento preocupaba a la corona.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2554,
+        "char_end": 2754,
+        "text": "Por el otro, motivos estratégicos de la corona española, preocupada por el establecimiento de colonias extranjeras en las costas patagónicas, las que se asociaban con la creencia en la ciudad perdida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'a'"
+      ]
+    },
+    {
+      "predicate_text": "se asociaban",
+      "predicate": "asociarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "motivos estratégicos"
+        },
+        {
+          "role": "con",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1700/1810",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "\"La creencia en la ciudad perdida\" se reduce a la entidad e1; el sujeto completo era \"motivos estratégicos de la corona española\".",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2554,
+        "char_end": 2754,
+        "text": "Por el otro, motivos estratégicos de la corona española, preocupada por el establecimiento de colonias extranjeras en las costas patagónicas, las que se asociaban con la creencia en la ciudad perdida.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un informe"
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1707",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1707"
+      },
+      "confidence": 0.8,
+      "notes": "La unidad no nombra al presentador; la cronología [31] lo identifica como Silvestre Antonio Díaz de Rojas. Sin verbo en la unidad (\"la presentación de un informe\").",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 3133,
+        "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nuevas noticias"
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1774"
+      },
+      "confidence": 0.85,
+      "notes": "Sin verbo propio (\"la llegada de nuevas noticias\").",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 3133,
+        "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "ese mismo año"
+      },
+      "confidence": 0.9,
+      "notes": "\"La obra del jesuita Thomas Falkner\" es la forma de e19; sin verbo en la unidad (\"la publicación\").",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 3133,
+        "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organizar",
+      "predicate": "organizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las autoridades"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una nueva expedición"
+        }
+      ],
+      "time": {
+        "value": "1774/1779",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Consecuencia de los tres hechos anteriores; la fecha de la orden (1779) viene de la cronología [41].",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 3133,
+        "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "sería dirigida",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una nueva expedición"
+        }
+      ],
+      "time": {
+        "value": "1774/1779",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.55,
+      "notes": "Es un plan (\"sería dirigida\"), y la expedición nunca se realizó; se extrae con baja confianza.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2756,
+        "char_end": 3133,
+        "text": "La presentación de un informe sobre la ciudad perdida en 1707, la llegada de nuevas noticias acerca de ella en 1774 y la publicación ese mismo año de la obra del jesuita Thomas Falkner, en donde se hacía una descripción del territorio austral, llevaron a las autoridades a organizar una nueva expedición, la que sería dirigida por el comerciante limeño Manuel José de Orejuela.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "nunca pudo llevarse a cabo",
+      "predicate": "no llevarse a cabo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la expedición"
+        }
+      ],
+      "time": {
+        "value": "1779/1786",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La expedición es la de Orejuela; la negación se conserva en el predicado. Rango acotado entre la orden (1779) y las exploraciones posteriores.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3134,
+        "char_end": 3350,
+        "text": "El fracaso de la expedición, que nunca pudo llevarse a cabo, y las posteriores exploraciones de fray Francisco Menéndez y José de Moraleda terminaron por derrumbar las bases geográficas de la creencia en los Césares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "explorar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1779/1793",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Participantes coordinados en una afirmación; rango acotado con la cronología [42]-[43].",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3134,
+        "char_end": 3350,
+        "text": "El fracaso de la expedición, que nunca pudo llevarse a cabo, y las posteriores exploraciones de fray Francisco Menéndez y José de Moraleda terminaron por derrumbar las bases geográficas de la creencia en los Césares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "terminaron por derrumbar",
+      "predicate": "derrumbar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el fracaso de la expedición"
+        },
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las posteriores exploraciones"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las bases geográficas de la creencia"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1779/1793",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"Terminaron por\" se omite; \"los Césares\" es forma de e1 y se separa del objeto por la regla 4.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "sentence",
+        "char_start": 3134,
+        "char_end": 3350,
+        "text": "El fracaso de la expedición, que nunca pudo llevarse a cabo, y las posteriores exploraciones de fray Francisco Menéndez y José de Moraleda terminaron por derrumbar las bases geográficas de la creencia en los Césares.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "informa",
+      "predicate": "informar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "sobre",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "al suroriente de",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1526",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1526"
+      },
+      "confidence": 0.9,
+      "notes": "\"una misteriosa y rica ciudad\" es una forma de la Ciudad de los Césares (e1).",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 233,
+        "text": "1526\nPrimera referencia a la existencia de la Ciudad de los Césares. El capitán Francisco César, llegado al Río de la Plata en la expedición de Sebastián Caboto, informa sobre una misteriosa y rica ciudad al suroriente del río Paraná",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegado",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e7",
+          "literal": null
+        },
+        {
+          "role": "en la expedición de",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho de paso en un participio; no toma la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 233,
+        "text": "1526\nPrimera referencia a la existencia de la Ciudad de los Césares. El capitán Francisco César, llegado al Río de la Plata en la expedición de Sebastián Caboto, informa sobre una misteriosa y rica ciudad al suroriente del río Paraná",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "huyen",
+      "predicate": "huir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Mitimaes incas del norte chico"
+        },
+        {
+          "role": "al sur de",
+          "entity": null,
+          "literal": "el país"
+        }
+      ],
+      "time": {
+        "value": "1535",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1535"
+      },
+      "confidence": 0.9,
+      "notes": "Los mitimaes no son entidad del inventario; van como literal.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 235,
+        "char_end": 464,
+        "text": "1535\nMitimaes incas del norte chico huyen al sur del país tras un intento frustrado de liberar al príncipe Pablo, que acompaña la expedición de Diego de Almagro. Surge con ello el rumor de una nación inca en las tierras australes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "un intento frustrado de liberar",
+      "predicate": "intentar liberar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Mitimaes incas del norte chico"
+        },
+        {
+          "role": "a",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1535",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1535"
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo \"intento\" pasa al predicado; el intento fue frustrado, no se afirma la liberación.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 235,
+        "char_end": 464,
+        "text": "1535\nMitimaes incas del norte chico huyen al sur del país tras un intento frustrado de liberar al príncipe Pablo, que acompaña la expedición de Diego de Almagro. Surge con ello el rumor de una nación inca en las tierras australes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Naufraga",
+      "predicate": "naufragar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "un buque de la expedición"
+        },
+        {
+          "role": "organizada por",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "las Malucas"
+        }
+      ],
+      "time": {
+        "value": "1540",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1540"
+      },
+      "confidence": 0.85,
+      "notes": "El buque va como literal porque \"la expedición organizada por el obispo de Plasensia\" contiene la entidad e9 (regla 4).",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 466,
+        "char_end": 735,
+        "text": "1540\nNaufraga en el estrecho de Magallanes un buque de la expedición organizada por el obispo de Plasensia a las Malucas. Más de dos décadas después dos de los náufragos llegan a Concepción, informando de la existencia de una ciudad fundada por los otros sobrevivientes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegan",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "dos de los náufragos"
+        },
+        {
+          "role": "a",
+          "entity": "e26",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1560/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Más de dos décadas después"
+      },
+      "confidence": 0.85,
+      "notes": "\"Más de dos décadas después\" de 1540 permite acotar un rango abierto desde 1560.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 466,
+        "char_end": 735,
+        "text": "1540\nNaufraga en el estrecho de Magallanes un buque de la expedición organizada por el obispo de Plasensia a las Malucas. Más de dos décadas después dos de los náufragos llegan a Concepción, informando de la existencia de una ciudad fundada por los otros sobrevivientes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "informando",
+      "predicate": "informar la existencia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "dos de los náufragos"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1560/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Más de dos décadas después"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: \"la existencia de una ciudad fundada por los otros sobrevivientes\"; la ciudad es e1.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 466,
+        "char_end": 735,
+        "text": "1540\nNaufraga en el estrecho de Magallanes un buque de la expedición organizada por el obispo de Plasensia a las Malucas. Más de dos décadas después dos de los náufragos llegan a Concepción, informando de la existencia de una ciudad fundada por los otros sobrevivientes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "encabezar la expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "en busca de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1543",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1543"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; regla 4: el sustantivo \"expedición\" pasa al predicado.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 737,
+        "char_end": 807,
+        "text": "1543\nExpedición de Diego de Rojas en busca de la Ciudad de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "envía",
+      "predicate": "enviar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una expedición"
+        },
+        {
+          "role": "desde",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1563",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1563"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 809,
+        "char_end": 957,
+        "text": "1563\nJuan Jufré, teniente del gobernador Francisco Villagra, envía una expedición desde Cuyo para reconocer la provincia de Trapananda o los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "para reconocer",
+      "predicate": "reconocer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "una expedición"
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1563",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1563"
+      },
+      "confidence": 0.85,
+      "notes": "\"la provincia de Trapananda o los Césares\" es una forma de e1.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 809,
+        "char_end": 957,
+        "text": "1563\nJuan Jufré, teniente del gobernador Francisco Villagra, envía una expedición desde Cuyo para reconocer la provincia de Trapananda o los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "teniente",
+      "predicate": "ser teniente",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e28",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e29",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": null,
+        "kind": "unknown",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Aposición de paso; no toma la fecha de la entrada.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 809,
+        "char_end": 957,
+        "text": "1563\nJuan Jufré, teniente del gobernador Francisco Villagra, envía una expedición desde Cuyo para reconocer la provincia de Trapananda o los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "encabezar la expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e31",
+          "literal": null
+        },
+        {
+          "role": "con el auspicio de",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1583",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1583"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; regla 4.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 959,
+        "char_end": 1065,
+        "text": "1583\nExpedición de Lorenzo Bernal del Mercado, con el auspicio del gobernador de Chile Alonso de Sotomayor",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "encabezar la expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1604"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; regla 4.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1067,
+        "char_end": 1167,
+        "text": "1604\nExpedición de Hernando Arias de Saavedra, que saliendo de Buenos Aires llega hasta el río Negro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "saliendo",
+      "predicate": "salir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la expedición"
+        },
+        {
+          "role": "de",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1604"
+      },
+      "confidence": 0.85,
+      "notes": "La relativa \"que saliendo...\" se refiere a la expedición.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1067,
+        "char_end": 1167,
+        "text": "1604\nExpedición de Hernando Arias de Saavedra, que saliendo de Buenos Aires llega hasta el río Negro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la expedición"
+        },
+        {
+          "role": "hasta",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1604",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1604"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 1067,
+        "char_end": 1167,
+        "text": "1604\nExpedición de Hernando Arias de Saavedra, que saliendo de Buenos Aires llega hasta el río Negro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "envía una expedición de reconocimiento",
+      "predicate": "enviar una expedición de reconocimiento",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "con el objeto de",
+          "entity": null,
+          "literal": "averiguar la existencia"
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1619",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1619"
+      },
+      "confidence": 0.9,
+      "notes": "El propósito se descompone por la regla 4: 'averiguar la existencia' con 'de los Césares' como entidad.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 1169,
+        "char_end": 1309,
+        "text": "1619\nCosme de Cisterna, gobernador de Chiloé, envía una expedición de reconocimiento con el objeto de averiguar la existencia de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega",
+      "predicate": "llegar la expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "hasta",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1621",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1621"
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: \"Expedición de Diego Flores de León\"; el sustantivo \"expedición\" pasa al predicado y su autor queda como sujeto.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 1311,
+        "char_end": 1382,
+        "text": "1621\nExpedición de Diego Flores de León llega hasta el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "salir la expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "desde",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1622",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1622"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; regla 4: \"Expedición de Jerónimo Luis de Cabrera desde Córdoba\".",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1384,
+        "char_end": 1517,
+        "text": "1622\nExpedición de Jerónimo Luis de Cabrera desde Córdoba. Un levantamiento indígena lo obliga a regresar a las alturas del río Negro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "obliga a regresar",
+      "predicate": "obligar a regresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Un levantamiento indígena"
+        },
+        {
+          "role": "objeto",
+          "entity": "e39",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e35",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1622",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1622"
+      },
+      "confidence": 0.85,
+      "notes": "\"lo\" se resuelve como Jerónimo Luis de Cabrera.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 1384,
+        "char_end": 1517,
+        "text": "1622\nExpedición de Jerónimo Luis de Cabrera desde Córdoba. Un levantamiento indígena lo obliga a regresar a las alturas del río Negro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Expediciones",
+      "predicate": "encabezar las expediciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": "e12",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1669"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; regla 4. \"tierras patagónicas\" y \"Patagonia austral\" son formas de e12.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "cruza",
+      "predicate": "cruzar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En su largo periplo"
+      },
+      "confidence": 0.85,
+      "notes": "El periplo se extiende entre 1669 y 1673 según la presentación.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llega",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "hasta",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En su largo periplo"
+      },
+      "confidence": 0.85,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "sin encontrar",
+      "predicate": "no encontrar rastros",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "En su largo periplo"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: \"rastros de la Ciudad de los Césares\"; la negación se conserva en el predicado.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "muere",
+      "predicate": "morir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": null,
+          "literal": "asesinado"
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "los indígenas"
+        }
+      ],
+      "time": {
+        "value": "1673",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1673"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "tras fundar",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1669/1673",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "tras fundar una misión"
+      },
+      "confidence": 0.85,
+      "notes": "Hecho de paso en un gerundio; acotado por el periplo y su muerte.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 1519,
+        "char_end": 1841,
+        "text": "1669\nExpediciones del jesuita Nicolás de Mascardi por la Patagonia austral. En su largo periplo, cruza cuatro veces la cordillera de los Andes y llega hasta el estrecho de Magallanes sin encontrar rastros de la Ciudad de los Césares. En 1673 muere asesinado por los indígenas, tras fundar una misión en el lago Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Expediciones",
+      "predicate": "encabezar las expediciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e43",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "los archipiélagos australes"
+        },
+        {
+          "role": "en busca de",
+          "entity": null,
+          "literal": "asentamientos o barcos enemigos"
+        }
+      ],
+      "time": {
+        "value": "1674",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1674"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados en una afirmación; entrada sin verbo, regla 4.",
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1843,
+        "char_end": 1971,
+        "text": "1674\nExpediciones de Manuel Gallardo y Antonio de Vea a los archipiélagos australes, en busca de asentamientos o barcos enemigos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "refundа",
+      "predicate": "refundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1703",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1703"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1973,
+        "char_end": 2113,
+        "text": "1703\nEl jesuita Felipe de la Laguna refunda la misión de Nahuelhuapi, punto estratégico para las comunicaciones entre Chiloé y Chile central",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'refundа'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser punto estratégico",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "las comunicaciones"
+        },
+        {
+          "role": "entre",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1703",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Aposición sobre la misión; el tiempo se acota por la entrada.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1973,
+        "char_end": 2113,
+        "text": "1703\nEl jesuita Felipe de la Laguna refunda la misión de Nahuelhuapi, punto estratégico para las comunicaciones entre Chiloé y Chile central",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presenta",
+      "predicate": "presentar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e45",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1707",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1707"
+      },
+      "confidence": 0.95,
+      "notes": "\"la corte en Madrid\" es una forma de e46.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2115,
+        "char_end": 2410,
+        "text": "1707\nSilvestre Antonio Díaz de Rojas presenta a la corte en Madrid un Derrotero camino cierto y verdadero desde la ciudad de Trinidad, puerto de Buenos Aires, hasta la ciudad de los españoles que vulgarmente llaman la Ciudad Encantada, acompañado de una Descripción de la Ciudad de los Españoles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "acompañado de",
+      "predicate": "acompañar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e48",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1707",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1707"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva sin agente: el Derrotero es lo acompañado.",
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 2115,
+        "char_end": 2410,
+        "text": "1707\nSilvestre Antonio Díaz de Rojas presenta a la corte en Madrid un Derrotero camino cierto y verdadero desde la ciudad de Trinidad, puerto de Buenos Aires, hasta la ciudad de los españoles que vulgarmente llaman la Ciudad Encantada, acompañado de una Descripción de la Ciudad de los Españoles",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se abre",
+      "predicate": "abrir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "entre",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1716",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1716"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con \"se\": el camino es lo abierto.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 2412,
+        "char_end": 2487,
+        "text": "1716\nSe abre el camino de Vuriloche entre Chiloé y la misión de Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "destruir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e15",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1718",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1718"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo: \"Nueva y definitiva destrucción de la misión de Nahuelhuapi\".",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 2489,
+        "char_end": 2552,
+        "text": "1718\nNueva y definitiva destrucción de la misión de Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar una expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e51",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e52",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1763",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1763"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo: \"Expedición de los jesuitas José García y Juan Vicuña a las costas de Aysén\".",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 2554,
+        "char_end": 2633,
+        "text": "1763\nExpedición de los jesuitas José García y Juan Vicuña a las costas de Aysén",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fundan",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Los ingleses"
+        },
+        {
+          "role": "objeto",
+          "entity": "e53",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e54",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1765",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1765"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 2635,
+        "char_end": 2723,
+        "text": "1765\nLos ingleses fundan el establecimiento militar de Port Egmont en las islas Malvinas",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar una expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e50",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e55",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1766",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1766"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo: \"Expedición del jesuita José García al archipiélago del Guayaneco\".",
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 2725,
+        "char_end": 2794,
+        "text": "1766\nExpedición del jesuita José García al archipiélago del Guayaneco",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar una expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e56",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e57",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1767",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1767"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; \"dirigidas por\" indica que Ugarte y Machado encabezaron las expediciones a los archipiélagos australes.",
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 2796,
+        "char_end": 2924,
+        "text": "1767\nNuevas expediciones a los archipiélagos australes, esta vez dirigidas por Cosme Ugarte y Francisco Machado, respectivamente",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con \"se\"; el autor, Falkner, se resuelve como agente por el contexto.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2926,
+        "char_end": 3091,
+        "text": "1774\nSe publica la obra del jesuita Thomas Falkner, A description of Patagonia and the adjoining parts of South America..., la que causa alarma en la corona española",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "causa alarma",
+      "predicate": "causar alarma",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 2926,
+        "char_end": 3091,
+        "text": "1774\nSe publica la obra del jesuita Thomas Falkner, A description of Patagonia and the adjoining parts of South America..., la que causa alarma en la corona española",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "informa de",
+      "predicate": "informar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e58",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1774"
+      },
+      "confidence": 0.95,
+      "notes": "\"la existencia de la Ciudad de los Césares\": el sustantivo principal remite a e1.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 3093,
+        "char_end": 3316,
+        "text": "1774\nEl capitán Ignacio Pinuer informa de la existencia de la Ciudad de los Césares, esta vez en la creencia que está habitada por los descendientes de los habitantes de Osorno que escaparon tras la destrucción de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "escaparon",
+      "predicate": "escapar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los habitantes"
+        },
+        {
+          "role": "de",
+          "entity": "e59",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1774/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Hecho de paso en una relativa; se resuelve \"los habitantes de Osorno\" separando la entidad e59. La fecha es desconocida, acotada como posterior.",
+      "provenance": {
+        "unit_index": 39,
+        "unit_kind": "block",
+        "char_start": 3093,
+        "char_end": 3316,
+        "text": "1774\nEl capitán Ignacio Pinuer informa de la existencia de la Ciudad de los Césares, esta vez en la creencia que está habitada por los descendientes de los habitantes de Osorno que escaparon tras la destrucción de la ciudad",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se internan",
+      "predicate": "internarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e60",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e61",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e62",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e52",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1778",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1778"
+      },
+      "confidence": 0.9,
+      "notes": "Verbo pronominal; \"en busca de los Césares\" indica el propósito y queda en notes.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 3318,
+        "char_end": 3446,
+        "text": "1778\nLos franciscanos Norberto Fernández y Felipe Sánchez se internan en los estuarios de Palena y Aysén en busca de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en busca de",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e60",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e61",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1778",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1778"
+      },
+      "confidence": 0.8,
+      "notes": "Finalidad declarada de la internada.",
+      "provenance": {
+        "unit_index": 40,
+        "unit_kind": "block",
+        "char_start": 3318,
+        "char_end": 3446,
+        "text": "1778\nLos franciscanos Norberto Fernández y Felipe Sánchez se internan en los estuarios de Palena y Aysén en busca de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ordena",
+      "predicate": "ordenar una expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "en busca de",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1779",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1779"
+      },
+      "confidence": 0.9,
+      "notes": "Regla 4: el sustantivo \"expedición\" pasa al predicado; \"en busca de la Ciudad de los Césares\" queda como marcador.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 3448,
+        "char_end": 3665,
+        "text": "1779\nLa corona española ordena una nueva expedición en busca de la Ciudad de los Césares, la que debía ser dirigida por Manuel José de Orejuela. Tras varios años de disputas con el gobernador, la expedición se cancela",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "debía ser dirigida por",
+      "predicate": "dirigir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la expedición"
+        }
+      ],
+      "time": {
+        "value": "1779",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1779"
+      },
+      "confidence": 0.85,
+      "notes": "Pasiva con agente; \"debía\" se omite como auxiliar.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 3448,
+        "char_end": 3665,
+        "text": "1779\nLa corona española ordena una nueva expedición en busca de la Ciudad de los Césares, la que debía ser dirigida por Manuel José de Orejuela. Tras varios años de disputas con el gobernador, la expedición se cancela",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "disputas con",
+      "predicate": "disputar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "con",
+          "entity": null,
+          "literal": "el gobernador"
+        }
+      ],
+      "time": {
+        "value": "1779/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "Tras varios años"
+      },
+      "confidence": 0.7,
+      "notes": "Mencionado de paso; el gobernador no es entidad nombrada.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 3448,
+        "char_end": 3665,
+        "text": "1779\nLa corona española ordena una nueva expedición en busca de la Ciudad de los Césares, la que debía ser dirigida por Manuel José de Orejuela. Tras varios años de disputas con el gobernador, la expedición se cancela",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se cancela",
+      "predicate": "cancelar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la expedición"
+        }
+      ],
+      "time": {
+        "value": "1779/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con \"se\" sin agente; ocurrió tras varios años de disputas, luego de 1779.",
+      "provenance": {
+        "unit_index": 41,
+        "unit_kind": "block",
+        "char_start": 3448,
+        "char_end": 3665,
+        "text": "1779\nLa corona española ordena una nueva expedición en busca de la Ciudad de los Césares, la que debía ser dirigida por Manuel José de Orejuela. Tras varios años de disputas con el gobernador, la expedición se cancela",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar una expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1779",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1779"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; \"Chiloé continental\" se resuelve como e37.",
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3667,
+        "char_end": 3769,
+        "text": "1779\nExpediciones de fray Francisco Menéndez a Chiloé continental en busca de la Ciudad de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "en busca de",
+      "predicate": "buscar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e1",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1779",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1779"
+      },
+      "confidence": 0.8,
+      "notes": null,
+      "provenance": {
+        "unit_index": 42,
+        "unit_kind": "block",
+        "char_start": 3667,
+        "char_end": 3769,
+        "text": "1779\nExpediciones de fray Francisco Menéndez a Chiloé continental en busca de la Ciudad de los Césares",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Expediciones del piloto José de Moraleda",
+      "predicate": "realizar expediciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "archipiélagos australes"
+        },
+        {
+          "role": "a",
+          "entity": "e52",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1786",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1786"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; 'archipiélagos australes' no es entidad del inventario, va como literal.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3771,
+        "char_end": 3945,
+        "text": "1786\nExpediciones del piloto José de Moraleda a los archipiélagos australes y la costa de Aysén. En 1792-1793 realiza nuevas exploraciones, que plasma en un mapa de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "realiza",
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "nuevas exploraciones"
+        }
+      ],
+      "time": {
+        "value": "1792/1793",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En 1792-1793"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3771,
+        "char_end": 3945,
+        "text": "1786\nExpediciones del piloto José de Moraleda a los archipiélagos australes y la costa de Aysén. En 1792-1793 realiza nuevas exploraciones, que plasma en un mapa de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "plasma",
+      "predicate": "plasmar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "nuevas exploraciones"
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "un mapa de la región"
+        }
+      ],
+      "time": {
+        "value": "1792/1793",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "En 1792-1793"
+      },
+      "confidence": 0.85,
+      "notes": "El relativo 'que' se resuelve como las nuevas exploraciones.",
+      "provenance": {
+        "unit_index": 43,
+        "unit_kind": "block",
+        "char_start": 3771,
+        "char_end": 3945,
+        "text": "1786\nExpediciones del piloto José de Moraleda a los archipiélagos australes y la costa de Aysén. En 1792-1793 realiza nuevas exploraciones, que plasma en un mapa de la región",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Expediciones de fray Francisco Menéndez a Nahuelhuapi",
+      "predicate": "realizar expediciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1791",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1791"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada de cronología sin verbo; el sujeto es fray Francisco Menéndez y el destino Nahuelhuapi (lago Nahuelhuapi).",
+      "provenance": {
+        "unit_index": 44,
+        "unit_kind": "block",
+        "char_start": 3947,
+        "char_end": 4005,
+        "text": "1791\nExpediciones de fray Francisco Menéndez a Nahuelhuapi",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 45,
+    "answered": 45,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      6
+    ]
+  }
+}

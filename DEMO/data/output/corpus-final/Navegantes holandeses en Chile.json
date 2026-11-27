@@ -1,0 +1,2378 @@
+{
+  "source": {
+    "doc_id": "Navegantes holandeses en Chile",
+    "article_id": "Navegantes holandeses en Chile",
+    "title": "Navegantes holandeses en Chile",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-729.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "Navegantes holandeses en Chile",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 14,
+        "n_chars": 2214,
+        "text_sha1": "3db9ae82fd5b2354d8a866e3558a2a850ef00cc2"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "Navegantes holandeses en Chile_Chronology",
+        "unit_kind": "block",
+        "first_unit": 14,
+        "n_units": 12,
+        "n_chars": 698,
+        "text_sha1": "de39fa98952a8f8406956b668767ddb45288aacc"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T22:07:57+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 26,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "Navegantes holandeses en Chile",
+      "document_digest": "0f3746b678d2",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 3,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "9c495682d1dc8e5881c2d48d7a842ada",
+    "failures": [
+      {
+        "units": [
+          4
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'incluyeron una alianza'\n{\"unit\": 4, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"incluyeron un intento de colonización\", \"predicate\": \"incluir un intento de colonización\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"Las actividades de los corsarios holandeses\"}, {\"role\": \"en\", \"entity\": \"e4\", \"literal\": null}], \"time\": {\"value\": \"1598/1723\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4; es un intento, el texto no afirma la colonización.\"}, {\"predicate_text\": \"incluyeron una alianza\", \"predicate\": \"incluir una alianza\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"Las actividades de los corsarios holandeses\"}, {\"role\": \"con\", \"entity\": \"e5\", \"literal\": null}], \"time\": {\"value\": \"1598/1723\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.7, \"notes\": \"Regla 4; la alianza se presenta como parte de lo que incluyeron las actividades.\"}]}"
+      },
+      {
+        "units": [
+          7
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "entity_in_literal",
+        "detail": "esperar {sujeto: \"los españoles avecindados en Chile\", objeto: \"un nuevo ataque\"}, 1643"
+      },
+      {
+        "units": [
+          12,
+          13
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "length",
+        "detail": "{\"units\": [\n{\"unit\": 12, \"has_statements\": true, \"statements\": [\n{\"predicate_text\": \"fue obligarla a empeñar las riquezas de sus colonias en gastos de defensa\", \"predicate\": \"obligar a empeñar las riquezas\", \"args\": [\n{\"role\": \"sujeto\", \"entity\": \"n1\", \"literal\": null},\n{\"role\": \"objeto\", \"entity\": \"e9\", \"literal\": null},\n{\"role\": \"objeto\", \"entity\": null, \"literal\": \"las riquezas de sus colonias\"},\n{\"role\": \"en\", \"entity\": null, \"literal\": \"gastos de defensa\"}],\n\"time\": {\"value\": \"1598/1723\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null},\n\"confidence\": 0.7, \"notes\": \"El sujeto elidido son los holandeses (los navegantes del documento); lo declaro como n1. El período se acota por el lapso de las incursiones holandesas (1598-1723).\"}\n]},\n{\"unit\": 13, \"has_statements\": true, \"statements\": [\n{\"predicate_text\": \"fue su aporte al conocimiento geográfico y etnográfico de las regiones meridionales\", \"predicate\": \"aportar al conocimiento geográfico\", \"args\": [\n{\"role\": \"sujeto\", \"entity\": \"n1\", \"literal\": null},\n{\"role\": \"a\", \"entity\": null, \"literal\": \"conocimiento geográfico y etnográfico\"},\n{\"role\": \"de\", \"entity\": null, \"literal\": \"las regiones meridionales\"}],\n\"time\": {\"value\": \"1598/1723\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null},\n\"confidence\": 0.7, \"notes\": \"\\\"Estos aventureros navegantes\\\" son los holandeses (n1). El período se acota por el lapso de las incursiones holandesas.\"}\n]}],\n\"new_entities\": [\n{\"id\": \"n1\", \"name\": \"holandeses\", \"type\": \"OTHER\", \"forms\": [\"los holandeses\", \"estos aventureros navegantes\", \"los expedicionarios\", \"los corsarios holandeses\", \"navegantes holandeses\", \"las incursiones holandesas\", \"los viajeros\", \"el corsario holandés\", \"los corsarios holandeses\", \"grandes expediciones holandesas\", \"expediciones holandesas\", \"incursiones holandesas\", \"actividades de los corsarios holandeses\", \"incursiones\", \"expedicionarios\", \"viajeros\", \"aventureros navegantes\", \"navegantes holandeses en territorio chileno\", \"expediciones holandesas incursionan en las costas de Chile\", \"incursiones holandesas\", \"expediciones holandesas\", \"corsarios holandeses\", \"expedicionarios holandeses\", \"navegantes\", \"aventureros\", \"holandeses\", \"expediciones\", \"incursiones de los holandeses\", \"actividades de los corsarios\", \"ataques\", \"expediciones de navegantes holandeses\", \"incursiones de navegantes holandeses\", \"expediciones de los holandeses\", \"actividades de los corsarios holandeses a través las costas de Chile\", \"incursiones en las costas del Perú\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones de los corsarios holandeses\", \"actividades de los corsarios holandeses en las costas de Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expediciones de navegantes holandeses en Chile\", \"incursiones de navegantes holandeses en Chile\", \"expediciones holandesas en las costas de nuestro país\", \"incursiones holandesas en las costas de nuestro país\", \"expediciones de navegantes holandeses en las costas de nuestro país\", \"incursiones de navegantes holandeses en las costas de nuestro país\", \"expediciones holandesas en territorio chileno\", \"incursiones holandesas en territorio chileno\", \"expediciones de navegantes holandeses en territorio chileno\", \"incursiones de navegantes holandeses en territorio chileno\", \"expediciones holandesas en las costas de Chile\", \"incursiones holandesas en las costas de Chile\", \"expediciones de navegantes holandeses en las costas de Chile\", \"incursiones de navegantes holandeses en las costas de Chile\", \"expediciones holandesas en Chile\", \"incursiones holandesas en Chile\", \"expedic"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 2839,
+        "cached_tokens": 0,
+        "completion_tokens": 2789,
+        "cost": 0.00109221,
+        "entities": 35,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "prompt_tokens": 6310,
+        "cached_tokens": 0,
+        "completion_tokens": 4737,
+        "cost": 0.001989,
+        "entities": 1,
+        "statements": 14,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          12,
+          13
+        ],
+        "prompt_tokens": 6330,
+        "cached_tokens": 0,
+        "completion_tokens": 16384,
+        "cost": 0.0054849,
+        "entities": 0,
+        "statements": 0,
+        "error": "length"
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "prompt_tokens": 6360,
+        "cached_tokens": 6144,
+        "completion_tokens": 2934,
+        "cost": 0.001010232,
+        "entities": 0,
+        "statements": 15,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          4,
+          7,
+          12,
+          13
+        ],
+        "prompt_tokens": 6565,
+        "cached_tokens": 6144,
+        "completion_tokens": 2029,
+        "cost": 0.000757182,
+        "entities": 0,
+        "statements": 8,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 77,
+      "text": "Siete grandes expediciones holandesas recorrieron las costas de nuestro país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 78,
+      "char_end": 272,
+      "text": "En un comienzo, la principal motivación de los expedicionarios fue encontrar una nueva ruta comercial que les permitiera llegar hasta las islas Molucas y adelantarse así en la carrera mercantil.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 273,
+      "char_end": 394,
+      "text": "Entre las nuevas rutas comerciales, los holandeses descubrieron el Estrecho de Le Maire y el Cabo de Hornos (Kaap Hoorn).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 395,
+      "char_end": 511,
+      "text": "Resuelto este objetivo, la acción de los viajeros se dirigió a desarticular el comercio entre España y sus colonias.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 513,
+      "char_end": 781,
+      "text": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 783,
+      "char_end": 950,
+      "text": "La isla de Chiloé fue la base de operaciones de los corsarios holandeses; desde allí organizaron los ataques a los diferentes puertos de la Capitanía General de Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 951,
+      "char_end": 1101,
+      "text": "Las incursiones continuaban en las costas del Perú, buscando los galeones españoles que llevaban hacia la metrópoli todas las riquezas del virreinato.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1103,
+      "char_end": 1288,
+      "text": "Después de la expedición de Hendrick Brouwer (1642-1643), los españoles avecindados en Chile pidieron refuerzos al Perú, y ya apertrechados, esperaron un nuevo ataque que nunca sucedió.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1290,
+      "char_end": 1401,
+      "text": "Casi un siglo después, Jacobo Roggeveen, luego de merodear por nuestras costas, emprendió rumbo hacia el oeste.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1402,
+      "char_end": 1580,
+      "text": "Un día de abril de 1722, fecha en que se celebraba Pascua de Resurrección, el corsario holandés, por azar, llegó a una isla en medio del océano, bautizándola como Isla de Pascua.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1581,
+      "char_end": 1686,
+      "text": "Esta fue la última expedición de la cual se tenga noticia de navegantes holandeses en territorio chileno.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 1688,
+      "char_end": 1922,
+      "text": "Las incursiones holandesas no dieron los frutos esperados: nunca capturaron un botín importante como esperaban, ni tampoco consiguieron establecerse y formar una colonia, debido a que no contaron con un decidido apoyo de los mapuches.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 1923,
+      "char_end": 2054,
+      "text": "En suma, el peor daño que hicieron a la corona española, fue obligarla a empeñar las riquezas de sus colonias en gastos de defensa.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2055,
+      "char_end": 2213,
+      "text": "Pero, sin duda, la principal contribución de estos aventureros navegantes fue su aporte al conocimiento geográfico y etnográfico de las regiones meridionales.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 35,
+      "text": "1598\nExpedición de Oliver Van Noort",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "block",
+      "char_start": 37,
+      "char_end": 118,
+      "text": "1598\nEntre 1598 y 1723 expediciones holandesas incursionan en las costas de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "block",
+      "char_start": 120,
+      "char_end": 169,
+      "text": "1598\nExpedición de Jacques Mahu y Simón de Cordes",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "block",
+      "char_start": 171,
+      "char_end": 202,
+      "text": "1600\nVan Noort ataca Valparaíso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "block",
+      "char_start": 204,
+      "char_end": 241,
+      "text": "1600\nBalthasar de Cordes ataca Castro",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "block",
+      "char_start": 243,
+      "char_end": 282,
+      "text": "1614\nExpedición de Jaris Van Spilbergen",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "block",
+      "char_start": 284,
+      "char_end": 397,
+      "text": "1615\nExpedición de Jacob Le Maire y Willem Schouten. Descubrimiento del Estrecho de Le Maire y del Cabo de Hornos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "block",
+      "char_start": 399,
+      "char_end": 427,
+      "text": "1615\nSpilbergen ataca Papudo",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 429,
+      "char_end": 486,
+      "text": "1623\nExpedición de Jacques L'Heremite y Huygen Schapenham",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 488,
+      "char_end": 541,
+      "text": "1642\nExpedición de Hendrick Brouwer y Elías Herckmans",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 543,
+      "char_end": 625,
+      "text": "1643\nBrouwer ataca Carelmapu y Castro e intenta establecer una colonia en Valdivia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 627,
+      "char_end": 697,
+      "text": "1721\nExpedición de Jacob Roggeveen. En 1722 descubre la Isla de Pascua",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "islas Molucas",
+      "type": "PLACE",
+      "forms": [
+        "islas Molucas"
+      ],
+      "known_as": null,
+      "description": "Archipiélago asiático, destino comercial inicial de los expedicionarios holandeses.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "Estrecho de Le Maire",
+      "type": "PLACE",
+      "forms": [
+        "Estrecho de Le Maire"
+      ],
+      "known_as": null,
+      "description": "Estrecho descubierto por los holandeses en 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e3",
+      "name": "Cabo de Hornos",
+      "type": "PLACE",
+      "forms": [
+        "Cabo de Hornos",
+        "Kaap Hoorn"
+      ],
+      "known_as": null,
+      "description": "Cabo austral descubierto por los holandeses en 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "Valdivia",
+      "type": "PLACE",
+      "forms": [
+        "Valdivia"
+      ],
+      "known_as": null,
+      "description": "Ciudad y puerto de Chile, escenario de intentos de colonización holandesa.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "mapuche",
+      "type": "OTHER",
+      "forms": [
+        "mapuche",
+        "mapuches"
+      ],
+      "known_as": null,
+      "description": "Pueblo indígena de Chile con quien los holandeses buscaron una alianza.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "isla de Chiloé",
+      "type": "PLACE",
+      "forms": [
+        "isla de Chiloé"
+      ],
+      "known_as": null,
+      "description": "Isla del sur de Chile, base de operaciones de los corsarios holandeses.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "Capitanía General de Chile",
+      "type": "PLACE",
+      "forms": [
+        "Capitanía General de Chile"
+      ],
+      "known_as": null,
+      "description": "División administrativa española en Chile colonial.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e36"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "Perú",
+      "type": "PLACE",
+      "forms": [
+        "Perú",
+        "virreinato"
+      ],
+      "known_as": null,
+      "description": "Virreinato español cuyas costas también fueron incursionadas por los holandeses.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e9",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España",
+        "metrópoli",
+        "corona española"
+      ],
+      "known_as": null,
+      "description": "Potencia colonial contra la que actuaron los corsarios holandeses.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "expedición de Hendrick Brouwer",
+      "type": "EVENT",
+      "forms": [
+        "expedición de Hendrick Brouwer"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa a Chile de 1642-1643.",
+      "time": {
+        "value": "1642/1643",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "1642-1643"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e11"
+      ],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e11",
+      "name": "Hendrick Brouwer",
+      "type": "PERSON",
+      "forms": [
+        "Hendrick Brouwer",
+        "Brouwer"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés, jefe de la expedición de 1642-1643 a Chile.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "Jacobo Roggeveen",
+      "type": "PERSON",
+      "forms": [
+        "Jacobo Roggeveen",
+        "Jacob Roggeveen",
+        "el corsario holandés"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés que descubrió la Isla de Pascua en 1722.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Isla de Pascua",
+      "type": "PLACE",
+      "forms": [
+        "Isla de Pascua"
+      ],
+      "known_as": null,
+      "description": "Isla del Pacífico descubierta por Roggeveen en 1722.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e14",
+      "name": "Expedición de Oliver Van Noort",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Oliver Van Noort"
+      ],
+      "known_as": null,
+      "description": "Primera expedición holandesa a las costas de Chile, 1598.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e15"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Oliver Van Noort",
+      "type": "PERSON",
+      "forms": [
+        "Oliver Van Noort",
+        "Van Noort"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés que atacó Valparaíso en 1600.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Expedición de Jacques Mahu y Simón de Cordes",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Jacques Mahu y Simón de Cordes"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1598 a las costas de Chile.",
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e17",
+        "e18"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Jacques Mahu",
+      "type": "PERSON",
+      "forms": [
+        "Jacques Mahu"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés, jefe de la expedición de 1598.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Simón de Cordes",
+      "type": "PERSON",
+      "forms": [
+        "Simón de Cordes"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés, jefe de la expedición de 1598.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno atacado por Van Noort en 1600.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Balthasar de Cordes",
+      "type": "PERSON",
+      "forms": [
+        "Balthasar de Cordes"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés que atacó Castro en 1600.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Castro",
+      "type": "PLACE",
+      "forms": [
+        "Castro"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Chiloé atacada por Balthasar de Cordes en 1600 y por Brouwer en 1643.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Expedición de Jaris Van Spilbergen",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Jaris Van Spilbergen"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1614 a las costas de Chile.",
+      "time": {
+        "value": "1614",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1614"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e23"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Jaris Van Spilbergen",
+      "type": "PERSON",
+      "forms": [
+        "Jaris Van Spilbergen",
+        "Spilbergen"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés que atacó Papudo en 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "Expedición de Jacob Le Maire y Willem Schouten",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Jacob Le Maire y Willem Schouten"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1615 que descubrió el Estrecho de Le Maire y el Cabo de Hornos.",
+      "time": {
+        "value": "1615",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1615"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e25",
+        "e26"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "Jacob Le Maire",
+      "type": "PERSON",
+      "forms": [
+        "Jacob Le Maire"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés de la expedición de 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Willem Schouten",
+      "type": "PERSON",
+      "forms": [
+        "Willem Schouten"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés de la expedición de 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Papudo",
+      "type": "PLACE",
+      "forms": [
+        "Papudo"
+      ],
+      "known_as": null,
+      "description": "Puerto chileno atacado por Spilbergen en 1615.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Expedición de Jacques L'Heremite y Huygen Schapenham",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Jacques L'Heremite y Huygen Schapenham"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1623 a las costas de Chile.",
+      "time": {
+        "value": "1623",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1623"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e29",
+        "e30"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Jacques L'Heremite",
+      "type": "PERSON",
+      "forms": [
+        "Jacques L'Heremite"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés, jefe de la expedición de 1623.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "Huygen Schapenham",
+      "type": "PERSON",
+      "forms": [
+        "Huygen Schapenham"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés de la expedición de 1623.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Expedición de Hendrick Brouwer y Elías Herckmans",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Hendrick Brouwer y Elías Herckmans"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1642 a Chile.",
+      "time": {
+        "value": "1642",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1642"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e10",
+        "e11",
+        "e32"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Elías Herckmans",
+      "type": "PERSON",
+      "forms": [
+        "Elías Herckmans"
+      ],
+      "known_as": null,
+      "description": "Navegante holandés de la expedición de 1642.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Carelmapu",
+      "type": "PLACE",
+      "forms": [
+        "Carelmapu"
+      ],
+      "known_as": null,
+      "description": "Localidad de Chiloé atacada por Brouwer en 1643.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Expedición de Jacob Roggeveen",
+      "type": "EVENT",
+      "forms": [
+        "Expedición de Jacob Roggeveen"
+      ],
+      "known_as": null,
+      "description": "Expedición holandesa de 1721 que descubrió la Isla de Pascua.",
+      "time": {
+        "value": "1721",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1721"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "Pascua de Resurrección",
+      "type": "EVENT",
+      "forms": [
+        "Pascua de Resurrección"
+      ],
+      "known_as": null,
+      "description": "Festividad cristiana celebrada el día del descubrimiento de la Isla de Pascua.",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e36",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "nuestro país",
+        "territorio chileno",
+        "Chile"
+      ],
+      "known_as": null,
+      "description": null,
+      "time": null,
+      "origin": "statements",
+      "contains": [],
+      "anomalies": []
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "recorrieron",
+      "predicate": "recorrer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Siete grandes expediciones holandesas"
+        },
+        {
+          "role": "en",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"las costas de nuestro país\" resuelto como Chile (n1); el rango se toma de la unidad 15.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 77,
+        "text": "Siete grandes expediciones holandesas recorrieron las costas de nuestro país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "marker_not_in_unit: 'en'"
+      ]
+    },
+    {
+      "predicate_text": "descubrieron",
+      "predicate": "descubrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los holandeses"
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1615",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "La fecha se toma de la unidad 20 (Expedición de Jacob Le Maire y Willem Schouten, 1615).",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 273,
+        "char_end": 394,
+        "text": "Entre las nuevas rutas comerciales, los holandeses descubrieron el Estrecho de Le Maire y el Cabo de Hornos (Kaap Hoorn).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dirigió a desarticular el comercio",
+      "predicate": "desarticular el comercio",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la acción de los viajeros"
+        },
+        {
+          "role": "entre",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: el sustantivo \"comercio\" pasa al predicado; \"sus colonias\" no es entidad y queda fuera.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 395,
+        "char_end": 511,
+        "text": "Resuelto este objetivo, la acción de los viajeros se dirigió a desarticular el comercio entre España y sus colonias.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dirigieron no sólo a la captura de galeones comerciales",
+      "predicate": "capturar galeones comerciales",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: los corsarios holandeses. Período acotado por la cronología (1598-1723).",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 513,
+        "char_end": 781,
+        "text": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "el contrabando de mercancías",
+      "predicate": "contrabandear mercancías",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: los corsarios holandeses.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 513,
+        "char_end": 781,
+        "text": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "incluyeron un intento de colonización en Valdivia",
+      "predicate": "intentar colonización",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        },
+        {
+          "role": "en",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo 'intento de colonización' pasa al predicado y Valdivia queda como argumento.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 513,
+        "char_end": 781,
+        "text": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incluyeron... una alianza con los mapuche",
+      "predicate": "aliarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        },
+        {
+          "role": "con",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Sujeto elidido: los corsarios holandeses.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 513,
+        "char_end": 781,
+        "text": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "predicate_text_not_in_unit: 'incluyeron... una alianza con los mapuche'"
+      ]
+    },
+    {
+      "predicate_text": "fue la base de operaciones",
+      "predicate": "ser la base de operaciones",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4; \"los corsarios holandeses\" no es entidad.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 783,
+        "char_end": 950,
+        "text": "La isla de Chiloé fue la base de operaciones de los corsarios holandeses; desde allí organizaron los ataques a los diferentes puertos de la Capitanía General de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "organizaron los ataques",
+      "predicate": "organizar los ataques",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los corsarios holandeses"
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "los diferentes puertos"
+        },
+        {
+          "role": "de",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Sujeto elidido, resuelto por el contexto; regla 4 para \"los diferentes puertos de la Capitanía General de Chile\".",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 783,
+        "char_end": 950,
+        "text": "La isla de Chiloé fue la base de operaciones de los corsarios holandeses; desde allí organizaron los ataques a los diferentes puertos de la Capitanía General de Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "continuaban",
+      "predicate": "continuar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Las incursiones"
+        },
+        {
+          "role": "en",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: \"en las costas del Perú\" => en las costas {de: e8}; el rango se acota por el período de las incursiones.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 951,
+        "char_end": 1101,
+        "text": "Las incursiones continuaban en las costas del Perú, buscando los galeones españoles que llevaban hacia la metrópoli todas las riquezas del virreinato.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pidieron refuerzos",
+      "predicate": "pedir refuerzos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los españoles avecindados"
+        },
+        {
+          "role": "en",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e8",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1643",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Regla 4: 'españoles avecindados en Chile' contiene a e36; el sustantivo queda en el sujeto y Chile como argumento. Fecha acotada por la expedición de Brouwer (1642-1643).",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1103,
+        "char_end": 1288,
+        "text": "Después de la expedición de Hendrick Brouwer (1642-1643), los españoles avecindados en Chile pidieron refuerzos al Perú, y ya apertrechados, esperaron un nuevo ataque que nunca sucedió.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "esperaron",
+      "predicate": "esperar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los españoles avecindados"
+        },
+        {
+          "role": "en",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un nuevo ataque"
+        }
+      ],
+      "time": {
+        "value": "1643",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "El ataque nunca sucedió, pero la espera sí ocurrió; el sujeto elidido es el mismo de 'pidieron'.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1103,
+        "char_end": 1288,
+        "text": "Después de la expedición de Hendrick Brouwer (1642-1643), los españoles avecindados en Chile pidieron refuerzos al Perú, y ya apertrechados, esperaron un nuevo ataque que nunca sucedió.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "merodear",
+      "predicate": "merodear",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "nuestras costas"
+        }
+      ],
+      "time": {
+        "value": "1721",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Casi un siglo después"
+      },
+      "confidence": 0.6,
+      "notes": "Hecho en gerundio previo; \"casi un siglo después\" de 1643 da ~1721, coincidente con la expedición de 1721.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1290,
+        "char_end": 1401,
+        "text": "Casi un siglo después, Jacobo Roggeveen, luego de merodear por nuestras costas, emprendió rumbo hacia el oeste.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "emprendió rumbo",
+      "predicate": "emprender rumbo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "hacia",
+          "entity": null,
+          "literal": "el oeste"
+        }
+      ],
+      "time": {
+        "value": "1721",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": "Casi un siglo después"
+      },
+      "confidence": 0.8,
+      "notes": "\"Casi un siglo después\" de la expedición de Brouwer (1643) da ~1721.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1290,
+        "char_end": 1401,
+        "text": "Casi un siglo después, Jacobo Roggeveen, luego de merodear por nuestras costas, emprendió rumbo hacia el oeste.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegó",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "Un día de abril de 1722"
+      },
+      "confidence": 0.95,
+      "notes": "\"el corsario holandés\" es forma de e12; \"una isla en medio del océano\" es la que luego se bautiza Isla de Pascua (e13).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1402,
+        "char_end": 1580,
+        "text": "Un día de abril de 1722, fecha en que se celebraba Pascua de Resurrección, el corsario holandés, por azar, llegó a una isla en medio del océano, bautizándola como Isla de Pascua.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "bautizándola",
+      "predicate": "bautizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        },
+        {
+          "role": "como",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722-04",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "abril de 1722"
+      },
+      "confidence": 0.85,
+      "notes": "El pronombre \"la\" se resuelve como la isla descubierta, Isla de Pascua (e13).",
+      "provenance": {
+        "unit_index": 9,
+        "unit_kind": "sentence",
+        "char_start": 1402,
+        "char_end": 1580,
+        "text": "Un día de abril de 1722, fecha en que se celebraba Pascua de Resurrección, el corsario holandés, por azar, llegó a una isla en medio del océano, bautizándola como Isla de Pascua.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue la última expedición",
+      "predicate": "ser la última expedición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"Esta\" se resuelve como la expedición de Jacob Roggeveen (e34); la fecha por su descubrimiento de 1722.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1581,
+        "char_end": 1686,
+        "text": "Esta fue la última expedición de la cual se tenga noticia de navegantes holandeses en territorio chileno.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no dieron los frutos esperados",
+      "predicate": "no dar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Las incursiones holandesas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "los frutos esperados"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Negación conservada en el predicado.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1688,
+        "char_end": 1922,
+        "text": "Las incursiones holandesas no dieron los frutos esperados: nunca capturaron un botín importante como esperaban, ni tampoco consiguieron establecerse y formar una colonia, debido a que no contaron con un decidido apoyo de los mapuches.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "nunca capturaron",
+      "predicate": "no capturar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las incursiones holandesas"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "un botín importante"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Negación conservada; sujeto elidido, resuelto por el contexto.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1688,
+        "char_end": 1922,
+        "text": "Las incursiones holandesas no dieron los frutos esperados: nunca capturaron un botín importante como esperaban, ni tampoco consiguieron establecerse y formar una colonia, debido a que no contaron con un decidido apoyo de los mapuches.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "no contaron con un decidido apoyo",
+      "predicate": "no contar con un decidido apoyo",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "las incursiones holandesas"
+        },
+        {
+          "role": "de",
+          "entity": "e5",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Regla 4; explica por qué no consiguieron establecerse y formar una colonia.",
+      "provenance": {
+        "unit_index": 11,
+        "unit_kind": "sentence",
+        "char_start": 1688,
+        "char_end": 1922,
+        "text": "Las incursiones holandesas no dieron los frutos esperados: nunca capturaron un botín importante como esperaban, ni tampoco consiguieron establecerse y formar una colonia, debido a que no contaron con un decidido apoyo de los mapuches.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue obligarla a empeñar las riquezas de sus colonias en gastos de defensa",
+      "predicate": "obligar a empeñar las riquezas de sus colonias",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "los navegantes holandeses"
+        },
+        {
+          "role": "a",
+          "entity": "e9",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "gastos de defensa"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Sujeto resuelto por contexto: los navegantes holandeses. Regla 4: 'la corona española' es forma de e9; el resto del predicado se conserva.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 1923,
+        "char_end": 2054,
+        "text": "En suma, el peor daño que hicieron a la corona española, fue obligarla a empeñar las riquezas de sus colonias en gastos de defensa.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'los navegantes holandeses'"
+      ]
+    },
+    {
+      "predicate_text": "fue su aporte al conocimiento geográfico y etnográfico de las regiones meridionales",
+      "predicate": "aportar al conocimiento geográfico y etnográfico",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "estos aventureros navegantes"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "las regiones meridionales"
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.5,
+      "notes": "Regla 4: el sustantivo 'aporte' pasa al predicado. Período acotado por la cronología.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2055,
+        "char_end": 2213,
+        "text": "Pero, sin duda, la principal contribución de estos aventureros navegantes fue su aporte al conocimiento geográfico y etnográfico de las regiones meridionales.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada de cronología sin verbo: la expedición es de Oliver Van Noort.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 35,
+        "text": "1598\nExpedición de Oliver Van Noort",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "incursionan",
+      "predicate": "incursionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "expediciones holandesas"
+        },
+        {
+          "role": "en",
+          "entity": "e36",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598/1723",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "Entre 1598 y 1723"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "block",
+        "char_start": 37,
+        "char_end": 118,
+        "text": "1598\nEntre 1598 y 1723 expediciones holandesas incursionan en las costas de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e17",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1598",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1598"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Jacques Mahu y Simón de Cordes.",
+      "provenance": {
+        "unit_index": 16,
+        "unit_kind": "block",
+        "char_start": 120,
+        "char_end": 169,
+        "text": "1598\nExpedición de Jacques Mahu y Simón de Cordes",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ataca",
+      "predicate": "atacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e19",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1600"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "block",
+        "char_start": 171,
+        "char_end": 202,
+        "text": "1600\nVan Noort ataca Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ataca",
+      "predicate": "atacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e20",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1600",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1600"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 18,
+        "unit_kind": "block",
+        "char_start": 204,
+        "char_end": 241,
+        "text": "1600\nBalthasar de Cordes ataca Castro",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1614",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1614"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Jaris Van Spilbergen.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "block",
+        "char_start": 243,
+        "char_end": 282,
+        "text": "1614\nExpedición de Jaris Van Spilbergen",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e24",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1615",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1615"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Jacob Le Maire y Willem Schouten.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 284,
+        "char_end": 397,
+        "text": "1615\nExpedición de Jacob Le Maire y Willem Schouten. Descubrimiento del Estrecho de Le Maire y del Cabo de Hornos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "descubrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e25",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e2",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1615",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1615"
+      },
+      "confidence": 0.9,
+      "notes": "Sustantivo sin verbo ('Descubrimiento del...'); el descubrimiento se atribuye a los jefes de la expedición de la misma entrada.",
+      "provenance": {
+        "unit_index": 20,
+        "unit_kind": "block",
+        "char_start": 284,
+        "char_end": 397,
+        "text": "1615\nExpedición de Jacob Le Maire y Willem Schouten. Descubrimiento del Estrecho de Le Maire y del Cabo de Hornos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ataca",
+      "predicate": "atacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1615",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1615"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "block",
+        "char_start": 399,
+        "char_end": 427,
+        "text": "1615\nSpilbergen ataca Papudo",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e30",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1623",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1623"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Jacques L'Heremite y Huygen Schapenham.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 429,
+        "char_end": 486,
+        "text": "1623\nExpedición de Jacques L'Heremite y Huygen Schapenham",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e32",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1642",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1642"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Hendrick Brouwer y Elías Herckmans.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 488,
+        "char_end": 541,
+        "text": "1642\nExpedición de Hendrick Brouwer y Elías Herckmans",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "ataca",
+      "predicate": "atacar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1643",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1643"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 543,
+        "char_end": 625,
+        "text": "1643\nBrouwer ataca Carelmapu y Castro e intenta establecer una colonia en Valdivia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "intenta establecer una colonia",
+      "predicate": "intentar establecer una colonia",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e4",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1643",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1643"
+      },
+      "confidence": 0.9,
+      "notes": "El texto solo afirma el intento, no la colonización; el verbo 'intentar' se conserva.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 543,
+        "char_end": 625,
+        "text": "1643\nBrouwer ataca Carelmapu y Castro e intenta establecer una colonia en Valdivia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "realizar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1721",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1721"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; la expedición es de Jacob Roggeveen.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 627,
+        "char_end": 697,
+        "text": "1721\nExpedición de Jacob Roggeveen. En 1722 descubre la Isla de Pascua",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "descubre",
+      "predicate": "descubrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e13",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1722",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1722"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 627,
+        "char_end": 697,
+        "text": "1721\nExpedición de Jacob Roggeveen. En 1722 descubre la Isla de Pascua",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 26,
+    "answered": 26,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": [
+      7
+    ]
+  }
+}

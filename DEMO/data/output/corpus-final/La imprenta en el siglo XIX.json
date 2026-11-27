@@ -1,0 +1,3376 @@
+{
+  "source": {
+    "doc_id": "La imprenta en el siglo XIX",
+    "article_id": "La imprenta en el siglo XIX",
+    "title": "La imprenta en el siglo XIX",
+    "author": "Memoria Chilena, Biblioteca Nacional de Chile",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3519.html",
+    "license": "CC BY-SA 3.0",
+    "parts": [
+      {
+        "part": "presentacion",
+        "doc_id": "La imprenta en el siglo XIX",
+        "unit_kind": "sentence",
+        "first_unit": 0,
+        "n_units": 22,
+        "n_chars": 4316,
+        "text_sha1": "d8797e1380072f8424f3906c433af55f65633f63"
+      },
+      {
+        "part": "cronologia",
+        "doc_id": "La imprenta en el siglo XIX_Chronology",
+        "unit_kind": "block",
+        "first_unit": 22,
+        "n_units": 17,
+        "n_chars": 1888,
+        "text_sha1": "a0ae1936d1b6e61a75c1182beda108e18e0a112c"
+      }
+    ]
+  },
+  "run": {
+    "method": "document-graph",
+    "model": "zai-org/GLM-5.3-Flash",
+    "started_at": "2026-11-26T21:27:45+00:00",
+    "schema_version": 3,
+    "params": {
+      "prompt_version": "final",
+      "n_units": 39,
+      "range_chars": 2000,
+      "inventory_chars": 8000,
+      "gleanings": 0,
+      "retries": 1,
+      "topic": "La imprenta en el siglo XIX",
+      "document_digest": "9a0bbb3790d2",
+      "inventory_redeclared": 0,
+      "inventory_kept_earlier": 0,
+      "n_ranges": 4,
+      "gleaning_repeats_dropped": 0,
+      "request_params": {
+        "max_tokens": 16384,
+        "reasoning_effort": "none",
+        "temperature": 0
+      }
+    },
+    "trace_id": "f4a37d3ad9bd2b9e176a60f9f2b08c2a",
+    "failures": [
+      {
+        "units": [
+          2
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "predicate_text_not_in_unit: 'intentaron infructuosamente hacer funcionar una primera imprenta'\n{\"unit\": 2, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"presionó de manera recurrente para la instalación de una imprenta\", \"predicate\": \"presionar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e4\", \"literal\": null}, {\"role\": \"para\", \"entity\": null, \"literal\": \"la instalación de una imprenta\"}], \"time\": {\"value\": \"XVIII\", \"kind\": \"century\", \"explicit\": true, \"raw_mention\": \"En el siglo XVIII\"}, \"confidence\": 0.9, \"notes\": null}, {\"predicate_text\": \"intentaron infructuosamente hacer funcionar una primera imprenta\", \"predicate\": \"intentar hacer funcionar\", \"args\": [{\"role\": \"sujeto\", \"entity\": \"e5\", \"literal\": null}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una primera imprenta\"}], \"time\": {\"value\": \"1750/1759\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"a mediados de siglo\"}, \"confidence\": 0.85, \"notes\": \"El verbo 'intentar' se conserva: el texto no afirma que funcionara.\"}]}"
+      },
+      {
+        "units": [
+          5
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'la imprenta'\n{\"unit\": 5, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"llegaron\", \"predicate\": \"llegar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"tres tipógrafos norteamericanos\"}, {\"role\": \"desde\", \"entity\": \"e9\", \"literal\": null}], \"time\": {\"value\": \"1811\", \"kind\": \"year\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.85, \"notes\": \"'Junto con ella' remite a la llegada de la imprenta en 1811 (unidad 4).\"}, {\"predicate_text\": \"se encargaron de montarla y hacerla funcionar\", \"predicate\": \"encargarse de montar y hacer funcionar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"tres tipógrafos norteamericanos\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"la imprenta\"}, {\"role\": \"con\", \"entity\": \"e10\", \"literal\": null}], \"time\": {\"value\": \"1811/1812\", \"kind\": \"period\", \"explicit\": false, \"raw_mention\": null}, \"confidence\": 0.8, \"notes\": \"'la' de 'montarla' es la imprenta, que no es entidad; 'con la ayuda de' da el marcador con.\"}]}"
+      },
+      {
+        "units": [
+          6
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'la imprenta'; literal_not_in_unit: 'la imprenta'\n{\"unit\": 6, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"fue impreso\", \"predicate\": \"imprimir\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e11\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"la imprenta\"}], \"time\": {\"value\": \"1812\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1812\"}, \"confidence\": 0.95, \"notes\": \"Pasiva sin agente; 'el primer diario chileno' es forma de e11; 'En ella' es la imprenta.\"}, {\"predicate_text\": \"fue impreso\", \"predicate\": \"imprimir\", \"args\": [{\"role\": \"objeto\", \"entity\": \"e12\", \"literal\": null}, {\"role\": \"en\", \"entity\": null, \"literal\": \"la imprenta\"}], \"time\": {\"value\": \"1813\", \"kind\": \"year\", \"explicit\": true, \"raw_mention\": \"en 1813\"}, \"confidence\": 0.9, \"notes\": \"Fechas distintas, afirmaciones separadas.\"}]}"
+      },
+      {
+        "units": [
+          21
+        ],
+        "pass_index": 0,
+        "step": "statements",
+        "error": "miscopied",
+        "detail": "literal_not_in_unit: 'las transformaciones culturales de fines de siglo'; literal_not_in_unit: 'una enorme expansión y diversificación del campo cultural'; predicate_text_not_in_unit: 'provocaron'; predicate_text_not_in_unit: 'se consolidaron'\n{\"unit\": 21, \"has_statements\": true, \"statements\": [{\"predicate_text\": \"provocaron\", \"predicate\": \"provocar\", \"args\": [{\"role\": \"sujeto\", \"entity\": null, \"literal\": \"las transformaciones culturales de fines de siglo\"}, {\"role\": \"objeto\", \"entity\": null, \"literal\": \"una enorme expansión y diversificación del campo cultural\"}], \"time\": {\"value\": \"1890/1900\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"fines de siglo\"}, \"confidence\": 0.8, \"notes\": \"El sujeto no es entidad (no tiene denominación propia), por eso va como literal.\"}, {\"predicate_text\": \"se consolidaron\", \"predicate\": \"consolidarse las primeras empresas editoras\", \"args\": [{\"role\": \"de\", \"entity\": \"e3\", \"literal\": null}], \"time\": {\"value\": \"1890/1900\", \"kind\": \"period\", \"explicit\": true, \"raw_mention\": \"fines de siglo\"}, \"confidence\": 0.75, \"notes\": \"Regla 4: el grupo nominal 'las primeras empresas editoras del país' contiene la entidad e3 ('el país'); su sustantivo principal pasa al predicado y el complemento queda como argumento. El tiempo se toma de 'fines de siglo' de la misma unidad.\"}]}"
+      }
+    ],
+    "calls": [
+      {
+        "step": "inventory",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "prompt_tokens": 3631,
+        "cached_tokens": 0,
+        "completion_tokens": 3680,
+        "cost": 0.00143079,
+        "entities": 54,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "prompt_tokens": 7448,
+        "cached_tokens": 0,
+        "completion_tokens": 4226,
+        "cost": 0.0019381200000000002,
+        "entities": 0,
+        "statements": 9,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "prompt_tokens": 7445,
+        "cached_tokens": 0,
+        "completion_tokens": 2968,
+        "cost": 0.00156045,
+        "entities": 0,
+        "statements": 11,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          21
+        ],
+        "prompt_tokens": 7418,
+        "cached_tokens": 0,
+        "completion_tokens": 702,
+        "cost": 0.00087822,
+        "entities": 0,
+        "statements": 0,
+        "error": null
+      },
+      {
+        "step": "statements",
+        "pass_index": 0,
+        "units": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "prompt_tokens": 7466,
+        "cached_tokens": 7168,
+        "completion_tokens": 5558,
+        "cost": 0.0018232440000000003,
+        "entities": 0,
+        "statements": 25,
+        "error": null
+      },
+      {
+        "step": "retry",
+        "pass_index": 0,
+        "units": [
+          2,
+          5,
+          6,
+          21
+        ],
+        "prompt_tokens": 7427,
+        "cached_tokens": 7168,
+        "completion_tokens": 2519,
+        "cost": 0.000908034,
+        "entities": 0,
+        "statements": 10,
+        "error": null
+      }
+    ]
+  },
+  "units": [
+    {
+      "unit_index": 0,
+      "unit_kind": "sentence",
+      "char_start": 0,
+      "char_end": 257,
+      "text": "La introducción de la imprenta en América del Sur fue un proceso muy lento y estuvo marcado por las tentativas de la Corona española por impedir su extensión y por el escaso desarrollo de un mercado lector que sustentara económicamente la empresa editorial.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 1,
+      "unit_kind": "sentence",
+      "char_start": 258,
+      "char_end": 388,
+      "text": "En el caso chileno, la introducción de la imprenta se realizó de manera tardía, dificultando el desarrollo de una cultura escrita.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 2,
+      "unit_kind": "sentence",
+      "char_start": 389,
+      "char_end": 599,
+      "text": "En el siglo XVIII, la elite criolla presionó de manera recurrente para la instalación de una imprenta, hasta que a mediados de siglo los jesuitas intentaron infructusamente hacer funcionar una primera imprenta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 3,
+      "unit_kind": "sentence",
+      "char_start": 600,
+      "char_end": 903,
+      "text": "En 1776 apareció el primer impreso chileno del que se tiene noticia, un pequeño folleto de seis páginas llamado Modo de Ganar el Jubileo Santo, y en los años sucesivos se imprimieron volantes, pasquines y opúsculos, que son considerados como los primeros antecedentes de la industria impresora en Chile.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 4,
+      "unit_kind": "sentence",
+      "char_start": 905,
+      "char_end": 998,
+      "text": "A fines de 1811 y bajo el gobierno de José Miguel Carrera, llegó al país la primera imprenta.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 5,
+      "unit_kind": "sentence",
+      "char_start": 999,
+      "char_end": 1165,
+      "text": "Junto con ella, desde Boston llegaron tres tipógrafos norteamericanos que se encargaron de montarla y hacerla funcionar, con la ayuda de José Camilo Gallardo (1774-).",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 6,
+      "unit_kind": "sentence",
+      "char_start": 1166,
+      "char_end": 1271,
+      "text": "En ella fue impreso -en 1812- el primer diario chileno, la Aurora de Chile y en 1813 El Monitor Araucano.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 7,
+      "unit_kind": "sentence",
+      "char_start": 1272,
+      "char_end": 1477,
+      "text": "Durante el período de la Reconquista, el espacio público volvió a ser más controlado, aunque no se interrumpió ya la incipiente actividad editora que se había iniciado junto al proceso de la Independencia.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 8,
+      "unit_kind": "sentence",
+      "char_start": 1478,
+      "char_end": 1687,
+      "text": "A partir de la década de 1840, las instituciones surgidas bajo el ideario republicano de la Independencia -fundamentalmente el Instituto Nacional y la Biblioteca Nacional- comenzaron a dar sus primeros frutos.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 9,
+      "unit_kind": "sentence",
+      "char_start": 1688,
+      "char_end": 1764,
+      "text": "Surgió una nueva elite liberal y el ambiente cultural chileno se transformó.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 10,
+      "unit_kind": "sentence",
+      "char_start": 1765,
+      "char_end": 2007,
+      "text": "La educación y el libro se constituyeron en los medios fundamentales para la difusión e institucionalización de la cultura liberal republicana y la instalación de imprentas en el país contribuyó en la renovación cultural de mediados de siglo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 11,
+      "unit_kind": "sentence",
+      "char_start": 2008,
+      "char_end": 2130,
+      "text": "Las imprentas se convirtieron en un importante medio que impulsó la importación de ideas y costumbres europeas en el país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 12,
+      "unit_kind": "sentence",
+      "char_start": 2131,
+      "char_end": 2282,
+      "text": "En Valparaíso se instalaron los impresores españoles Santos Tornero (1840) y Manuel Rivadeneira (1841), precursores de la industria editora en el país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 13,
+      "unit_kind": "sentence",
+      "char_start": 2283,
+      "char_end": 2533,
+      "text": "Ellos difundieron la literatura europea de la época con reimpresiones de autores españoles y franceses e iniciaron la comercialización de libros en el país, que hasta entonces se ofrecían en mercerías, ferreterías y otros almacenes no especializados.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 14,
+      "unit_kind": "sentence",
+      "char_start": 2534,
+      "char_end": 2673,
+      "text": "Tornero abrió en Valparaíso la primera librería del país con el nombre de \"Librería Española\" y luego otra con el mismo nombre en Santiago.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 15,
+      "unit_kind": "sentence",
+      "char_start": 2674,
+      "char_end": 2780,
+      "text": "Más tarde abrió sus puertas la \"Librería del Mercurio\", con sucursales en Copiapó, La Serena y San Felipe.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 16,
+      "unit_kind": "sentence",
+      "char_start": 2781,
+      "char_end": 2956,
+      "text": "Los libros que más circulaban en el país fueron novelas y folletines impresos en el país o importados, aunque la producción nacional se mantenía aún en un nivel bastante bajo.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 17,
+      "unit_kind": "sentence",
+      "char_start": 2957,
+      "char_end": 3170,
+      "text": "Con el paso de los años, el desarrollo de la industria editorial tomó nuevos bríos, instalándose nuevas imprentas en el país, como la de Rafael Jover, y ampliándose los circuitos de circulación y comercialización.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 18,
+      "unit_kind": "sentence",
+      "char_start": 3172,
+      "char_end": 3338,
+      "text": "A partir de la década de 1870, la cultura escrita comenzó un proceso de expansión en el país sobrepasando por primera vez los estrechos límites de la elite ilustrada.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 19,
+      "unit_kind": "sentence",
+      "char_start": 3339,
+      "char_end": 3798,
+      "text": "El número de diarios aumentó desde cinco, a comienzos de la década de 1840, a más de cuatrocientos a principios del siglo XX; surgieron circuitos culturales alternativos como la Lira Popular, orientada a los sectores populares de la capital, se expandió el mercado para los textos educativos, fundamentales en la expansión de la educación pública, y creció enormemente la publicación de obras literarias de gusto masivo, particularmente francesas y españolas.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 20,
+      "unit_kind": "sentence",
+      "char_start": 3800,
+      "char_end": 4008,
+      "text": "En síntesis, las transformaciones culturales de fines de siglo provocaron una enorme expansión y diversificación del campo cultural, proceso en el cual se consolidaron las primeras empresas editoras del país.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 21,
+      "unit_kind": "sentence",
+      "char_start": 4009,
+      "char_end": 4315,
+      "text": "Otra consecuencia tangible de este proceso fue la aparición a principios del siglo XX de un periodismo moderno, manejado con criterios empresariales y no ya ideológicos, así como la apertura de nuevos espacios de opinión pública que incluyeron por primera vez a grupos sociales ajenos a la elite dirigente.",
+      "part": "presentacion"
+    },
+    {
+      "unit_index": 22,
+      "unit_kind": "block",
+      "char_start": 0,
+      "char_end": 117,
+      "text": "1810\nSe imprimen invitaciones para el Cabildo Abierto de 1810 y las convocatorias a elecciones de diputados para 1811",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 23,
+      "unit_kind": "block",
+      "char_start": 119,
+      "char_end": 177,
+      "text": "1812\nPublicación del primer ejemplar de la Aurora de Chile",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 24,
+      "unit_kind": "block",
+      "char_start": 179,
+      "char_end": 303,
+      "text": "1813\nPublicación del primer ejemplar de los periódicos: El Monitor Araucano, Semanario Republicano y La Ilustración Araucana",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 25,
+      "unit_kind": "block",
+      "char_start": 305,
+      "char_end": 492,
+      "text": "1814\nPublicación del Augurio Feliz o Cartas Quillotanas. Se publica también el primer ejemplar de Viva el Rey. La Gaceta del Gobierno de Chile, el periódico oficial durante la Reconquista",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 26,
+      "unit_kind": "block",
+      "char_start": 494,
+      "char_end": 641,
+      "text": "1818\nLa Gaceta de Chile pasa a llamarse Gaceta Ministerial. Aparecen nuevos periódicos: El Argos, El Sol, El Duende, todos editados por el gobierno",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 27,
+      "unit_kind": "block",
+      "char_start": 643,
+      "char_end": 873,
+      "text": "1819\nPublicación de El Telégrafo, periódico a cargo del Ministerio de Relaciones Exteriores. El 23 de octubre, se dicta el decreto que establece que todo ciudadano tiene el derecho de publicar sus opiniones sobre cualquier materia",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 28,
+      "unit_kind": "block",
+      "char_start": 875,
+      "char_end": 1064,
+      "text": "1821\nPublicación del primer ejemplar del periódico El Independiente. Su autor, Antonio Brandt, es apresado por Bernardo O'Higgins por su actitud agresiva y luego desterrado a Juan Fernández",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 29,
+      "unit_kind": "block",
+      "char_start": 1066,
+      "char_end": 1105,
+      "text": "1822\nCamilo Henríquez funda El Mercurio",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 30,
+      "unit_kind": "block",
+      "char_start": 1107,
+      "char_end": 1161,
+      "text": "1825\nConstitución de la Asociación Central de Libreros",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 31,
+      "unit_kind": "block",
+      "char_start": 1163,
+      "char_end": 1247,
+      "text": "1826\nPublicación en Valparaíso del primer ejemplar El Telégrafo Mercantil y Político",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 32,
+      "unit_kind": "block",
+      "char_start": 1249,
+      "char_end": 1349,
+      "text": "1840\nInstalación en Valparaíso de la Litografía Porter, del impresor español Recaredo Santos Tornero",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 33,
+      "unit_kind": "block",
+      "char_start": 1351,
+      "char_end": 1414,
+      "text": "1841\nInstalación del impresor español Rivadeneira en Valparaíso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 34,
+      "unit_kind": "block",
+      "char_start": 1416,
+      "char_end": 1468,
+      "text": "1855\nCreación de la Sociedad Tipógrafa de Valparaíso",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 35,
+      "unit_kind": "block",
+      "char_start": 1470,
+      "char_end": 1554,
+      "text": "1866\nSe imprimen las primeras liras populares, con motivo de la guerra contra España",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 36,
+      "unit_kind": "block",
+      "char_start": 1556,
+      "char_end": 1657,
+      "text": "1871\nEl catalán Rafael Jover instala en Santiago una sucursal de libros Simón y Montaner de Barcelona",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 37,
+      "unit_kind": "block",
+      "char_start": 1659,
+      "char_end": 1819,
+      "text": "1880\nLa Sociedad Tipógrafa de Valparaíso consta de 100 socios: 59 cajistas, 12 prensistas, 14 encuadernadores, 2 rayadores, 3 litógrafos, 4 escritores políticos",
+      "part": "cronologia"
+    },
+    {
+      "unit_index": 38,
+      "unit_kind": "block",
+      "char_start": 1821,
+      "char_end": 1887,
+      "text": "1880\nÉpoca de auge de la literatura popular impresa (Lira Popular)",
+      "part": "cronologia"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "e1",
+      "name": "Corona española",
+      "type": "ORG",
+      "forms": [
+        "la Corona española"
+      ],
+      "known_as": null,
+      "description": "Monarquía española, poder colonial en América",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e2",
+      "name": "América del Sur",
+      "type": "PLACE",
+      "forms": [
+        "América del Sur"
+      ],
+      "known_as": null,
+      "description": "Subcontinente sudamericano",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "Chile",
+      "type": "PLACE",
+      "forms": [
+        "Chile",
+        "el caso chileno",
+        "el país"
+      ],
+      "known_as": null,
+      "description": "País sudamericano",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e4",
+      "name": "elite criolla",
+      "type": "ORG",
+      "forms": [
+        "la elite criolla"
+      ],
+      "known_as": null,
+      "description": "Grupo social de criollos del Chile colonial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e5",
+      "name": "jesuitas",
+      "type": "ORG",
+      "forms": [
+        "los jesuitas"
+      ],
+      "known_as": null,
+      "description": "Compañía de Jesús, orden religiosa católica",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e6",
+      "name": "Modo de Ganar el Jubileo Santo",
+      "type": "WORK",
+      "forms": [
+        "Modo de Ganar el Jubileo Santo",
+        "un pequeño folleto de seis páginas"
+      ],
+      "known_as": null,
+      "description": "Primer impreso chileno del que se tiene noticia, publicado en 1776",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e7",
+      "name": "gobierno de José Miguel Carrera",
+      "type": "EVENT",
+      "forms": [
+        "el gobierno de José Miguel Carrera"
+      ],
+      "known_as": null,
+      "description": "Gobierno de José Miguel Carrera en la Patria Vieja chilena",
+      "time": {
+        "value": "1811/1813",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "bajo el gobierno de José Miguel Carrera"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e8"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e8",
+      "name": "José Miguel Carrera",
+      "type": "PERSON",
+      "forms": [
+        "José Miguel Carrera"
+      ],
+      "known_as": null,
+      "description": "Prócer chileno de la Independencia",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e9",
+      "name": "Boston",
+      "type": "PLACE",
+      "forms": [
+        "Boston"
+      ],
+      "known_as": null,
+      "description": "Ciudad de Estados Unidos",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e10",
+      "name": "José Camilo Gallardo",
+      "type": "PERSON",
+      "forms": [
+        "José Camilo Gallardo"
+      ],
+      "known_as": null,
+      "description": "Colaborador chileno (1774-) en el montaje de la primera imprenta",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e11",
+      "name": "Aurora de Chile",
+      "type": "WORK",
+      "forms": [
+        "la Aurora de Chile",
+        "el primer diario chileno"
+      ],
+      "known_as": null,
+      "description": "Primer diario chileno, impreso en 1812",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e12",
+      "name": "El Monitor Araucano",
+      "type": "WORK",
+      "forms": [
+        "El Monitor Araucano"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno publicado desde 1813",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e13",
+      "name": "Reconquista",
+      "type": "EVENT",
+      "forms": [
+        "el período de la Reconquista",
+        "la Reconquista"
+      ],
+      "known_as": null,
+      "description": "Período de restauración del dominio español en Chile (1814-1817)",
+      "time": {
+        "value": "1814/1817",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "el período de la Reconquista"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e14",
+      "name": "Independencia",
+      "type": "EVENT",
+      "forms": [
+        "el proceso de la Independencia",
+        "la Independencia"
+      ],
+      "known_as": null,
+      "description": "Proceso de independencia de Chile",
+      "time": {
+        "value": "1810/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e15",
+      "name": "Instituto Nacional",
+      "type": "ORG",
+      "forms": [
+        "el Instituto Nacional"
+      ],
+      "known_as": null,
+      "description": "Institución educativa chilena fundada en la época de la Independencia",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e16",
+      "name": "Biblioteca Nacional",
+      "type": "ORG",
+      "forms": [
+        "la Biblioteca Nacional"
+      ],
+      "known_as": null,
+      "description": "Biblioteca nacional de Chile",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e17",
+      "name": "Valparaíso",
+      "type": "PLACE",
+      "forms": [
+        "Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Puerto y ciudad chilena",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e18",
+      "name": "Santos Tornero",
+      "type": "PERSON",
+      "forms": [
+        "Santos Tornero",
+        "Tornero",
+        "Recaredo Santos Tornero",
+        "el impresor español"
+      ],
+      "known_as": null,
+      "description": "Impresor y librero español instalado en Chile en 1840",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e19",
+      "name": "Manuel Rivadeneira",
+      "type": "PERSON",
+      "forms": [
+        "Manuel Rivadeneira",
+        "Rivadeneira",
+        "el impresor español Rivadeneira"
+      ],
+      "known_as": null,
+      "description": "Impresor español instalado en Valparaíso en 1841",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e20",
+      "name": "Santiago",
+      "type": "PLACE",
+      "forms": [
+        "Santiago"
+      ],
+      "known_as": null,
+      "description": "Capital de Chile",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e21",
+      "name": "Librería Española",
+      "type": "ORG",
+      "forms": [
+        "\"Librería Española\"",
+        "la primera librería del país"
+      ],
+      "known_as": null,
+      "description": "Primera librería de Chile, abierta por Tornero en Valparaíso",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e22",
+      "name": "Librería del Mercurio",
+      "type": "ORG",
+      "forms": [
+        "la \"Librería del Mercurio\""
+      ],
+      "known_as": null,
+      "description": "Librería con sucursales en Copiapó, La Serena y San Felipe",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e23",
+      "name": "Copiapó",
+      "type": "PLACE",
+      "forms": [
+        "Copiapó"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena del norte",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e24",
+      "name": "La Serena",
+      "type": "PLACE",
+      "forms": [
+        "La Serena"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena del norte",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e25",
+      "name": "San Felipe",
+      "type": "PLACE",
+      "forms": [
+        "San Felipe"
+      ],
+      "known_as": null,
+      "description": "Ciudad chilena de Aconcagua",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e26",
+      "name": "Rafael Jover",
+      "type": "PERSON",
+      "forms": [
+        "Rafael Jover",
+        "el catalán Rafael Jover"
+      ],
+      "known_as": null,
+      "description": "Editor catalán dueño de una imprenta en Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e27",
+      "name": "Lira Popular",
+      "type": "WORK",
+      "forms": [
+        "la Lira Popular",
+        "literatura popular impresa (Lira Popular)"
+      ],
+      "known_as": null,
+      "description": "Circuito cultural impreso orientado a los sectores populares de la capital",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e28",
+      "name": "Cabildo Abierto de 1810",
+      "type": "EVENT",
+      "forms": [
+        "el Cabildo Abierto de 1810"
+      ],
+      "known_as": null,
+      "description": "Cabildo abierto chileno de 1810",
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "Cabildo Abierto de 1810"
+      },
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e29",
+      "name": "Semanario Republicano",
+      "type": "WORK",
+      "forms": [
+        "Semanario Republicano"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno publicado desde 1813",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e30",
+      "name": "La Ilustración Araucana",
+      "type": "WORK",
+      "forms": [
+        "La Ilustración Araucana"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno publicado desde 1813",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e31",
+      "name": "Augurio Feliz o Cartas Quillotanas",
+      "type": "WORK",
+      "forms": [
+        "Augurio Feliz o Cartas Quillotanas"
+      ],
+      "known_as": null,
+      "description": "Publicación chilena de 1814",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e32",
+      "name": "Viva el Rey. La Gaceta del Gobierno de Chile",
+      "type": "WORK",
+      "forms": [
+        "Viva el Rey. La Gaceta del Gobierno de Chile",
+        "el periódico oficial durante la Reconquista"
+      ],
+      "known_as": null,
+      "description": "Periódico oficial durante la Reconquista",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e33",
+      "name": "Gaceta de Chile",
+      "type": "WORK",
+      "forms": [
+        "La Gaceta de Chile"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno que en 1818 pasó a llamarse Gaceta Ministerial",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e3"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e34",
+      "name": "Gaceta Ministerial",
+      "type": "WORK",
+      "forms": [
+        "Gaceta Ministerial"
+      ],
+      "known_as": null,
+      "description": "Nombre que tomó la Gaceta de Chile en 1818",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e35",
+      "name": "El Argos",
+      "type": "WORK",
+      "forms": [
+        "El Argos"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno editado por el gobierno, aparecido en 1818",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e36",
+      "name": "El Sol",
+      "type": "WORK",
+      "forms": [
+        "El Sol"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno editado por el gobierno, aparecido en 1818",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e37",
+      "name": "El Duende",
+      "type": "WORK",
+      "forms": [
+        "El Duende"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno editado por el gobierno, aparecido en 1818",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e38",
+      "name": "El Telégrafo",
+      "type": "WORK",
+      "forms": [
+        "El Telégrafo"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno de 1819 a cargo del Ministerio de Relaciones Exteriores",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e39",
+      "name": "Ministerio de Relaciones Exteriores",
+      "type": "ORG",
+      "forms": [
+        "el Ministerio de Relaciones Exteriores"
+      ],
+      "known_as": null,
+      "description": "Ministerio chileno a cargo de El Telégrafo",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e40",
+      "name": "El Independiente",
+      "type": "WORK",
+      "forms": [
+        "el periódico El Independiente"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno publicado desde 1821",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e41",
+      "name": "Antonio Brandt",
+      "type": "PERSON",
+      "forms": [
+        "Antonio Brandt",
+        "Su autor"
+      ],
+      "known_as": null,
+      "description": "Autor de El Independiente, apresado y desterrado por O'Higgins",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e42",
+      "name": "Bernardo O'Higgins",
+      "type": "PERSON",
+      "forms": [
+        "Bernardo O'Higgins"
+      ],
+      "known_as": null,
+      "description": "Director supremo de Chile",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e43",
+      "name": "Juan Fernández",
+      "type": "PLACE",
+      "forms": [
+        "Juan Fernández"
+      ],
+      "known_as": null,
+      "description": "Archipiélago chileno usado como lugar de destierro",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e44",
+      "name": "Camilo Henríquez",
+      "type": "PERSON",
+      "forms": [
+        "Camilo Henríquez"
+      ],
+      "known_as": null,
+      "description": "Sacerdote y periodista chileno, fundador de El Mercurio",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e45",
+      "name": "El Mercurio",
+      "type": "WORK",
+      "forms": [
+        "El Mercurio"
+      ],
+      "known_as": null,
+      "description": "Periódico chileno fundado por Camilo Henríquez en 1822",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e46",
+      "name": "Asociación Central de Libreros",
+      "type": "ORG",
+      "forms": [
+        "la Asociación Central de Libreros"
+      ],
+      "known_as": null,
+      "description": "Agrupación de libreros constituida en 1825",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e47",
+      "name": "El Telégrafo Mercantil y Político",
+      "type": "WORK",
+      "forms": [
+        "El Telégrafo Mercantil y Político"
+      ],
+      "known_as": null,
+      "description": "Periódico publicado en Valparaíso desde 1826",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e38"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e48",
+      "name": "Litografía Porter",
+      "type": "ORG",
+      "forms": [
+        "la Litografía Porter"
+      ],
+      "known_as": null,
+      "description": "Litografía instalada en Valparaíso en 1840 por Santos Tornero",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e49",
+      "name": "Sociedad Tipógrafa de Valparaíso",
+      "type": "ORG",
+      "forms": [
+        "la Sociedad Tipógrafa de Valparaíso"
+      ],
+      "known_as": null,
+      "description": "Sociedad de tipógrafos creada en 1855",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e17"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e50",
+      "name": "guerra contra España",
+      "type": "EVENT",
+      "forms": [
+        "la guerra contra España"
+      ],
+      "known_as": null,
+      "description": "Conflicto entre Chile y España en 1866",
+      "time": {
+        "value": "1866",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "la guerra contra España"
+      },
+      "origin": "inventory",
+      "contains": [
+        "e51"
+      ],
+      "anomalies": []
+    },
+    {
+      "id": "e51",
+      "name": "España",
+      "type": "PLACE",
+      "forms": [
+        "España"
+      ],
+      "known_as": null,
+      "description": "País europeo",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e52",
+      "name": "Barcelona",
+      "type": "PLACE",
+      "forms": [
+        "Barcelona"
+      ],
+      "known_as": null,
+      "description": "Ciudad española",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": [
+        "entity_unused: no statement cites it"
+      ]
+    },
+    {
+      "id": "e53",
+      "name": "Simón y Montaner",
+      "type": "ORG",
+      "forms": [
+        "una sucursal de libros Simón y Montaner de Barcelona"
+      ],
+      "known_as": null,
+      "description": "Casa librera barcelonesa de la que Rafael Jover instaló una sucursal en Santiago",
+      "time": null,
+      "origin": "inventory",
+      "contains": [],
+      "anomalies": []
+    },
+    {
+      "id": "e54",
+      "name": "imprenta de Rafael Jover",
+      "type": "ORG",
+      "forms": [
+        "la de Rafael Jover"
+      ],
+      "known_as": null,
+      "description": "Imprenta instalada en Santiago por Rafael Jover",
+      "time": null,
+      "origin": "inventory",
+      "contains": [
+        "e26"
+      ],
+      "anomalies": [
+        "name_not_in_document: 'imprenta de Rafael Jover'"
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "predicate_text": "las tentativas de la Corona española por impedir su extensión",
+      "predicate": "intentar impedir la extensión",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e1",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "la imprenta en América del Sur"
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: 'tentativas ... por impedir su extensión' da el predicado; 'su' remite a la imprenta, que no es entidad. El tiempo se acota por el tema del documento.",
+      "provenance": {
+        "unit_index": 0,
+        "unit_kind": "sentence",
+        "char_start": 0,
+        "char_end": 257,
+        "text": "La introducción de la imprenta en América del Sur fue un proceso muy lento y estuvo marcado por las tentativas de la Corona española por impedir su extensión y por el escaso desarrollo de un mercado lector que sustentara económicamente la empresa editorial.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [
+        "e2"
+      ],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "la introducción de la imprenta se realizó",
+      "predicate": "realizar la introducción",
+      "args": [
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "la imprenta"
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "XIX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Regla 4: el sustantivo principal 'introducción' pasa al predicado; 'el caso chileno' es una forma de e3. La tardanza es una valoración y no se extrae.",
+      "provenance": {
+        "unit_index": 1,
+        "unit_kind": "sentence",
+        "char_start": 258,
+        "char_end": 388,
+        "text": "En el caso chileno, la introducción de la imprenta se realizó de manera tardía, dificultando el desarrollo de una cultura escrita.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "presionó",
+      "predicate": "presionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e4",
+          "literal": null
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "la instalación de una imprenta"
+        }
+      ],
+      "time": {
+        "value": "XVIII",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "En el siglo XVIII"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 389,
+        "char_end": 599,
+        "text": "En el siglo XVIII, la elite criolla presionó de manera recurrente para la instalación de una imprenta, hasta que a mediados de siglo los jesuitas intentaron infructusamente hacer funcionar una primera imprenta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "intentaron infructusamente hacer funcionar",
+      "predicate": "intentar hacer funcionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e5",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "una primera imprenta"
+        }
+      ],
+      "time": {
+        "value": "1740/1760",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": "a mediados de siglo"
+      },
+      "confidence": 0.85,
+      "notes": "Se conserva 'intentar' porque el texto presenta el hecho como tentativa infructuosa; 'mediados de siglo' se refiere al siglo XVIII.",
+      "provenance": {
+        "unit_index": 2,
+        "unit_kind": "sentence",
+        "char_start": 389,
+        "char_end": 599,
+        "text": "En el siglo XVIII, la elite criolla presionó de manera recurrente para la instalación de una imprenta, hasta que a mediados de siglo los jesuitas intentaron infructusamente hacer funcionar una primera imprenta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "apareció",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e6",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1776",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "En 1776"
+      },
+      "confidence": 0.95,
+      "notes": "'un pequeño folleto de seis páginas' es una forma de e6.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 600,
+        "char_end": 903,
+        "text": "En 1776 apareció el primer impreso chileno del que se tiene noticia, un pequeño folleto de seis páginas llamado Modo de Ganar el Jubileo Santo, y en los años sucesivos se imprimieron volantes, pasquines y opúsculos, que son considerados como los primeros antecedentes de la industria impresora en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se imprimieron",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "volantes, pasquines y opúsculos"
+        }
+      ],
+      "time": {
+        "value": "1776/1780",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "en los años sucesivos"
+      },
+      "confidence": 0.5,
+      "notes": "Sin participante que sea entidad; se conserva por el vínculo con e6 y e3 en la unidad. Confidence baja.",
+      "provenance": {
+        "unit_index": 3,
+        "unit_kind": "sentence",
+        "char_start": 600,
+        "char_end": 903,
+        "text": "En 1776 apareció el primer impreso chileno del que se tiene noticia, un pequeño folleto de seis páginas llamado Modo de Ganar el Jubileo Santo, y en los años sucesivos se imprimieron volantes, pasquines y opúsculos, que son considerados como los primeros antecedentes de la industria impresora en Chile.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "llegó al país",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "la primera imprenta"
+        },
+        {
+          "role": "a",
+          "entity": "e3",
+          "literal": null
+        },
+        {
+          "role": "bajo",
+          "entity": "e7",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "A fines de 1811"
+      },
+      "confidence": 0.9,
+      "notes": "'el país' es una forma de e3.",
+      "provenance": {
+        "unit_index": 4,
+        "unit_kind": "sentence",
+        "char_start": 905,
+        "char_end": 998,
+        "text": "A fines de 1811 y bajo el gobierno de José Miguel Carrera, llegó al país la primera imprenta.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "llegaron",
+      "predicate": "llegar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "tres tipógrafos norteamericanos"
+        },
+        {
+          "role": "desde",
+          "entity": "e9",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "La fecha se toma de la unidad 4 ('A fines de 1811'), a la que remite 'Junto con ella'.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 999,
+        "char_end": 1165,
+        "text": "Junto con ella, desde Boston llegaron tres tipógrafos norteamericanos que se encargaron de montarla y hacerla funcionar, con la ayuda de José Camilo Gallardo (1774-).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se encargaron de montarla",
+      "predicate": "encargarse de montar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "tres tipógrafos norteamericanos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la imprenta"
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El pronombre 'la' se resuelve como la imprenta llegada en 1811; sujeto elidido, retomado de la oración anterior.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 999,
+        "char_end": 1165,
+        "text": "Junto con ella, desde Boston llegaron tres tipógrafos norteamericanos que se encargaron de montarla y hacerla funcionar, con la ayuda de José Camilo Gallardo (1774-).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la imprenta'",
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "hacerla funcionar",
+      "predicate": "hacer funcionar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "tres tipógrafos norteamericanos"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la imprenta"
+        },
+        {
+          "role": "con",
+          "entity": "e10",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1811",
+        "kind": "year",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "El pronombre 'la' se resuelve como la imprenta; 'con la ayuda de' se copia como marcador 'con'.",
+      "provenance": {
+        "unit_index": 5,
+        "unit_kind": "sentence",
+        "char_start": 999,
+        "char_end": 1165,
+        "text": "Junto con ella, desde Boston llegaron tres tipógrafos norteamericanos que se encargaron de montarla y hacerla funcionar, con la ayuda de José Camilo Gallardo (1774-).",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la imprenta'"
+      ]
+    },
+    {
+      "predicate_text": "fue impreso",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e11",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la imprenta"
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1812"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva sin agente; 'En ella' se resuelve como la imprenta llegada en 1811, que no está en el inventario.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1166,
+        "char_end": 1271,
+        "text": "En ella fue impreso -en 1812- el primer diario chileno, la Aurora de Chile y en 1813 El Monitor Araucano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la imprenta'"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": null,
+          "literal": "la imprenta"
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "en 1813"
+      },
+      "confidence": 0.85,
+      "notes": "El verbo 'fue impreso' se comparte por coordinación; 'En ella' se resuelve como la imprenta.",
+      "provenance": {
+        "unit_index": 6,
+        "unit_kind": "sentence",
+        "char_start": 1166,
+        "char_end": 1271,
+        "text": "En ella fue impreso -en 1812- el primer diario chileno, la Aurora de Chile y en 1813 El Monitor Araucano.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "literal_not_in_unit: 'la imprenta'"
+      ]
+    },
+    {
+      "predicate_text": "se había iniciado",
+      "predicate": "iniciarse",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la incipiente actividad editora"
+        },
+        {
+          "role": "junto a",
+          "entity": "e14",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810/1814",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "Hecho de paso en una relativa; se acota por el proceso de la Independencia.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1272,
+        "char_end": 1477,
+        "text": "Durante el período de la Reconquista, el espacio público volvió a ser más controlado, aunque no se interrumpió ya la incipiente actividad editora que se había iniciado junto al proceso de la Independencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "no se interrumpió",
+      "predicate": "no interrumpir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la actividad editora"
+        }
+      ],
+      "time": {
+        "value": "1814/1818",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.6,
+      "notes": "La negación se conserva en el predicado; el tiempo se acota por la Reconquista (e13), mencionada en la unidad.",
+      "provenance": {
+        "unit_index": 7,
+        "unit_kind": "sentence",
+        "char_start": 1272,
+        "char_end": 1477,
+        "text": "Durante el período de la Reconquista, el espacio público volvió a ser más controlado, aunque no se interrumpió ya la incipiente actividad editora que se había iniciado junto al proceso de la Independencia.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "comenzaron a dar sus primeros frutos",
+      "predicate": "dar sus primeros frutos",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e15",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e16",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/1849",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "A partir de la década de 1840"
+      },
+      "confidence": 0.85,
+      "notes": "Participantes coordinados con el mismo rol; 'comenzaron a' se omite como auxiliar.",
+      "provenance": {
+        "unit_index": 8,
+        "unit_kind": "sentence",
+        "char_start": 1478,
+        "char_end": 1687,
+        "text": "A partir de la década de 1840, las instituciones surgidas bajo el ideario republicano de la Independencia -fundamentalmente el Instituto Nacional y la Biblioteca Nacional- comenzaron a dar sus primeros frutos.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "contribuyó",
+      "predicate": "contribuir la instalación",
+      "args": [
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "imprentas"
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1850/1859",
+        "kind": "period",
+        "explicit": true,
+        "raw_mention": "de mediados de siglo"
+      },
+      "confidence": 0.7,
+      "notes": "Regla 4: el sustantivo principal 'instalación' pasa al predicado; 'en el país' es e3. La primera parte de la unidad no tiene participantes que sean entidades.",
+      "provenance": {
+        "unit_index": 10,
+        "unit_kind": "sentence",
+        "char_start": 1765,
+        "char_end": 2007,
+        "text": "La educación y el libro se constituyeron en los medios fundamentales para la difusión e institucionalización de la cultura liberal republicana y la instalación de imprentas en el país contribuyó en la renovación cultural de mediados de siglo.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se instalaron",
+      "predicate": "instalarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1840)"
+      },
+      "confidence": 0.95,
+      "notes": "Los impresores coordinados tienen fechas distintas, por eso van en afirmaciones separadas.",
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2131,
+        "char_end": 2282,
+        "text": "En Valparaíso se instalaron los impresores españoles Santos Tornero (1840) y Manuel Rivadeneira (1841), precursores de la industria editora en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se instalaron",
+      "predicate": "instalarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1841",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "(1841)"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 12,
+        "unit_kind": "sentence",
+        "char_start": 2131,
+        "char_end": 2282,
+        "text": "En Valparaíso se instalaron los impresores españoles Santos Tornero (1840) y Manuel Rivadeneira (1841), precursores de la industria editora en el país.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "difundieron",
+      "predicate": "difundir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la literatura europea de la época"
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "\"Ellos\" remite a Santos Tornero y Manuel Rivadeneira de la unidad anterior; el tiempo se acota desde su instalación en 1840-1841.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2283,
+        "char_end": 2533,
+        "text": "Ellos difundieron la literatura europea de la época con reimpresiones de autores españoles y franceses e iniciaron la comercialización de libros en el país, que hasta entonces se ofrecían en mercerías, ferreterías y otros almacenes no especializados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "iniciaron",
+      "predicate": "iniciar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "la comercialización de libros"
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Mismos sujetos elididos; la relativa sobre cómo se ofrecían los libros antes no participa ninguna entidad y no se extrae.",
+      "provenance": {
+        "unit_index": 13,
+        "unit_kind": "sentence",
+        "char_start": 2283,
+        "char_end": 2533,
+        "text": "Ellos difundieron la literatura europea de la época con reimpresiones de autores españoles y franceses e iniciaron la comercialización de libros en el país, que hasta entonces se ofrecían en mercerías, ferreterías y otros almacenes no especializados.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abrió",
+      "predicate": "abrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "Se acota desde la instalación de Tornero en Valparaíso (1840).",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2534,
+        "char_end": 2673,
+        "text": "Tornero abrió en Valparaíso la primera librería del país con el nombre de \"Librería Española\" y luego otra con el mismo nombre en Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abrió",
+      "predicate": "abrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e21",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.85,
+      "notes": "\"otra con el mismo nombre\" es otra Librería Española, en Santiago; \"luego\" indica posterioridad.",
+      "provenance": {
+        "unit_index": 14,
+        "unit_kind": "sentence",
+        "char_start": 2534,
+        "char_end": 2673,
+        "text": "Tornero abrió en Valparaíso la primera librería del país con el nombre de \"Librería Española\" y luego otra con el mismo nombre en Santiago.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "abrió sus puertas",
+      "predicate": "abrir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "\"Más tarde\" respecto de las librerías de Tornero; no hay fecha precisa.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2674,
+        "char_end": 2780,
+        "text": "Más tarde abrió sus puertas la \"Librería del Mercurio\", con sucursales en Copiapó, La Serena y San Felipe.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "tener sucursales",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e22",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e23",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e24",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e25",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Hecho sin verbo propio, en una aposición de la unidad.",
+      "provenance": {
+        "unit_index": 15,
+        "unit_kind": "sentence",
+        "char_start": 2674,
+        "char_end": 2780,
+        "text": "Más tarde abrió sus puertas la \"Librería del Mercurio\", con sucursales en Copiapó, La Serena y San Felipe.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instalándose",
+      "predicate": "instalar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e54",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e3",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840/..",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.8,
+      "notes": "Pasiva con \"se\" sin agente; \"el país\" es Chile. Se acota desde la década de 1840. El resto de la unidad no tiene participantes que sean entidades.",
+      "provenance": {
+        "unit_index": 17,
+        "unit_kind": "sentence",
+        "char_start": 2957,
+        "char_end": 3170,
+        "text": "Con el paso de los años, el desarrollo de la industria editorial tomó nuevos bríos, instalándose nuevas imprentas en el país, como la de Rafael Jover, y ampliándose los circuitos de circulación y comercialización.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "surgieron",
+      "predicate": "surgir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1870/1900",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "La Lira Popular aparece como ejemplo de los circuitos alternativos; se acota entre la década de 1870 y fines de siglo (la cronología la ubica hacia 1880).",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3339,
+        "char_end": 3798,
+        "text": "El número de diarios aumentó desde cinco, a comienzos de la década de 1840, a más de cuatrocientos a principios del siglo XX; surgieron circuitos culturales alternativos como la Lira Popular, orientada a los sectores populares de la capital, se expandió el mercado para los textos educativos, fundamentales en la expansión de la educación pública, y creció enormemente la publicación de obras literarias de gusto masivo, particularmente francesas y españolas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "orientada",
+      "predicate": "orientar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e27",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": null,
+          "literal": "los sectores populares de la capital"
+        }
+      ],
+      "time": {
+        "value": "1870/1900",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Participio de paso dentro de la misma unidad.",
+      "provenance": {
+        "unit_index": 19,
+        "unit_kind": "sentence",
+        "char_start": 3339,
+        "char_end": 3798,
+        "text": "El número de diarios aumentó desde cinco, a comienzos de la década de 1840, a más de cuatrocientos a principios del siglo XX; surgieron circuitos culturales alternativos como la Lira Popular, orientada a los sectores populares de la capital, se expandió el mercado para los textos educativos, fundamentales en la expansión de la educación pública, y creció enormemente la publicación de obras literarias de gusto masivo, particularmente francesas y españolas.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "fue la aparición",
+      "predicate": "ser la aparición",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Otra consecuencia tangible de este proceso"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "un periodismo moderno"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a principios del siglo XX"
+      },
+      "confidence": 0.8,
+      "notes": "Regla 4: el sustantivo 'aparición' pasa al predicado; 'un periodismo moderno' no es entidad.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4009,
+        "char_end": 4315,
+        "text": "Otra consecuencia tangible de este proceso fue la aparición a principios del siglo XX de un periodismo moderno, manejado con criterios empresariales y no ya ideológicos, así como la apertura de nuevos espacios de opinión pública que incluyeron por primera vez a grupos sociales ajenos a la elite dirigente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "fue la apertura",
+      "predicate": "ser la apertura",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "Otra consecuencia tangible de este proceso"
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "nuevos espacios de opinión pública"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": true,
+        "raw_mention": "a principios del siglo XX"
+      },
+      "confidence": 0.75,
+      "notes": "Coordinado con 'la aparición' mediante 'así como'; regla 4.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4009,
+        "char_end": 4315,
+        "text": "Otra consecuencia tangible de este proceso fue la aparición a principios del siglo XX de un periodismo moderno, manejado con criterios empresariales y no ya ideológicos, así como la apertura de nuevos espacios de opinión pública que incluyeron por primera vez a grupos sociales ajenos a la elite dirigente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph",
+        "predicate_text_not_in_unit: 'fue la apertura'"
+      ]
+    },
+    {
+      "predicate_text": "incluyeron",
+      "predicate": "incluir",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "nuevos espacios de opinión pública"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "grupos sociales ajenos a la elite dirigente"
+        }
+      ],
+      "time": {
+        "value": "XX",
+        "kind": "century",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.75,
+      "notes": "Sujeto elidido en la relativa, retomado de 'nuevos espacios de opinión pública'.",
+      "provenance": {
+        "unit_index": 21,
+        "unit_kind": "sentence",
+        "char_start": 4009,
+        "char_end": 4315,
+        "text": "Otra consecuencia tangible de este proceso fue la aparición a principios del siglo XX de un periodismo moderno, manejado con criterios empresariales y no ya ideológicos, así como la apertura de nuevos espacios de opinión pública que incluyeron por primera vez a grupos sociales ajenos a la elite dirigente.",
+        "part": "presentacion"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "Se imprimen",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "invitaciones"
+        },
+        {
+          "role": "para",
+          "entity": "e28",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1810"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se', sin agente.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 117,
+        "text": "1810\nSe imprimen invitaciones para el Cabildo Abierto de 1810 y las convocatorias a elecciones de diputados para 1811",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se imprimen",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las convocatorias a elecciones de diputados"
+        },
+        {
+          "role": "para",
+          "entity": null,
+          "literal": "1811"
+        }
+      ],
+      "time": {
+        "value": "1810",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1810"
+      },
+      "confidence": 0.85,
+      "notes": "El 'para 1811' es la fecha de las elecciones, complemento del objeto; el hecho de imprimir es de 1810.",
+      "provenance": {
+        "unit_index": 22,
+        "unit_kind": "block",
+        "char_start": 0,
+        "char_end": 117,
+        "text": "1810\nSe imprimen invitaciones para el Cabildo Abierto de 1810 y las convocatorias a elecciones de diputados para 1811",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar el primer ejemplar",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e11",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1812",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1812"
+      },
+      "confidence": 0.95,
+      "notes": "Entrada sin verbo; regla 4.",
+      "provenance": {
+        "unit_index": 23,
+        "unit_kind": "block",
+        "char_start": 119,
+        "char_end": 177,
+        "text": "1812\nPublicación del primer ejemplar de la Aurora de Chile",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar el primer ejemplar",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e12",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e29",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": "e30",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1813",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1813"
+      },
+      "confidence": 0.95,
+      "notes": "Tres periódicos coordinados comparten el hecho.",
+      "provenance": {
+        "unit_index": 24,
+        "unit_kind": "block",
+        "char_start": 179,
+        "char_end": 303,
+        "text": "1813\nPublicación del primer ejemplar de los periódicos: El Monitor Araucano, Semanario Republicano y La Ilustración Araucana",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e31",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 305,
+        "char_end": 492,
+        "text": "1814\nPublicación del Augurio Feliz o Cartas Quillotanas. Se publica también el primer ejemplar de Viva el Rey. La Gaceta del Gobierno de Chile, el periódico oficial durante la Reconquista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se publica",
+      "predicate": "publicar el primer ejemplar",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e32",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1814",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1814"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se', sin agente.",
+      "provenance": {
+        "unit_index": 25,
+        "unit_kind": "block",
+        "char_start": 305,
+        "char_end": 492,
+        "text": "1814\nPublicación del Augurio Feliz o Cartas Quillotanas. Se publica también el primer ejemplar de Viva el Rey. La Gaceta del Gobierno de Chile, el periódico oficial durante la Reconquista",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "pasa a llamarse",
+      "predicate": "pasar a llamarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e33",
+          "literal": null
+        },
+        {
+          "role": "atributo",
+          "entity": "e34",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 494,
+        "char_end": 641,
+        "text": "1818\nLa Gaceta de Chile pasa a llamarse Gaceta Ministerial. Aparecen nuevos periódicos: El Argos, El Sol, El Duende, todos editados por el gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Aparecen",
+      "predicate": "aparecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "sujeto",
+          "entity": "e37",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 494,
+        "char_end": 641,
+        "text": "1818\nLa Gaceta de Chile pasa a llamarse Gaceta Ministerial. Aparecen nuevos periódicos: El Argos, El Sol, El Duende, todos editados por el gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "editados",
+      "predicate": "editar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e35",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e36",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e37",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "el gobierno"
+        }
+      ],
+      "time": {
+        "value": "1818",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1818"
+      },
+      "confidence": 0.8,
+      "notes": "Participio de paso; 'el gobierno' no es entidad del inventario.",
+      "provenance": {
+        "unit_index": 26,
+        "unit_kind": "block",
+        "char_start": 494,
+        "char_end": 641,
+        "text": "1818\nLa Gaceta de Chile pasa a llamarse Gaceta Ministerial. Aparecen nuevos periódicos: El Argos, El Sol, El Duende, todos editados por el gobierno",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e38",
+          "literal": null
+        },
+        {
+          "role": "a cargo de",
+          "entity": "e39",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1819",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1819"
+      },
+      "confidence": 0.9,
+      "notes": "La aposición 'periódico a cargo del Ministerio de Relaciones Exteriores' se resuelve con el contexto.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 873,
+        "text": "1819\nPublicación de El Telégrafo, periódico a cargo del Ministerio de Relaciones Exteriores. El 23 de octubre, se dicta el decreto que establece que todo ciudadano tiene el derecho de publicar sus opiniones sobre cualquier materia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "se dicta",
+      "predicate": "dictar",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "el decreto"
+        }
+      ],
+      "time": {
+        "value": "1819-10-23",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 23 de octubre"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se', sin agente; el año viene de la entrada.",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 873,
+        "text": "1819\nPublicación de El Telégrafo, periódico a cargo del Ministerio de Relaciones Exteriores. El 23 de octubre, se dicta el decreto que establece que todo ciudadano tiene el derecho de publicar sus opiniones sobre cualquier materia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": "establece",
+      "predicate": "establecer",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": null,
+          "literal": "el decreto"
+        },
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "todo ciudadano tiene el derecho de publicar sus opiniones sobre cualquier materia"
+        }
+      ],
+      "time": {
+        "value": "1819-10-23",
+        "kind": "date",
+        "explicit": true,
+        "raw_mention": "El 23 de octubre"
+      },
+      "confidence": 0.85,
+      "notes": "Contenido del decreto como subordinada (regla 3).",
+      "provenance": {
+        "unit_index": 27,
+        "unit_kind": "block",
+        "char_start": 643,
+        "char_end": 873,
+        "text": "1819\nPublicación de El Telégrafo, periódico a cargo del Ministerio de Relaciones Exteriores. El 23 de octubre, se dicta el decreto que establece que todo ciudadano tiene el derecho de publicar sus opiniones sobre cualquier materia",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": [
+        "no_entity_argument: the statement connects to nothing in the graph"
+      ]
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar el primer ejemplar",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e40",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1821",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1821"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 875,
+        "char_end": 1064,
+        "text": "1821\nPublicación del primer ejemplar del periódico El Independiente. Su autor, Antonio Brandt, es apresado por Bernardo O'Higgins por su actitud agresiva y luego desterrado a Juan Fernández",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "es apresado",
+      "predicate": "apresar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "por",
+          "entity": null,
+          "literal": "su actitud agresiva"
+        }
+      ],
+      "time": {
+        "value": "1821/1822",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con agente; 'Su autor' es Antonio Brandt; fechado por la entrada de 1821.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 875,
+        "char_end": 1064,
+        "text": "1821\nPublicación del primer ejemplar del periódico El Independiente. Su autor, Antonio Brandt, es apresado por Bernardo O'Higgins por su actitud agresiva y luego desterrado a Juan Fernández",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "desterrado",
+      "predicate": "desterrar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e42",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e41",
+          "literal": null
+        },
+        {
+          "role": "a",
+          "entity": "e43",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1821/1822",
+        "kind": "period",
+        "explicit": false,
+        "raw_mention": null
+      },
+      "confidence": 0.9,
+      "notes": "Participio coordinado con 'apresado'; mismo agente implícito, 'luego' indica posterioridad.",
+      "provenance": {
+        "unit_index": 28,
+        "unit_kind": "block",
+        "char_start": 875,
+        "char_end": 1064,
+        "text": "1821\nPublicación del primer ejemplar del periódico El Independiente. Su autor, Antonio Brandt, es apresado por Bernardo O'Higgins por su actitud agresiva y luego desterrado a Juan Fernández",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "funda",
+      "predicate": "fundar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e44",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e45",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1822",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1822"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 29,
+        "unit_kind": "block",
+        "char_start": 1066,
+        "char_end": 1105,
+        "text": "1822\nCamilo Henríquez funda El Mercurio",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "constituir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e46",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1825",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1825"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; pasiva implícita sin agente.",
+      "provenance": {
+        "unit_index": 30,
+        "unit_kind": "block",
+        "char_start": 1107,
+        "char_end": 1161,
+        "text": "1825\nConstitución de la Asociación Central de Libreros",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "publicar el primer ejemplar",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e47",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1826",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1826"
+      },
+      "confidence": 0.95,
+      "notes": null,
+      "provenance": {
+        "unit_index": 31,
+        "unit_kind": "block",
+        "char_start": 1163,
+        "char_end": 1247,
+        "text": "1826\nPublicación en Valparaíso del primer ejemplar El Telégrafo Mercantil y Político",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "instalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e18",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e48",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1840",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1840"
+      },
+      "confidence": 0.85,
+      "notes": "Entrada sin verbo; 'del impresor español Recaredo Santos Tornero' se interpreta como el agente de la instalación.",
+      "provenance": {
+        "unit_index": 32,
+        "unit_kind": "block",
+        "char_start": 1249,
+        "char_end": 1349,
+        "text": "1840\nInstalación en Valparaíso de la Litografía Porter, del impresor español Recaredo Santos Tornero",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "instalarse",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e19",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e17",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1841",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1841"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; 'el impresor español Rivadeneira' es forma de e19.",
+      "provenance": {
+        "unit_index": 33,
+        "unit_kind": "block",
+        "char_start": 1351,
+        "char_end": 1414,
+        "text": "1841\nInstalación del impresor español Rivadeneira en Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "crear",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": "e49",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1855",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1855"
+      },
+      "confidence": 0.9,
+      "notes": "Entrada sin verbo; pasiva implícita sin agente.",
+      "provenance": {
+        "unit_index": 34,
+        "unit_kind": "block",
+        "char_start": 1416,
+        "char_end": 1468,
+        "text": "1855\nCreación de la Sociedad Tipógrafa de Valparaíso",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "Se imprimen",
+      "predicate": "imprimir",
+      "args": [
+        {
+          "role": "objeto",
+          "entity": null,
+          "literal": "las primeras liras populares"
+        },
+        {
+          "role": "con motivo de",
+          "entity": "e50",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1866",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1866"
+      },
+      "confidence": 0.9,
+      "notes": "Pasiva con 'se', sin agente; 'liras populares' en plural genérico no es la entidad Lira Popular.",
+      "provenance": {
+        "unit_index": 35,
+        "unit_kind": "block",
+        "char_start": 1470,
+        "char_end": 1554,
+        "text": "1866\nSe imprimen las primeras liras populares, con motivo de la guerra contra España",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "instala",
+      "predicate": "instalar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e26",
+          "literal": null
+        },
+        {
+          "role": "objeto",
+          "entity": "e53",
+          "literal": null
+        },
+        {
+          "role": "en",
+          "entity": "e20",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1871",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1871"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 36,
+        "unit_kind": "block",
+        "char_start": 1556,
+        "char_end": 1657,
+        "text": "1871\nEl catalán Rafael Jover instala en Santiago una sucursal de libros Simón y Montaner de Barcelona",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": "consta de",
+      "predicate": "constar",
+      "args": [
+        {
+          "role": "sujeto",
+          "entity": "e49",
+          "literal": null
+        },
+        {
+          "role": "de",
+          "entity": null,
+          "literal": "100 socios: 59 cajistas, 12 prensistas, 14 encuadernadores, 2 rayadores, 3 litógrafos, 4 escritores políticos"
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.9,
+      "notes": null,
+      "provenance": {
+        "unit_index": 37,
+        "unit_kind": "block",
+        "char_start": 1659,
+        "char_end": 1819,
+        "text": "1880\nLa Sociedad Tipógrafa de Valparaíso consta de 100 socios: 59 cajistas, 12 prensistas, 14 encuadernadores, 2 rayadores, 3 litógrafos, 4 escritores políticos",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    },
+    {
+      "predicate_text": null,
+      "predicate": "ser época de auge",
+      "args": [
+        {
+          "role": "de",
+          "entity": "e27",
+          "literal": null
+        }
+      ],
+      "time": {
+        "value": "1880",
+        "kind": "year",
+        "explicit": true,
+        "raw_mention": "1880"
+      },
+      "confidence": 0.8,
+      "notes": "Entrada sin verbo; regla 4: 'Época de auge' pasa al predicado y 'la literatura popular impresa (Lira Popular)' es e27.",
+      "provenance": {
+        "unit_index": 38,
+        "unit_kind": "block",
+        "char_start": 1821,
+        "char_end": 1887,
+        "text": "1880\nÉpoca de auge de la literatura popular impresa (Lira Popular)",
+        "part": "cronologia"
+      },
+      "pass_index": 0,
+      "literal_entities": [],
+      "anomalies": []
+    }
+  ],
+  "coverage": {
+    "n_units": 39,
+    "answered": 39,
+    "unit_missing": [],
+    "unit_duplicated": 0,
+    "unit_out_of_range": 0,
+    "flag_mismatch": [],
+    "corrected": []
+  }
+}
