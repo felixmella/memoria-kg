@@ -6,9 +6,9 @@ Universidad de Chile.
 
 Author: Félix Mella · Supervisor: Prof. Claudio Gutiérrez
 
-> The report (in Spanish) describes and evaluates this work; this README summarizes it in
-> English. The approved proposal is `Propuesta_Inicial.pdf`, and the first-stage report
-> `Informe_Final(propuesta).pdf`.
+> This README summarizes the work in English; the thesis report, in Spanish, describes and
+> evaluates it in full. To open the final graph on your machine, see "Running it": it needs
+> Docker and Python, and no model key.
 
 ## What this is
 
@@ -116,7 +116,7 @@ rule of the process had seen (`eval-100`):
 
 All of it, the two corpus graphs included, cost USD 45.2. Every run, build and figure is
 recorded in [`DEMO/data/output/EXPERIMENTS.md`](DEMO/data/output/EXPERIMENTS.md), the plan
-and its outcome in [`ROADMAP.md`](ROADMAP.md), section 8.
+and its outcome in [`docs/ROADMAP.md`](docs/ROADMAP.md), section 8.
 
 **The first comparison**, on a pilot of four minisites extracted both ways with the same model,
 is what motivated the document graph:
@@ -129,12 +129,12 @@ is what motivated the document graph:
 | Entity decisions sent to the judge | 151 | 44 |
 | Merges across entity types | 10 | 0 |
 
-**What is still open**, and measured where it can be: faithfulness to the text is labelled by
-hand, with the application, on the final graphs (an informal check on 50 units confirmed
-the model choice); 255 names of `corpus-final` are held by several entities of one type,
+**What is still open**, and measured where it can be: faithfulness to the text is still to be
+labelled by hand on the final graphs (an informal check on 50 units confirmed the model
+choice); 255 names of `corpus-final` are held by several entities of one type,
 mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the judge did not make;
 statements that name no entity (4%) are not loaded. The gaps the first full run showed, and
-how the revision closed them, are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
+how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLAN.md).
 
 ## Where the graphs are
 
@@ -151,16 +151,67 @@ how the revision closed them, are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
   as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
   snapshots with vectors (326 and 409 MB) are over GitHub's file limit and are kept out of
   git.
-- A copy of `corpus-v3-01` on Neo4j Aura, for queries. `DEMO/queries/showcase.cypher` holds
-  27 queries tested there: one statement and its participants, a life assembled from 43
-  minisites, who appointed whom to what, where the sources disagree, the alignment judge's
-  reasons, and drawable views of the whole graph.
-- `DEMO/explorer/build.py` makes a self-contained page from a snapshot: entity search, a
-  timeline with the role of the entity in each statement, each statement's sentence and
-  minisite, a date filter, the neighbourhood, and versions of one fact across sentences.
+- `DEMO/queries/showcase.cypher`: 27 queries that tour a graph: one statement and its
+  participants, a life assembled from 43 minisites, who appointed whom to what, where the
+  sources disagree, the alignment judge's reasons, and drawable views of the whole graph.
+  All but four (which need Neo4j's APOC plugin) run on `corpus-final` in a local Neo4j.
+- `DEMO/explorer/build.py` makes a self-contained page from a snapshot (8 MB for
+  `corpus-final`): entity search, a timeline with the role of the entity in each statement,
+  each statement's sentence and minisite, a date filter, the neighbourhood, and versions of
+  one fact across sentences.
 - `DEMO/data/figures/`: the first full run in two pictures (`DEMO/overview_figure.py`).
 
+## Running it
+
+Everything runs from `DEMO/`, with Python 3.13:
+
+```bash
+cd DEMO
+python -m venv .venv     # then activate it: .venv\Scripts\activate (Windows) or source .venv/bin/activate
+pip install -r requirements-dev.txt
+```
+
+**Open a final graph.** It needs Docker, and no model key:
+
+```bash
+cp .env.example .env     # Windows: copy. Then set NEO4J_LOCAL_PASSWORD to a password of your choice
+docker compose up -d     # Neo4j at http://localhost:7474 (user neo4j, that password)
+python snapshot.py import data/snapshots/corpus-final-991.json.gz --to local    # about 30 s
+```
+
+The password is your own database's: Docker and the scripts both read it from `.env`, which
+git ignores. Then open http://localhost:7474 and try the queries in
+`DEMO/queries/showcase.cypher`. To open the triple graph instead, import
+`corpus-final-triples-991.json.gz` with `--reset`, which replaces the graph loaded.
+
+**Read the saved results.** No Docker and no key:
+
+```bash
+python -m pytest                                  # the tests, about a minute; they check every saved run
+python metrics.py data/output/corpus-final        # a run's indicators (or a snapshot's)
+python eval_links.py data/output/corpus-final data/snapshots/corpus-final-991.json.gz   # the editors' links
+python explorer/build.py data/snapshots/corpus-final-991.json.gz --out explorer.html  # a page to browse it
+python run.py "data/corpus/text/Pedro Aguirre Cerda (1879-1941).txt" --segment-only   # a text's units
+```
+
+**Extract and build new graphs.** These calls are paid: they need a DeepInfra key in `.env`
+(`DEEPINFRA_API_KEY`), and extraction and alignment cost about USD 0.015 per minisite:
+
+```bash
+python run.py "data/corpus/text/Pedro Aguirre Cerda (1879-1941).txt" --method document-graph
+python batch.py --run my-run --sample 20 --seed 1 --budget 0.20
+python load.py --align --judge-workers 8 data/output/my-run           # into an empty local database (--reset wipes it)
+python batch.py --run my-triples --triples-from my-run --budget 0.20   # the triple method, from my-run's inventories
+```
+
+The corpus is already in `DEMO/data/corpus/`; `python corpus.py fetch && python corpus.py
+parse` collects it again (one page every 2 s, as the site asks). Every command is in
+[`DEMO/README.md`](DEMO/README.md), and the commands of the final runs are in
+[`docs/ROADMAP.md`](docs/ROADMAP.md), section 8.7.
+
 ## Repository layout
+
+`DEMO/` holds the whole pipeline: its code and its data.
 
 ```
 DEMO/
@@ -202,40 +253,10 @@ DEMO/
   data/snapshots/   graph snapshots
   data/audit/       labelling sheets, the judge's bench of 506 pairs, the informal check
   data/figures/     pictures of graphs, for the report
-IMPLEMENTATION_PLAN.md   the design of record: what exists, decisions
-REVISION_PLAN.md         the revision and the review before the freeze: gaps, fixes, validation
-ROADMAP.md               after the freeze: the runs and their outcome, the evaluation, the application, the report
-```
-
-## Running it
-
-**Open a final graph.** It needs Docker and Python 3.13, and no model key:
-
-```bash
-cd DEMO
-pip install -r requirements.txt
-cp .env.example .env     # Windows: copy. Then set NEO4J_LOCAL_PASSWORD to a password of your choice
-docker compose up -d     # Neo4j at http://localhost:7474 (user neo4j, that password)
-python snapshot.py import data/snapshots/corpus-final-991.json.gz --to local    # about 30 s
-```
-
-The password is your own database's: Docker and the scripts both read it from `.env`, which
-git ignores. Then open http://localhost:7474 and try the queries in
-`DEMO/queries/showcase.cypher`. To open the triple graph instead, import
-`corpus-final-triples-991.json.gz` with `--reset`, which replaces the graph loaded.
-
-**Everything else.** Setup and every command are in [`DEMO/README.md`](DEMO/README.md); the
-commands of the final runs are in [`ROADMAP.md`](ROADMAP.md), section 8.7. In short:
-
-```bash
-cd DEMO
-python -m pytest                                   # offline, no API calls
-python corpus.py fetch && python corpus.py parse   # the corpus (polite: one page every 2 s)
-python run.py "data/corpus/text/Pedro Aguirre Cerda (1879-1941).txt" --method document-graph
-python batch.py --run my-run --sample 20 --seed 1 --budget 0.20
-docker compose up -d                               # a local Neo4j
-python load.py --align --judge-workers 8 data/output/my-run                    # floors 0.50, 0.60
-python batch.py --run my-triples --triples-from my-run --budget 0.20            # the triple method
+  data/LICENSE.md   the data's licence (CC BY-SA 3.0)
+docs/               the project's record: the design, the revision, the roadmap and the runs' outcome
+CLAUDE.md           notes for an AI coding assistant (Claude Code) working in this repository
+LICENSE             MIT, for the code
 ```
 
 ## History
@@ -250,7 +271,8 @@ and built in November 2026 (`corpus-v3-01`, git tag of the same name). The gaps 
 showed were closed in a revision, validated on 60 minisites and reviewed before the process
 was frozen (git tag `process-final`, 2026-11-25). The evaluation then chose the models on a
 sample of 100 other minisites, and the final runs built the whole corpus in both structures
-(git tag `corpus-final`, 2026-11-27).
+(git tag `corpus-final`, 2026-11-27). The documents that record each step are in
+[`docs/`](docs/README.md).
 
 ## Licence
 

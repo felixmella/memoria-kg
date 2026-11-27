@@ -4,6 +4,10 @@ Memoria Chilena text → provenance-anchored statements (JSON) → knowledge gra
 two structures: the document graph and, for comparison, triples. The design is described in
 the repository README; this file is how to run it.
 
+Most of what follows reads saved data and runs offline. The commands that call a model, and
+so cost money, are marked *paid*; they need a model endpoint key in `.env`. To open a final
+graph and nothing else, the repository README's "Running it" is enough.
+
 ## Setup
 
 ```bash
@@ -55,14 +59,14 @@ imported and queried but not aligned onto.
 # Segmentation only: no key, no calls.
 python run.py data/input/sample_synthetic.txt --segment-only
 
-# A narrative, into a named run folder (named runs are committed; see below).
+# Paid: a narrative, into a named run folder (named runs are committed; see below).
 python run.py "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
-  --method sequential-state --output-dir data/output/build-03 --session build-03
+  --method sequential-state --output-dir data/output/my-run --session my-run
 
-# Its chronology: blank-line entries, the narrative as context for each.
+# Paid: its chronology, blank-line entries with the narrative as context for each.
 python run.py "data/input/Pedro Aguirre Cerda (1879-1941)_Chronology.txt" \
   --chronology-context "data/input/Pedro Aguirre Cerda (1879-1941).txt" \
-  --output-dir data/output/build-03 --session build-03
+  --output-dir data/output/my-run --session my-run
 ```
 
 Three methods write triples, the `DocumentExtraction` contract (`extraction/schema.py`,
@@ -83,16 +87,17 @@ or `--force` to overwrite.
 ### The document graph: `--method document-graph`
 
 ```bash
-# A whole minisite: the narrative, and "<narrative>_Chronology.txt" when it is next to it.
+# Paid: a whole minisite, the narrative and "<narrative>_Chronology.txt" when it is next to it.
 python run.py "data/input/Carlos Ibáñez del Campo (1877-1960).txt" \
-  --method document-graph --output-dir data/output/build-04 --session build-04
+  --method document-graph --output-dir data/output/my-minisite --session my-minisite
 ```
 
 The fourth method writes another contract, schema version 3 (`extraction/docgraph.py`), one
 JSON per minisite: an inventory that declares each entity of the document once, and
 statements with any number of arguments. An argument has a role (`sujeto`, `objeto`,
 `atributo`, or the preposition the text introduces it with) and a value, which is an
-inventory entity or a literal copied from the text. `IMPLEMENTATION_PLAN.md` has the design.
+inventory entity or a literal copied from the text. `docs/IMPLEMENTATION_PLAN.md` has the
+design.
 
 It takes two steps (`extraction/prompts_v3.py`, recorded as prompt `final` since the freeze;
 earlier runs record `v3` and `v4`): the inventory, in one call per
@@ -144,7 +149,8 @@ to a digitized object (`od`). They are a reference for alignment (`eval_links.py
 python batch.py --run my-run --sample 50 --seed 1 --dry-run              # selection and cost
 python batch.py --run my-run --sample 50 --seed 1 --budget 0.50          # paid
 python batch.py --run my-run --status                                    # spent, projection
-# The final run: every minisite, the chosen model.
+# How the final runs were made (paid; a minisite already extracted is skipped, so here they
+# find nothing left to do): every minisite, the chosen model.
 python batch.py --run corpus-final --model zai-org/GLM-5.3-Flash --budget 7.5 --workers 8
 python batch.py --run corpus-final-triples --triples-from corpus-final \
     --model zai-org/GLM-5.3-Flash --budget 6.5 --workers 8
@@ -184,14 +190,14 @@ python langfuse_report.py reasoning eval100-glm-5.3-flash         # reasoning to
 `compare_runs.py` puts the extraction indicators of several runs side by side, with
 `--only` restricting them to the minisites some runs share. `billing.py` reads what the
 account was billed, per model, and `langfuse_report.py` reads the traces (a run's reasoning
-tokens, the calls of a window); both are read-only and free. `EXPERIMENTS.md`, "How the
+tokens, the calls of a window); both are read-only and free, and need the account's keys. `EXPERIMENTS.md`, "How the
 evaluation's numbers are made", lists which tool makes each table.
 
 ## Load: `load.py`
 
 ```bash
-python load.py --align --session build-03 data/output/build-03/*.json   # into local
-python load.py                                                          # graph stats only
+python load.py --align --session my-run data/output/my-run/*.json   # paid: into local
+python load.py                                                      # graph stats only
 ```
 
 `--align` resolves entities and predicates with embeddings plus an LLM judge (always the
@@ -219,7 +225,7 @@ into one entity is flagged in `alignment_anomalies`. Re-loading the same file ad
 ### Loading document graphs
 
 ```bash
-python load.py --align --session build-04 data/output/build-04/*.json
+python load.py --align --session my-minisite data/output/my-minisite/*.json   # paid
 ```
 
 `load.py` reads the contract version of its inputs. Document graphs (version 3) are written

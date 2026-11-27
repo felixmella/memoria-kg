@@ -1,5 +1,17 @@
 # Extraction runs
 
+**Reading this file.** It records every run and build in the order they were made, from the
+first triple runs (September 2026) to the final graphs (November 2026).
+- **The final results:** start with "The evaluation" (2026-11-25). Its steps 1 to 4 compare
+  the extraction models, the judges and the two structures, and build the two final graphs of
+  the corpus. Step 4 compares them with the first full run.
+- **Before the final runs:** "The corpus" describes that first full run, `corpus-v3-01`, and
+  "The revised process" and "The freeze review" what changed after it.
+- **How the tables are made:** "How the evaluation's numbers are made" says which tool makes
+  each one.
+- **The development:** the sections before "The corpus" record the move from triples to the
+  document graph and from OpenAI to open-weight models.
+
 The runs up to build-02 used OpenAI models (`gpt-*`), which the project no longer uses; they
 stay as the record of that stage. Runs from `local-test-4b` on use open-weight models.
 
