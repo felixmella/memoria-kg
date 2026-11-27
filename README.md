@@ -145,8 +145,12 @@ how the revision closed them, are in [`REVISION_PLAN.md`](REVISION_PLAN.md).
   - the evaluation's graphs of the sample (`eval100-*`) and the validation graphs of 60
     minisites.
 
-  `python snapshot.py import <file> --to local` restores one into a Neo4j database. The
-  snapshots with vectors, which an aligned load needs to continue a graph, stay local.
+  `python snapshot.py import <file> --to local` restores one into a Neo4j database (see
+  "Running it"). These vector-free files are the ones to read and query. The vectors only
+  serve to align more documents onto a graph, and they make results that return whole nodes,
+  as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
+  snapshots with vectors (326 and 409 MB) are over GitHub's file limit and are kept out of
+  git.
 - A copy of `corpus-v3-01` on Neo4j Aura, for queries. `DEMO/queries/showcase.cypher` holds
   27 queries tested there: one statement and its participants, a life assembled from 43
   minisites, who appointed whom to what, where the sources disagree, the alignment judge's
@@ -205,8 +209,23 @@ ROADMAP.md               after the freeze: the runs and their outcome, the evalu
 
 ## Running it
 
-Setup and every command are in [`DEMO/README.md`](DEMO/README.md); the commands of the final
-runs are in [`ROADMAP.md`](ROADMAP.md), section 8.7. In short:
+**Open a final graph.** It needs Docker and Python 3.13, and no model key:
+
+```bash
+cd DEMO
+pip install -r requirements.txt
+cp .env.example .env     # Windows: copy. Then set NEO4J_LOCAL_PASSWORD to a password of your choice
+docker compose up -d     # Neo4j at http://localhost:7474 (user neo4j, that password)
+python snapshot.py import data/snapshots/corpus-final-991.json.gz --to local    # about 30 s
+```
+
+The password is your own database's: Docker and the scripts both read it from `.env`, which
+git ignores. Then open http://localhost:7474 and try the queries in
+`DEMO/queries/showcase.cypher`. To open the triple graph instead, import
+`corpus-final-triples-991.json.gz` with `--reset`, which replaces the graph loaded.
+
+**Everything else.** Setup and every command are in [`DEMO/README.md`](DEMO/README.md); the
+commands of the final runs are in [`ROADMAP.md`](ROADMAP.md), section 8.7. In short:
 
 ```bash
 cd DEMO

@@ -347,6 +347,14 @@ one file). Such a snapshot reads, measures and imports like any other, but no al
 can continue on the graph it restores; `load.py` refuses to try. Keep the full snapshot, or
 the database, for that.
 
+For reading and querying, the vector-free snapshot is also the better one. Measured on
+`corpus-final` (2026-11-27, the same queries on the database the load built and on one
+restored without vectors, both with 512 MB of page cache): queries that return the
+properties they need took 23 to 51 ms with the vectors and 15 to 28 ms without. Queries
+that return whole entities or predicates, as the Neo4j interface does, took 0.8 to 3.3 s
+against 32 to 54 ms, and carried 12 to 17 MB of vectors. The database takes 722 MB on disk
+with them and 162 MB without, and restoring `corpus-final-991.json.gz` takes about 30 s.
+
 ## Audit alignment: `audit_alignment.py`
 
 ```bash
