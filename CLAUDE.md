@@ -1,10 +1,10 @@
 # Memoria de título — notes for a coding session
 
-This repository is the pipeline of the thesis "Desarrollo de un Knowledge Graph sobre la
-Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile): the code and the data
-that built knowledge graphs of the 991 minisites of Memoria Chilena. The work is finished. The
-process was frozen on 2026-11-25 (git tag `process-final`), and the final graphs were built on
-2026-11-27 (git tag `corpus-final`).
+This repository is the pipeline of the Memoria de Título "Desarrollo de un Knowledge Graph
+sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile): the code and
+the data that built knowledge graphs of the 991 minisites of Memoria Chilena. The work is
+finished. The process was frozen on 2026-11-25 (git tag `process-final`), and the final graphs
+were built on 2026-11-27 (git tag `corpus-final`).
 
 Read first:
 - `README.md`: the overview, the results, and how to open a final graph;
@@ -53,6 +53,10 @@ just the HTTP client for that protocol: OpenAI itself is not used, and its model
 - Saved data: `data/output/<run>/*.json` (index: `data/output/EXPERIMENTS.md`) and graph
   snapshots in `data/snapshots/` (gzipped JSON; `snapshot.py` shows the format) can be
   analysed directly.
+- Langfuse (keys in `DEMO/.env`) is free to read: alignment routes, judge reasons and
+  per-call costs live there. Use `/api/public/v2/observations?traceId=...&fields=core,basic,io,usage`;
+  the legacy `/api/public/observations` endpoint times out. Statements carry
+  `load_trace_id` and `extraction_trace_id`; builds are Langfuse sessions (`build-01`).
 
 ## Conventions
 
@@ -99,12 +103,6 @@ Resources a session may need that are not in the repository:
   - `-pilot-v3`, `-pilot-v2` and `-pilot-v2-first` (7691 to 7693) hold the pilot graphs, and
     `-local01` (7689) and `-deepinfra01` (7690) early builds.
 - **The full snapshots**, with vectors (`DEMO/data/snapshots/*-full.json.gz`, gitignored, up
-  to 409 MB): the only files an aligned load can continue from. The two final ones are also
+  to 390 MB): the only files an aligned load can continue from. The two final ones are also
   attached to the GitHub release `corpus-final` (published 2026-11-27); the others exist only
   on this machine.
-- **Neo4j Aura** holds a showcase copy of `corpus-v3-01`. It pauses when unused and then does
-  not resolve in DNS until it is resumed from the Aura console.
-- **Langfuse** (keys in `DEMO/.env`) is free to read: alignment routes, judge reasons and
-  per-call costs live there. Use `/api/public/v2/observations?traceId=...&fields=core,basic,io,usage`;
-  the legacy `/api/public/observations` endpoint times out. Statements carry
-  `load_trace_id` and `extraction_trace_id`; builds are Langfuse sessions (`build-01`).
