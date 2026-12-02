@@ -151,7 +151,7 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
   as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
   snapshots with vectors (311 and 390 MB) are over GitHub's file limit for git, so they are
   attached to the release
-  [`corpus-final`](https://github.com/felixmella/memoria-chilena-kg/releases/tag/corpus-final)
+  [`corpus-final`](https://github.com/felixmella/memoria-kg/releases/tag/corpus-final)
   instead.
 - `DEMO/queries/showcase.cypher`: 27 queries that tour a graph: one statement and its
   participants, a life assembled from 43 minisites, who appointed whom to what, where the
@@ -164,7 +164,7 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
 - `DEMO/data/figures/`: the first full run in two pictures (`DEMO/overview_figure.py`).
 - An application to explore and query the graphs, with every statement shown on its source
   sentence, is developed in its own repository,
-  [memoria-chilena-kg-app](https://github.com/felixmella/memoria-chilena-kg-app). It reads
+  [memoria-kg-app](https://github.com/felixmella/memoria-kg-app). It reads
   the snapshots above and does not change them.
 
 ## Running it
