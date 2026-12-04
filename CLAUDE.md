@@ -75,7 +75,7 @@ just the HTTP client for that protocol: OpenAI itself is not used, and its model
 - A graph is tied to its embedding model. build-01 and build-02 hold 1536-dim embeddings from
   the OpenAI period and cannot be aligned onto; `BAAI/bge-m3` (1024) is the model now.
 - Snapshots with vectors (`data/snapshots/*-full.json.gz`) are gitignored, up to 390 MB: they
-  are the only files an aligned load can continue from. The two final ones are on the release
+  are the only files an aligned load can continue from. Every graph's is on the release
   `corpus-final`.
 - Similarity alone never merges in alignment; everything above the `low` threshold goes to
   the judge. Known regression cases from build-01 are in `tests/test_aligner.py`.

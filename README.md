@@ -149,7 +149,8 @@ how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLA
   "Running it"). These vector-free files are the ones to read and query. The vectors only
   serve to align more documents onto a graph, and they make results that return whole nodes,
   as the Neo4j interface does, 14 to 100 times slower (measured on `corpus-final`). The
-  snapshots with vectors (311 and 390 MB) are over GitHub's file limit for git, so they are
+  snapshots with vectors of every graph, the final ones and those of the first full run, the
+  evaluation and the validation (19 to 390 MB each), are too large for git, so they are
   attached to the release
   [`corpus-final`](https://github.com/felixmella/memoria-kg/releases/tag/corpus-final)
   instead.
