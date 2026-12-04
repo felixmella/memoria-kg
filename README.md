@@ -58,8 +58,8 @@ What matters most in it:
   person and an event, "gobierno de X" and X, two different years). Every decision is stored
   with its route, score and reason.
 - **Open-weight models only**, served by [DeepInfra](https://deepinfra.com) or a local server:
-  `zai-org/GLM-5.3-Flash` extracts the final graphs (chosen among eight models in the
-  evaluation), `deepseek-ai/DeepSeek-V4.1-Flash-1017` judges the alignment (and extracted the
+  `zai-org/GLM-5.3-Flash` extracts the final graphs (chosen in the evaluation among seven
+  models), `deepseek-ai/DeepSeek-V4.1-Flash-1017` judges the alignment (and extracted the
   earlier runs), `BAAI/bge-m3` embeds.
 - **A fair triple baseline.** The triple method writes subject–predicate–object triples from
   the same inventories, into the same graph schema, aligned by the same aligner, so the two
@@ -105,13 +105,13 @@ be one entity (`eval_links.py`).
 **The evaluation** (2026-11-25 to 27) used a sample of 100 minisites that no instruction or
 rule of the process had seen (`eval-100`):
 
-- eight open-weight extraction models under the same process: `GLM-5.3-Flash` left fewer
-  statements without an entity and fewer entities inside literals than DeepSeek V4.1 Flash,
-  the reference, at 1.6 times its cost; a much larger model of the reference's generation,
-  at 12.6 times its cost, was not better;
+- seven open-weight extraction models under the same process, the reference run twice:
+  `GLM-5.3-Flash` left fewer statements without an entity and fewer entities inside literals
+  than DeepSeek V4.1 Flash, the reference, at 1.6 times its cost; a much larger model of the
+  reference's generation, at 12.6 times its cost, was not better;
 - extended reasoning on two models: it fixes the same defects, at 5 to 9 times the cost;
-- nine judge configurations on 506 pairs of one name with a known answer: none beat
-  DeepSeek V4.1 Flash by the rule fixed beforehand;
+- eight judge configurations on 506 pairs of one name with a known answer: none beat
+  DeepSeek V4.1 Flash, the current judge, by the rule fixed beforehand;
 - the two structures on the same texts and inventories, then both on the whole corpus.
 
 All of it, the two corpus graphs included, cost USD 45.2. Every run, build and figure is
@@ -129,9 +129,9 @@ is what motivated the document graph:
 | Entity decisions sent to the judge | 151 | 44 |
 | Merges across entity types | 10 | 0 |
 
-**What is still open**, and measured where it can be: faithfulness to the text is still to be
-labelled by hand on the final graphs (an informal check on 50 units confirmed the model
-choice); 255 names of `corpus-final` are held by several entities of one type,
+**Known limits**, measured where they can be: the automatic measures count the form of what was
+extracted, not its truth, so the report checks faithfulness to the text by hand on a sample of
+units; 255 names of `corpus-final` are held by several entities of one type,
 mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the judge did not make;
 statements that name no entity (4%) are not loaded. The gaps the first full run showed, and
 how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLAN.md).
