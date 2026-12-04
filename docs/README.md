@@ -7,7 +7,10 @@ final graphs were planned and built.
 
 They were written for the working sessions as the work went on, so each one speaks in the
 present tense of its day. Where one plans something, `ROADMAP.md` (section 8) and
-`DEMO/data/output/EXPERIMENTS.md` say what happened.
+`DEMO/data/output/EXPERIMENTS.md` say what happened. Their paths are those of the working
+folders of the time: `../memoria_app` is the application, now in its own repository,
+[memoria-kg-app](https://github.com/felixmella/memoria-kg-app), and the report they mention
+is the thesis report, which is not part of either repository.
 
 | Document | What it holds | Written |
 |---|---|---|

@@ -406,6 +406,15 @@ minisites each, for USD 26.7 against the 25.2 planned.
 
 ### 8.8 What the evaluation adds (section 4)
 
+**Decided on 2026-12-04:** the reading by hand is one task, a review of faithfulness to the
+text on the 50 units of the informal check (`data/audit/step1-accuracy/`), in four versions:
+`corpus-v3-01`, the reference with the final process, `corpus-final` and
+`corpus-final-triples`, each differing from the next in one thing (the instructions, the
+model, the structure). The competency questions, the classification of discrepancies in
+`corpus-final` and the reading of the names held by several entities were dropped, and the
+evaluation of the application's questions is left for future work. What follows is the plan
+as it stood before.
+
 **Decided on 2026-11-27:** what follows is done in this repository, with sheets
 (`audit_statements.py` for the labelling, as for the pilot), not in the application. The
 application only explores and queries the graphs (its repository is
