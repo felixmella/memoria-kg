@@ -129,10 +129,15 @@ is what motivated the document graph:
 | Entity decisions sent to the judge | 151 | 44 |
 | Merges across entity types | 10 | 0 |
 
-**Known limits**, measured where they can be: the automatic measures count the form of what was
-extracted, not its truth, so the report checks faithfulness to the text by hand on a sample of
-units; 255 names of `corpus-final` are held by several entities of one type,
-mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the judge did not make;
+**Faithfulness to the text.** The automatic measures count the form of what was extracted, not
+its truth, so the report reads 200 units of the evaluation sample against their source, in four
+versions of the process, by the author and an LLM: 89 to 94% of the statements are correct in
+every version, and the triples lose the relation between a fact's participants in one unit in
+eight ([`DEMO/data/audit/correctness/`](DEMO/data/audit/correctness/), in Spanish).
+
+**Known limits**, measured where they can be: 255 names of `corpus-final` are held by several
+entities of one type, mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the
+judge did not make;
 statements that name no entity (4%) are not loaded. The gaps the first full run showed, and
 how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLAN.md).
 
@@ -258,7 +263,7 @@ DEMO/
   data/samples/     the evaluation sample (eval-100.json: how it was drawn, its ids)
   data/output/      named runs, indexed in EXPERIMENTS.md
   data/snapshots/   graph snapshots
-  data/audit/       labelling sheets, the judge's bench of 506 pairs, the informal check
+  data/audit/       labelling sheets, the judge's bench of 506 pairs, the informal check, the correctness review
   data/figures/     pictures of graphs, for the report
   data/LICENSE.md   the data's licence (CC BY-SA 3.0)
 docs/               the project's record: the design, the revision, the roadmap and the runs' outcome

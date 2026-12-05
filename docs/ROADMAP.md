@@ -406,6 +406,12 @@ minisites each, for USD 26.7 against the 25.2 planned.
 
 ### 8.8 What the evaluation adds (section 4)
 
+**Done on 2026-12-05:** the review was extended to 200 units, the 50 below and 150 more drawn
+from the evaluation sample. Its sheet, with every judgment, is in
+`data/audit/correctness/` (in Spanish): 89 to 94% of the statements correct in each of the four
+versions, and the triples losing the relation between a fact's participants in 24 of the 184
+units that state facts.
+
 **Decided on 2026-12-04:** the reading by hand is one task, a review of faithfulness to the
 text on the 50 units of the informal check (`data/audit/step1-accuracy/`), in four versions:
 `corpus-v3-01`, the reference with the final process, `corpus-final` and
