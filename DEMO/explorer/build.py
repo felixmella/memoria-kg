@@ -5,10 +5,10 @@
 The page needs no database: the graph is embedded in it as JSON, so it opens from a file,
 can be published as is, and survives the database it came from. For the pilot graph that is
 about 200 KB. A corpus graph would be split per entity instead; this is the prototype for
-the query chapter, to decide its scope.
+the application, to decide its scope.
 
-What the page offers is what the design promises (report, section "Consulta y
-visualización"): find an entity by any name the texts give it, its statements in time with
+What the page offers is what the design promises: find an entity by any name the texts give
+it, its statements in time with
 the part it plays in each, from each statement to its sentence and its minisite, a date
 filter, its neighbourhood, and the versions of one fact across sentences.
 """

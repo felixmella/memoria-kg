@@ -9,8 +9,9 @@ They were written for the working sessions as the work went on, so each one spea
 present tense of its day. Where one plans something, `ROADMAP.md` (section 8) and
 `DEMO/data/output/EXPERIMENTS.md` say what happened. Their paths are those of the working
 folders of the time: `../memoria_app` is the application, now in its own repository,
-[memoria-kg-app](https://github.com/felixmella/memoria-kg-app), and the report they mention
-is the thesis report, which is not part of either repository.
+[memoria-kg-app](https://github.com/felixmella/memoria-kg-app). The report they mention is
+the thesis report, written alongside them: it is not part of either repository, and its
+numbering has changed since.
 
 | Document | What it holds | Written |
 |---|---|---|

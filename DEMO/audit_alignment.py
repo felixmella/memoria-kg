@@ -1,6 +1,6 @@
 """CLI: export a build's judged alignment decisions as a sheet to label by hand.
 
-Alignment precision is the number the thesis needs and the pipeline cannot produce by itself.
+Alignment precision is a number the pipeline cannot produce by itself.
 Every decision the judge made -- a merge, a "new", an inverse -- becomes one row: what came
 in, the candidate it was merged into or kept apart from, their similarity, the judge's reason
 and the sentence. Fill in `correct` (si / no) and `note`. Exact repeats and creations below

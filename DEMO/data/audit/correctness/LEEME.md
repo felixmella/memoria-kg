@@ -1,6 +1,6 @@
 # Revisión de correctitud
 
-La revisión de correctitud del informe (sección 7.7 y anexo D): las afirmaciones que cuatro
+La revisión de correctitud de la evaluación: las afirmaciones que cuatro
 versiones del proceso extrajeron de 200 unidades de la muestra de evaluación (92 oraciones de
 presentaciones y 108 entradas de cronologías, de 90 minisitios), juzgadas contra su fuente por el
 autor y Claude Opus 5.5, con los mismos criterios.

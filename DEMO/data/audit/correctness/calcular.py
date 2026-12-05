@@ -4,7 +4,7 @@
 
 Da, por versión, las afirmaciones correctas, con un error menor e incorrectas, las unidades
 completas (en total y por parte) y las que quedan sin afirmaciones, y las unidades que solo una
-de dos versiones deja completas: las cifras de la revisión en el informe.
+de dos versiones deja completas.
 """
 
 from __future__ import annotations

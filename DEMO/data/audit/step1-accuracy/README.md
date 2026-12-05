@@ -3,8 +3,8 @@
 The statements of three runs on `eval-100` read against their source: the reference
 (`eval100-deepseek-v4.1-flash`), `eval100-glm-5.3-flash` and `eval100-deepseek-v4-flash`.
 It follows the design of ROADMAP 8.8 with one labeller (Claude, in the session that chose the
-extractor) and no agreement measured, so it informed the choice; it is not the labelling the
-report needs.
+extractor) and no agreement measured, so it informed the choice; the correctness review
+(`../correctness/`) extended it.
 
 - **The sheet.** `make_sheet.py` (seed 20261126) draws 50 units, 25 narrative sentences and
   25 chronology entries from 38 minisites, and writes `sheet.md`: each unit with the one

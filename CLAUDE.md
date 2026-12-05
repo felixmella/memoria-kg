@@ -57,8 +57,8 @@ just the HTTP client for that protocol: OpenAI itself is not used, and its model
 
 ## Conventions
 
-- The code is in `DEMO/`; run everything from there with `DEMO/.venv` (Python 3.13). Prose
-  (the report) is Spanish; code, comments, commits and these documents are English.
+- The code is in `DEMO/`; run everything from there with `DEMO/.venv` (Python 3.13). Code,
+  comments, commits and these documents are English.
 - Named runs go to `--output-dir data/output/<name>/` and are committed; files written
   directly into `data/output/` are ad hoc and gitignored. Never overwrite a build's outputs.
 - Every input article needs its URL in `data/input/sources.json` (a test enforces it).

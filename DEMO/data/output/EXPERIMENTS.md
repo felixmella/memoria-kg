@@ -428,8 +428,8 @@ What they show:
 Build C's 296 triples aligned again with `load.py --align --aligner first` into an empty
 database (same judge, bge-m3, same floors; Langfuse session `pilot-v2-01-load-first`; snapshot
 `data/snapshots/pilot-v2-01-first.json.gz`), so that the first and corrected aligners can be
-compared on identical input. It replaces `build-deepinfra-01-bge` as the first column of the
-report's table 5.2, which came from another extraction.
+compared on identical input. It replaces `build-deepinfra-01-bge`, which came from another
+extraction, as the first column of that comparison.
 
 | | First aligner | Corrected (build C) |
 |---|---|---|
@@ -755,7 +755,7 @@ paused, not deleted: a paused instance does not resolve in DNS. The role query o
 Ejército de Chile (1973-08-23); the canonical predicate is «designar», whose members also
 show the residue of the extraction («nombar», «>designar»).
 
-**Status (2026-11-24).** Kept as built: this is the report's first full run, and no
+**Status (2026-11-24).** Kept as built: this is the first full run, and no
 correction pass is applied to it (git tag `corpus-v3-01`). The graph has 990 sources for
 991 minisites: «Hombres proletarios» names one entity in its inventory, and none of its 16
 statements cites it, so nothing of it is loaded. Queries for showing it are in
@@ -1259,8 +1259,8 @@ The statements of three runs, read against their source by one labeller (Claude,
 session that chose the extractor), blind, on the design of `ROADMAP.md` 8.8. Each run got the
 same 50 units: 25 sentences of the narratives and 25 entries of the chronologies, from 38
 minisites (seed 20261126). Every unit's statements were shown as A, B and C, in an order drawn
-per unit. No agreement was measured, so this is a check behind the choice, not the labelling
-the report needs; the sheet can be labelled again, blind (`README.md` there).
+per unit. No agreement was measured, so this is a check behind the choice, not a full
+labelling; the sheet can be labelled again, blind (`README.md` there).
 
 | | DeepSeek V4.1 Flash (reference) | GLM-5.3-Flash | DeepSeek V4 Flash 0731 |
 |---|---|---|---|
@@ -1409,7 +1409,7 @@ timeout of DeepSeek's `@thinking-low-64k`. It was stopped by choice after 15 min
   1%, statements without an entity and the errors the checks catch by half or more. The cost
   is 5 to 9 times the money and 9 to 11 times the time. GLM-5.3-Flash without thinking gets
   most of the gain at a fraction of the cost.
-- **The limits, for the report.**
+- **The limits.**
   - Neither thinking run finished the 100. The reference lost 16 minisites even with 65,536
     tokens of room, and 9 to 12% of Hy4-flash's calls failed.
   - The generations run away at temperature 0, the process's setting for repeatable answers,
@@ -1565,8 +1565,7 @@ These texts were not the ones the prompts were written on.
   inventory, is reused, so both graphs start from the same entities. Costs compare step 2
   with step 2 (USD 0.554 and 0.585, 6% more for the triples), or each extraction whole, with
   the inventory added to both (0.707 and 0.738). A triple pipeline of its own would make its
-  own inventory; sharing one is the design that isolates the structure, and the report should
-  say so.
+  own inventory; sharing one is the design that isolates the structure.
 - **What the triple cannot hold, it splits.** 32% of the statements have three or more
   participants. As triples each becomes several, and the link between the participants
   besides the subject is gone, as with «senador por Tarapacá» in the validation.

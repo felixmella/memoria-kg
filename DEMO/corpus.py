@@ -50,7 +50,7 @@ from typing import Dict, List, NamedTuple, Optional, Tuple
 ROOT = Path(__file__).resolve().parent
 CORPUS_DIR = ROOT / "data" / "corpus"
 SITE = "https://www.memoriachilena.gob.cl/602/"
-# The listing of minisites by format ("Minisitio"), the count the report cites.
+# The listing of minisites by format ("Minisitio"), which defines the corpus.
 LISTING_ID = 158119
 LISTING_URL = f"{SITE}w3-propertyvalue-{LISTING_ID}.html"
 USER_AGENT = "Mozilla/5.0 (compatible; academic research crawler; knowledge graph thesis)"

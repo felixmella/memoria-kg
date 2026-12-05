@@ -6,9 +6,8 @@ Universidad de Chile.
 
 Author: Félix Mella · Supervisor: Prof. Claudio Gutiérrez
 
-> This README summarizes the work in English; the thesis report, in Spanish, describes and
-> evaluates it in full. To open the final graph on your machine, see "Running it": it needs
-> Docker and Python, and no model key.
+> To open the final graph on your machine, see "Running it": it needs Docker and Python, and
+> no model key.
 
 ## What this is
 
@@ -93,7 +92,7 @@ be one entity (`eval_links.py`).
 - **The triple cannot hold what a third of the facts are.** 32% of the statements have three
   or more participants. As triples each is split, and the link between the participants
   besides the subject is lost: `corpus-final`'s statements project to 82,731 triples, but
-  triples cannot be put back together into their facts.
+  triples cannot always be put back together into their facts.
 - **The triples' predicate vocabulary is 74% larger** (17,165 distinct predicates against
   9,868), since the preposition joins the predicate in 57% of them, and aligning them costs
   1.16 times as much. Entity identity is as good in both.
@@ -130,13 +129,13 @@ is what motivated the document graph:
 | Merges across entity types | 10 | 0 |
 
 **Faithfulness to the text.** The automatic measures count the form of what was extracted, not
-its truth, so the report reads 200 units of the evaluation sample against their source, in four
+its truth, so 200 units of the evaluation sample were read against their source, in four
 versions of the process, by the author and an LLM: 89 to 94% of the statements are correct in
 every version, and the triples lose the relation between a fact's participants in one unit in
 eight ([`DEMO/data/audit/correctness/`](DEMO/data/audit/correctness/), in Spanish).
 
 **Known limits**, measured where they can be: 255 names of `corpus-final` are held by several
-entities of one type, mostly real namesakes («Junta de Gobierno», «Poesías») and some merges the
+entities of one type, both real namesakes («Junta de Gobierno», «Poesías») and merges the
 judge did not make;
 statements that name no entity (4%) are not loaded. The gaps the first full run showed, and
 how the revision closed them, are in [`docs/REVISION_PLAN.md`](docs/REVISION_PLAN.md).
@@ -264,7 +263,7 @@ DEMO/
   data/output/      named runs, indexed in EXPERIMENTS.md
   data/snapshots/   graph snapshots
   data/audit/       labelling sheets, the judge's bench of 506 pairs, the informal check, the correctness review
-  data/figures/     pictures of graphs, for the report
+  data/figures/     pictures of the whole graph
   data/LICENSE.md   the data's licence (CC BY-SA 3.0)
 docs/               the project's record: the design, the revision, the roadmap and the runs' outcome
 CLAUDE.md           notes for an AI coding assistant (Claude Code) working in this repository
@@ -273,8 +272,8 @@ LICENSE             MIT, for the code
 
 ## History
 
-The first stage (2026-1) extracted triples with OpenAI models on five minisites and was
-presented in the preliminary work. Its analysis showed that the triple splits, distorts or drops
+The first stage (2026-1) extracted triples with OpenAI models on five minisites. Its
+analysis showed that the triple splits, distorts or drops
 facts with more than two participants, turns descriptions into nodes, and leaves identity
 decisions to alignment that the reading of the text should make; those defects reached the
 graph as wrong merges and a predicate vocabulary that did not converge. That motivated the

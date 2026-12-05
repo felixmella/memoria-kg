@@ -426,7 +426,7 @@ python explorer/build.py data/snapshots/pilot-v3-01.json.gz --out explorer.html
 One page with a document-graph snapshot embedded in it, so it needs no database: find an
 entity by any name the texts give it, its statements in time with the role it plays in each,
 from a statement to its sentence and minisite, a date filter, its neighbourhood, and the
-versions of one fact stated by different sentences. A prototype for the query chapter.
+versions of one fact stated by different sentences. A prototype of the application's explorer.
 
 ## Show a graph in Neo4j: `queries/showcase.cypher`
 
@@ -491,4 +491,4 @@ when it is down and refuse any other.
 - `data/audit/` — labelling sheets per build, the entity judge's bench (`judge-same-name/`,
   506 pairs and the answers of every judge screened) and the informal check of the
   extraction models (`step1-accuracy/`).
-- `data/figures/` — pictures of graphs for the report, made by `overview_figure.py`.
+- `data/figures/` — pictures of the whole graph, made by `overview_figure.py`.

@@ -37,7 +37,7 @@ NAMED = 40
 
 
 def _dots(n: int) -> str:
-    """12345 -> '12.345', as the report writes numbers."""
+    """12345 -> '12.345', as Spanish writes numbers."""
     return f"{n:_}".replace("_", ".")
 
 
