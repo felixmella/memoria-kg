@@ -131,8 +131,7 @@ is what motivated the document graph:
 **Faithfulness to the text.** The automatic measures count the form of what was extracted, not
 its truth, so 200 units of the evaluation sample were read against their source, in four
 versions of the process, by the author and an LLM: 89 to 94% of the statements are correct in
-every version, and the triples lose the relation between a fact's participants in one unit in
-eight ([`DEMO/data/audit/correctness/`](DEMO/data/audit/correctness/), in Spanish).
+every version ([`DEMO/data/audit/correctness/`](DEMO/data/audit/correctness/), in Spanish).
 
 **Known limits**, measured where they can be: 255 names of `corpus-final` are held by several
 entities of one type, both real namesakes («Junta de Gobierno», «Poesías») and merges the
