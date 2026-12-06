@@ -1688,6 +1688,13 @@ are loaded on top in file-name order.
     with the document graph. The same kinds lead (7 «Doctor Honoris Causa», 6 «Junta de
     Gobierno», 6 «Obras completas», 5 «Prospecto»), and «Teatro Victoria», a place on 4
     entities, is one more to read.
+- **A fact stated twice is mostly a minisite repeating itself; a date disagreement is mostly
+  between minisites.** Of `corpus-final`'s 4,196 facts (one canonical predicate with one set of
+  entities) stated in two or more texts, 2,269 are only a minisite's presentation and
+  chronology, and 1,927 span two or more minisites. Of the 568 whose times do not overlap, 339
+  disagree between minisites and 229 only between a minisite's two texts. The 4,196 and the 568
+  are `metrics.py`'s, by text; the splits group the same statements by their `Source`, the
+  minisite.
 - **The two structures at the corpus behave as on the 100.**
   - What the triple cannot hold, it splits. `corpus-final`'s 55,571 statements project to
     82,731 triples, one per participant beside the first, and the triple method wrote 76,318.
