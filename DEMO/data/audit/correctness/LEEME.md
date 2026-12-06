@@ -2,7 +2,7 @@
 
 La revisión de correctitud de la evaluación: las afirmaciones que cuatro
 versiones del proceso extrajeron de 200 unidades de la muestra de evaluación (92 oraciones de
-presentaciones y 108 entradas de cronologías, de 90 minisitios), juzgadas contra su fuente por el
+presentaciones y 108 entradas de cronologías, de 89 minisitios), juzgadas contra su fuente por el
 autor y Claude Opus 5.5, con los mismos criterios.
 
 | Versión | Qué es |
