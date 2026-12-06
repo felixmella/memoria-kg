@@ -347,7 +347,7 @@ minisites each, for USD 26.7 against the 25.2 planned.
   statements without an entity fall from 19% to 4% and entities inside literals from 15% to
   2%. 91% of the editors' linked pairs land on one entity, against 85%.
 - `corpus-final-triples` has 75,266 triples and 19,729 entities. As on the 100, its entities
-  and links are as good, and its predicate vocabulary is 74% larger. Its alignment cost 1.16
+  and links are as good, and its predicate vocabulary is 74% larger. Its alignment cost 1.17
   times the document graph's.
 - 255 and 245 names are held by several entities of one type, to read (8.8).
 

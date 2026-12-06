@@ -1700,9 +1700,10 @@ are loaded on top in file-name order.
     the graph: 65,011 pairs against 64,498.
   - Time anchoring is level: 13% unanchored against 12%.
 - **The triples cost a little more to extract and more to align.** Step 2 of the extraction
-  costs them 3% more (USD 5.92 against 5.76, where the 100 gave 6%). Their alignment of the 891
-  costs 1.16 times the document graph's (7.9 against 6.8, where the 100 gave 1.29).
-  - The predicates cost 1.8 times as much to align: USD 3.46 against 1.92.
+  costs them 3% more (USD 5.92 against 5.76, where the 100 gave 6%). Their alignment costs 1.17
+  times the document graph's (USD 8.79 against 7.50, where the 100 gave 1.29).
+  - In the load of the 891, the predicates cost 1.8 times as much to align: USD 3.46 against
+    1.92.
   - The entities are judged alike in both and are the larger part at this size: USD 4.48 and
     4.91. Their judge calls grew about 9.4 times for 8.9 times the documents, while the
     predicates' grew about 6.4 times.

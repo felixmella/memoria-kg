@@ -95,7 +95,7 @@ be one entity (`eval_links.py`).
   triples cannot always be put back together into their facts.
 - **The triples' predicate vocabulary is 74% larger** (17,165 distinct predicates against
   9,868), since the preposition joins the predicate in 57% of them, and aligning them costs
-  1.16 times as much. Entity identity is as good in both.
+  1.17 times as much. Entity identity is as good in both.
 - **The revision fixed what the first full run showed.** Against `corpus-v3-01`, statements
   without an entity fall from 19% to 4%, entities left inside literals from 15% to 2%, and
   unanchored ones from 22% to 12%; 91% of the editors' linked pairs land on one entity,
