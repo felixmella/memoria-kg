@@ -101,8 +101,8 @@ be one entity (`eval_links.py`).
   unanchored ones from 22% to 12%; 91% of the editors' linked pairs land on one entity,
   against 85%.
 
-**The evaluation** (2026-11-25 to 27) used a sample of 100 minisites that no instruction or
-rule of the process had seen (`eval-100`):
+**The evaluation** (2026-11-25 to 27) used a sample of 100 minisites drawn after the process
+was frozen, none of them among the 60 it had been validated on (`eval-100`):
 
 - seven open-weight extraction models under the same process, the reference run twice:
   `GLM-5.3-Flash` left fewer statements without an entity and fewer entities inside literals
