@@ -3,7 +3,7 @@
 La revisión de correctitud de la evaluación: las afirmaciones que cuatro
 versiones del proceso extrajeron de 200 unidades de la muestra de evaluación (92 oraciones de
 presentaciones y 108 entradas de cronologías, de 89 minisitios), juzgadas contra su fuente por el
-autor y Claude Opus 5.5, con los mismos criterios.
+autor y Claude, con los mismos criterios.
 
 | Versión | Qué es |
 |---|---|
@@ -55,19 +55,19 @@ la planilla tiene los juicios finales.
 | | corpus-v3-01 | Referencia | Grafo final | Tripletas |
 |---|---|---|---|---|
 | Afirmaciones revisadas | 247 | 257 | 282 | 405 |
-| correctas | 219 (89 %) | 236 (92 %) | 266 (94 %) | 371 (92 %) |
-| con un error menor | 23 (9 %) | 16 (6 %) | 8 (3 %) | 23 (6 %) |
-| incorrectas | 5 (2 %) | 5 (2 %) | 8 (3 %) | 11 (3 %) |
-| Unidades completas, de 184 | 105 (57 %) | 111 (60 %) | 128 (70 %) | 114 (62 %) |
+| correctas | 220 (89 %) | 236 (92 %) | 266 (94 %) | 372 (92 %) |
+| con un error menor | 23 (9 %) | 17 (7 %) | 9 (3 %) | 24 (6 %) |
+| incorrectas | 4 (2 %) | 4 (2 %) | 7 (2 %) | 9 (2 %) |
+| Unidades completas, de 184 | 104 (57 %) | 111 (60 %) | 127 (69 %) | 113 (61 %) |
 | cronología, de 107 | 73 | 75 | 82 | 71 |
-| presentación, de 77 | 32 | 36 | 46 | 43 |
+| presentación, de 77 | 31 | 36 | 45 | 42 |
 | Unidades sin afirmaciones en el grafo | 16 | 14 | 5 | 2 |
 
 Unidades que solo una de dos versiones deja completas:
 
 | Comparación | Solo la primera | Solo la segunda |
 |---|---|---|
-| corpus-v3-01 frente a Referencia | 10 | 16 |
-| Referencia frente a Grafo final | 12 | 29 |
+| corpus-v3-01 frente a Referencia | 9 | 16 |
+| Referencia frente a Grafo final | 12 | 28 |
 | Grafo final frente a Tripletas | 31 | 17 |
 | corpus-v3-01 frente a Grafo final | 12 | 35 |
